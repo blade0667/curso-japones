@@ -1,0 +1,712 @@
+{
+  "id": 28,
+  "slug": "aula-28",
+  "moduleId": 6,
+  "moduleTitle": "Adjetivos, Desejos e Expressões",
+  "jlpt": "N5",
+  "title": "Introdução aos Adjetivos Japoneses (Adjetivos-I vs. Adjetivos-Na) & Concordância no Presente [Início do Módulo 6]",
+  "summary": "No japonês, os adjetivos não funcionam como no português: eles dividem-se em duas classes gramaticais bem definidas que determinam como se conectam às palavras e como são flexiona…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "おいしい",
+      "romaji": "oishii",
+      "pt": "delicioso / gostoso"
+    },
+    {
+      "jp": "たかい",
+      "romaji": "takai",
+      "pt": "caro / alto"
+    },
+    {
+      "jp": "やすい",
+      "romaji": "yasui",
+      "pt": "barato"
+    },
+    {
+      "jp": "おおきい",
+      "romaji": "ookii",
+      "pt": "grande"
+    },
+    {
+      "jp": "ちいさい",
+      "romaji": "chiisai",
+      "pt": "pequeno"
+    },
+    {
+      "jp": "さむい",
+      "romaji": "samui",
+      "pt": "frio (clima/temperatura ambiente)"
+    },
+    {
+      "jp": "あつい",
+      "romaji": "atsui",
+      "pt": "quente (clima ou temperatura de alimentos)"
+    },
+    {
+      "jp": "しずか",
+      "romaji": "shizuka",
+      "pt": "silencioso / calmo / tranquilo"
+    },
+    {
+      "jp": "べんり",
+      "romaji": "benri",
+      "pt": "prático / conveniente / útil"
+    },
+    {
+      "jp": "げんき",
+      "romaji": "genki",
+      "pt": "saudável / disposto / com energia"
+    },
+    {
+      "jp": "きれい",
+      "romaji": "kirei = bonito / limpo",
+      "pt": "Embora termine com o som -ei, é um Adjetivo-Na! (Diz-se きれい な, e nunca きれいい)."
+    },
+    {
+      "jp": "ゆうめい",
+      "romaji": "yuumei = famoso",
+      "pt": "Também pertence ao Grupo Na! (ゆうめい な)."
+    },
+    {
+      "jp": "この ラーメン は おいしい です。",
+      "romaji": "Kono raamen wa oishii desu.",
+      "pt": "Este lámen é delicioso."
+    },
+    {
+      "jp": "きょう は さむい です。",
+      "romaji": "Kyou wa samui desu.",
+      "pt": "Hoje está frio."
+    },
+    {
+      "jp": "この まち は しずか です。",
+      "romaji": "Kono machi wa shizuka desu.",
+      "pt": "Este bairro/cidade é tranquilo."
+    },
+    {
+      "jp": "ちかてつ は べんり です。",
+      "romaji": "Chikatetsu wa benri desu.",
+      "pt": "O metrô é prático."
+    },
+    {
+      "jp": "おいしい ラーメン",
+      "romaji": "oishii raamen",
+      "pt": "lámen gostoso"
+    },
+    {
+      "jp": "たかい ホテル",
+      "romaji": "takai hoteru",
+      "pt": "hotel caro"
+    },
+    {
+      "jp": "しずか な まち",
+      "romaji": "shizuka na machi",
+      "pt": "cidade tranquila"
+    },
+    {
+      "jp": "きれい な ホテル",
+      "romaji": "kirei na hoteru",
+      "pt": "hotel bonito / limpo"
+    },
+    {
+      "jp": "ゆうめい な レストラン",
+      "romaji": "yuumei na resutoran",
+      "pt": "restaurante famoso"
+    },
+    {
+      "jp": "とても",
+      "romaji": "totemo",
+      "pt": "Muito: Posiciona-se imediatamente antes do adjetivo:"
+    },
+    {
+      "jp": "とても おいしい です。",
+      "romaji": "Totemo oishii desu.",
+      "pt": "É muito gostoso."
+    },
+    {
+      "jp": "とても べんり です。",
+      "romaji": "Totemo benri desu.",
+      "pt": "É muito prático."
+    },
+    {
+      "jp": "どう です か",
+      "romaji": "dou desu ka",
+      "pt": "como é? / o que acha?"
+    },
+    {
+      "jp": "うまい",
+      "romaji": "Umai",
+      "pt": "É uma expressão mais visceral e coloquial (comum em balcões de lámen e izakayas)."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-28-s0",
+      "kind": "abertura",
+      "title": "Introdução aos Adjetivos Japoneses (Adjetivos-I vs. Adjetivos-Na) & Concordância no Presente [Início do Módulo 6]",
+      "lead": "No japonês, os adjetivos não funcionam como no português: eles dividem-se em duas classes gramaticais bem definidas que determinam como se conectam às palavras e como são flexionadas.",
+      "previewItems": [
+        {
+          "jp": "おいしい",
+          "romaji": "oishii",
+          "pt": "delicioso / gostoso"
+        },
+        {
+          "jp": "たかい",
+          "romaji": "takai",
+          "pt": "caro / alto"
+        },
+        {
+          "jp": "やすい",
+          "romaji": "yasui",
+          "pt": "barato"
+        },
+        {
+          "jp": "おおきい",
+          "romaji": "ookii",
+          "pt": "grande"
+        },
+        {
+          "jp": "ちいさい",
+          "romaji": "chiisai",
+          "pt": "pequeno"
+        },
+        {
+          "jp": "さむい",
+          "romaji": "samui",
+          "pt": "frio (clima/temperatura ambiente)"
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-0",
+      "kind": "conceito",
+      "title": "Adjetivos-I (い形容詞 - I-keiyoushi)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "São palavras nativas japonesas que terminam naturalmente com a letra い (-i) no dicionário (precedidas de vogal: -ai, -ii, -ui, -oi). Eles possuem flexão própria e atuam quase como pequenos verbos estáticos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "おいしい (oishii) = delicioso / gostoso",
+            "たかい (takai) = caro / alto",
+            "やすい (yasui) = barato",
+            "おおきい (ookii) = grande",
+            "ちいさい (chiisai) = pequeno",
+            "さむい (samui) = frio (clima/temperatura ambiente)",
+            "あつい (atsui) = quente (clima ou temperatura de alimentos)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-1",
+      "kind": "conceito",
+      "title": "Adjetivos-Na (な形容詞 - Na-keiyoushi)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "São palavras descritivas (muitas de origem sino-japonesa) que funcionam como substantivos qualificativos. Não possuem a terminação -i flexível e, quando qualificam um substantivo diretamente, exigem a partícula conectora な (na):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "しずか (shizuka) = silencioso / calmo / tranquilo",
+            "べんり (benri) = prático / conveniente / útil",
+            "げんき (genki) = saudável / disposto / com energia"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "As Duas Grandes Pegadinhas do Nível N5 (Atenção redobrada!):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きれい (kirei = bonito / limpo): Embora termine com o som -ei, é um Adjetivo-Na! (Diz-se きれい な, e nunca きれいい).",
+            "ゆうめい (yuumei = famoso): Também pertence ao Grupo Na! (ゆうめい な)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-2",
+      "kind": "conceito",
+      "title": "Como Usar os Adjetivos em Frases",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A. Função Predicativa (No final da frase para descrever o sujeito)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivos-I: Basta acrescentar です (desu) no final para dar polidez à frase: [Substantivo] は [Adjetivo-I] です。",
+            "この ラーメン は おいしい です。 (Kono raamen wa oishii desu. = Este lámen é delicioso.)",
+            "きょう は さむい です。 (Kyou wa samui desu. = Hoje está frio.)",
+            "Com Adjetivos-Na: Une-se a raiz diretamente ao です (desu) (sem colocar o na no final da oração!): [Substantivo] は [Adjetivo-Na] です。",
+            "この まち は しずか です。 (Kono machi wa shizuka desu. = Este bairro/cidade é tranquilo.)",
+            "ちかてつ は べんり です。 (Chikatetsu wa benri desu. = O metrô é prático.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Função Atributiva (Modificando o substantivo diretamente antes dele)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivos-I: Encosta diretamente no substantivo sem nenhuma partícula intermediária: [Adjetivo-I] + [Substantivo]",
+            "おいしい ラーメン (oishii raamen = lámen gostoso)",
+            "たかい ホテル (takai hoteru = hotel caro)",
+            "Com Adjetivos-Na: É OBRIGATÓRIO colocar a partícula な (na) entre o adjetivo e o substantivo: [Adjetivo-Na] + な + [Substantivo]",
+            "しずか な まち (shizuka na machi = cidade tranquila)",
+            "きれい な ホテル (kirei na hoteru = hotel bonito / limpo)",
+            "ゆうめい な レストラン (yuumei na resutoran = restaurante famoso)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-3",
+      "kind": "conceito",
+      "title": "O Intensificador: とても (totemo) & A Pergunta de Opinião",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "とても (totemo) = Muito: Posiciona-se imediatamente antes do adjetivo:",
+            "とても おいしい です。 (Totemo oishii desu. = É muito gostoso.)",
+            "とても べんり です。 (Totemo benri desu. = É muito prático.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como pedir a opinião de alguém sobre algo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar / Coisa] は どう です か。 (O que acha de [Lugar/Coisa]? / Como é [Lugar/Coisa]?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本 の 食べ物 は どう です か。 Nihon no tabemono wa dou desu ka. ➔ Como é a comida japonesa?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おいしい (oishii) = gostoso / delicioso",
+            "たかい (takai) = caro / alto",
+            "やすい (yasui) = barato",
+            "きれい (kirei) = bonito / limpo [Adj-Na]",
+            "べんり (benri) = conveniente / prático [Adj-Na]",
+            "しずか (shizuka) = silencioso / calmo [Adj-Na]",
+            "とても (totemo) = muito",
+            "どう です か (dou desu ka) = como é? / o que acha?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Gastronomia"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 の 食べ物 は どう です か。 (Nihon no tabemono wa dou desu ka. — Como é a comida do Japão?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— とても おいしい です！そして、ちかてつ は とても べんり です。 (Totemo oishii desu! Soshite, chikatetsu wa totemo benri desu. — É muito saborosa! E o metrô é muito prático.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 泊まっている ホテル は どう です か。 (Tomatte iru hoteru wa dou desu ka. — Como é o hotel onde você está hospedado?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— しずか で、きれい な ホテル です。 (Shizuka de, kirei na hoteru desu. — É um hotel tranquilo e bonito/limpo.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "おいしい",
+          "romaji": "oishii",
+          "pt": "gostoso / delicioso"
+        },
+        {
+          "jp": "たかい",
+          "romaji": "takai",
+          "pt": "caro / alto"
+        },
+        {
+          "jp": "やすい",
+          "romaji": "yasui",
+          "pt": "barato"
+        },
+        {
+          "jp": "きれい",
+          "romaji": "kirei",
+          "pt": "bonito / limpo [Adj-Na]"
+        },
+        {
+          "jp": "べんり",
+          "romaji": "benri",
+          "pt": "conveniente / prático [Adj-Na]"
+        },
+        {
+          "jp": "しずか",
+          "romaji": "shizuka",
+          "pt": "silencioso / calmo [Adj-Na]"
+        },
+        {
+          "jp": "とても",
+          "romaji": "totemo",
+          "pt": "muito"
+        },
+        {
+          "jp": "どう です か",
+          "romaji": "dou desu ka",
+          "pt": "como é? / o que acha?"
+        }
+      ]
+    },
+    {
+      "id": "aula-28-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: \"Oishii\" vs \"Umai\" & O Hábito do Slurping (麺をすする)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A diferença entre おいしい (Oishii) e うまい (Umai):",
+            "おいしい (Oishii): É a forma educada, neutra e universal para elogiar comida.",
+            "うまい (Umai): É uma expressão mais visceral e coloquial (comum em balcões de lámen e izakayas).",
+            "O Som ao Comer Macarrão (Men o susuru - 麺をすする): Em balcões de lámen e soba no Japão, fazer um barulho nítido sugando o macarrão com o caldo não é falta de educação; é uma técnica para aerar a massa quente sem queimar a boca, liberar os aromas do caldo e demonstrar ao cozinheiro que a comida está excelente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l28-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "おいしい ラーメン",
+        "promptRomaji": "oishii raamen",
+        "options": [
+          "delicioso / gostoso",
+          "Este bairro/cidade é tranquilo.",
+          "silencioso / calmo / tranquilo",
+          "lámen gostoso"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! おいしい ラーメン (oishii raamen) corresponde a \"lámen gostoso\".",
+        "feedbackWrong": "Quase! おいしい ラーメン (oishii raamen) significa \"lámen gostoso\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-28-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l28-q2",
+        "question": "Como se escreve em japonês: \"Muito: Posiciona-se imediatamente antes do adjetivo:\"?",
+        "options": [
+          "とても",
+          "どう です か",
+          "さむい",
+          "きれい な ホテル"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Muito: Posiciona-se imediatamente antes do adjetivo:\" se escreve とても (totemo).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Muito: Posiciona-se imediatamente antes do adjetivo:\" é とても (totemo)."
+      }
+    },
+    {
+      "id": "aula-28-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l28-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "やすい",
+        "options": [
+          "oishii",
+          "yasui",
+          "Chikatetsu wa benri desu.",
+          "takai"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! やすい se lê \"yasui\" (barato).",
+        "feedbackWrong": "Atenção à leitura: やすい se pronuncia \"yasui\" (barato)."
+      }
+    },
+    {
+      "id": "aula-28-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l28-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "この まち は しずか です。",
+        "promptRomaji": "Kono machi wa shizuka desu.",
+        "options": [
+          "Também pertence ao Grupo Na! (ゆうめい な).",
+          "caro / alto",
+          "Este bairro/cidade é tranquilo.",
+          "saudável / disposto / com energia"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! この まち は しずか です。 (Kono machi wa shizuka desu.) corresponde a \"Este bairro/cidade é tranquilo.\".",
+        "feedbackWrong": "Quase! この まち は しずか です。 (Kono machi wa shizuka desu.) significa \"Este bairro/cidade é tranquilo.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-28-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 28 e adicionou 26 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "おいしい",
+          "romaji": "oishii",
+          "pt": "delicioso / gostoso"
+        },
+        {
+          "jp": "たかい",
+          "romaji": "takai",
+          "pt": "caro / alto"
+        },
+        {
+          "jp": "やすい",
+          "romaji": "yasui",
+          "pt": "barato"
+        },
+        {
+          "jp": "おおきい",
+          "romaji": "ookii",
+          "pt": "grande"
+        },
+        {
+          "jp": "ちいさい",
+          "romaji": "chiisai",
+          "pt": "pequeno"
+        },
+        {
+          "jp": "さむい",
+          "romaji": "samui",
+          "pt": "frio (clima/temperatura ambiente)"
+        },
+        {
+          "jp": "あつい",
+          "romaji": "atsui",
+          "pt": "quente (clima ou temperatura de alimentos)"
+        },
+        {
+          "jp": "しずか",
+          "romaji": "shizuka",
+          "pt": "silencioso / calmo / tranquilo"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Adjetivos-I (い形容詞 - I-keiyoushi)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "São palavras nativas japonesas que terminam naturalmente com a letra い (-i) no dicionário (precedidas de vogal: -ai, -ii, -ui, -oi). Eles possuem flexão própria e atuam quase como pequenos verbos estáticos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "おいしい (oishii) = delicioso / gostoso",
+            "たかい (takai) = caro / alto",
+            "やすい (yasui) = barato",
+            "おおきい (ookii) = grande",
+            "ちいさい (chiisai) = pequeno",
+            "さむい (samui) = frio (clima/temperatura ambiente)",
+            "あつい (atsui) = quente (clima ou temperatura de alimentos)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adjetivos-Na (な形容詞 - Na-keiyoushi)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "São palavras descritivas (muitas de origem sino-japonesa) que funcionam como substantivos qualificativos. Não possuem a terminação -i flexível e, quando qualificam um substantivo diretamente, exigem a partícula conectora な (na):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "しずか (shizuka) = silencioso / calmo / tranquilo",
+            "べんり (benri) = prático / conveniente / útil",
+            "げんき (genki) = saudável / disposto / com energia"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "As Duas Grandes Pegadinhas do Nível N5 (Atenção redobrada!):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きれい (kirei = bonito / limpo): Embora termine com o som -ei, é um Adjetivo-Na! (Diz-se きれい な, e nunca きれいい).",
+            "ゆうめい (yuumei = famoso): Também pertence ao Grupo Na! (ゆうめい な)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Usar os Adjetivos em Frases",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A. Função Predicativa (No final da frase para descrever o sujeito)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivos-I: Basta acrescentar です (desu) no final para dar polidez à frase: [Substantivo] は [Adjetivo-I] です。",
+            "この ラーメン は おいしい です。 (Kono raamen wa oishii desu. = Este lámen é delicioso.)",
+            "きょう は さむい です。 (Kyou wa samui desu. = Hoje está frio.)",
+            "Com Adjetivos-Na: Une-se a raiz diretamente ao です (desu) (sem colocar o na no final da oração!): [Substantivo] は [Adjetivo-Na] です。",
+            "この まち は しずか です。 (Kono machi wa shizuka desu. = Este bairro/cidade é tranquilo.)",
+            "ちかてつ は べんり です。 (Chikatetsu wa benri desu. = O metrô é prático.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Função Atributiva (Modificando o substantivo diretamente antes dele)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivos-I: Encosta diretamente no substantivo sem nenhuma partícula intermediária: [Adjetivo-I] + [Substantivo]",
+            "おいしい ラーメン (oishii raamen = lámen gostoso)",
+            "たかい ホテル (takai hoteru = hotel caro)",
+            "Com Adjetivos-Na: É OBRIGATÓRIO colocar a partícula な (na) entre o adjetivo e o substantivo: [Adjetivo-Na] + な + [Substantivo]",
+            "しずか な まち (shizuka na machi = cidade tranquila)",
+            "きれい な ホテル (kirei na hoteru = hotel bonito / limpo)",
+            "ゆうめい な レストラン (yuumei na resutoran = restaurante famoso)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Intensificador: とても (totemo) & A Pergunta de Opinião",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "とても (totemo) = Muito: Posiciona-se imediatamente antes do adjetivo:",
+            "とても おいしい です。 (Totemo oishii desu. = É muito gostoso.)",
+            "とても べんり です。 (Totemo benri desu. = É muito prático.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como pedir a opinião de alguém sobre algo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar / Coisa] は どう です か。 (O que acha de [Lugar/Coisa]? / Como é [Lugar/Coisa]?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本 の 食べ物 は どう です か。 Nihon no tabemono wa dou desu ka. ➔ Como é a comida japonesa?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おいしい (oishii) = gostoso / delicioso",
+            "たかい (takai) = caro / alto",
+            "やすい (yasui) = barato",
+            "きれい (kirei) = bonito / limpo [Adj-Na]",
+            "べんり (benri) = conveniente / prático [Adj-Na]",
+            "しずか (shizuka) = silencioso / calmo [Adj-Na]",
+            "とても (totemo) = muito",
+            "どう です か (dou desu ka) = como é? / o que acha?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Gastronomia"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 の 食べ物 は どう です か。 (Nihon no tabemono wa dou desu ka. — Como é a comida do Japão?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— とても おいしい です！そして、ちかてつ は とても べんり です。 (Totemo oishii desu! Soshite, chikatetsu wa totemo benri desu. — É muito saborosa! E o metrô é muito prático.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 泊まっている ホテル は どう です か。 (Tomatte iru hoteru wa dou desu ka. — Como é o hotel onde você está hospedado?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— しずか で、きれい な ホテル です。 (Shizuka de, kirei na hoteru desu. — É um hotel tranquilo e bonito/limpo.)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: \"Oishii\" vs \"Umai\" & O Hábito do Slurping (麺をすする)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A diferença entre おいしい (Oishii) e うまい (Umai):",
+            "おいしい (Oishii): É a forma educada, neutra e universal para elogiar comida.",
+            "うまい (Umai): É uma expressão mais visceral e coloquial (comum em balcões de lámen e izakayas).",
+            "O Som ao Comer Macarrão (Men o susuru - 麺をすする): Em balcões de lámen e soba no Japão, fazer um barulho nítido sugando o macarrão com o caldo não é falta de educação; é uma técnica para aerar a massa quente sem queimar a boca, liberar os aromas do caldo e demonstrar ao cozinheiro que a comida está excelente."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Classificação de Famílias (Adj-I ou Adj-Na?): Classifique cada adjetivo:",
+            "やすい (yasui = barato): _",
+            "きれい (kirei = limpo/bonito): _",
+            "しずか (shizuka = calmo): _",
+            "たかい (takai = caro): _",
+            "Construção de Frases Atributivas (com ou sem な?): Una os termos:",
+            "おいしい + ラーメン:",
+            "べんり + ちかてつ:",
+            "きれい + ホテル:",
+            "Pergunta e Resposta: Como você responderia em japonês dizendo: \"A comida japonesa é muito gostosa\"? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

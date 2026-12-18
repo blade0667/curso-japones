@@ -1,0 +1,586 @@
+{
+  "id": 8,
+  "slug": "aula-08",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Ra (ら, り, る, れ, ろ) & Linha Wa/Wo (わ, を) [Conclusão dos 46 Caracteres Básicos]",
+  "summary": "O som de R em japonês é um dos aspectos fonéticos mais importantes do idioma. Ele não é o \"R\" forte da garganta (como em rato ou carro), nem o \"R\" enrolado americano (como em red).",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "ら",
+      "romaji": "ra",
+      "pt": "ra de arara",
+      "note": "2 traços: traço curto diagonal no topo e uma linha curva que desce abrindo para a esquerda (lembra o número 5 com a tampa separada)."
+    },
+    {
+      "jp": "り",
+      "romaji": "ri",
+      "pt": "ri de perigo",
+      "note": "2 traços: traço vertical curto à esquerda com gancho, e linha vertical longa à direita que desce curvando suavemente. (Na escrita manual, os dois traços são separados)."
+    },
+    {
+      "jp": "る",
+      "romaji": "ru",
+      "pt": "ru de coruja",
+      "note": "1 traço contínuo: começa horizontal, desce na diagonal e faz um arco circular que fecha com um laço pequeno na ponta inferior (lembra o número 3 com laço)."
+    },
+    {
+      "jp": "れ",
+      "romaji": "re",
+      "pt": "re de careca",
+      "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que desce e curva para fora/cima com um gancho aberto. (Dica: difere de ね, pois NÃO fecha em laço)."
+    },
+    {
+      "jp": "ろ",
+      "romaji": "ro",
+      "pt": "ro de coro",
+      "note": "1 traço contínuo: traçado idêntico a る, porém NÃO tem laço no final, terminando em curva aberta (lembra o número 3 simples)."
+    },
+    {
+      "jp": "わ",
+      "romaji": "wa",
+      "pt": "Som de ua em quase / water",
+      "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que abre em um arco arredondado amplo (lembra uma harpa ou o número 3 arredondado)."
+    },
+    {
+      "jp": "を",
+      "romaji": "wo / o",
+      "pt": "Som idêntico à vogal pura O",
+      "note": "3 traços: traço horizontal, linha vertical inclinada com curva e um semicírculo na base. ⚠️ Regra gramatical estrita: Este caractere é usado exclusivamente como partícula gramatical marcadora de objeto direto (quem recebe a ação do verbo). Nunca é utilizado no meio ou no início de palavras de vocabulário comum."
+    },
+    {
+      "jp": "わたし",
+      "romaji": "watashi",
+      "pt": "Eu / Mim (o pronome pessoal mais utilizado e educado)"
+    },
+    {
+      "jp": "くるま",
+      "romaji": "kuruma",
+      "pt": "Carro / Automóvel"
+    },
+    {
+      "jp": "わかる",
+      "romaji": "wakaru",
+      "pt": "Entender / Compreender (verbo)"
+    },
+    {
+      "jp": "とり",
+      "romaji": "tori",
+      "pt": "Pássaro / Ave (base do prato yakitori)"
+    },
+    {
+      "jp": "はる",
+      "romaji": "haru",
+      "pt": "Primavera"
+    },
+    {
+      "jp": "ひる",
+      "romaji": "hiru",
+      "pt": "Dia / Tarde / Almoço"
+    },
+    {
+      "jp": "よる",
+      "romaji": "yoru",
+      "pt": "Noite"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-08-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Ra (ら, り, る, れ, ろ) & Linha Wa/Wo (わ, を) [Conclusão dos 46 Caracteres Básicos]",
+      "lead": "O som de R em japonês é um dos aspectos fonéticos mais importantes do idioma. Ele não é o \"R\" forte da garganta (como em rato ou carro), nem o \"R\" enrolado americano (como em red).",
+      "previewItems": [
+        {
+          "jp": "ら",
+          "romaji": "ra",
+          "pt": "ra de arara",
+          "note": "2 traços: traço curto diagonal no topo e uma linha curva que desce abrindo para a esquerda (lembra o número 5 com a tampa separada)."
+        },
+        {
+          "jp": "り",
+          "romaji": "ri",
+          "pt": "ri de perigo",
+          "note": "2 traços: traço vertical curto à esquerda com gancho, e linha vertical longa à direita que desce curvando suavemente. (Na escrita manual, os dois traços são separados)."
+        },
+        {
+          "jp": "る",
+          "romaji": "ru",
+          "pt": "ru de coruja",
+          "note": "1 traço contínuo: começa horizontal, desce na diagonal e faz um arco circular que fecha com um laço pequeno na ponta inferior (lembra o número 3 com laço)."
+        },
+        {
+          "jp": "れ",
+          "romaji": "re",
+          "pt": "re de careca",
+          "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que desce e curva para fora/cima com um gancho aberto. (Dica: difere de ね, pois NÃO fecha em laço)."
+        },
+        {
+          "jp": "ろ",
+          "romaji": "ro",
+          "pt": "ro de coro",
+          "note": "1 traço contínuo: traçado idêntico a る, porém NÃO tem laço no final, terminando em curva aberta (lembra o número 3 simples)."
+        },
+        {
+          "jp": "わ",
+          "romaji": "wa",
+          "pt": "Som de ua em quase / water",
+          "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que abre em um arco arredondado amplo (lembra uma harpa ou o número 3 arredondado)."
+        }
+      ]
+    },
+    {
+      "id": "aula-08-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Ra (R) — O Som Brando Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O som de R em japonês é um dos aspectos fonéticos mais importantes do idioma. Ele não é o \"R\" forte da garganta (como em rato ou carro), nem o \"R\" enrolado americano (como em red)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trata-se de uma batida rápida e leve da ponta da língua no céu da boca (palato alveolar), exatamente como o R intervocálico brando do português em arara, caro, parede ou prato (um som fluido e suave entre o \"R\" e o \"L\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "ら",
+              "ra",
+              "Como o ra de arara",
+              "2 traços: traço curto diagonal no topo e uma linha curva que desce abrindo para a esquerda (lembra o número 5 com a tampa separada)."
+            ],
+            [
+              "り",
+              "ri",
+              "Como o ri de perigo",
+              "2 traços: traço vertical curto à esquerda com gancho, e linha vertical longa à direita que desce curvando suavemente. (Na escrita manual, os dois traços são separados)."
+            ],
+            [
+              "る",
+              "ru",
+              "Como o ru de coruja",
+              "1 traço contínuo: começa horizontal, desce na diagonal e faz um arco circular que fecha com um laço pequeno na ponta inferior (lembra o número 3 com laço)."
+            ],
+            [
+              "れ",
+              "re",
+              "Como o re de careca",
+              "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que desce e curva para fora/cima com um gancho aberto. (Dica: difere de ね, pois NÃO fecha em laço)."
+            ],
+            [
+              "ろ",
+              "ro",
+              "Como o ro de coro",
+              "1 traço contínuo: traçado idêntico a る, porém NÃO tem laço no final, terminando em curva aberta (lembra o número 3 simples)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-08-sec-1",
+      "kind": "tabela",
+      "title": "A Linha Wa / Wo (わ, を) & O Grande Marco do Alfabeto",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Função e dicas de escrita"
+          ],
+          "rows": [
+            [
+              "わ",
+              "wa",
+              "Som de ua em quase / water",
+              "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que abre em um arco arredondado amplo (lembra uma harpa ou o número 3 arredondado)."
+            ],
+            [
+              "を",
+              "wo / o",
+              "Som idêntico à vogal pura O",
+              "3 traços: traço horizontal, linha vertical inclinada com curva e um semicírculo na base. ⚠️ Regra gramatical estrita: Este caractere é usado exclusivamente como partícula gramatical marcadora de objeto direto (quem recebe a ação do verbo). Nunca é utilizado no meio ou no início de palavras de vocabulário comum."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🎉 Marco atingido: Com esses caracteres e o ん (visto na Aula 05), você completou o aprendizado de todos os 46 caracteres fundamentais da tabela básica do Hiragana (Gojūon - 五十音)!"
+        }
+      ]
+    },
+    {
+      "id": "aula-08-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Primeira Frase Real",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "わたし (watashi) = Eu / Mim (o pronome pessoal mais utilizado e educado)",
+            "くるま (kuruma) = Carro / Automóvel",
+            "わかる (wakaru) = Entender / Compreender (verbo)",
+            "とり (tori) = Pássaro / Ave (base do prato yakitori)",
+            "はる (haru) = Primavera",
+            "ひる (hiru) = Dia / Tarde / Almoço",
+            "よる (yoru) = Noite",
+            "これ を ください (kore o kudasai) = \"Isto, por favor\" (A frase de ouro para viagens: aponte para qualquer item do cardápio ou produto na loja e use esta estrutura!)."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "わたし",
+          "romaji": "watashi",
+          "pt": "Eu / Mim (o pronome pessoal mais utilizado e educado)"
+        },
+        {
+          "jp": "くるま",
+          "romaji": "kuruma",
+          "pt": "Carro / Automóvel"
+        },
+        {
+          "jp": "わかる",
+          "romaji": "wakaru",
+          "pt": "Entender / Compreender (verbo)"
+        },
+        {
+          "jp": "とり",
+          "romaji": "tori",
+          "pt": "Pássaro / Ave (base do prato yakitori)"
+        },
+        {
+          "jp": "はる",
+          "romaji": "haru",
+          "pt": "Primavera"
+        },
+        {
+          "jp": "ひる",
+          "romaji": "hiru",
+          "pt": "Dia / Tarde / Almoço"
+        },
+        {
+          "jp": "よる",
+          "romaji": "yoru",
+          "pt": "Noite"
+        }
+      ]
+    },
+    {
+      "id": "aula-08-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta do Manuseio com as Duas Mãos (Ryoute 両手) & Cartões de Visita (Meishi 名刺)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a atenção dada à forma de entregar e receber objetos demonstra respeito direto pela pessoa com quem você interage:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Regra das Duas Mãos (Ryoute): Ao entregar ou receber itens de valor ou importância — como cartões de crédito, dinheiro, notas fiscais, presentes, xícaras de chá ou documentos —, segure sempre com as duas mãos acompanhado de uma leve inclinação de cabeça (Eshaku). Usar apenas uma mão transmite descuido, desinteresse ou arrogância.",
+            "Troca de Cartões de Visitas (Meishi Koukan): O cartão de visitas é considerado a extensão da própria pessoa e de sua honra profissional:",
+            "Entregue o cartão virado de frente para o interlocutor (para que ele possa ler imediatamente).",
+            "Segure pelas bordas, sem tapar o logotipo ou o nome com os dedos.",
+            "Ao receber, segure com ambas as mãos, leia atentamente em silêncio por alguns segundos demonstrando atenção.",
+            "Tabu absoluto: Nunca guarde o cartão recebido no bolso traseiro da calça ou sente-se em cima dele; isso é visto como sentar sobre a própria pessoa. Guarde-o com cuidado no porta-cartões (Meishi-ire) ou no bolso interno do paletó."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-08-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l8-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ら",
+        "promptRomaji": "ra",
+        "options": [
+          "Eu / Mim (o pronome pessoal mais utilizado e educado)",
+          "re de careca",
+          "Carro / Automóvel",
+          "ra de arara"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! ら (ra) corresponde a \"ra de arara\".",
+        "feedbackWrong": "Quase! ら (ra) significa \"ra de arara\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-08-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l8-q2",
+        "question": "Como se escreve em japonês: \"Carro / Automóvel\"?",
+        "options": [
+          "る",
+          "れ",
+          "くるま",
+          "とり"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Carro / Automóvel\" se escreve くるま (kuruma).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Carro / Automóvel\" é くるま (kuruma)."
+      }
+    },
+    {
+      "id": "aula-08-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l8-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "ろ",
+        "options": [
+          "wa",
+          "ro",
+          "watashi",
+          "wo / o"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! ろ se lê \"ro\" (ro de coro).",
+        "feedbackWrong": "Atenção à leitura: ろ se pronuncia \"ro\" (ro de coro)."
+      }
+    },
+    {
+      "id": "aula-08-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l8-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "よる",
+        "promptRomaji": "yoru",
+        "options": [
+          "Som de ua em quase / water",
+          "re de careca",
+          "Noite",
+          "Pássaro / Ave (base do prato yakitori)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! よる (yoru) corresponde a \"Noite\".",
+        "feedbackWrong": "Quase! よる (yoru) significa \"Noite\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-08-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 08 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ら",
+          "romaji": "ra",
+          "pt": "ra de arara",
+          "note": "2 traços: traço curto diagonal no topo e uma linha curva que desce abrindo para a esquerda (lembra o número 5 com a tampa separada)."
+        },
+        {
+          "jp": "り",
+          "romaji": "ri",
+          "pt": "ri de perigo",
+          "note": "2 traços: traço vertical curto à esquerda com gancho, e linha vertical longa à direita que desce curvando suavemente. (Na escrita manual, os dois traços são separados)."
+        },
+        {
+          "jp": "る",
+          "romaji": "ru",
+          "pt": "ru de coruja",
+          "note": "1 traço contínuo: começa horizontal, desce na diagonal e faz um arco circular que fecha com um laço pequeno na ponta inferior (lembra o número 3 com laço)."
+        },
+        {
+          "jp": "れ",
+          "romaji": "re",
+          "pt": "re de careca",
+          "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que desce e curva para fora/cima com um gancho aberto. (Dica: difere de ね, pois NÃO fecha em laço)."
+        },
+        {
+          "jp": "ろ",
+          "romaji": "ro",
+          "pt": "ro de coro",
+          "note": "1 traço contínuo: traçado idêntico a る, porém NÃO tem laço no final, terminando em curva aberta (lembra o número 3 simples)."
+        },
+        {
+          "jp": "わ",
+          "romaji": "wa",
+          "pt": "Som de ua em quase / water",
+          "note": "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que abre em um arco arredondado amplo (lembra uma harpa ou o número 3 arredondado)."
+        },
+        {
+          "jp": "を",
+          "romaji": "wo / o",
+          "pt": "Som idêntico à vogal pura O",
+          "note": "3 traços: traço horizontal, linha vertical inclinada com curva e um semicírculo na base. ⚠️ Regra gramatical estrita: Este caractere é usado exclusivamente como partícula gramatical marcadora de objeto direto (quem recebe a ação do verbo). Nunca é utilizado no meio ou no início de palavras de vocabulário comum."
+        },
+        {
+          "jp": "わたし",
+          "romaji": "watashi",
+          "pt": "Eu / Mim (o pronome pessoal mais utilizado e educado)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Ra (R) — O Som Brando Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O som de R em japonês é um dos aspectos fonéticos mais importantes do idioma. Ele não é o \"R\" forte da garganta (como em rato ou carro), nem o \"R\" enrolado americano (como em red)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Trata-se de uma batida rápida e leve da ponta da língua no céu da boca (palato alveolar), exatamente como o R intervocálico brando do português em arara, caro, parede ou prato (um som fluido e suave entre o \"R\" e o \"L\")."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "ら",
+              "ra",
+              "Como o ra de arara",
+              "2 traços: traço curto diagonal no topo e uma linha curva que desce abrindo para a esquerda (lembra o número 5 com a tampa separada)."
+            ],
+            [
+              "り",
+              "ri",
+              "Como o ri de perigo",
+              "2 traços: traço vertical curto à esquerda com gancho, e linha vertical longa à direita que desce curvando suavemente. (Na escrita manual, os dois traços são separados)."
+            ],
+            [
+              "る",
+              "ru",
+              "Como o ru de coruja",
+              "1 traço contínuo: começa horizontal, desce na diagonal e faz um arco circular que fecha com um laço pequeno na ponta inferior (lembra o número 3 com laço)."
+            ],
+            [
+              "れ",
+              "re",
+              "Como o re de careca",
+              "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que desce e curva para fora/cima com um gancho aberto. (Dica: difere de ね, pois NÃO fecha em laço)."
+            ],
+            [
+              "ろ",
+              "ro",
+              "Como o ro de coro",
+              "1 traço contínuo: traçado idêntico a る, porém NÃO tem laço no final, terminando em curva aberta (lembra o número 3 simples)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Linha Wa / Wo (わ, を) & O Grande Marco do Alfabeto",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Função e dicas de escrita"
+          ],
+          "rows": [
+            [
+              "わ",
+              "wa",
+              "Som de ua em quase / water",
+              "2 traços: linha vertical reta à esquerda e um traço em zigue-zague que abre em um arco arredondado amplo (lembra uma harpa ou o número 3 arredondado)."
+            ],
+            [
+              "を",
+              "wo / o",
+              "Som idêntico à vogal pura O",
+              "3 traços: traço horizontal, linha vertical inclinada com curva e um semicírculo na base. ⚠️ Regra gramatical estrita: Este caractere é usado exclusivamente como partícula gramatical marcadora de objeto direto (quem recebe a ação do verbo). Nunca é utilizado no meio ou no início de palavras de vocabulário comum."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🎉 Marco atingido: Com esses caracteres e o ん (visto na Aula 05), você completou o aprendizado de todos os 46 caracteres fundamentais da tabela básica do Hiragana (Gojūon - 五十音)!"
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Primeira Frase Real",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "わたし (watashi) = Eu / Mim (o pronome pessoal mais utilizado e educado)",
+            "くるま (kuruma) = Carro / Automóvel",
+            "わかる (wakaru) = Entender / Compreender (verbo)",
+            "とり (tori) = Pássaro / Ave (base do prato yakitori)",
+            "はる (haru) = Primavera",
+            "ひる (hiru) = Dia / Tarde / Almoço",
+            "よる (yoru) = Noite",
+            "これ を ください (kore o kudasai) = \"Isto, por favor\" (A frase de ouro para viagens: aponte para qualquer item do cardápio ou produto na loja e use esta estrutura!)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta do Manuseio com as Duas Mãos (Ryoute 両手) & Cartões de Visita (Meishi 名刺)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a atenção dada à forma de entregar e receber objetos demonstra respeito direto pela pessoa com quem você interage:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Regra das Duas Mãos (Ryoute): Ao entregar ou receber itens de valor ou importância — como cartões de crédito, dinheiro, notas fiscais, presentes, xícaras de chá ou documentos —, segure sempre com as duas mãos acompanhado de uma leve inclinação de cabeça (Eshaku). Usar apenas uma mão transmite descuido, desinteresse ou arrogância.",
+            "Troca de Cartões de Visitas (Meishi Koukan): O cartão de visitas é considerado a extensão da própria pessoa e de sua honra profissional:",
+            "Entregue o cartão virado de frente para o interlocutor (para que ele possa ler imediatamente).",
+            "Segure pelas bordas, sem tapar o logotipo ou o nome com os dedos.",
+            "Ao receber, segure com ambas as mãos, leia atentamente em silêncio por alguns segundos demonstrando atenção.",
+            "Tabu absoluto: Nunca guarde o cartão recebido no bolso traseiro da calça ou sente-se em cima dele; isso é visto como sentar sobre a própria pessoa. Guarde-o com cuidado no porta-cartões (Meishi-ire) ou no bolso interno do paletó."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "わたし",
+            "くるま",
+            "わかる",
+            "とり",
+            "これ を ください",
+            "Identificação e Escrita:",
+            "Como se escreve \"Eu\" em Hiragana? _",
+            "Como se escreve \"Carro\" em Hiragana? _",
+            "Como se escreve o verbo \"Entender / Compreender\"? _",
+            "Diferenciação visual e gramatical:",
+            "Qual é o detalhe que diferencia o caractere る (ru) do caractere ろ (ro)?",
+            "Qual é a única função do caractere を (wo/o) no idioma japonês?"
+          ]
+        }
+      ]
+    }
+  ]
+}

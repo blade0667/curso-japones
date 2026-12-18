@@ -1,0 +1,699 @@
+{
+  "id": 32,
+  "slug": "aula-32",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Introdução aos Kanjis do N5",
+  "summary": "Origem Pictográfica, Radicais e Leituras On'yomi vs. Kun'yomi (Módulo 7)",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "箸",
+      "pt": "palitinhos de comer"
+    },
+    {
+      "jp": "橋",
+      "pt": "ponte"
+    },
+    {
+      "jp": "端",
+      "pt": "borda / canto"
+    },
+    {
+      "jp": "音読み",
+      "romaji": "On'yomi",
+      "pt": "On'yomi"
+    },
+    {
+      "jp": "訓読み",
+      "romaji": "Kun'yomi",
+      "pt": "Kun'yomi"
+    },
+    {
+      "jp": "一",
+      "romaji": "ICHI",
+      "pt": "Um (1)"
+    },
+    {
+      "jp": "二",
+      "romaji": "NI",
+      "pt": "Dois (2)"
+    },
+    {
+      "jp": "三",
+      "romaji": "SAN",
+      "pt": "Três (3)"
+    },
+    {
+      "jp": "四",
+      "romaji": "SHI",
+      "pt": "Quatro (4)"
+    },
+    {
+      "jp": "五",
+      "romaji": "GO",
+      "pt": "Cinco (5)"
+    },
+    {
+      "jp": "日本",
+      "romaji": "Nihon",
+      "pt": "Japão (composto por Sol 日 + Origem 本)"
+    },
+    {
+      "jp": "一人",
+      "romaji": "hitori",
+      "pt": "uma pessoa / sozinho"
+    },
+    {
+      "jp": "二人",
+      "romaji": "futari",
+      "pt": "duas pessoas / casal"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-32-s0",
+      "kind": "abertura",
+      "title": "Introdução aos Kanjis do N5",
+      "lead": "Origem Pictográfica, Radicais e Leituras On'yomi vs. Kun'yomi (Módulo 7)",
+      "previewItems": [
+        {
+          "jp": "箸",
+          "pt": "palitinhos de comer"
+        },
+        {
+          "jp": "橋",
+          "pt": "ponte"
+        },
+        {
+          "jp": "端",
+          "pt": "borda / canto"
+        },
+        {
+          "jp": "音読み",
+          "romaji": "On'yomi",
+          "pt": "On'yomi"
+        },
+        {
+          "jp": "訓読み",
+          "romaji": "Kun'yomi",
+          "pt": "Kun'yomi"
+        },
+        {
+          "jp": "一",
+          "romaji": "ICHI",
+          "pt": "Um (1)"
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-0",
+      "kind": "conceito",
+      "title": "Por que o Japonês não pode viver sem os Kanjis?",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A Enorme Quantidade de Homófonos"
+        },
+        {
+          "type": "paragraph",
+          "text": "O japonês possui um repertório fonético enxuto com aproximadamente 100 sílabas possíveis. Como consequência, múltiplos vocábulos compartilham a mesma fonética exata. Tome como exemplo a pronúncia Hashi:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "箸 = palitinhos de comer",
+            "橋 = ponte",
+            "端 = borda / canto"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao visualizar diretamente o ideograma, o cérebro processa o conceito de forma imediata, suprimindo potenciais ambiguidades contextuais."
+        },
+        {
+          "type": "subheading",
+          "text": "A Ausência de Espaços entre as Palavras"
+        },
+        {
+          "type": "paragraph",
+          "text": "Diferente das línguas ocidentais, o japonês padrão é redigido sem espaçamento entre os termos. A alternância gráfica contínua entre Kanjis (utilizados para substantivos e raízes semânticas de verbos e adjetivos) e Hiragana (empregado em partículas, desinências flexionais e termos gramaticais) delimita naturalmente o início e o término de cada palavra na oração."
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-1",
+      "kind": "conceito",
+      "title": "A Lógica dos Kanjis: Pictogramas e Radicais (部首 - Bushu)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Pictogramas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muitos caracteres fundamentais originaram-se de representações estilizadas de objetos da natureza e do cotidiano:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日 (Sol)",
+            "木 (Árvore)",
+            "山 (Montanha)",
+            "川 (Rio)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Radicais (Bushu)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Constituem os blocos de montagem dos Kanjis mais complexos. Funcionam como indicadores conceituais que apontam a qual família de significados o caractere pertence:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Radical de Água (氵): Presente em termos correlatos a líquidos, como mar, banho, beber e sopa.",
+            "Radical de Pessoa (亻): Presente em conceitos associados a ações humanas, como fazer, descansar e trabalhar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-2",
+      "kind": "tabela",
+      "title": "O Grande Mistério Desvendado: On'yomi vs. Kun'yomi",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo de Leitura",
+            "Nome em Japonês",
+            "Contexto Principal de Aplicação",
+            "Exemplos Notáveis"
+          ],
+          "rows": [
+            [
+              "On'yomi",
+              "音読み",
+              "Kanjis combinados formando compostos (Jukugo - 熟語)",
+              "日本 (Ni-hon) = Japão休日 (Kyuu-jitsu) = Feriado"
+            ],
+            [
+              "Kun'yomi",
+              "訓読み",
+              "Kanji grafado de forma isolada ou com terminação em Hiragana (Okurigana)",
+              "日 (hi) = O Sol / O dia日曜日 (Nichi-you-bi) = Domingo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-3",
+      "kind": "tabela",
+      "title": "Primeiros Kanjis do N5: Os Números de 1 a 5 & Ordem dos Traços (Hitsujun)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Regras Universais de Ordem dos Traços (筆順 - Hitsujun)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De cima para baixo.",
+            "Da esquerda para a direita.",
+            "Traço horizontal antes do traço vertical que o atravessa (exemplo: 十).",
+            "Fechar a caixa ou moldura gráfica por último."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Tabela dos 5 Primeiros Kanjis Numéricos"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Traços",
+            "Leitura On'yomi",
+            "Leitura Kun'yomi"
+          ],
+          "rows": [
+            [
+              "一",
+              "Um (1)",
+              "1",
+              "ICHI",
+              "hito(tsu)"
+            ],
+            [
+              "二",
+              "Dois (2)",
+              "2",
+              "NI",
+              "futa(tsu)"
+            ],
+            [
+              "三",
+              "Três (3)",
+              "3",
+              "SAN",
+              "mit(tsu)"
+            ],
+            [
+              "四",
+              "Quatro (4)",
+              "5",
+              "SHI",
+              "yon / yot(tsu)"
+            ],
+            [
+              "五",
+              "Cinco (5)",
+              "4",
+              "GO",
+              "itsu(tsu)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático com Kanjis",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "一 (ichi) = um (1)",
+            "二 (ni) = dois (2)",
+            "三 (san) = três (3)",
+            "四 (yon / shi) = quatro (4)",
+            "五 (go) = cinco (5)",
+            "日本 (Nihon) = Japão (composto por Sol 日 + Origem 本)",
+            "一人 (hitori) = uma pessoa / sozinho",
+            "二人 (futari) = duas pessoas / casal"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "一",
+          "romaji": "ichi",
+          "pt": "um (1)"
+        },
+        {
+          "jp": "二",
+          "romaji": "ni",
+          "pt": "dois (2)"
+        },
+        {
+          "jp": "三",
+          "romaji": "san",
+          "pt": "três (3)"
+        },
+        {
+          "jp": "四",
+          "romaji": "yon / shi",
+          "pt": "quatro (4)"
+        },
+        {
+          "jp": "五",
+          "romaji": "go",
+          "pt": "cinco (5)"
+        },
+        {
+          "jp": "日本",
+          "romaji": "Nihon",
+          "pt": "Japão (composto por Sol 日 + Origem 本)"
+        },
+        {
+          "jp": "一人",
+          "romaji": "hitori",
+          "pt": "uma pessoa / sozinho"
+        },
+        {
+          "jp": "二人",
+          "romaji": "futari",
+          "pt": "duas pessoas / casal"
+        }
+      ]
+    },
+    {
+      "id": "aula-32-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Ritual do \"Kanji do Ano\" (Kotoshi no Kanji 今年の漢字)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Anualmente, no mês de dezembro, a fundação Japan Kanji Aptitude Testing Foundation conduz uma votação pública de amplitude nacional para eleger o ideograma que melhor sintetiza o espírito social, político e cultural daquele ano no país."
+        },
+        {
+          "type": "paragraph",
+          "text": "O anúncio oficial ocorre no Templo Kiyomizu-dera, em Kyoto, onde o abade superior caligrafa o Kanji eleito com um pincel ceremonial de grande porte sobre uma folha monumental de papel artesanal Washi, em transmissão televisiva aberta para todo o país."
+        }
+      ]
+    },
+    {
+      "id": "aula-32-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l32-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "一",
+        "promptRomaji": "ICHI",
+        "options": [
+          "Japão (composto por Sol 日 + Origem 本)",
+          "Dois (2)",
+          "Cinco (5)",
+          "Um (1)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 一 (ICHI) corresponde a \"Um (1)\".",
+        "feedbackWrong": "Quase! 一 (ICHI) significa \"Um (1)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-32-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l32-q2",
+        "question": "Como se escreve em japonês: \"palitinhos de comer\"?",
+        "options": [
+          "三",
+          "音読み",
+          "箸",
+          "橋"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"palitinhos de comer\" se escreve 箸.",
+        "feedbackWrong": "Não exatamente. A forma correta para \"palitinhos de comer\" é 箸."
+      }
+    },
+    {
+      "id": "aula-32-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l32-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "五",
+        "options": [
+          "SHI",
+          "On'yomi",
+          "GO",
+          "SAN"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 五 se lê \"GO\" (Cinco (5)).",
+        "feedbackWrong": "Atenção à leitura: 五 se pronuncia \"GO\" (Cinco (5))."
+      }
+    },
+    {
+      "id": "aula-32-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l32-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "音読み",
+        "promptRomaji": "On'yomi",
+        "options": [
+          "uma pessoa / sozinho",
+          "palitinhos de comer",
+          "On'yomi",
+          "ponte"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 音読み (On'yomi) corresponde a \"On'yomi\".",
+        "feedbackWrong": "Quase! 音読み (On'yomi) significa \"On'yomi\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-32-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 32 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "箸",
+          "pt": "palitinhos de comer"
+        },
+        {
+          "jp": "橋",
+          "pt": "ponte"
+        },
+        {
+          "jp": "端",
+          "pt": "borda / canto"
+        },
+        {
+          "jp": "音読み",
+          "romaji": "On'yomi",
+          "pt": "On'yomi"
+        },
+        {
+          "jp": "訓読み",
+          "romaji": "Kun'yomi",
+          "pt": "Kun'yomi"
+        },
+        {
+          "jp": "一",
+          "romaji": "ICHI",
+          "pt": "Um (1)"
+        },
+        {
+          "jp": "二",
+          "romaji": "NI",
+          "pt": "Dois (2)"
+        },
+        {
+          "jp": "三",
+          "romaji": "SAN",
+          "pt": "Três (3)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Por que o Japonês não pode viver sem os Kanjis?",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A Enorme Quantidade de Homófonos"
+        },
+        {
+          "type": "paragraph",
+          "text": "O japonês possui um repertório fonético enxuto com aproximadamente 100 sílabas possíveis. Como consequência, múltiplos vocábulos compartilham a mesma fonética exata. Tome como exemplo a pronúncia Hashi:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "箸 = palitinhos de comer",
+            "橋 = ponte",
+            "端 = borda / canto"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao visualizar diretamente o ideograma, o cérebro processa o conceito de forma imediata, suprimindo potenciais ambiguidades contextuais."
+        },
+        {
+          "type": "subheading",
+          "text": "A Ausência de Espaços entre as Palavras"
+        },
+        {
+          "type": "paragraph",
+          "text": "Diferente das línguas ocidentais, o japonês padrão é redigido sem espaçamento entre os termos. A alternância gráfica contínua entre Kanjis (utilizados para substantivos e raízes semânticas de verbos e adjetivos) e Hiragana (empregado em partículas, desinências flexionais e termos gramaticais) delimita naturalmente o início e o término de cada palavra na oração."
+        }
+      ]
+    },
+    {
+      "title": "A Lógica dos Kanjis: Pictogramas e Radicais (部首 - Bushu)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Pictogramas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muitos caracteres fundamentais originaram-se de representações estilizadas de objetos da natureza e do cotidiano:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日 (Sol)",
+            "木 (Árvore)",
+            "山 (Montanha)",
+            "川 (Rio)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Radicais (Bushu)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Constituem os blocos de montagem dos Kanjis mais complexos. Funcionam como indicadores conceituais que apontam a qual família de significados o caractere pertence:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Radical de Água (氵): Presente em termos correlatos a líquidos, como mar, banho, beber e sopa.",
+            "Radical de Pessoa (亻): Presente em conceitos associados a ações humanas, como fazer, descansar e trabalhar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Grande Mistério Desvendado: On'yomi vs. Kun'yomi",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo de Leitura",
+            "Nome em Japonês",
+            "Contexto Principal de Aplicação",
+            "Exemplos Notáveis"
+          ],
+          "rows": [
+            [
+              "On'yomi",
+              "音読み",
+              "Kanjis combinados formando compostos (Jukugo - 熟語)",
+              "日本 (Ni-hon) = Japão休日 (Kyuu-jitsu) = Feriado"
+            ],
+            [
+              "Kun'yomi",
+              "訓読み",
+              "Kanji grafado de forma isolada ou com terminação em Hiragana (Okurigana)",
+              "日 (hi) = O Sol / O dia日曜日 (Nichi-you-bi) = Domingo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Primeiros Kanjis do N5: Os Números de 1 a 5 & Ordem dos Traços (Hitsujun)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Regras Universais de Ordem dos Traços (筆順 - Hitsujun)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De cima para baixo.",
+            "Da esquerda para a direita.",
+            "Traço horizontal antes do traço vertical que o atravessa (exemplo: 十).",
+            "Fechar a caixa ou moldura gráfica por último."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Tabela dos 5 Primeiros Kanjis Numéricos"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Traços",
+            "Leitura On'yomi",
+            "Leitura Kun'yomi"
+          ],
+          "rows": [
+            [
+              "一",
+              "Um (1)",
+              "1",
+              "ICHI",
+              "hito(tsu)"
+            ],
+            [
+              "二",
+              "Dois (2)",
+              "2",
+              "NI",
+              "futa(tsu)"
+            ],
+            [
+              "三",
+              "Três (3)",
+              "3",
+              "SAN",
+              "mit(tsu)"
+            ],
+            [
+              "四",
+              "Quatro (4)",
+              "5",
+              "SHI",
+              "yon / yot(tsu)"
+            ],
+            [
+              "五",
+              "Cinco (5)",
+              "4",
+              "GO",
+              "itsu(tsu)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático com Kanjis",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "一 (ichi) = um (1)",
+            "二 (ni) = dois (2)",
+            "三 (san) = três (3)",
+            "四 (yon / shi) = quatro (4)",
+            "五 (go) = cinco (5)",
+            "日本 (Nihon) = Japão (composto por Sol 日 + Origem 本)",
+            "一人 (hitori) = uma pessoa / sozinho",
+            "二人 (futari) = duas pessoas / casal"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Ritual do \"Kanji do Ano\" (Kotoshi no Kanji 今年の漢字)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Anualmente, no mês de dezembro, a fundação Japan Kanji Aptitude Testing Foundation conduz uma votação pública de amplitude nacional para eleger o ideograma que melhor sintetiza o espírito social, político e cultural daquele ano no país."
+        },
+        {
+          "type": "paragraph",
+          "text": "O anúncio oficial ocorre no Templo Kiyomizu-dera, em Kyoto, onde o abade superior caligrafa o Kanji eleito com um pincel ceremonial de grande porte sobre uma folha monumental de papel artesanal Washi, em transmissão televisiva aberta para todo o país."
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Questão 1: Explique a distinção conceitual e prática entre as leituras On'yomi e Kun'yomi no uso cotidiano dos Kanjis.",
+            "Questão 2: Transcreva em algarismos os respectivos Kanjis numéricos: 三, 一, 五, 四, 二.",
+            "Questão 3: Analisando os ideogramas componentes 日 (Sol) e 本 (Origem/Raiz), descreva o significado etimológico e literal de 日本 (Nihon)."
+          ]
+        }
+      ]
+    }
+  ]
+}

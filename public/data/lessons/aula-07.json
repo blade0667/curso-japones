@@ -1,0 +1,628 @@
+{
+  "id": 7,
+  "slug": "aula-07",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Ma (ま, み, む, め, も) & Linha Ya (や, ゆ, よ)",
+  "summary": "A linha do M é totalmente regular na fonética, combinando a consoante com as 5 vogais (A - I - U - E - O). Esta linha não aceita modificadores de som (Dakuten ou Handakuten).",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "ま",
+      "romaji": "ma",
+      "pt": "ma de mapa",
+      "note": "3 traços: dois traços horizontais paralelos e um traço vertical central descendo com um laço na base. (Atenção: o traço vertical NÃO ultrapassa a linha superior, diferente de ほ)."
+    },
+    {
+      "jp": "み",
+      "romaji": "mi",
+      "pt": "mi de mina",
+      "note": "2 traços: começa horizontal, desce na diagonal à esquerda, faz um laço fechado, cruza para a direita e recebe um traço descendente cortando a cauda."
+    },
+    {
+      "jp": "む",
+      "romaji": "mu",
+      "pt": "mu de muro",
+      "note": "3 traços: traço horizontal curto superior, linha vertical que desce, faz um laço com gancho para cima e um ponto/gota no canto superior direito."
+    },
+    {
+      "jp": "め",
+      "romaji": "me",
+      "pt": "me de medo",
+      "note": "2 traços: linha diagonal descendo da esquerda para a direita, cruzada por um traço curvo contínuo amplo. (Diferença de ぬ: NÃO possui o laço fechado no final)."
+    },
+    {
+      "jp": "も",
+      "romaji": "mo",
+      "pt": "mo de moda",
+      "note": "3 traços: linha vertical que desce e curva em gancho largo para a direita, cortada depois por duas linhas horizontais paralelas."
+    },
+    {
+      "jp": "や",
+      "romaji": "ya",
+      "pt": "ia de iate",
+      "note": "3 traços: arco curvo superior com gancho, um pequeno traço de acento no topo esquerdo e uma linha diagonal descendo à direita."
+    },
+    {
+      "jp": "ゆ",
+      "romaji": "yu",
+      "pt": "iu de iogurte / you em inglês",
+      "note": "2 traços: traço vertical descendo que curva em U amplo para a direita e sobe, cortado ao meio por uma linha vertical reta."
+    },
+    {
+      "jp": "よ",
+      "romaji": "yo",
+      "pt": "io de ioga",
+      "note": "2 traços: traço horizontal curto superior e linha vertical que desce e fecha em um laço para a esquerda."
+    },
+    {
+      "jp": "みず",
+      "romaji": "mizu",
+      "pt": "Água (palavra indispensável para sobrevivência, refeições e compras!)"
+    },
+    {
+      "jp": "みせ",
+      "romaji": "mise",
+      "pt": "Loja / Estabelecimento comercial"
+    },
+    {
+      "jp": "まち",
+      "romaji": "machi",
+      "pt": "Cidade / Bairro / Centro urbano"
+    },
+    {
+      "jp": "もしもし",
+      "romaji": "moshimoshi",
+      "pt": "\"Alô?\" (usado exclusivamente ao atender chamadas telefônicas)"
+    },
+    {
+      "jp": "やすみ",
+      "romaji": "yasumi",
+      "pt": "Descanso / Folga / Férias"
+    },
+    {
+      "jp": "やま",
+      "romaji": "yama",
+      "pt": "Montanha (ex.: Fuji-san / Monte Fuji)"
+    },
+    {
+      "jp": "ゆき",
+      "romaji": "yuki",
+      "pt": "Neve"
+    },
+    {
+      "jp": "よる",
+      "romaji": "yoru",
+      "pt": "Noite"
+    },
+    {
+      "jp": "よむ",
+      "romaji": "yomu",
+      "pt": "Ler (verbo)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-07-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Ma (ま, み, む, め, も) & Linha Ya (や, ゆ, よ)",
+      "lead": "A linha do M é totalmente regular na fonética, combinando a consoante com as 5 vogais (A - I - U - E - O). Esta linha não aceita modificadores de som (Dakuten ou Handakuten).",
+      "previewItems": [
+        {
+          "jp": "ま",
+          "romaji": "ma",
+          "pt": "ma de mapa",
+          "note": "3 traços: dois traços horizontais paralelos e um traço vertical central descendo com um laço na base. (Atenção: o traço vertical NÃO ultrapassa a linha superior, diferente de ほ)."
+        },
+        {
+          "jp": "み",
+          "romaji": "mi",
+          "pt": "mi de mina",
+          "note": "2 traços: começa horizontal, desce na diagonal à esquerda, faz um laço fechado, cruza para a direita e recebe um traço descendente cortando a cauda."
+        },
+        {
+          "jp": "む",
+          "romaji": "mu",
+          "pt": "mu de muro",
+          "note": "3 traços: traço horizontal curto superior, linha vertical que desce, faz um laço com gancho para cima e um ponto/gota no canto superior direito."
+        },
+        {
+          "jp": "め",
+          "romaji": "me",
+          "pt": "me de medo",
+          "note": "2 traços: linha diagonal descendo da esquerda para a direita, cruzada por um traço curvo contínuo amplo. (Diferença de ぬ: NÃO possui o laço fechado no final)."
+        },
+        {
+          "jp": "も",
+          "romaji": "mo",
+          "pt": "mo de moda",
+          "note": "3 traços: linha vertical que desce e curva em gancho largo para a direita, cortada depois por duas linhas horizontais paralelas."
+        },
+        {
+          "jp": "や",
+          "romaji": "ya",
+          "pt": "ia de iate",
+          "note": "3 traços: arco curvo superior com gancho, um pequeno traço de acento no topo esquerdo e uma linha diagonal descendo à direita."
+        }
+      ]
+    },
+    {
+      "id": "aula-07-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Ma (M)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do M é totalmente regular na fonética, combinando a consoante com as 5 vogais (A - I - U - E - O). Esta linha não aceita modificadores de som (Dakuten ou Handakuten)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "ま",
+              "ma",
+              "Como o ma de mapa",
+              "3 traços: dois traços horizontais paralelos e um traço vertical central descendo com um laço na base. (Atenção: o traço vertical NÃO ultrapassa a linha superior, diferente de ほ)."
+            ],
+            [
+              "み",
+              "mi",
+              "Como o mi de mina",
+              "2 traços: começa horizontal, desce na diagonal à esquerda, faz um laço fechado, cruza para a direita e recebe um traço descendente cortando a cauda."
+            ],
+            [
+              "む",
+              "mu",
+              "Como o mu de muro",
+              "3 traços: traço horizontal curto superior, linha vertical que desce, faz um laço com gancho para cima e um ponto/gota no canto superior direito."
+            ],
+            [
+              "め",
+              "me",
+              "Como o me de medo",
+              "2 traços: linha diagonal descendo da esquerda para a direita, cruzada por um traço curvo contínuo amplo. (Diferença de ぬ: NÃO possui o laço fechado no final)."
+            ],
+            [
+              "も",
+              "mo",
+              "Como o mo de moda",
+              "3 traços: linha vertical que desce e curva em gancho largo para a direita, cortada depois por duas linhas horizontais paralelas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-07-sec-1",
+      "kind": "tabela",
+      "title": "A Linha Ya (Y) — A Família de 3 Caracteres",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês moderno, a linha do Y é composta por apenas 3 caracteres (as formas antigas equivalentes a \"yi\" e \"ye\" foram assimiladas pelas vogais puras い e え):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "や",
+              "ya",
+              "Como o ia de iate",
+              "3 traços: arco curvo superior com gancho, um pequeno traço de acento no topo esquerdo e uma linha diagonal descendo à direita."
+            ],
+            [
+              "ゆ",
+              "yu",
+              "Como o iu de iogurte / you em inglês",
+              "2 traços: traço vertical descendo que curva em U amplo para a direita e sobe, cortado ao meio por uma linha vertical reta."
+            ],
+            [
+              "よ",
+              "yo",
+              "Como o io de ioga",
+              "2 traços: traço horizontal curto superior e linha vertical que desce e fecha em um laço para a esquerda."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-07-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as linhas estudadas até aqui:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "みず (mizu) = Água (palavra indispensável para sobrevivência, refeições e compras!)",
+            "みせ (mise) = Loja / Estabelecimento comercial",
+            "まち (machi) = Cidade / Bairro / Centro urbano",
+            "め (me) = Olho",
+            "もしもし (moshimoshi) = \"Alô?\" (usado exclusivamente ao atender chamadas telefônicas)",
+            "やすみ (yasumi) = Descanso / Folga / Férias",
+            "やま (yama) = Montanha (ex.: Fuji-san / Monte Fuji)",
+            "ゆき (yuki) = Neve",
+            "よる (yoru) = Noite",
+            "よむ (yomu) = Ler (verbo)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "みず",
+          "romaji": "mizu",
+          "pt": "Água (palavra indispensável para sobrevivência, refeições e compras!)"
+        },
+        {
+          "jp": "みせ",
+          "romaji": "mise",
+          "pt": "Loja / Estabelecimento comercial"
+        },
+        {
+          "jp": "まち",
+          "romaji": "machi",
+          "pt": "Cidade / Bairro / Centro urbano"
+        },
+        {
+          "jp": "め",
+          "romaji": "me",
+          "pt": "Olho"
+        },
+        {
+          "jp": "もしもし",
+          "romaji": "moshimoshi",
+          "pt": "\"Alô?\" (usado exclusivamente ao atender chamadas telefônicas)"
+        },
+        {
+          "jp": "やすみ",
+          "romaji": "yasumi",
+          "pt": "Descanso / Folga / Férias"
+        },
+        {
+          "jp": "やま",
+          "romaji": "yama",
+          "pt": "Montanha (ex.: Fuji-san / Monte Fuji)"
+        },
+        {
+          "jp": "ゆき",
+          "romaji": "yuki",
+          "pt": "Neve"
+        },
+        {
+          "jp": "よる",
+          "romaji": "yoru",
+          "pt": "Noite"
+        },
+        {
+          "jp": "よむ",
+          "romaji": "yomu",
+          "pt": "Ler (verbo)"
+        }
+      ]
+    },
+    {
+      "id": "aula-07-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Etiqueta dos Banhos Termais (Onsen 温泉 & Sentou 銭湯)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os banhos termais naturais (Onsen) e as casas de banho públicas (Sentou) são patrimônios centrais do estilo de vida japonês. O respeito às regras de uso é fundamental para a convivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lavagem prévia obrigatória: A banheira de água termal é destinada exclusivamente ao relaxamento e absorção dos minerais, não para higiene pessoal. É estritamente obrigatório sentar nos banquinhos da área de duchas e lavar-se completamente com sabonete e xampu antes de dar o primeiro passo dentro da banheira.",
+            "Entrada sem trajes de banho: Entra-se totalmente desprovido de roupas. Trajes de banho (como bermudas, sungas ou biquínis) são proibidos nos banhos tradicionais para manter a pureza da água mineral.",
+            "A toalhinha pequena (Tenugui): Você recebe uma toalhinha pequena para se cobrir ao caminhar. Ela nunca deve tocar a água da banheira. O costume tradicional é dobrá-la e apoiá-la no topo da cabeça enquanto você relaxa na água quente.",
+            "Tatuagens (Irezumi): Historicamente associadas a grupos do crime organizado (Yakuza), muitos banhos tradicionais ainda proíbem a entrada de pessoas com tatuagens visíveis. Para viajantes com tatuagens, a alternativa recomendada é cobri-las com adesivos impermeáveis cor de pele (cover stickers) ou optar por banhos privativos para casal/família (Kashikiri-buro)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-07-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l7-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "やすみ",
+        "promptRomaji": "yasumi",
+        "options": [
+          "Água (palavra indispensável para sobrevivência, refeições e compras!)",
+          "iu de iogurte / you em inglês",
+          "Descanso / Folga / Férias",
+          "ma de mapa"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! やすみ (yasumi) corresponde a \"Descanso / Folga / Férias\".",
+        "feedbackWrong": "Quase! やすみ (yasumi) significa \"Descanso / Folga / Férias\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-07-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l7-q2",
+        "question": "Como se escreve em japonês: \"Cidade / Bairro / Centro urbano\"?",
+        "options": [
+          "みせ",
+          "み",
+          "め",
+          "まち"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Cidade / Bairro / Centro urbano\" se escreve まち (machi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Cidade / Bairro / Centro urbano\" é まち (machi)."
+      }
+    },
+    {
+      "id": "aula-07-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l7-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "む",
+        "options": [
+          "ya",
+          "yoru",
+          "mu",
+          "yo"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! む se lê \"mu\" (mu de muro).",
+        "feedbackWrong": "Atenção à leitura: む se pronuncia \"mu\" (mu de muro)."
+      }
+    },
+    {
+      "id": "aula-07-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l7-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "やま",
+        "promptRomaji": "yama",
+        "options": [
+          "Neve",
+          "Noite",
+          "Água (palavra indispensável para sobrevivência, refeições e compras!)",
+          "Montanha (ex.: Fuji-san / Monte Fuji)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! やま (yama) corresponde a \"Montanha (ex.: Fuji-san / Monte Fuji)\".",
+        "feedbackWrong": "Quase! やま (yama) significa \"Montanha (ex.: Fuji-san / Monte Fuji)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-07-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 07 e adicionou 17 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ま",
+          "romaji": "ma",
+          "pt": "ma de mapa",
+          "note": "3 traços: dois traços horizontais paralelos e um traço vertical central descendo com um laço na base. (Atenção: o traço vertical NÃO ultrapassa a linha superior, diferente de ほ)."
+        },
+        {
+          "jp": "み",
+          "romaji": "mi",
+          "pt": "mi de mina",
+          "note": "2 traços: começa horizontal, desce na diagonal à esquerda, faz um laço fechado, cruza para a direita e recebe um traço descendente cortando a cauda."
+        },
+        {
+          "jp": "む",
+          "romaji": "mu",
+          "pt": "mu de muro",
+          "note": "3 traços: traço horizontal curto superior, linha vertical que desce, faz um laço com gancho para cima e um ponto/gota no canto superior direito."
+        },
+        {
+          "jp": "め",
+          "romaji": "me",
+          "pt": "me de medo",
+          "note": "2 traços: linha diagonal descendo da esquerda para a direita, cruzada por um traço curvo contínuo amplo. (Diferença de ぬ: NÃO possui o laço fechado no final)."
+        },
+        {
+          "jp": "も",
+          "romaji": "mo",
+          "pt": "mo de moda",
+          "note": "3 traços: linha vertical que desce e curva em gancho largo para a direita, cortada depois por duas linhas horizontais paralelas."
+        },
+        {
+          "jp": "や",
+          "romaji": "ya",
+          "pt": "ia de iate",
+          "note": "3 traços: arco curvo superior com gancho, um pequeno traço de acento no topo esquerdo e uma linha diagonal descendo à direita."
+        },
+        {
+          "jp": "ゆ",
+          "romaji": "yu",
+          "pt": "iu de iogurte / you em inglês",
+          "note": "2 traços: traço vertical descendo que curva em U amplo para a direita e sobe, cortado ao meio por uma linha vertical reta."
+        },
+        {
+          "jp": "よ",
+          "romaji": "yo",
+          "pt": "io de ioga",
+          "note": "2 traços: traço horizontal curto superior e linha vertical que desce e fecha em um laço para a esquerda."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Ma (M)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do M é totalmente regular na fonética, combinando a consoante com as 5 vogais (A - I - U - E - O). Esta linha não aceita modificadores de som (Dakuten ou Handakuten)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "ま",
+              "ma",
+              "Como o ma de mapa",
+              "3 traços: dois traços horizontais paralelos e um traço vertical central descendo com um laço na base. (Atenção: o traço vertical NÃO ultrapassa a linha superior, diferente de ほ)."
+            ],
+            [
+              "み",
+              "mi",
+              "Como o mi de mina",
+              "2 traços: começa horizontal, desce na diagonal à esquerda, faz um laço fechado, cruza para a direita e recebe um traço descendente cortando a cauda."
+            ],
+            [
+              "む",
+              "mu",
+              "Como o mu de muro",
+              "3 traços: traço horizontal curto superior, linha vertical que desce, faz um laço com gancho para cima e um ponto/gota no canto superior direito."
+            ],
+            [
+              "め",
+              "me",
+              "Como o me de medo",
+              "2 traços: linha diagonal descendo da esquerda para a direita, cruzada por um traço curvo contínuo amplo. (Diferença de ぬ: NÃO possui o laço fechado no final)."
+            ],
+            [
+              "も",
+              "mo",
+              "Como o mo de moda",
+              "3 traços: linha vertical que desce e curva em gancho largo para a direita, cortada depois por duas linhas horizontais paralelas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Linha Ya (Y) — A Família de 3 Caracteres",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês moderno, a linha do Y é composta por apenas 3 caracteres (as formas antigas equivalentes a \"yi\" e \"ye\" foram assimiladas pelas vogais puras い e え):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "や",
+              "ya",
+              "Como o ia de iate",
+              "3 traços: arco curvo superior com gancho, um pequeno traço de acento no topo esquerdo e uma linha diagonal descendo à direita."
+            ],
+            [
+              "ゆ",
+              "yu",
+              "Como o iu de iogurte / you em inglês",
+              "2 traços: traço vertical descendo que curva em U amplo para a direita e sobe, cortado ao meio por uma linha vertical reta."
+            ],
+            [
+              "よ",
+              "yo",
+              "Como o io de ioga",
+              "2 traços: traço horizontal curto superior e linha vertical que desce e fecha em um laço para a esquerda."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as linhas estudadas até aqui:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "みず (mizu) = Água (palavra indispensável para sobrevivência, refeições e compras!)",
+            "みせ (mise) = Loja / Estabelecimento comercial",
+            "まち (machi) = Cidade / Bairro / Centro urbano",
+            "め (me) = Olho",
+            "もしもし (moshimoshi) = \"Alô?\" (usado exclusivamente ao atender chamadas telefônicas)",
+            "やすみ (yasumi) = Descanso / Folga / Férias",
+            "やま (yama) = Montanha (ex.: Fuji-san / Monte Fuji)",
+            "ゆき (yuki) = Neve",
+            "よる (yoru) = Noite",
+            "よむ (yomu) = Ler (verbo)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Etiqueta dos Banhos Termais (Onsen 温泉 & Sentou 銭湯)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os banhos termais naturais (Onsen) e as casas de banho públicas (Sentou) são patrimônios centrais do estilo de vida japonês. O respeito às regras de uso é fundamental para a convivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lavagem prévia obrigatória: A banheira de água termal é destinada exclusivamente ao relaxamento e absorção dos minerais, não para higiene pessoal. É estritamente obrigatório sentar nos banquinhos da área de duchas e lavar-se completamente com sabonete e xampu antes de dar o primeiro passo dentro da banheira.",
+            "Entrada sem trajes de banho: Entra-se totalmente desprovido de roupas. Trajes de banho (como bermudas, sungas ou biquínis) são proibidos nos banhos tradicionais para manter a pureza da água mineral.",
+            "A toalhinha pequena (Tenugui): Você recebe uma toalhinha pequena para se cobrir ao caminhar. Ela nunca deve tocar a água da banheira. O costume tradicional é dobrá-la e apoiá-la no topo da cabeça enquanto você relaxa na água quente.",
+            "Tatuagens (Irezumi): Historicamente associadas a grupos do crime organizado (Yakuza), muitos banhos tradicionais ainda proíbem a entrada de pessoas com tatuagens visíveis. Para viajantes com tatuagens, a alternativa recomendada é cobri-las com adesivos impermeáveis cor de pele (cover stickers) ou optar por banhos privativos para casal/família (Kashikiri-buro)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "みず",
+            "やすみ",
+            "やま",
+            "もしもし",
+            "みせ",
+            "Identificação e Escrita:",
+            "Como se escreve \"Água\" em Hiragana? _",
+            "Como se escreve \"Montanha\" em Hiragana? _",
+            "Como se escreve a saudação telefônica \"Alô?\" em Hiragana? _",
+            "Diferenciação visual: Qual é a diferença visual e de traço entre o caractere め (me) e o caractere ぬ (nu) da Aula 05?"
+          ]
+        }
+      ]
+    }
+  ]
+}

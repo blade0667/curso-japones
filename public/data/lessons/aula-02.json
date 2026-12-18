@@ -1,0 +1,555 @@
+{
+  "id": 2,
+  "slug": "aula-02",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Ka (か, き, く, け, こ) & Modificador Dakuten (が, ぎ, ぐ, げ, ご)",
+  "summary": "A linha do K segue a mesma sequência de vogais que vimos na aula anterior (A - I - U - E - O), combinando a consoante com cada uma das vogais.",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "か",
+      "romaji": "ka",
+      "pt": "ca de casa",
+      "note": "3 traços: traço curvo principal com gancho à esquerda, corte diagonal e um pequeno traço de acento à direita."
+    },
+    {
+      "jp": "き",
+      "romaji": "ki",
+      "pt": "qui de quilo",
+      "note": "4 traços: duas linhas paralelas ligeiramente inclinadas, corte diagonal descendente e um arco na base. (Na escrita manual, o arco da base costuma ficar separado do traço diagonal)."
+    },
+    {
+      "jp": "く",
+      "romaji": "ku",
+      "pt": "cu de curto",
+      "note": "1 traço contínuo: forma de ângulo agudo aberto para a direita (semelhante ao sinal <)."
+    },
+    {
+      "jp": "け",
+      "romaji": "ke",
+      "pt": "que de queijo",
+      "note": "3 traços: linha vertical esquerda com gancho, traço horizontal curto superior à direita e linha vertical descendo."
+    },
+    {
+      "jp": "こ",
+      "romaji": "ko",
+      "pt": "co de corpo",
+      "note": "2 traços horizontais paralelos: o superior com uma pequena dobra para dentro e o inferior curvo."
+    },
+    {
+      "jp": "えき",
+      "romaji": "eki",
+      "pt": "Estação de trem / metrô (termo essencial para se locomover no Japão)"
+    },
+    {
+      "jp": "かぎ",
+      "romaji": "kagi",
+      "pt": "Chave"
+    },
+    {
+      "jp": "ここ",
+      "romaji": "koko",
+      "pt": "Aqui / Este lugar"
+    },
+    {
+      "jp": "かお",
+      "romaji": "kao",
+      "pt": "Rosto"
+    },
+    {
+      "jp": "あき",
+      "romaji": "aki",
+      "pt": "Outono"
+    },
+    {
+      "jp": "きく",
+      "romaji": "kiku",
+      "pt": "Ouvir / Perguntar (verbo)"
+    },
+    {
+      "jp": "がいこく",
+      "romaji": "gaikoku",
+      "pt": "País estrangeiro / Exterior"
+    },
+    {
+      "jp": "えいご",
+      "romaji": "eigo",
+      "pt": "Língua inglesa / Inglês"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-02-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Ka (か, き, く, け, こ) & Modificador Dakuten (が, ぎ, ぐ, げ, ご)",
+      "lead": "A linha do K segue a mesma sequência de vogais que vimos na aula anterior (A - I - U - E - O), combinando a consoante com cada uma das vogais.",
+      "previewItems": [
+        {
+          "jp": "か",
+          "romaji": "ka",
+          "pt": "ca de casa",
+          "note": "3 traços: traço curvo principal com gancho à esquerda, corte diagonal e um pequeno traço de acento à direita."
+        },
+        {
+          "jp": "き",
+          "romaji": "ki",
+          "pt": "qui de quilo",
+          "note": "4 traços: duas linhas paralelas ligeiramente inclinadas, corte diagonal descendente e um arco na base. (Na escrita manual, o arco da base costuma ficar separado do traço diagonal)."
+        },
+        {
+          "jp": "く",
+          "romaji": "ku",
+          "pt": "cu de curto",
+          "note": "1 traço contínuo: forma de ângulo agudo aberto para a direita (semelhante ao sinal <)."
+        },
+        {
+          "jp": "け",
+          "romaji": "ke",
+          "pt": "que de queijo",
+          "note": "3 traços: linha vertical esquerda com gancho, traço horizontal curto superior à direita e linha vertical descendo."
+        },
+        {
+          "jp": "こ",
+          "romaji": "ko",
+          "pt": "co de corpo",
+          "note": "2 traços horizontais paralelos: o superior com uma pequena dobra para dentro e o inferior curvo."
+        },
+        {
+          "jp": "えき",
+          "romaji": "eki",
+          "pt": "Estação de trem / metrô (termo essencial para se locomover no Japão)"
+        }
+      ]
+    },
+    {
+      "id": "aula-02-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Ka",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do K segue a mesma sequência de vogais que vimos na aula anterior (A - I - U - E - O), combinando a consoante com cada uma das vogais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "か",
+              "ka",
+              "Como o ca de casa",
+              "3 traços: traço curvo principal com gancho à esquerda, corte diagonal e um pequeno traço de acento à direita."
+            ],
+            [
+              "き",
+              "ki",
+              "Como o qui de quilo",
+              "4 traços: duas linhas paralelas ligeiramente inclinadas, corte diagonal descendente e um arco na base. (Na escrita manual, o arco da base costuma ficar separado do traço diagonal)."
+            ],
+            [
+              "く",
+              "ku",
+              "Como o cu de curto",
+              "1 traço contínuo: forma de ângulo agudo aberto para a direita (semelhante ao sinal <)."
+            ],
+            [
+              "け",
+              "ke",
+              "Como o que de queijo",
+              "3 traços: linha vertical esquerda com gancho, traço horizontal curto superior à direita e linha vertical descendo."
+            ],
+            [
+              "こ",
+              "ko",
+              "Como o co de corpo",
+              "2 traços horizontais paralelos: o superior com uma pequena dobra para dentro e o inferior curvo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-02-sec-1",
+      "kind": "conceito",
+      "title": "O Modificador Dakuten (濁点 - ゛ ou \"Tenten\")",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Dakuten consiste em dois pequenos traços paralelos colocados no canto superior direito de certos caracteres. Ele transforma consoantes surdas em sonoras (vozeadas)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na linha Ka, o Dakuten transforma o som de K em G (som forte e gutural como em gato, guitarra, guerra — nunca som de jota):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "か (ka) ➔ が (ga) (como em gato)",
+            "き (ki) ➔ ぎ (gi) (como em guitarra)",
+            "く (ku) ➔ ぐ (gu) (como em gula)",
+            "け (ke) ➔ げ (ge) (como em guerra)",
+            "こ (ko) ➔ ご (go) (como em gota)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-02-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando as vogais da Aula 01 com a Linha Ka/Ga, temos palavras essenciais para viagens e dia a dia:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "えき (eki) = Estação de trem / metrô (termo essencial para se locomover no Japão)",
+            "かぎ (kagi) = Chave",
+            "ここ (koko) = Aqui / Este lugar",
+            "かお (kao) = Rosto",
+            "あき (aki) = Outono",
+            "きく (kiku) = Ouvir / Perguntar (verbo)",
+            "がいこく (gaikoku) = País estrangeiro / Exterior",
+            "えいご (eigo) = Língua inglesa / Inglês"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "えき",
+          "romaji": "eki",
+          "pt": "Estação de trem / metrô (termo essencial para se locomover no Japão)"
+        },
+        {
+          "jp": "かぎ",
+          "romaji": "kagi",
+          "pt": "Chave"
+        },
+        {
+          "jp": "ここ",
+          "romaji": "koko",
+          "pt": "Aqui / Este lugar"
+        },
+        {
+          "jp": "かお",
+          "romaji": "kao",
+          "pt": "Rosto"
+        },
+        {
+          "jp": "あき",
+          "romaji": "aki",
+          "pt": "Outono"
+        },
+        {
+          "jp": "きく",
+          "romaji": "kiku",
+          "pt": "Ouvir / Perguntar (verbo)"
+        },
+        {
+          "jp": "がいこく",
+          "romaji": "gaikoku",
+          "pt": "País estrangeiro / Exterior"
+        },
+        {
+          "jp": "えいご",
+          "romaji": "eigo",
+          "pt": "Língua inglesa / Inglês"
+        }
+      ]
+    },
+    {
+      "id": "aula-02-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Etiqueta no Transporte Público (Manner Mode)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, os trens urbanos e metrôs são considerados espaços de descanso e silêncio coletivo. O cumprimento das regras de convivência (manners) é rigoroso:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Manner Mode (マナーモード): O celular deve permanecer sempre no modo silencioso. Atender chamadas de voz dentro do trem é considerado extremamente indelicado. Caso receba uma ligação urgente, o correto é rejeitar ou esperar desembarcar na plataforma.",
+            "Mochilas na frente: Em vagões movimentados, retire a mochila das costas e segure-a na frente do corpo ou coloque-a no bagageiro superior para não esbarrar nos outros passageiros.",
+            "Consumo de alimentos: Em trens urbanos comuns de curta distância, não se come. O consumo de comida (como as famosas marmitas de estação, Ekiben) é reservado para viagens de longa distância em trens expressos e no Shinkansen (trem-bala)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-02-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l2-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "く",
+        "promptRomaji": "ku",
+        "options": [
+          "co de corpo",
+          "cu de curto",
+          "qui de quilo",
+          "País estrangeiro / Exterior"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! く (ku) corresponde a \"cu de curto\".",
+        "feedbackWrong": "Quase! く (ku) significa \"cu de curto\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-02-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l2-q2",
+        "question": "Como se escreve em japonês: \"co de corpo\"?",
+        "options": [
+          "えき",
+          "か",
+          "こ",
+          "ここ"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"co de corpo\" se escreve こ (ko).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"co de corpo\" é こ (ko)."
+      }
+    },
+    {
+      "id": "aula-02-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l2-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "あき",
+        "options": [
+          "ki",
+          "eki",
+          "gaikoku",
+          "aki"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! あき se lê \"aki\" (Outono).",
+        "feedbackWrong": "Atenção à leitura: あき se pronuncia \"aki\" (Outono)."
+      }
+    },
+    {
+      "id": "aula-02-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l2-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "えき",
+        "promptRomaji": "eki",
+        "options": [
+          "Estação de trem / metrô (termo essencial para se locomover no Japão)",
+          "Outono",
+          "País estrangeiro / Exterior",
+          "ca de casa"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! えき (eki) corresponde a \"Estação de trem / metrô (termo essencial para se locomover no Japão)\".",
+        "feedbackWrong": "Quase! えき (eki) significa \"Estação de trem / metrô (termo essencial para se locomover no Japão)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-02-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 02 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "か",
+          "romaji": "ka",
+          "pt": "ca de casa",
+          "note": "3 traços: traço curvo principal com gancho à esquerda, corte diagonal e um pequeno traço de acento à direita."
+        },
+        {
+          "jp": "き",
+          "romaji": "ki",
+          "pt": "qui de quilo",
+          "note": "4 traços: duas linhas paralelas ligeiramente inclinadas, corte diagonal descendente e um arco na base. (Na escrita manual, o arco da base costuma ficar separado do traço diagonal)."
+        },
+        {
+          "jp": "く",
+          "romaji": "ku",
+          "pt": "cu de curto",
+          "note": "1 traço contínuo: forma de ângulo agudo aberto para a direita (semelhante ao sinal <)."
+        },
+        {
+          "jp": "け",
+          "romaji": "ke",
+          "pt": "que de queijo",
+          "note": "3 traços: linha vertical esquerda com gancho, traço horizontal curto superior à direita e linha vertical descendo."
+        },
+        {
+          "jp": "こ",
+          "romaji": "ko",
+          "pt": "co de corpo",
+          "note": "2 traços horizontais paralelos: o superior com uma pequena dobra para dentro e o inferior curvo."
+        },
+        {
+          "jp": "えき",
+          "romaji": "eki",
+          "pt": "Estação de trem / metrô (termo essencial para se locomover no Japão)"
+        },
+        {
+          "jp": "かぎ",
+          "romaji": "kagi",
+          "pt": "Chave"
+        },
+        {
+          "jp": "ここ",
+          "romaji": "koko",
+          "pt": "Aqui / Este lugar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Ka",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do K segue a mesma sequência de vogais que vimos na aula anterior (A - I - U - E - O), combinando a consoante com cada uma das vogais."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "か",
+              "ka",
+              "Como o ca de casa",
+              "3 traços: traço curvo principal com gancho à esquerda, corte diagonal e um pequeno traço de acento à direita."
+            ],
+            [
+              "き",
+              "ki",
+              "Como o qui de quilo",
+              "4 traços: duas linhas paralelas ligeiramente inclinadas, corte diagonal descendente e um arco na base. (Na escrita manual, o arco da base costuma ficar separado do traço diagonal)."
+            ],
+            [
+              "く",
+              "ku",
+              "Como o cu de curto",
+              "1 traço contínuo: forma de ângulo agudo aberto para a direita (semelhante ao sinal <)."
+            ],
+            [
+              "け",
+              "ke",
+              "Como o que de queijo",
+              "3 traços: linha vertical esquerda com gancho, traço horizontal curto superior à direita e linha vertical descendo."
+            ],
+            [
+              "こ",
+              "ko",
+              "Como o co de corpo",
+              "2 traços horizontais paralelos: o superior com uma pequena dobra para dentro e o inferior curvo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Modificador Dakuten (濁点 - ゛ ou \"Tenten\")",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Dakuten consiste em dois pequenos traços paralelos colocados no canto superior direito de certos caracteres. Ele transforma consoantes surdas em sonoras (vozeadas)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Na linha Ka, o Dakuten transforma o som de K em G (som forte e gutural como em gato, guitarra, guerra — nunca som de jota):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "か (ka) ➔ が (ga) (como em gato)",
+            "き (ki) ➔ ぎ (gi) (como em guitarra)",
+            "く (ku) ➔ ぐ (gu) (como em gula)",
+            "け (ke) ➔ げ (ge) (como em guerra)",
+            "こ (ko) ➔ ご (go) (como em gota)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando as vogais da Aula 01 com a Linha Ka/Ga, temos palavras essenciais para viagens e dia a dia:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "えき (eki) = Estação de trem / metrô (termo essencial para se locomover no Japão)",
+            "かぎ (kagi) = Chave",
+            "ここ (koko) = Aqui / Este lugar",
+            "かお (kao) = Rosto",
+            "あき (aki) = Outono",
+            "きく (kiku) = Ouvir / Perguntar (verbo)",
+            "がいこく (gaikoku) = País estrangeiro / Exterior",
+            "えいご (eigo) = Língua inglesa / Inglês"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Etiqueta no Transporte Público (Manner Mode)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, os trens urbanos e metrôs são considerados espaços de descanso e silêncio coletivo. O cumprimento das regras de convivência (manners) é rigoroso:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Manner Mode (マナーモード): O celular deve permanecer sempre no modo silencioso. Atender chamadas de voz dentro do trem é considerado extremamente indelicado. Caso receba uma ligação urgente, o correto é rejeitar ou esperar desembarcar na plataforma.",
+            "Mochilas na frente: Em vagões movimentados, retire a mochila das costas e segure-a na frente do corpo ou coloque-a no bagageiro superior para não esbarrar nos outros passageiros.",
+            "Consumo de alimentos: Em trens urbanos comuns de curta distância, não se come. O consumo de comida (como as famosas marmitas de estação, Ekiben) é reservado para viagens de longa distância em trens expressos e no Shinkansen (trem-bala)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta as seguintes palavras:",
+            "えき",
+            "かぎ",
+            "えいご",
+            "がいこく",
+            "ここ",
+            "Escrita em Hiragana:",
+            "\"Estação\": _",
+            "\"Chave\": _",
+            "\"Inglês\": _",
+            "Regra fonética: O que acontece quando adicionamos o modificador ゛ (Dakuten) ao caractere け (ke)? Qual é o novo som e como ele é escrito?"
+          ]
+        }
+      ]
+    }
+  ]
+}

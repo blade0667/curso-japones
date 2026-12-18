@@ -1,0 +1,697 @@
+{
+  "id": 33,
+  "slug": "aula-33",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis Fundamentais da Natureza e do Tempo (日, 月, 木, 山, 川, 田) & Regras de Traçado",
+  "summary": "Na aula anterior compreendemos a lógica entre leituras On'yomi (chinesas) e Kun'yomi (japonesas), além dos radicais básicos. Hoje aprenderemos os 6 Kanjis mais frequentes do japon…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "日本",
+      "romaji": "Nihon / Nippon",
+      "pt": "Japão (Sol + Origem)"
+    },
+    {
+      "jp": "日曜日",
+      "romaji": "Nichiyoubi",
+      "pt": "Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e no final com Kun'yomi \"bi\"!)"
+    },
+    {
+      "jp": "休日",
+      "romaji": "Kyuujitsu",
+      "pt": "Dia de folga / Feriado"
+    },
+    {
+      "jp": "毎日",
+      "romaji": "Mainichi",
+      "pt": "Todos os dias / Diariamente"
+    },
+    {
+      "jp": "月",
+      "romaji": "tsuki",
+      "pt": "A Lua"
+    },
+    {
+      "jp": "月曜日",
+      "romaji": "Getsuyoubi",
+      "pt": "Segunda-feira (Dia da Lua)"
+    },
+    {
+      "jp": "一月",
+      "romaji": "Ichigatsu",
+      "pt": "Janeiro / Mês 1"
+    },
+    {
+      "jp": "今月",
+      "romaji": "Kongetsu",
+      "pt": "Este mês"
+    },
+    {
+      "jp": "木",
+      "romaji": "ki",
+      "pt": "Árvore / Madeira"
+    },
+    {
+      "jp": "木曜日",
+      "romaji": "Mokuyoubi",
+      "pt": "Quinta-feira (Dia da Madeira)"
+    },
+    {
+      "jp": "木造",
+      "romaji": "Mokuzou",
+      "pt": "Construção feita de madeira"
+    },
+    {
+      "jp": "山",
+      "romaji": "yama",
+      "pt": "Montanha"
+    },
+    {
+      "jp": "富士山",
+      "romaji": "Fuji-san",
+      "pt": "Monte Fuji (utiliza a leitura On'yomi \"san\")"
+    },
+    {
+      "jp": "火山",
+      "romaji": "kazan",
+      "pt": "Vulcão (Fogo 火 + Montanha 山)"
+    },
+    {
+      "jp": "山登り",
+      "romaji": "yamanobori",
+      "pt": "Montanhismo / Trilha de montanha"
+    },
+    {
+      "jp": "川",
+      "romaji": "kawa",
+      "pt": "Rio"
+    },
+    {
+      "jp": "小川",
+      "romaji": "ogawa",
+      "pt": "Riacho / Córrego pequeno"
+    },
+    {
+      "jp": "鴨川",
+      "romaji": "Kamo-gawa",
+      "pt": "Rio Kamo (famoso rio que corta a cidade de Kyoto)"
+    },
+    {
+      "jp": "田んぼ",
+      "romaji": "tanbo",
+      "pt": "Campo de cultivo de arroz"
+    },
+    {
+      "jp": "水田",
+      "romaji": "suiden",
+      "pt": "Arrozal irrigado com água"
+    },
+    {
+      "jp": "田舎",
+      "romaji": "inaka",
+      "pt": "Interior / Zona rural"
+    },
+    {
+      "jp": "田中",
+      "romaji": "Tanaka",
+      "pt": "\"Aquele que mora no meio do arrozal\""
+    },
+    {
+      "jp": "山田",
+      "romaji": "Yamada",
+      "pt": "\"O arrozal da montanha\""
+    },
+    {
+      "jp": "本田",
+      "romaji": "Honda",
+      "pt": "\"O arrozal principal / original\""
+    },
+    {
+      "jp": "川口",
+      "romaji": "Kawaguchi",
+      "pt": "\"A foz do rio\""
+    },
+    {
+      "jp": "山下",
+      "romaji": "Yamashita",
+      "pt": "\"Ao pé da montanha\""
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-33-s0",
+      "kind": "abertura",
+      "title": "Kanjis Fundamentais da Natureza e do Tempo (日, 月, 木, 山, 川, 田) & Regras de Traçado",
+      "lead": "Na aula anterior compreendemos a lógica entre leituras On'yomi (chinesas) e Kun'yomi (japonesas), além dos radicais básicos. Hoje aprenderemos os 6 Kanjis mais frequentes do japonês ligados à natureza, ao tempo e à formação dos nomes de pe…",
+      "previewItems": [
+        {
+          "jp": "日本",
+          "romaji": "Nihon / Nippon",
+          "pt": "Japão (Sol + Origem)"
+        },
+        {
+          "jp": "日曜日",
+          "romaji": "Nichiyoubi",
+          "pt": "Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e no final com Kun'yomi \"bi\"!)"
+        },
+        {
+          "jp": "休日",
+          "romaji": "Kyuujitsu",
+          "pt": "Dia de folga / Feriado"
+        },
+        {
+          "jp": "毎日",
+          "romaji": "Mainichi",
+          "pt": "Todos os dias / Diariamente"
+        },
+        {
+          "jp": "月",
+          "romaji": "tsuki",
+          "pt": "A Lua"
+        },
+        {
+          "jp": "月曜日",
+          "romaji": "Getsuyoubi",
+          "pt": "Segunda-feira (Dia da Lua)"
+        }
+      ]
+    },
+    {
+      "id": "aula-33-sec-0",
+      "kind": "conceito",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "日 (Sol / Dia / Contador de Dias)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa o disco solar brilhando no céu com um ponto ou traço no centro, estilizado em forma retangular.",
+            "Número de Traços: 4 traços (vertical esquerdo ➔ topo horizontal descendo em 90° ➔ traço horizontal interno ➔ fechamento da base).",
+            "Leitura On'yomi: NICHI, JITSU",
+            "Leitura Kun'yomi: hi, -bi, -ka",
+            "Vocabulário Prático:",
+            "日本 (Nihon / Nippon) = Japão (Sol + Origem)",
+            "日曜日 (Nichiyoubi) = Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e no final com Kun'yomi \"bi\"!)",
+            "休日 (Kyuujitsu) = Dia de folga / Feriado",
+            "毎日 (Mainichi) = Todos os dias / Diariamente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "月 (Lua / Mês)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a silhueta da lua crescente no céu noturno, com dois traços internos indicando as sombras ou nuvens.",
+            "Número de Traços: 4 traços (descida curva à esquerda ➔ topo horizontal com descida e gancho ➔ dois traços horizontais internos).",
+            "Leitura On'yomi: GETSU, GATSU",
+            "Leitura Kun'yomi: tsuki",
+            "Vocabulário Prático:",
+            "月 (tsuki) = A Lua",
+            "月曜日 (Getsuyoubi) = Segunda-feira (Dia da Lua)",
+            "一月 (Ichigatsu) = Janeiro / Mês 1",
+            "今月 (Kongetsu) = Este mês"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "木 (Árvore / Madeira)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra o tronco vertical de uma árvore com galhos abertos para o topo e raízes firmes na base.",
+            "Número de Traços: 4 traços (horizontal superior ➔ linha vertical central que cruza ➔ perna diagonal esquerda ➔ perna diagonal direita).",
+            "Leitura On'yomi: MOKU, BOKU",
+            "Leitura Kun'yomi: ki, ko-",
+            "Vocabulário Prático:",
+            "木 (ki) = Árvore / Madeira",
+            "木曜日 (Mokuyoubi) = Quinta-feira (Dia da Madeira)",
+            "木造 (Mokuzou) = Construção feita de madeira"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "山 (Montanha)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Desenho dos três cumes pontiagudos de uma cadeia montanhosa, sendo o pico central o mais imponente.",
+            "Número de Traços: 3 traços (Regra de ouro de traçado: primeiro o traço vertical central mais alto ➔ depois o traço vertical esquerdo que quebra na base ➔ por último o traço vertical direito que desce fechando).",
+            "Leitura On'yomi: SAN, ZAN",
+            "Leitura Kun'yomi: yama",
+            "Vocabulário Prático:",
+            "山 (yama) = Montanha",
+            "富士山 (Fuji-san) = Monte Fuji (utiliza a leitura On'yomi \"san\")",
+            "火山 (kazan) = Vulcão (Fogo 火 + Montanha 山)",
+            "山登り (yamanobori) = Montanhismo / Trilha de montanha"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "川 (Rio)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Três linhas fluidas verticais que representam a correnteza de água entre as duas margens de um rio.",
+            "Número de Traços: 3 traços (traço vertical curvo à esquerda ➔ traço central mais curto ➔ traço vertical longo reto à direita).",
+            "Leitura On'yomi: SEN",
+            "Leitura Kun'yomi: kawa, -gawa",
+            "Vocabulário Prático:",
+            "川 (kawa) = Rio",
+            "小川 (ogawa) = Riacho / Córrego pequeno",
+            "鴨川 (Kamo-gawa) = Rio Kamo (famoso rio que corta a cidade de Kyoto)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "田 (Arrozal / Campo de Cultivo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um campo de arroz visto de cima, delimitado por diques de irrigação divididos em quatro quadrantes de plantio.",
+            "Número de Traços: 5 traços (barra esquerda ➔ topo horizontal descendo em 90° ➔ vertical central ➔ horizontal central ➔ fechamento inferior).",
+            "Leitura On'yomi: DEN",
+            "Leitura Kun'yomi: ta, -da",
+            "Vocabulário Prático:",
+            "田んぼ (tanbo) = Campo de cultivo de arroz",
+            "水田 (suiden) = Arrozal irrigado com água",
+            "田舎 (inaka) = Interior / Zona rural"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-33-sec-1",
+      "kind": "tabela",
+      "title": "A Geografia nos Sobrenomes Japoneses: A Combinação dos Kanjis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a grande maioria dos sobrenomes familiares deriva de acidentes geográficos e da ligação dos antepassados com o cultivo da terra. Observe como os Kanjis de hoje compõem os nomes mais famosos do país:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sobrenome",
+            "Decomposição",
+            "Significado Cultural"
+          ],
+          "rows": [
+            [
+              "田中 (Tanaka)",
+              "田 (arrozal) + 中 (meio / dentro)",
+              "\"Aquele que mora no meio do arrozal\""
+            ],
+            [
+              "山田 (Yamada)",
+              "山 (montanha) + 田 (arrozal)",
+              "\"O arrozal da montanha\""
+            ],
+            [
+              "本田 (Honda)",
+              "本 (origem / principal) + 田 (arrozal)",
+              "\"O arrozal principal / original\""
+            ],
+            [
+              "川口 (Kawaguchi)",
+              "川 (rio) + 口 (boca / entrada)",
+              "\"A foz do rio\""
+            ],
+            [
+              "山下 (Yamashita)",
+              "山 (montanha) + 下 (abaixo / pé)",
+              "\"Ao pé da montanha\""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-33-sec-2",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano com Kanjis",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "日曜日 に 富士山 へ いきたい です。 Nichiyoubi ni Fuji-san e ikitai desu. ➔ Quero ir ao Monte Fuji no domingo.",
+            "あの 山 の 近く に きれい な 川 が あります。 Ano yama no chikaku ni kirei na kawa ga arimasu. ➔ Perto daquela montanha há um rio bonito/limpo.",
+            "田中さん の 田舎 は どこ です か。 Tanaka-san no inaka wa doko desu ka. ➔ Onde fica o interior / a cidade natal do Sr. Tanaka?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-33-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Sacralidade da Natureza no Xintoísmo (Shinto 神道) & O Respeito aos Kami (神)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Natureza Animada por Divindades: Ao viajar pelas paisagens do Japão, você notará que montanhas vulcânicas (Fuji-san), cachoeiras, rios e árvores antigas não são tratados apenas como belezas cênicas, mas como moradas vivas de divindades e espíritos sagrados (Kami - 神).",
+            "A Corda Sagrada Shimenawa (標縄 / 注連縄): Quando uma árvore tem séculos de vida ou uma rocha tem importância espiritual, os japoneses amarram ao seu redor uma pesada corda trançada de palha de arroz com fitas brancas em zigue-zague (Shide). Isso delimita o espaço sagrado e adverte que aquele elemento natural deve ser contemplado com reverência, sem pisoteamento ou poluição.",
+            "Conduta em Trilhas: Ao fazer montanhismo (yamanobori), é praxe cumprimentar com respeito os outros caminhantes dizendo こんにちは (Konnichiwa) e jamais deixar sequer um fragmento de lixo na montanha."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-33-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l33-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "川",
+        "promptRomaji": "kawa",
+        "options": [
+          "Rio",
+          "Arrozal irrigado com água",
+          "Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e…",
+          "Todos os dias / Diariamente"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 川 (kawa) corresponde a \"Rio\".",
+        "feedbackWrong": "Quase! 川 (kawa) significa \"Rio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-33-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l33-q2",
+        "question": "Como se escreve em japonês: \"Riacho / Córrego pequeno\"?",
+        "options": [
+          "鴨川",
+          "富士山",
+          "小川",
+          "山下"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Riacho / Córrego pequeno\" se escreve 小川 (ogawa).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Riacho / Córrego pequeno\" é 小川 (ogawa)."
+      }
+    },
+    {
+      "id": "aula-33-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l33-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "今月",
+        "options": [
+          "Kongetsu",
+          "Tanaka",
+          "Mokuzou",
+          "Mainichi"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 今月 se lê \"Kongetsu\" (Este mês).",
+        "feedbackWrong": "Atenção à leitura: 今月 se pronuncia \"Kongetsu\" (Este mês)."
+      }
+    },
+    {
+      "id": "aula-33-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l33-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "鴨川",
+        "promptRomaji": "Kamo-gawa",
+        "options": [
+          "Janeiro / Mês 1",
+          "Rio Kamo (famoso rio que corta a cidade de Kyoto)",
+          "Japão (Sol + Origem)",
+          "Monte Fuji (utiliza a leitura On'yomi \"san\")"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 鴨川 (Kamo-gawa) corresponde a \"Rio Kamo (famoso rio que corta a cidade de Kyoto)\".",
+        "feedbackWrong": "Quase! 鴨川 (Kamo-gawa) significa \"Rio Kamo (famoso rio que corta a cidade de Kyoto)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-33-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 33 e adicionou 26 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "日本",
+          "romaji": "Nihon / Nippon",
+          "pt": "Japão (Sol + Origem)"
+        },
+        {
+          "jp": "日曜日",
+          "romaji": "Nichiyoubi",
+          "pt": "Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e no final com Kun'yomi \"bi\"!)"
+        },
+        {
+          "jp": "休日",
+          "romaji": "Kyuujitsu",
+          "pt": "Dia de folga / Feriado"
+        },
+        {
+          "jp": "毎日",
+          "romaji": "Mainichi",
+          "pt": "Todos os dias / Diariamente"
+        },
+        {
+          "jp": "月",
+          "romaji": "tsuki",
+          "pt": "A Lua"
+        },
+        {
+          "jp": "月曜日",
+          "romaji": "Getsuyoubi",
+          "pt": "Segunda-feira (Dia da Lua)"
+        },
+        {
+          "jp": "一月",
+          "romaji": "Ichigatsu",
+          "pt": "Janeiro / Mês 1"
+        },
+        {
+          "jp": "今月",
+          "romaji": "Kongetsu",
+          "pt": "Este mês"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "日 (Sol / Dia / Contador de Dias)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa o disco solar brilhando no céu com um ponto ou traço no centro, estilizado em forma retangular.",
+            "Número de Traços: 4 traços (vertical esquerdo ➔ topo horizontal descendo em 90° ➔ traço horizontal interno ➔ fechamento da base).",
+            "Leitura On'yomi: NICHI, JITSU",
+            "Leitura Kun'yomi: hi, -bi, -ka",
+            "Vocabulário Prático:",
+            "日本 (Nihon / Nippon) = Japão (Sol + Origem)",
+            "日曜日 (Nichiyoubi) = Domingo (repare que o Kanji aparece duas vezes: no início com On'yomi \"nichi\" e no final com Kun'yomi \"bi\"!)",
+            "休日 (Kyuujitsu) = Dia de folga / Feriado",
+            "毎日 (Mainichi) = Todos os dias / Diariamente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "月 (Lua / Mês)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a silhueta da lua crescente no céu noturno, com dois traços internos indicando as sombras ou nuvens.",
+            "Número de Traços: 4 traços (descida curva à esquerda ➔ topo horizontal com descida e gancho ➔ dois traços horizontais internos).",
+            "Leitura On'yomi: GETSU, GATSU",
+            "Leitura Kun'yomi: tsuki",
+            "Vocabulário Prático:",
+            "月 (tsuki) = A Lua",
+            "月曜日 (Getsuyoubi) = Segunda-feira (Dia da Lua)",
+            "一月 (Ichigatsu) = Janeiro / Mês 1",
+            "今月 (Kongetsu) = Este mês"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "木 (Árvore / Madeira)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra o tronco vertical de uma árvore com galhos abertos para o topo e raízes firmes na base.",
+            "Número de Traços: 4 traços (horizontal superior ➔ linha vertical central que cruza ➔ perna diagonal esquerda ➔ perna diagonal direita).",
+            "Leitura On'yomi: MOKU, BOKU",
+            "Leitura Kun'yomi: ki, ko-",
+            "Vocabulário Prático:",
+            "木 (ki) = Árvore / Madeira",
+            "木曜日 (Mokuyoubi) = Quinta-feira (Dia da Madeira)",
+            "木造 (Mokuzou) = Construção feita de madeira"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "山 (Montanha)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Desenho dos três cumes pontiagudos de uma cadeia montanhosa, sendo o pico central o mais imponente.",
+            "Número de Traços: 3 traços (Regra de ouro de traçado: primeiro o traço vertical central mais alto ➔ depois o traço vertical esquerdo que quebra na base ➔ por último o traço vertical direito que desce fechando).",
+            "Leitura On'yomi: SAN, ZAN",
+            "Leitura Kun'yomi: yama",
+            "Vocabulário Prático:",
+            "山 (yama) = Montanha",
+            "富士山 (Fuji-san) = Monte Fuji (utiliza a leitura On'yomi \"san\")",
+            "火山 (kazan) = Vulcão (Fogo 火 + Montanha 山)",
+            "山登り (yamanobori) = Montanhismo / Trilha de montanha"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "川 (Rio)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Três linhas fluidas verticais que representam a correnteza de água entre as duas margens de um rio.",
+            "Número de Traços: 3 traços (traço vertical curvo à esquerda ➔ traço central mais curto ➔ traço vertical longo reto à direita).",
+            "Leitura On'yomi: SEN",
+            "Leitura Kun'yomi: kawa, -gawa",
+            "Vocabulário Prático:",
+            "川 (kawa) = Rio",
+            "小川 (ogawa) = Riacho / Córrego pequeno",
+            "鴨川 (Kamo-gawa) = Rio Kamo (famoso rio que corta a cidade de Kyoto)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "田 (Arrozal / Campo de Cultivo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um campo de arroz visto de cima, delimitado por diques de irrigação divididos em quatro quadrantes de plantio.",
+            "Número de Traços: 5 traços (barra esquerda ➔ topo horizontal descendo em 90° ➔ vertical central ➔ horizontal central ➔ fechamento inferior).",
+            "Leitura On'yomi: DEN",
+            "Leitura Kun'yomi: ta, -da",
+            "Vocabulário Prático:",
+            "田んぼ (tanbo) = Campo de cultivo de arroz",
+            "水田 (suiden) = Arrozal irrigado com água",
+            "田舎 (inaka) = Interior / Zona rural"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Geografia nos Sobrenomes Japoneses: A Combinação dos Kanjis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a grande maioria dos sobrenomes familiares deriva de acidentes geográficos e da ligação dos antepassados com o cultivo da terra. Observe como os Kanjis de hoje compõem os nomes mais famosos do país:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sobrenome",
+            "Decomposição",
+            "Significado Cultural"
+          ],
+          "rows": [
+            [
+              "田中 (Tanaka)",
+              "田 (arrozal) + 中 (meio / dentro)",
+              "\"Aquele que mora no meio do arrozal\""
+            ],
+            [
+              "山田 (Yamada)",
+              "山 (montanha) + 田 (arrozal)",
+              "\"O arrozal da montanha\""
+            ],
+            [
+              "本田 (Honda)",
+              "本 (origem / principal) + 田 (arrozal)",
+              "\"O arrozal principal / original\""
+            ],
+            [
+              "川口 (Kawaguchi)",
+              "川 (rio) + 口 (boca / entrada)",
+              "\"A foz do rio\""
+            ],
+            [
+              "山下 (Yamashita)",
+              "山 (montanha) + 下 (abaixo / pé)",
+              "\"Ao pé da montanha\""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano com Kanjis",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "日曜日 に 富士山 へ いきたい です。 Nichiyoubi ni Fuji-san e ikitai desu. ➔ Quero ir ao Monte Fuji no domingo.",
+            "あの 山 の 近く に きれい な 川 が あります。 Ano yama no chikaku ni kirei na kawa ga arimasu. ➔ Perto daquela montanha há um rio bonito/limpo.",
+            "田中さん の 田舎 は どこ です か。 Tanaka-san no inaka wa doko desu ka. ➔ Onde fica o interior / a cidade natal do Sr. Tanaka?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Sacralidade da Natureza no Xintoísmo (Shinto 神道) & O Respeito aos Kami (神)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Natureza Animada por Divindades: Ao viajar pelas paisagens do Japão, você notará que montanhas vulcânicas (Fuji-san), cachoeiras, rios e árvores antigas não são tratados apenas como belezas cênicas, mas como moradas vivas de divindades e espíritos sagrados (Kami - 神).",
+            "A Corda Sagrada Shimenawa (標縄 / 注連縄): Quando uma árvore tem séculos de vida ou uma rocha tem importância espiritual, os japoneses amarram ao seu redor uma pesada corda trançada de palha de arroz com fitas brancas em zigue-zague (Shide). Isso delimita o espaço sagrado e adverte que aquele elemento natural deve ser contemplado com reverência, sem pisoteamento ou poluição.",
+            "Conduta em Trilhas: Ao fazer montanhismo (yamanobori), é praxe cumprimentar com respeito os outros caminhantes dizendo こんにちは (Konnichiwa) e jamais deixar sequer um fragmento de lixo na montanha."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura de Kanjis Combinados: Leia em voz alta e transcreva em Romaji e português:",
+            "日曜日: _",
+            "富士山: _",
+            "月曜日: _",
+            "Identificação de Kanjis: Qual é o Kanji correspondente a:",
+            "\"Rio\": _",
+            "\"Árvore / Madeira\": _",
+            "\"Arrozal\": _",
+            "Decodificação de Sobrenomes: Sabendo que 山 é montanha e 田 é arrozal, como se lê o sobrenome 山田 e qual é a leitura de 田中?"
+          ]
+        }
+      ]
+    }
+  ]
+}

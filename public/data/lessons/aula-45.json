@@ -1,0 +1,634 @@
+{
+  "id": 45,
+  "slug": "aula-45",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Obrigações e Dispensas (〜なければなりません vs. 〜なくてもいいです) & Rotina Profissional",
+  "summary": "Na Aula 44 dominamos a Forma Nai (〜ない形). Hoje veremos as duas estruturas mais importantes derivadas dessa raiz no nível N4: expressar o que você precisa / tem obrigação de fazer e…",
+  "estimatedMinutes": 20,
+  "vocab": [
+    {
+      "jp": "〜なければ いけません",
+      "romaji": "-nakereba ikemasen",
+      "pt": "Muito usada na fala educada cotidiana."
+    },
+    {
+      "jp": "〜ないと いけません",
+      "romaji": "-naito ikemasen",
+      "pt": "Mais leve e natural em conversas diárias."
+    },
+    {
+      "jp": "残業する",
+      "romaji": "zangyou suru ➔ 残業しない",
+      "pt": "fazer hora extra"
+    },
+    {
+      "jp": "レポート を 出す",
+      "romaji": "repooto o dasu ➔ 出さない",
+      "pt": "entregar relatório"
+    },
+    {
+      "jp": "薬 を 飲む",
+      "romaji": "kusuri o nomu ➔ 飲まない",
+      "pt": "tomar remédio"
+    },
+    {
+      "jp": "返す",
+      "romaji": "kaesu ➔ 返さない",
+      "pt": "devolver (objeto emprestado)"
+    },
+    {
+      "jp": "見せる",
+      "romaji": "miseru ➔ 見せない",
+      "pt": "mostrar"
+    },
+    {
+      "jp": "朝早く",
+      "romaji": "asa hayaku",
+      "pt": "de manhã cedo"
+    },
+    {
+      "jp": "飲む",
+      "romaji": "nomu = tomar/beber",
+      "pt": "\"Tenho que tomar remédio.\" (薬 kusuri) ➔ 薬 を 。"
+    },
+    {
+      "jp": "帰る",
+      "romaji": "kaeru = voltar",
+      "pt": "\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-45-s0",
+      "kind": "abertura",
+      "title": "Obrigações e Dispensas (〜なければなりません vs. 〜なくてもいいです) & Rotina Profissional",
+      "lead": "Na Aula 44 dominamos a Forma Nai (〜ない形). Hoje veremos as duas estruturas mais importantes derivadas dessa raiz no nível N4: expressar o que você precisa / tem obrigação de fazer e o que não é necessário fazer.",
+      "previewItems": [
+        {
+          "jp": "〜なければ いけません",
+          "romaji": "-nakereba ikemasen",
+          "pt": "Muito usada na fala educada cotidiana."
+        },
+        {
+          "jp": "〜ないと いけません",
+          "romaji": "-naito ikemasen",
+          "pt": "Mais leve e natural em conversas diárias."
+        },
+        {
+          "jp": "残業する",
+          "romaji": "zangyou suru ➔ 残業しない",
+          "pt": "fazer hora extra"
+        },
+        {
+          "jp": "レポート を 出す",
+          "romaji": "repooto o dasu ➔ 出さない",
+          "pt": "entregar relatório"
+        },
+        {
+          "jp": "薬 を 飲む",
+          "romaji": "kusuri o nomu ➔ 飲まない",
+          "pt": "tomar remédio"
+        },
+        {
+          "jp": "返す",
+          "romaji": "kaesu ➔ 返さない",
+          "pt": "devolver (objeto emprestado)"
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-0",
+      "kind": "conceito",
+      "title": "Expressando Obrigação: Forma Nai (sem い) + ければなりません (-nakereba narimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer \"Tenho que...\" ou \"Preciso [fazer algo]\", partimos da Forma Nai do verbo, removemos o い (i) final e adicionamos ければ なりません:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Nai (sem い)] + ければ なりません。 (Literalmente: \"Se não fizer [ação], não dá / não funciona\" ➔ \"Tenho que / Preciso [fazer]\".)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "行く (iku) ➔ 行かない ➔ 行かなければ なりません。 Ikanakereba narimasen. ➔ Tenho que ir.",
+            "食べる (taberu) ➔ 食べない ➔ 食べなければ なりません。 Tabenakereba narimasen. ➔ Tenho que comer.",
+            "勉強する (benkyou suru) ➔ 勉強しない ➔ 勉強しなければ なりません。 Benkyou shinakereba narimasen. ➔ Tenho que estudar.",
+            "パスポート を 見せる (miseru) ➔ 見せない ➔ 見せなければ なりません。 Misenakereba narimasen. ➔ Preciso mostrar o passaporte."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Variantes mais leves no dia a dia:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "〜なければ いけません (-nakereba ikemasen): Muito usada na fala educada cotidiana.",
+            "〜ないと いけません (-naito ikemasen): Mais leve e natural em conversas diárias.",
+            "Entre amigos (informal): Encolhe-se para 〜なきゃ (-nakya, ex.: もう 行かなきゃ！ Mou ikanakya! = \"Já tenho que ir!\")."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-1",
+      "kind": "conceito",
+      "title": "Expressando Dispensa: Forma Nai (sem い) + くてもいいです (-nakutemo ii desu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer \"Não precisa fazer [algo]\" ou \"Não é necessário\", partimos da Forma Nai, removemos o い (i) final e adicionamos くても いい です:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Nai (sem い)] + くても いい です。 (Literalmente: \"Mesmo que não faça [ação], está tudo bem\" ➔ \"Não precisa fazer\".)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "明日 は 会社 へ 行かなくても いい です。 Ashita wa kaisha e ikanakutemo ii desu. ➔ Amanhã não precisa ir para a empresa.",
+            "ここ で 靴 を 脱がなくても いい です。 Koko de kutsu o nuganakutemo ii desu. ➔ Não precisa tirar os sapatos aqui.",
+            "心配 しなくても いい です よ。 Shinpai shinakutemo ii desu yo. ➔ Não precisa se preocupar!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-2",
+      "kind": "tabela",
+      "title": "Como Perguntar e Responder sem Confundir Proibição com Dispensa",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Estrutura Gramatical",
+            "Exemplo / Significado"
+          ],
+          "rows": [
+            [
+              "Pergunta",
+              "[Verbo (Nai sem い)] + なければ なりません か",
+              "Preciso fazer...?"
+            ],
+            [
+              "Resposta SIM",
+              "はい、[Verbo] なければ なりません",
+              "Sim, precisa."
+            ],
+            [
+              "Resposta NÃO",
+              "いいえ、[Verbo] なくても いい です",
+              "Não, não precisa."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção Crítica: Para responder \"Não precisa\" a uma pergunta de obrigação, NUNCA use 〜てはいけません (que significa \"É proibido!\"). Use sempre 〜なくてもいいです!"
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Rotina Profissional / Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "残業する (zangyou suru ➔ 残業しない) = fazer hora extra",
+            "レポート を 出す (repooto o dasu ➔ 出さない) = entregar relatório",
+            "薬 を 飲む (kusuri o nomu ➔ 飲まない) = tomar remédio",
+            "返す (kaesu ➔ 返さない) = devolver (objeto emprestado)",
+            "見せる (miseru ➔ 見せない) = mostrar",
+            "朝早く (asa hayaku) = de manhã cedo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem (Hospedagem / Ryokan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、ここ で 靴 を 脱がなければ なりません か。 (Sumimasen, koko de kutsu o nuganakereba narimasen ka. — Com licença, preciso tirar os sapatos aqui?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいえ、ここ で は 脱がなくても いい です よ。でも、畳 の 部屋 で は 脱いで ください。 (Iie, koko de wa nuganakutemo ii desu yo. Demo, tatami no heya de wa nuide kudasai. — Não, aqui não precisa tirar. Mas no quarto de tatame, por favor tire.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— わかりました。パスポート を 見せなければ なりません か。 (Wakarimashita. Pasupooto o misenakereba narimasen ka. — Entendi. Preciso mostrar o passaporte?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、すみませんが、見せて ください。 (Hai, sumimasen ga, misete kudasai. — Sim, com licença, mas por favor mostre.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "残業する",
+          "romaji": "zangyou suru ➔ 残業しない",
+          "pt": "fazer hora extra"
+        },
+        {
+          "jp": "レポート を 出す",
+          "romaji": "repooto o dasu ➔ 出さない",
+          "pt": "entregar relatório"
+        },
+        {
+          "jp": "薬 を 飲む",
+          "romaji": "kusuri o nomu ➔ 飲まない",
+          "pt": "tomar remédio"
+        },
+        {
+          "jp": "返す",
+          "romaji": "kaesu ➔ 返さない",
+          "pt": "devolver (objeto emprestado)"
+        },
+        {
+          "jp": "見せる",
+          "romaji": "miseru ➔ 見せない",
+          "pt": "mostrar"
+        },
+        {
+          "jp": "朝早く",
+          "romaji": "asa hayaku",
+          "pt": "de manhã cedo"
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Cultura das Horas Extras (Zangyou 残業) & O Último Trem (Shuuden 終電)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Horas Extras (Zangyou) e Reforma Trabalhista: Historicamente, permanecer no escritório até tarde era visto como sinal de lealdade à empresa. Nos últimos anos, o Japão implementou políticas de reforma trabalhista (Hatarakikata Kaikaku) para limitar o Zangyou excessivo, incentivar folgas e promover o equilíbrio entre vida pessoal e trabalho.",
+            "A Corrida pelo Último Trem (Shuuden 終電): Nas grandes metrópoles japonesas, o transporte ferroviário não funciona 24 horas. O último trem (Shuuden) costuma partir por volta das 23h30 às 00h30. Por isso, em confraternizações ou no fim do expediente, ouvir alguém dizer \"終電 に 乗らなければ なりません！\" (Shuuden ni noranakereba narimasen! = \"Tenho que pegar o último trem!\") encerra qualquer conversa imediatamente. Quem perde o último trem acaba tendo de pagar um táxi caro ou passar a noite até às 5h da manhã em um Karaoke, Manga Kissa (cybercafé) ou Capsule Hotel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-5",
+      "kind": "conceito",
+      "title": "Expressando Obrigação (〜なければなりません)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transforme os verbos abaixo em frases de obrigação:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む (nomu = tomar/beber): \"Tenho que tomar remédio.\" (薬 kusuri) ➔ 薬 を 。",
+            "帰る (kaeru = voltar): \"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-6",
+      "kind": "conceito",
+      "title": "Expressando Dispensa (〜なくてもいいです)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Amanhã não precisa estudar.\" (勉強する) ➔ 明日 は 。",
+            "\"Não precisa pagar agora.\" (払う harau = pagar) ➔ 今 。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-sec-7",
+      "kind": "vocabulario",
+      "title": "Diálogo Prático",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se alguém perguntar \"Koko ni namae o kakanakereba narimasen ka?\" (Preciso escrever o nome aqui?) e você quiser responder \"Não, não precisa escrever\", como responderia em japonês? ➔"
+        }
+      ]
+    },
+    {
+      "id": "aula-45-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l45-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜ないと いけません",
+        "promptRomaji": "-naito ikemasen",
+        "options": [
+          "Mais leve e natural em conversas diárias.",
+          "devolver (objeto emprestado)",
+          "mostrar",
+          "fazer hora extra"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜ないと いけません (-naito ikemasen) corresponde a \"Mais leve e natural em conversas diárias.\".",
+        "feedbackWrong": "Quase! 〜ないと いけません (-naito ikemasen) significa \"Mais leve e natural em conversas diárias.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-45-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l45-q2",
+        "question": "Como se escreve em japonês: \"entregar relatório\"?",
+        "options": [
+          "朝早く",
+          "薬 を 飲む",
+          "レポート を 出す",
+          "残業する"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"entregar relatório\" se escreve レポート を 出す (repooto o dasu ➔ 出さない).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"entregar relatório\" é レポート を 出す (repooto o dasu ➔ 出さない)."
+      }
+    },
+    {
+      "id": "aula-45-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l45-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜なければ いけません",
+        "options": [
+          "-nakereba ikemasen",
+          "miseru ➔ 見せない",
+          "kusuri o nomu ➔ 飲まない",
+          "zangyou suru ➔ 残業しない"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 〜なければ いけません se lê \"-nakereba ikemasen\" (Muito usada na fala educada cotidiana.).",
+        "feedbackWrong": "Atenção à leitura: 〜なければ いけません se pronuncia \"-nakereba ikemasen\" (Muito usada na fala educada cotidiana.)."
+      }
+    },
+    {
+      "id": "aula-45-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l45-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "帰る",
+        "promptRomaji": "kaeru = voltar",
+        "options": [
+          "fazer hora extra",
+          "Muito usada na fala educada cotidiana.",
+          "\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。",
+          "mostrar"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 帰る (kaeru = voltar) corresponde a \"\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。\".",
+        "feedbackWrong": "Quase! 帰る (kaeru = voltar) significa \"\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-45-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 45 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜なければ いけません",
+          "romaji": "-nakereba ikemasen",
+          "pt": "Muito usada na fala educada cotidiana."
+        },
+        {
+          "jp": "〜ないと いけません",
+          "romaji": "-naito ikemasen",
+          "pt": "Mais leve e natural em conversas diárias."
+        },
+        {
+          "jp": "残業する",
+          "romaji": "zangyou suru ➔ 残業しない",
+          "pt": "fazer hora extra"
+        },
+        {
+          "jp": "レポート を 出す",
+          "romaji": "repooto o dasu ➔ 出さない",
+          "pt": "entregar relatório"
+        },
+        {
+          "jp": "薬 を 飲む",
+          "romaji": "kusuri o nomu ➔ 飲まない",
+          "pt": "tomar remédio"
+        },
+        {
+          "jp": "返す",
+          "romaji": "kaesu ➔ 返さない",
+          "pt": "devolver (objeto emprestado)"
+        },
+        {
+          "jp": "見せる",
+          "romaji": "miseru ➔ 見せない",
+          "pt": "mostrar"
+        },
+        {
+          "jp": "朝早く",
+          "romaji": "asa hayaku",
+          "pt": "de manhã cedo"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Expressando Obrigação: Forma Nai (sem い) + ければなりません (-nakereba narimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer \"Tenho que...\" ou \"Preciso [fazer algo]\", partimos da Forma Nai do verbo, removemos o い (i) final e adicionamos ければ なりません:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Nai (sem い)] + ければ なりません。 (Literalmente: \"Se não fizer [ação], não dá / não funciona\" ➔ \"Tenho que / Preciso [fazer]\".)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "行く (iku) ➔ 行かない ➔ 行かなければ なりません。 Ikanakereba narimasen. ➔ Tenho que ir.",
+            "食べる (taberu) ➔ 食べない ➔ 食べなければ なりません。 Tabenakereba narimasen. ➔ Tenho que comer.",
+            "勉強する (benkyou suru) ➔ 勉強しない ➔ 勉強しなければ なりません。 Benkyou shinakereba narimasen. ➔ Tenho que estudar.",
+            "パスポート を 見せる (miseru) ➔ 見せない ➔ 見せなければ なりません。 Misenakereba narimasen. ➔ Preciso mostrar o passaporte."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Variantes mais leves no dia a dia:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "〜なければ いけません (-nakereba ikemasen): Muito usada na fala educada cotidiana.",
+            "〜ないと いけません (-naito ikemasen): Mais leve e natural em conversas diárias.",
+            "Entre amigos (informal): Encolhe-se para 〜なきゃ (-nakya, ex.: もう 行かなきゃ！ Mou ikanakya! = \"Já tenho que ir!\")."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Dispensa: Forma Nai (sem い) + くてもいいです (-nakutemo ii desu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer \"Não precisa fazer [algo]\" ou \"Não é necessário\", partimos da Forma Nai, removemos o い (i) final e adicionamos くても いい です:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Nai (sem い)] + くても いい です。 (Literalmente: \"Mesmo que não faça [ação], está tudo bem\" ➔ \"Não precisa fazer\".)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "明日 は 会社 へ 行かなくても いい です。 Ashita wa kaisha e ikanakutemo ii desu. ➔ Amanhã não precisa ir para a empresa.",
+            "ここ で 靴 を 脱がなくても いい です。 Koko de kutsu o nuganakutemo ii desu. ➔ Não precisa tirar os sapatos aqui.",
+            "心配 しなくても いい です よ。 Shinpai shinakutemo ii desu yo. ➔ Não precisa se preocupar!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Perguntar e Responder sem Confundir Proibição com Dispensa",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Estrutura Gramatical",
+            "Exemplo / Significado"
+          ],
+          "rows": [
+            [
+              "Pergunta",
+              "[Verbo (Nai sem い)] + なければ なりません か",
+              "Preciso fazer...?"
+            ],
+            [
+              "Resposta SIM",
+              "はい、[Verbo] なければ なりません",
+              "Sim, precisa."
+            ],
+            [
+              "Resposta NÃO",
+              "いいえ、[Verbo] なくても いい です",
+              "Não, não precisa."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção Crítica: Para responder \"Não precisa\" a uma pergunta de obrigação, NUNCA use 〜てはいけません (que significa \"É proibido!\"). Use sempre 〜なくてもいいです!"
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Rotina Profissional / Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "残業する (zangyou suru ➔ 残業しない) = fazer hora extra",
+            "レポート を 出す (repooto o dasu ➔ 出さない) = entregar relatório",
+            "薬 を 飲む (kusuri o nomu ➔ 飲まない) = tomar remédio",
+            "返す (kaesu ➔ 返さない) = devolver (objeto emprestado)",
+            "見せる (miseru ➔ 見せない) = mostrar",
+            "朝早く (asa hayaku) = de manhã cedo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem (Hospedagem / Ryokan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、ここ で 靴 を 脱がなければ なりません か。 (Sumimasen, koko de kutsu o nuganakereba narimasen ka. — Com licença, preciso tirar os sapatos aqui?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいえ、ここ で は 脱がなくても いい です よ。でも、畳 の 部屋 で は 脱いで ください。 (Iie, koko de wa nuganakutemo ii desu yo. Demo, tatami no heya de wa nuide kudasai. — Não, aqui não precisa tirar. Mas no quarto de tatame, por favor tire.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— わかりました。パスポート を 見せなければ なりません か。 (Wakarimashita. Pasupooto o misenakereba narimasen ka. — Entendi. Preciso mostrar o passaporte?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、すみませんが、見せて ください。 (Hai, sumimasen ga, misete kudasai. — Sim, com licença, mas por favor mostre.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Cultura das Horas Extras (Zangyou 残業) & O Último Trem (Shuuden 終電)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Horas Extras (Zangyou) e Reforma Trabalhista: Historicamente, permanecer no escritório até tarde era visto como sinal de lealdade à empresa. Nos últimos anos, o Japão implementou políticas de reforma trabalhista (Hatarakikata Kaikaku) para limitar o Zangyou excessivo, incentivar folgas e promover o equilíbrio entre vida pessoal e trabalho.",
+            "A Corrida pelo Último Trem (Shuuden 終電): Nas grandes metrópoles japonesas, o transporte ferroviário não funciona 24 horas. O último trem (Shuuden) costuma partir por volta das 23h30 às 00h30. Por isso, em confraternizações ou no fim do expediente, ouvir alguém dizer \"終電 に 乗らなければ なりません！\" (Shuuden ni noranakereba narimasen! = \"Tenho que pegar o último trem!\") encerra qualquer conversa imediatamente. Quem perde o último trem acaba tendo de pagar um táxi caro ou passar a noite até às 5h da manhã em um Karaoke, Manga Kissa (cybercafé) ou Capsule Hotel."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Obrigação (〜なければなりません)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transforme os verbos abaixo em frases de obrigação:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む (nomu = tomar/beber): \"Tenho que tomar remédio.\" (薬 kusuri) ➔ 薬 を 。",
+            "帰る (kaeru = voltar): \"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Dispensa (〜なくてもいいです)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Amanhã não precisa estudar.\" (勉強する) ➔ 明日 は 。",
+            "\"Não precisa pagar agora.\" (払う harau = pagar) ➔ 今 。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diálogo Prático",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se alguém perguntar \"Koko ni namae o kakanakereba narimasen ka?\" (Preciso escrever o nome aqui?) e você quiser responder \"Não, não precisa escrever\", como responderia em japonês? ➔"
+        }
+      ]
+    }
+  ]
+}

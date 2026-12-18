@@ -1,0 +1,745 @@
+{
+  "id": 37,
+  "slug": "aula-37",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Tempo, Calendário e Cotidiano (年, 今, 先, 毎, 何) & Leitura de Frases Reais",
+  "summary": "Dando continuidade aos ideogramas essenciais do nível N5, hoje aprenderemos os 5 Kanjis que estruturam as noções de presente, passado, futuro, ciclos temporais e interrogações no…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "今年",
+      "romaji": "kotoshi",
+      "pt": "Este ano (leitura especial irregular!)"
+    },
+    {
+      "jp": "去年",
+      "romaji": "kyonen",
+      "pt": "Ano passado (Passado 去 + Ano 年)"
+    },
+    {
+      "jp": "来年",
+      "romaji": "rainen",
+      "pt": "Ano que vem (Vir 来 + Ano 年)"
+    },
+    {
+      "jp": "毎年",
+      "romaji": "maitoshi / mainen",
+      "pt": "Todos os anos / Anualmente"
+    },
+    {
+      "jp": "何年",
+      "romaji": "nannen",
+      "pt": "Quantos anos? / Que ano?"
+    },
+    {
+      "jp": "一年生",
+      "romaji": "ichinensei",
+      "pt": "Estudante do 1º ano"
+    },
+    {
+      "jp": "今",
+      "romaji": "ima",
+      "pt": "Agora"
+    },
+    {
+      "jp": "今日",
+      "romaji": "kyou",
+      "pt": "Hoje (leitura especial com 日!)"
+    },
+    {
+      "jp": "今週",
+      "romaji": "konshuu",
+      "pt": "Esta semana (Agora 今 + Semana 週)"
+    },
+    {
+      "jp": "今月",
+      "romaji": "kongetsu",
+      "pt": "Este mês (Agora 今 + Mês 月)"
+    },
+    {
+      "jp": "今晩",
+      "romaji": "konban",
+      "pt": "Esta noite"
+    },
+    {
+      "jp": "先生",
+      "romaji": "sensei",
+      "pt": "Professor / Mestre (literalmente \"aquele que nasceu antes\" 先 + 生!)"
+    },
+    {
+      "jp": "先週",
+      "romaji": "senshuu",
+      "pt": "Semana passada"
+    },
+    {
+      "jp": "先月",
+      "romaji": "sengetsu",
+      "pt": "Mês passado"
+    },
+    {
+      "jp": "お先に",
+      "romaji": "osaki ni",
+      "pt": "Antes / À frente (usado na frase de saída do trabalho)"
+    },
+    {
+      "jp": "毎日",
+      "romaji": "mainichi",
+      "pt": "Todos os dias / Diariamente"
+    },
+    {
+      "jp": "毎朝",
+      "romaji": "maiasa",
+      "pt": "Todas as manhãs"
+    },
+    {
+      "jp": "毎晩",
+      "romaji": "maiban",
+      "pt": "Todas as noites"
+    },
+    {
+      "jp": "毎週",
+      "romaji": "maishuu",
+      "pt": "Todas as semanas"
+    },
+    {
+      "jp": "毎月",
+      "romaji": "maitsuki / maigetsu",
+      "pt": "Todos os meses"
+    },
+    {
+      "jp": "何時",
+      "romaji": "nanji",
+      "pt": "que horas?"
+    },
+    {
+      "jp": "何人",
+      "romaji": "nannin",
+      "pt": "quantas pessoas?"
+    },
+    {
+      "jp": "何曜日",
+      "romaji": "nan'youbi",
+      "pt": "que dia da semana?"
+    },
+    {
+      "jp": "何ですか",
+      "romaji": "nan desu ka",
+      "pt": "o que é?"
+    },
+    {
+      "jp": "何 を 食べます か",
+      "romaji": "nani o tabemasu ka",
+      "pt": "o que vai comer?"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-37-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Tempo, Calendário e Cotidiano (年, 今, 先, 毎, 何) & Leitura de Frases Reais",
+      "lead": "Dando continuidade aos ideogramas essenciais do nível N5, hoje aprenderemos os 5 Kanjis que estruturam as noções de presente, passado, futuro, ciclos temporais e interrogações no cotidiano japonês.",
+      "previewItems": [
+        {
+          "jp": "今年",
+          "romaji": "kotoshi",
+          "pt": "Este ano (leitura especial irregular!)"
+        },
+        {
+          "jp": "去年",
+          "romaji": "kyonen",
+          "pt": "Ano passado (Passado 去 + Ano 年)"
+        },
+        {
+          "jp": "来年",
+          "romaji": "rainen",
+          "pt": "Ano que vem (Vir 来 + Ano 年)"
+        },
+        {
+          "jp": "毎年",
+          "romaji": "maitoshi / mainen",
+          "pt": "Todos os anos / Anualmente"
+        },
+        {
+          "jp": "何年",
+          "romaji": "nannen",
+          "pt": "Quantos anos? / Que ano?"
+        },
+        {
+          "jp": "一年生",
+          "romaji": "ichinensei",
+          "pt": "Estudante do 1º ano"
+        }
+      ]
+    },
+    {
+      "id": "aula-37-sec-0",
+      "kind": "conceito",
+      "title": "Os 5 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "年 (Ano / Idade)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma pessoa carregando nas costas uma colheita farta de cereais, simbolizando o fechamento de um ciclo agrícola completo de 1 ano.",
+            "Número de Traços: 6 traços (traço curto diagonal ➔ traço horizontal ➔ traço vertical esquerdo ➔ traço horizontal intermediário ➔ traço horizontal longo ➔ linha vertical central descendo reta).",
+            "Leitura On'yomi: NEN",
+            "Leitura Kun'yomi: toshi",
+            "Vocabulário Prático:",
+            "今年 (kotoshi) = Este ano (leitura especial irregular!)",
+            "去年 (kyonen) = Ano passado (Passado 去 + Ano 年)",
+            "来年 (rainen) = Ano que vem (Vir 来 + Ano 年)",
+            "毎年 (maitoshi / mainen) = Todos os anos / Anualmente",
+            "何年 (nannen) = Quantos anos? / Que ano?",
+            "一年生 (ichinensei) = Estudante do 1º ano"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "今 (Agora / Presente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um telhado ou sino marcando o ponto exato do tempo presente, concentrando o momento atual.",
+            "Número de Traços: 4 traços (telhado diagonal esquerdo e direito ➔ traço horizontal curto ➔ traço curvo em ângulo).",
+            "Leitura On'yomi: KON, KIN",
+            "Leitura Kun'yomi: ima",
+            "Vocabulário Prático:",
+            "今 (ima) = Agora",
+            "今日 (kyou) = Hoje (leitura especial com 日!)",
+            "今週 (konshuu) = Esta semana (Agora 今 + Semana 週)",
+            "今月 (kongetsu) = Este mês (Agora 今 + Mês 月)",
+            "今年 (kotoshi) = Este ano",
+            "今晩 (konban) = Esta noite"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "先 (Anterior / Passado / À Frente / Liderança)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Representa um par de pés caminhando à frente de outros sobre a terra, expressando a ideia de antecedência temporal ou precedência no caminho.",
+            "Número de Traços: 6 traços (traço vertical curto no topo ➔ traço horizontal curto ➔ traço vertical central ➔ traço horizontal longo ➔ perna esquerda e perna direita com gancho).",
+            "Leitura On'yomi: SEN",
+            "Leitura Kun'yomi: saki, ma(zu)",
+            "Vocabulário Prático:",
+            "先生 (sensei) = Professor / Mestre (literalmente \"aquele que nasceu antes\" 先 + 生!)",
+            "先週 (senshuu) = Semana passada",
+            "先月 (sengetsu) = Mês passado",
+            "お先に (osaki ni) = Antes / À frente (usado na frase de saída do trabalho)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "毎 (Cada / Todos os... / Frequência)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma mulher com penteado tradicional realizando seus afazeres com constância e devoção diária ininterrupta.",
+            "Número de Traços: 6 traços (traço diagonal superior ➔ traço horizontal curto ➔ caixa/moldura com dois pontos internos e linha horizontal que cruza).",
+            "Leitura On'yomi: MAI",
+            "Leitura Kun'yomi: goto, goto(ni)",
+            "Vocabulário Prático:",
+            "毎日 (mainichi) = Todos os dias / Diariamente",
+            "毎朝 (maiasa) = Todas as manhãs",
+            "毎晩 (maiban) = Todas as noites",
+            "毎週 (maishuu) = Todas as semanas",
+            "毎月 (maitsuki / maigetsu) = Todos os meses",
+            "毎年 (maitoshi / mainen) = Todos os anos"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "何 (O quê? / Qual? / Quantos?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: É formado por dois elementos:",
+            "À esquerda: 亻 (radical de pessoa).",
+            "À direita: 可 (uma pessoa carregando uma carga pesada nos ombros perguntando-se: \"O que é isto que trago?\").",
+            "Número de Traços: 7 traços.",
+            "Leitura On'yomi: KA",
+            "Leitura Kun'yomi: nani, nan"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Regra de Ouro da Pronúncia (Nani vs. Nan):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pronuncia-se なん (nan) antes das consoantes T, D, N e antes de contadores:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "何時 (nanji = que horas?)",
+            "何人 (nannin = quantas pessoas?)",
+            "何曜日 (nan'youbi = que dia da semana?)",
+            "何ですか (nan desu ka = o que é?)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pronuncia-se なに (nani) quando o Kanji aparece isolado ou antes de partículas como を (o), が (ga), に (ni):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "何 を 食べます か (nani o tabemasu ka = o que vai comer?)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-37-sec-1",
+      "kind": "tabela",
+      "title": "A Matriz Temporal Completa do Japonês (Passado ➔ Presente ➔ Futuro)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe a perfeita simetria dos Kanjis que você aprendeu para organizar qualquer calendário:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Unidade de Tempo",
+            "Passado (先 / 去)",
+            "Presente (今)",
+            "Futuro (来)",
+            "Frequência (毎)"
+          ],
+          "rows": [
+            [
+              "Dia (日)",
+              "昨日 (kinou)",
+              "今日 (kyou)",
+              "明日 (ashita)",
+              "毎日 (mainichi)"
+            ],
+            [
+              "Semana (週)",
+              "先週 (senshuu)",
+              "今週 (konshuu)",
+              "来週 (raishuu)",
+              "毎週 (maishuu)"
+            ],
+            [
+              "Mês (月)",
+              "先月 (sengetsu)",
+              "今月 (kongetsu)",
+              "来月 (raigetsu)",
+              "毎月 (maitsuki)"
+            ],
+            [
+              "Ano (年)",
+              "去年 (kyonen)",
+              "今年 (kotoshi)",
+              "来年 (rainen)",
+              "毎年 (maitoshi)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-37-sec-2",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "今 何時 です か。 Ima nanji desu ka. ➔ Que horas são agora?",
+            "毎日 日本語 を 勉強 します。 Mainichi nihongo o benkyou shimasu. ➔ Estudo japonês todos os dias.",
+            "先週、京都 へ 行きました。 Senshuu, Kyouto e ikimashita. ➔ Semana passada fui a Kyoto.",
+            "来年、日本 で 富士山 を 見たい です。 Rainen, Nihon de Fuji-san o mitai desu. ➔ Ano que vem quero ver o Monte Fuji no Japão.",
+            "先生、これ は 何 です か。 Sensei, kore wa nan desu ka. ➔ Professor, o que é isto?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-37-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta de Saída do Trabalho (Osaki ni Shitsurei Shimasu) & A Resposta Otsukaresama",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente profissional e corporativo do Japão, ir embora do trabalho exige um protocolo de consideração mútua:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O Sentimento de Deixar o Grupo: Como a cultura valoriza o trabalho em equipe, sair antes de outros colegas de departamento pode gerar a impressão de que você está deixando os demais sobrecarregados.",
+            "A Frase de Ouro de Saída: Ao terminar suas tarefas e se levantar para partir, nunca se diz simplesmente \"tchau\" ou \"até amanhã\". Você faz uma leve reverência de ~15° a 30° em direção aos colegas e diz com voz clara e polida: お先に 失礼します (Osaki ni shitsurei shimasu = \"Com licença por sair na frente de vocês\").",
+            "A Resposta dos Colegas: Quem continua trabalhando responde calorosamente em uníssono: お疲れ様でした (Otsukaresama deshita = \"Obrigado pelo seu esforço e dedicação de hoje / Bom descanso!\")."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-37-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l37-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "今年",
+        "promptRomaji": "kotoshi",
+        "options": [
+          "Este mês (Agora 今 + Mês 月)",
+          "Todos os anos / Anualmente",
+          "Este ano (leitura especial irregular!)",
+          "Estudante do 1º ano"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 今年 (kotoshi) corresponde a \"Este ano (leitura especial irregular!)\".",
+        "feedbackWrong": "Quase! 今年 (kotoshi) significa \"Este ano (leitura especial irregular!)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-37-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l37-q2",
+        "question": "Como se escreve em japonês: \"que horas?\"?",
+        "options": [
+          "去年",
+          "何時",
+          "毎週",
+          "一年生"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"que horas?\" se escreve 何時 (nanji).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"que horas?\" é 何時 (nanji)."
+      }
+    },
+    {
+      "id": "aula-37-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l37-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "今週",
+        "options": [
+          "konshuu",
+          "maitoshi / mainen",
+          "nannen",
+          "nannin"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 今週 se lê \"konshuu\" (Esta semana (Agora 今 + Semana 週)).",
+        "feedbackWrong": "Atenção à leitura: 今週 se pronuncia \"konshuu\" (Esta semana (Agora 今 + Semana 週))."
+      }
+    },
+    {
+      "id": "aula-37-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l37-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "毎朝",
+        "promptRomaji": "maiasa",
+        "options": [
+          "Mês passado",
+          "Todas as manhãs",
+          "Hoje (leitura especial com 日!)",
+          "Esta noite"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 毎朝 (maiasa) corresponde a \"Todas as manhãs\".",
+        "feedbackWrong": "Quase! 毎朝 (maiasa) significa \"Todas as manhãs\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-37-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 37 e adicionou 25 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "今年",
+          "romaji": "kotoshi",
+          "pt": "Este ano (leitura especial irregular!)"
+        },
+        {
+          "jp": "去年",
+          "romaji": "kyonen",
+          "pt": "Ano passado (Passado 去 + Ano 年)"
+        },
+        {
+          "jp": "来年",
+          "romaji": "rainen",
+          "pt": "Ano que vem (Vir 来 + Ano 年)"
+        },
+        {
+          "jp": "毎年",
+          "romaji": "maitoshi / mainen",
+          "pt": "Todos os anos / Anualmente"
+        },
+        {
+          "jp": "何年",
+          "romaji": "nannen",
+          "pt": "Quantos anos? / Que ano?"
+        },
+        {
+          "jp": "一年生",
+          "romaji": "ichinensei",
+          "pt": "Estudante do 1º ano"
+        },
+        {
+          "jp": "今",
+          "romaji": "ima",
+          "pt": "Agora"
+        },
+        {
+          "jp": "今日",
+          "romaji": "kyou",
+          "pt": "Hoje (leitura especial com 日!)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 5 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "年 (Ano / Idade)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma pessoa carregando nas costas uma colheita farta de cereais, simbolizando o fechamento de um ciclo agrícola completo de 1 ano.",
+            "Número de Traços: 6 traços (traço curto diagonal ➔ traço horizontal ➔ traço vertical esquerdo ➔ traço horizontal intermediário ➔ traço horizontal longo ➔ linha vertical central descendo reta).",
+            "Leitura On'yomi: NEN",
+            "Leitura Kun'yomi: toshi",
+            "Vocabulário Prático:",
+            "今年 (kotoshi) = Este ano (leitura especial irregular!)",
+            "去年 (kyonen) = Ano passado (Passado 去 + Ano 年)",
+            "来年 (rainen) = Ano que vem (Vir 来 + Ano 年)",
+            "毎年 (maitoshi / mainen) = Todos os anos / Anualmente",
+            "何年 (nannen) = Quantos anos? / Que ano?",
+            "一年生 (ichinensei) = Estudante do 1º ano"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "今 (Agora / Presente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um telhado ou sino marcando o ponto exato do tempo presente, concentrando o momento atual.",
+            "Número de Traços: 4 traços (telhado diagonal esquerdo e direito ➔ traço horizontal curto ➔ traço curvo em ângulo).",
+            "Leitura On'yomi: KON, KIN",
+            "Leitura Kun'yomi: ima",
+            "Vocabulário Prático:",
+            "今 (ima) = Agora",
+            "今日 (kyou) = Hoje (leitura especial com 日!)",
+            "今週 (konshuu) = Esta semana (Agora 今 + Semana 週)",
+            "今月 (kongetsu) = Este mês (Agora 今 + Mês 月)",
+            "今年 (kotoshi) = Este ano",
+            "今晩 (konban) = Esta noite"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "先 (Anterior / Passado / À Frente / Liderança)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Representa um par de pés caminhando à frente de outros sobre a terra, expressando a ideia de antecedência temporal ou precedência no caminho.",
+            "Número de Traços: 6 traços (traço vertical curto no topo ➔ traço horizontal curto ➔ traço vertical central ➔ traço horizontal longo ➔ perna esquerda e perna direita com gancho).",
+            "Leitura On'yomi: SEN",
+            "Leitura Kun'yomi: saki, ma(zu)",
+            "Vocabulário Prático:",
+            "先生 (sensei) = Professor / Mestre (literalmente \"aquele que nasceu antes\" 先 + 生!)",
+            "先週 (senshuu) = Semana passada",
+            "先月 (sengetsu) = Mês passado",
+            "お先に (osaki ni) = Antes / À frente (usado na frase de saída do trabalho)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "毎 (Cada / Todos os... / Frequência)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma mulher com penteado tradicional realizando seus afazeres com constância e devoção diária ininterrupta.",
+            "Número de Traços: 6 traços (traço diagonal superior ➔ traço horizontal curto ➔ caixa/moldura com dois pontos internos e linha horizontal que cruza).",
+            "Leitura On'yomi: MAI",
+            "Leitura Kun'yomi: goto, goto(ni)",
+            "Vocabulário Prático:",
+            "毎日 (mainichi) = Todos os dias / Diariamente",
+            "毎朝 (maiasa) = Todas as manhãs",
+            "毎晩 (maiban) = Todas as noites",
+            "毎週 (maishuu) = Todas as semanas",
+            "毎月 (maitsuki / maigetsu) = Todos os meses",
+            "毎年 (maitoshi / mainen) = Todos os anos"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "何 (O quê? / Qual? / Quantos?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: É formado por dois elementos:",
+            "À esquerda: 亻 (radical de pessoa).",
+            "À direita: 可 (uma pessoa carregando uma carga pesada nos ombros perguntando-se: \"O que é isto que trago?\").",
+            "Número de Traços: 7 traços.",
+            "Leitura On'yomi: KA",
+            "Leitura Kun'yomi: nani, nan"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Regra de Ouro da Pronúncia (Nani vs. Nan):"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pronuncia-se なん (nan) antes das consoantes T, D, N e antes de contadores:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "何時 (nanji = que horas?)",
+            "何人 (nannin = quantas pessoas?)",
+            "何曜日 (nan'youbi = que dia da semana?)",
+            "何ですか (nan desu ka = o que é?)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pronuncia-se なに (nani) quando o Kanji aparece isolado ou antes de partículas como を (o), が (ga), に (ni):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "何 を 食べます か (nani o tabemasu ka = o que vai comer?)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Matriz Temporal Completa do Japonês (Passado ➔ Presente ➔ Futuro)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe a perfeita simetria dos Kanjis que você aprendeu para organizar qualquer calendário:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Unidade de Tempo",
+            "Passado (先 / 去)",
+            "Presente (今)",
+            "Futuro (来)",
+            "Frequência (毎)"
+          ],
+          "rows": [
+            [
+              "Dia (日)",
+              "昨日 (kinou)",
+              "今日 (kyou)",
+              "明日 (ashita)",
+              "毎日 (mainichi)"
+            ],
+            [
+              "Semana (週)",
+              "先週 (senshuu)",
+              "今週 (konshuu)",
+              "来週 (raishuu)",
+              "毎週 (maishuu)"
+            ],
+            [
+              "Mês (月)",
+              "先月 (sengetsu)",
+              "今月 (kongetsu)",
+              "来月 (raigetsu)",
+              "毎月 (maitsuki)"
+            ],
+            [
+              "Ano (年)",
+              "去年 (kyonen)",
+              "今年 (kotoshi)",
+              "来年 (rainen)",
+              "毎年 (maitoshi)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "今 何時 です か。 Ima nanji desu ka. ➔ Que horas são agora?",
+            "毎日 日本語 を 勉強 します。 Mainichi nihongo o benkyou shimasu. ➔ Estudo japonês todos os dias.",
+            "先週、京都 へ 行きました。 Senshuu, Kyouto e ikimashita. ➔ Semana passada fui a Kyoto.",
+            "来年、日本 で 富士山 を 見たい です。 Rainen, Nihon de Fuji-san o mitai desu. ➔ Ano que vem quero ver o Monte Fuji no Japão.",
+            "先生、これ は 何 です か。 Sensei, kore wa nan desu ka. ➔ Professor, o que é isto?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta de Saída do Trabalho (Osaki ni Shitsurei Shimasu) & A Resposta Otsukaresama",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente profissional e corporativo do Japão, ir embora do trabalho exige um protocolo de consideração mútua:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O Sentimento de Deixar o Grupo: Como a cultura valoriza o trabalho em equipe, sair antes de outros colegas de departamento pode gerar a impressão de que você está deixando os demais sobrecarregados.",
+            "A Frase de Ouro de Saída: Ao terminar suas tarefas e se levantar para partir, nunca se diz simplesmente \"tchau\" ou \"até amanhã\". Você faz uma leve reverência de ~15° a 30° em direção aos colegas e diz com voz clara e polida: お先に 失礼します (Osaki ni shitsurei shimasu = \"Com licença por sair na frente de vocês\").",
+            "A Resposta dos Colegas: Quem continua trabalhando responde calorosamente em uníssono: お疲れ様でした (Otsukaresama deshita = \"Obrigado pelo seu esforço e dedicação de hoje / Bom descanso!\")."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Identificação Fonética (Nan vs. Nani): Como se pronuncia o ideograma 何 em cada uma das expressões abaixo:",
+            "何時: _",
+            "何 を 飲みます か: _",
+            "何曜日: _",
+            "Decodificação da Matriz Temporal: Escreva o significado e a leitura em Romaji de:",
+            "先週: _",
+            "今月: _",
+            "来年: _",
+            "毎日: _",
+            "Etimologia de Palavras: Sabendo que 先 significa \"anterior / nascido antes\" e 生 significa \"vida / nascer\", explique o significado literal e respeitoso do termo 先生 (sensei = professor): ."
+          ]
+        }
+      ]
+    }
+  ]
+}

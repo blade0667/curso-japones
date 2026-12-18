@@ -1,0 +1,713 @@
+{
+  "id": 50,
+  "slug": "aula-50",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Aula 50 — Dar e Receber Objetos e Favores (あげる, くれる, もらう e 〜てあげる / 〜てくれる / 〜てもらう)",
+  "summary": "Em português, usamos apenas dois verbos principais: dar e receber. Em japonês, o verbo escolhido muda conforme quem está dando e em direção a quem o objeto ou favor vai, sempre te…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "あげる",
+      "romaji": "agemasu / あげます — Grupo 2 Ichidan",
+      "pt": "Dar (de dentro para fora)"
+    },
+    {
+      "jp": "くれる",
+      "romaji": "kuremasu / くれます — Grupo 2 Ichidan",
+      "pt": "Dar (de fora para mim / meu grupo)"
+    },
+    {
+      "jp": "もらう",
+      "romaji": "moraimasu / もらいます — Grupo 1 Godan",
+      "pt": "Receber (de alguém)"
+    },
+    {
+      "jp": "〜てあげる",
+      "romaji": "〜てあげます",
+      "pt": "Fazer algo por alguém"
+    },
+    {
+      "jp": "〜てくれる",
+      "romaji": "〜てくれます",
+      "pt": "Alguém faz algo por mim"
+    },
+    {
+      "jp": "〜てもらう",
+      "romaji": "〜てもらいます",
+      "pt": "Receber um favor / Pedir que alguém faça algo"
+    },
+    {
+      "jp": "お土産",
+      "romaji": "おみやげ / omiyage",
+      "pt": "Lembrancinha de viagem (geralmente comestível)"
+    },
+    {
+      "jp": "プレゼント",
+      "romaji": "purezento",
+      "pt": "Presente (de aniversário, Natal, etc.)"
+    },
+    {
+      "jp": "手伝う",
+      "romaji": "てつだう / tetsudau",
+      "pt": "Ajudar / Auxiliar (Forma Te: 手伝って / tetsudatte)"
+    },
+    {
+      "jp": "教える",
+      "romaji": "おしえる / oshieru",
+      "pt": "Ensinar / Informar (Forma Te: 教えて / oshiete)"
+    },
+    {
+      "jp": "送る",
+      "romaji": "おくる / okuru",
+      "pt": "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)"
+    },
+    {
+      "jp": "持つ",
+      "romaji": "もつ / motsu",
+      "pt": "Segurar / Carregar (Forma Te: 持って / motte)"
+    },
+    {
+      "jp": "直す",
+      "romaji": "なおす / naosu",
+      "pt": "Consertar / Corrigir (Forma Te: 直して / naoshite)"
+    },
+    {
+      "jp": "誕生日に 姉（あね）から 時計（とけい）を もらいました。",
+      "romaji": "Tanjoubi ni ane kara tokei o moraimashita.",
+      "pt": "Ganhei um relógio da minha irmã mais velha no meu aniversário."
+    },
+    {
+      "jp": "日本人の 友達が 漢字（かんじ）を 教えて くれました。",
+      "romaji": "Nihonjin no tomodachi ga kanji o oshiete kuremashita.",
+      "pt": "Meu amigo japonês me ensinou kanji (gentilmente)."
+    },
+    {
+      "jp": "先生に 日本語の レポートを 直して もらいました。",
+      "romaji": "Sensei ni nihongo no repooto o naoshite moraimashita.",
+      "pt": "Pedi para o professor corrigir meu relatório em japonês."
+    },
+    {
+      "jp": "すみません、ちょっと 手伝って もらえますか。",
+      "romaji": "Sumimasen, chotto tetsudatte moraemasu ka?",
+      "pt": "Com licença, você poderia me ajudar um instante?"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-50-s0",
+      "kind": "abertura",
+      "title": "Aula 50 — Dar e Receber Objetos e Favores (あげる, くれる, もらう e 〜てあげる / 〜てくれる / 〜てもらう)",
+      "lead": "Em português, usamos apenas dois verbos principais: dar e receber. Em japonês, o verbo escolhido muda conforme quem está dando e em direção a quem o objeto ou favor vai, sempre tendo você (ou seu círculo íntimo — Uchi 內) como ponto de refe…",
+      "previewItems": [
+        {
+          "jp": "あげる",
+          "romaji": "agemasu / あげます — Grupo 2 Ichidan",
+          "pt": "Dar (de dentro para fora)"
+        },
+        {
+          "jp": "くれる",
+          "romaji": "kuremasu / くれます — Grupo 2 Ichidan",
+          "pt": "Dar (de fora para mim / meu grupo)"
+        },
+        {
+          "jp": "もらう",
+          "romaji": "moraimasu / もらいます — Grupo 1 Godan",
+          "pt": "Receber (de alguém)"
+        },
+        {
+          "jp": "〜てあげる",
+          "romaji": "〜てあげます",
+          "pt": "Fazer algo por alguém"
+        },
+        {
+          "jp": "〜てくれる",
+          "romaji": "〜てくれます",
+          "pt": "Alguém faz algo por mim"
+        },
+        {
+          "jp": "〜てもらう",
+          "romaji": "〜てもらいます",
+          "pt": "Receber um favor / Pedir que alguém faça algo"
+        }
+      ]
+    },
+    {
+      "id": "aula-50-sec-0",
+      "kind": "conceito",
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, usamos apenas dois verbos principais: dar e receber. Em japonês, o verbo escolhido muda conforme quem está dando e em direção a quem o objeto ou favor vai, sempre tendo você (ou seu círculo íntimo — Uchi 內) como ponto de referência."
+        },
+        {
+          "type": "subheading",
+          "text": "A. Dar e Receber Objetos (Substantivos)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あげる (agemasu / あげます — Grupo 2 Ichidan): Dar (de dentro para fora)",
+            "Usado quando eu dou algo a alguém, ou quando uma terceira pessoa dá algo a outra pessoa (fora do meu círculo).",
+            "Estrutura: [Doador] は [Receptor] に [Objeto] を あげます。",
+            "Regra de ouro: Nunca use あげます quando alguém dá algo para você!",
+            "Exemplo: わたしは 友達（ともだち）に お土産（みやげ）を あげました。 (Eu dei uma lembrancinha para meu amigo.)",
+            "くれる (kuremasu / くれます — Grupo 2 Ichidan): Dar (de fora para mim / meu grupo)",
+            "Usado exclusivamente quando alguém dá algo para mim (ou para alguém da minha família/grupo próximo).",
+            "Estrutura: [Doador] は （わたしに） [Objeto] を くれます。",
+            "Observação: Como o receptor quase sempre é \"eu\", わたしに costuma ser omitido por ser óbvio.",
+            "Exemplo: 田中（たなか）さんは （わたしに） コーヒーを くれました。 (O Sr. Tanaka me deu um café.)",
+            "もらう (moraimasu / もらいます — Grupo 1 Godan): Receber (de alguém)",
+            "Usado quando o foco da frase é quem recebe o objeto (seja você ou outra pessoa).",
+            "Estrutura: [Receptor] は [Doador] に／から [Objeto] を もらいます。",
+            "Partículas: Tanto に quanto から indicam de quem você recebeu; から é obrigatório quando o doador é uma instituição, empresa ou escola (ex: 会社から).",
+            "Exemplo: わたしは 先生（せんせい）に 辞書（じしょ）を もらいました。 (Eu ganhei/recebi um dicionário do professor.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Dar e Receber Favores (Forma Te + Verbos Auxiliares)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao substituir o objeto pela Forma Te (〜て) de qualquer verbo, você passa a expressar ações feitas como favor para alguém:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "〜てあげる (〜てあげます): Fazer algo por alguém",
+            "Exemplo: 荷物を 持って あげます。 (Eu carrego a bagagem para você.)",
+            "Alerta de Etiqueta: Em japonês, dizer 〜てあげます diretamente para alguém (especialmente superiores ou desconhecidos) pode soar condescendente (\"estou te fazendo um favor\"). Para oferecer ajuda com elegância, prefira 〜ましょうか (ex: 持ちましょうか — \"Quer que eu carregue?\"). Reserve 〜てあげる para amigos próximos, crianças ou ao relatar na terceira pessoa.",
+            "〜てくれる (〜てくれます): Alguém faz algo por mim",
+            "Expressa gratidão implícita pelo gesto da outra pessoa.",
+            "Exemplo: 友達が 駅まで 送って くれました。 (Meu amigo me acompanhou/levou até a estação.)",
+            "〜てもらう (〜てもらいます): Receber um favor / Pedir que alguém faça algo",
+            "Coloca você como o beneficiário que solicitou ou recebeu a ajuda.",
+            "Exemplo: 駅員（えきいん）さんに 道を 教えて もらいました。 (Pedi/recebi instruções do funcionário da estação sobre o caminho.)",
+            "Dica de Ouro para Pedidos: Usar 〜てもらえますか (forma potencial) ou 〜ていただけませんか (mais polido) é a maneira mais natural e suave de pedir um favor no Japão. Ex: 写真を 撮って もらえますか。 (Você poderia tirar uma foto para mim?)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-50-sec-1-p1",
+      "kind": "tabela",
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Termo / Kanji",
+            "Leitura (Hiragana / Rōmaji)",
+            "Pronúncia",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "あげる",
+              "ageru",
+              "[a-gue-ru]",
+              "Dar (de mim para outro / outro para terceiro) (som de \"gue\" como em \"guerra\")"
+            ],
+            [
+              "くれる",
+              "kureru",
+              "[ku-re-ru]",
+              "Dar (para mim / meu círculo)"
+            ],
+            [
+              "もらう",
+              "morau",
+              "[mo-ra-u]",
+              "Receber / Ganhar"
+            ],
+            [
+              "お土産",
+              "おみやげ / omiyage",
+              "[o-mi-ya-gue]",
+              "Lembrancinha de viagem (geralmente comestível)"
+            ],
+            [
+              "プレゼント",
+              "purezento",
+              "[pu-re-zen-to]",
+              "Presente (de aniversário, Natal, etc.)"
+            ],
+            [
+              "手伝う",
+              "てつだう / tetsudau",
+              "[te-tsu-da-u]",
+              "Ajudar / Auxiliar (Forma Te: 手伝って / tetsudatte)"
+            ],
+            [
+              "教える",
+              "おしえる / oshieru",
+              "[o-shi-e-ru]",
+              "Ensinar / Informar (Forma Te: 教えて / oshiete)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-50-sec-1-p2",
+      "kind": "tabela",
+      "title": "Escrita & Fonética (parte 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Termo / Kanji",
+            "Leitura (Hiragana / Rōmaji)",
+            "Pronúncia",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "送る",
+              "おくる / okuru",
+              "[o-ku-ru]",
+              "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)"
+            ],
+            [
+              "持つ",
+              "もつ / motsu",
+              "[mo-tsu]",
+              "Segurar / Carregar (Forma Te: 持って / motte)"
+            ],
+            [
+              "直す",
+              "なおす / naosu",
+              "[na-o-su]",
+              "Consertar / Corrigir (Forma Te: 直して / naoshite)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-50-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "誕生日に 姉（あね）から 時計（とけい）を もらいました。 (Tanjoubi ni ane kara tokei o moraimashita.) — Ganhei um relógio da minha irmã mais velha no meu aniversário.",
+            "日本人の 友達が 漢字（かんじ）を 教えて くれました。 (Nihonjin no tomodachi ga kanji o oshiete kuremashita.) — Meu amigo japonês me ensinou kanji (gentilmente).",
+            "先生に 日本語の レポートを 直して もらいました。 (Sensei ni nihongo no repooto o naoshite moraimashita.) — Pedi para o professor corrigir meu relatório em japonês.",
+            "すみません、ちょっと 手伝って もらえますか。 (Sumimasen, chotto tetsudatte moraemasu ka?) — Com licença, você poderia me ajudar um instante?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo no Hotel / Estação"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、この 切符（きっぷ）の 買い方（かいかた）を 教えて もらえますか。 (Sumimasen, kono kippu no kaikata o oshiete moraemasu ka?) — Com licença, poderia me ensinar como comprar este bilhete?",
+            "Funcionário: はい、いいですよ。わたしが やって あげましょうか… あ、ここを 押して ください。 (Hai, ii desu yo. Watashi ga yatte agemashou ka... a, koko o oshite kudasai.) — Sim, claro. Quer que eu faça para você? Ah, aperte aqui, por favor.",
+            "Rafael: ありがとうございます。とても 助かりました（たすかりました）！ (Arigatou gozaimasu. Totemo tasukarimashita!) — Muito obrigado. Foi uma grande ajuda!"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "誕生日に 姉（あね）から 時計（とけい）を もらいました。",
+          "romaji": "Tanjoubi ni ane kara tokei o moraimashita.",
+          "pt": "Ganhei um relógio da minha irmã mais velha no meu aniversário."
+        },
+        {
+          "jp": "日本人の 友達が 漢字（かんじ）を 教えて くれました。",
+          "romaji": "Nihonjin no tomodachi ga kanji o oshiete kuremashita.",
+          "pt": "Meu amigo japonês me ensinou kanji (gentilmente)."
+        },
+        {
+          "jp": "先生に 日本語の レポートを 直して もらいました。",
+          "romaji": "Sensei ni nihongo no repooto o naoshite moraimashita.",
+          "pt": "Pedi para o professor corrigir meu relatório em japonês."
+        },
+        {
+          "jp": "すみません、ちょっと 手伝って もらえますか。",
+          "romaji": "Sumimasen, chotto tetsudatte moraemasu ka?",
+          "pt": "Com licença, você poderia me ajudar um instante?"
+        }
+      ]
+    },
+    {
+      "id": "aula-50-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural & Hábitos Locais: A Arte de Presentear no Japão (Omiyage e Oseibo)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, dar e receber presentes é um pilar fundamental das relações sociais e profissionais, muito além de datas pessoais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Omiyage (お土産): Sempre que alguém viaja (mesmo a trabalho), espera-se que traga caixas de doces ou snacks típicos da região visitada embalados individualmente para distribuir aos colegas de trabalho, amigos e familiares. É uma forma de agradecer por terem \"cuidado das coisas\" enquanto você estava fora.",
+            "Oseibo (お歳暮) em Dezembro: Estamos justamente no mês de Oseibo! Entre o início e meados de dezembro, os japoneses enviam presentes formais (como frutas nobres, carnes, cervejas artesanais ou óleos finos) para pessoas a quem devem gratidão durante o ano — chefes, clientes, professores e sogros. (A versão de meio de ano, em julho, chama-se Ochūgen お中元).",
+            "Etiqueta ao Entregar e Receber: Nunca entregue um presente de forma casual com uma mão só. Segure com ambas as mãos, faça uma leve reverência e diga 「つまらないものですが…」 (Tsumaranai mono desu ga... — literalmente \"É pouca coisa / algo simples, mas...\"), uma expressão tradicional de modéstia japonesa. Ao receber, também use as duas mãos e não abra imediatamente na frente de quem deu, a menos que a pessoa peça — rasgar o embrulho na hora é visto como falta de delicadeza.",
+            "Agradecer com \"Sumimasen\": Quando alguém te faz um favor (〜てくれる), além de Arigatou gozaimasu, é muito comum os japoneses dizerem 「すみません」 (Sumimasen) para reconhecer o esforço e o incômodo que a outra pessoa teve para ajudar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-50-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l50-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "誕生日に 姉（あね）から 時計（とけい）を もらいました。",
+        "promptRomaji": "Tanjoubi ni ane kara tokei o moraimashita.",
+        "options": [
+          "Fazer algo por alguém",
+          "Ganhei um relógio da minha irmã mais velha no meu aniversário.",
+          "Lembrancinha de viagem (geralmente comestível)",
+          "Pedi para o professor corrigir meu relatório em japonês."
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 誕生日に 姉（あね）から 時計（とけい）を もらいました。 (Tanjoubi ni ane kara tokei o moraimashita.) corresponde a \"Ganhei um relógio da minha irmã mais velha no meu aniversário.\".",
+        "feedbackWrong": "Quase! 誕生日に 姉（あね）から 時計（とけい）を もらいました。 (Tanjoubi ni ane kara tokei o moraimashita.) significa \"Ganhei um relógio da minha irmã mais velha no meu aniversário.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-50-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l50-q2",
+        "question": "Como se escreve em japonês: \"Meu amigo japonês me ensinou kanji (gentilmente).\"?",
+        "options": [
+          "日本人の 友達が 漢字（かんじ）を 教えて くれました。",
+          "先生に 日本語の レポートを 直して もらいました。",
+          "お土産",
+          "あげる"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Meu amigo japonês me ensinou kanji (gentilmente).\" se escreve 日本人の 友達が 漢字（かんじ）を 教えて くれました。 (Nihonjin no tomodachi ga kanji o oshiete kuremashita.).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Meu amigo japonês me ensinou kanji (gentilmente).\" é 日本人の 友達が 漢字（かんじ）を 教えて くれました。 (Nihonjin no tomodachi ga kanji o oshiete kuremashita.)."
+      }
+    },
+    {
+      "id": "aula-50-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l50-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "直す",
+        "options": [
+          "Nihonjin no tomodachi ga kanji o oshiete kuremashita.",
+          "もつ / motsu",
+          "kuremasu / くれます — Grupo 2 Ichidan",
+          "なおす / naosu"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 直す se lê \"なおす / naosu\" (Consertar / Corrigir (Forma Te: 直して / naoshite)).",
+        "feedbackWrong": "Atenção à leitura: 直す se pronuncia \"なおす / naosu\" (Consertar / Corrigir (Forma Te: 直して / naoshite))."
+      }
+    },
+    {
+      "id": "aula-50-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l50-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "送る",
+        "promptRomaji": "おくる / okuru",
+        "options": [
+          "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)",
+          "Lembrancinha de viagem (geralmente comestível)",
+          "Segurar / Carregar (Forma Te: 持って / motte)",
+          "Alguém faz algo por mim"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 送る (おくる / okuru) corresponde a \"Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)\".",
+        "feedbackWrong": "Quase! 送る (おくる / okuru) significa \"Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-50-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 50 e adicionou 17 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "あげる",
+          "romaji": "agemasu / あげます — Grupo 2 Ichidan",
+          "pt": "Dar (de dentro para fora)"
+        },
+        {
+          "jp": "くれる",
+          "romaji": "kuremasu / くれます — Grupo 2 Ichidan",
+          "pt": "Dar (de fora para mim / meu grupo)"
+        },
+        {
+          "jp": "もらう",
+          "romaji": "moraimasu / もらいます — Grupo 1 Godan",
+          "pt": "Receber (de alguém)"
+        },
+        {
+          "jp": "〜てあげる",
+          "romaji": "〜てあげます",
+          "pt": "Fazer algo por alguém"
+        },
+        {
+          "jp": "〜てくれる",
+          "romaji": "〜てくれます",
+          "pt": "Alguém faz algo por mim"
+        },
+        {
+          "jp": "〜てもらう",
+          "romaji": "〜てもらいます",
+          "pt": "Receber um favor / Pedir que alguém faça algo"
+        },
+        {
+          "jp": "お土産",
+          "romaji": "おみやげ / omiyage",
+          "pt": "Lembrancinha de viagem (geralmente comestível)"
+        },
+        {
+          "jp": "プレゼント",
+          "romaji": "purezento",
+          "pt": "Presente (de aniversário, Natal, etc.)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em português, usamos apenas dois verbos principais: dar e receber. Em japonês, o verbo escolhido muda conforme quem está dando e em direção a quem o objeto ou favor vai, sempre tendo você (ou seu círculo íntimo — Uchi 內) como ponto de referência."
+        },
+        {
+          "type": "subheading",
+          "text": "A. Dar e Receber Objetos (Substantivos)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あげる (agemasu / あげます — Grupo 2 Ichidan): Dar (de dentro para fora)",
+            "Usado quando eu dou algo a alguém, ou quando uma terceira pessoa dá algo a outra pessoa (fora do meu círculo).",
+            "Estrutura: [Doador] は [Receptor] に [Objeto] を あげます。",
+            "Regra de ouro: Nunca use あげます quando alguém dá algo para você!",
+            "Exemplo: わたしは 友達（ともだち）に お土産（みやげ）を あげました。 (Eu dei uma lembrancinha para meu amigo.)",
+            "くれる (kuremasu / くれます — Grupo 2 Ichidan): Dar (de fora para mim / meu grupo)",
+            "Usado exclusivamente quando alguém dá algo para mim (ou para alguém da minha família/grupo próximo).",
+            "Estrutura: [Doador] は （わたしに） [Objeto] を くれます。",
+            "Observação: Como o receptor quase sempre é \"eu\", わたしに costuma ser omitido por ser óbvio.",
+            "Exemplo: 田中（たなか）さんは （わたしに） コーヒーを くれました。 (O Sr. Tanaka me deu um café.)",
+            "もらう (moraimasu / もらいます — Grupo 1 Godan): Receber (de alguém)",
+            "Usado quando o foco da frase é quem recebe o objeto (seja você ou outra pessoa).",
+            "Estrutura: [Receptor] は [Doador] に／から [Objeto] を もらいます。",
+            "Partículas: Tanto に quanto から indicam de quem você recebeu; から é obrigatório quando o doador é uma instituição, empresa ou escola (ex: 会社から).",
+            "Exemplo: わたしは 先生（せんせい）に 辞書（じしょ）を もらいました。 (Eu ganhei/recebi um dicionário do professor.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Dar e Receber Favores (Forma Te + Verbos Auxiliares)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao substituir o objeto pela Forma Te (〜て) de qualquer verbo, você passa a expressar ações feitas como favor para alguém:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "〜てあげる (〜てあげます): Fazer algo por alguém",
+            "Exemplo: 荷物を 持って あげます。 (Eu carrego a bagagem para você.)",
+            "Alerta de Etiqueta: Em japonês, dizer 〜てあげます diretamente para alguém (especialmente superiores ou desconhecidos) pode soar condescendente (\"estou te fazendo um favor\"). Para oferecer ajuda com elegância, prefira 〜ましょうか (ex: 持ちましょうか — \"Quer que eu carregue?\"). Reserve 〜てあげる para amigos próximos, crianças ou ao relatar na terceira pessoa.",
+            "〜てくれる (〜てくれます): Alguém faz algo por mim",
+            "Expressa gratidão implícita pelo gesto da outra pessoa.",
+            "Exemplo: 友達が 駅まで 送って くれました。 (Meu amigo me acompanhou/levou até a estação.)",
+            "〜てもらう (〜てもらいます): Receber um favor / Pedir que alguém faça algo",
+            "Coloca você como o beneficiário que solicitou ou recebeu a ajuda.",
+            "Exemplo: 駅員（えきいん）さんに 道を 教えて もらいました。 (Pedi/recebi instruções do funcionário da estação sobre o caminho.)",
+            "Dica de Ouro para Pedidos: Usar 〜てもらえますか (forma potencial) ou 〜ていただけませんか (mais polido) é a maneira mais natural e suave de pedir um favor no Japão. Ex: 写真を 撮って もらえますか。 (Você poderia tirar uma foto para mim?)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Termo / Kanji",
+            "Leitura (Hiragana / Rōmaji)",
+            "Pronúncia",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "あげる",
+              "ageru",
+              "[a-gue-ru]",
+              "Dar (de mim para outro / outro para terceiro) (som de \"gue\" como em \"guerra\")"
+            ],
+            [
+              "くれる",
+              "kureru",
+              "[ku-re-ru]",
+              "Dar (para mim / meu círculo)"
+            ],
+            [
+              "もらう",
+              "morau",
+              "[mo-ra-u]",
+              "Receber / Ganhar"
+            ],
+            [
+              "お土産",
+              "おみやげ / omiyage",
+              "[o-mi-ya-gue]",
+              "Lembrancinha de viagem (geralmente comestível)"
+            ],
+            [
+              "プレゼント",
+              "purezento",
+              "[pu-re-zen-to]",
+              "Presente (de aniversário, Natal, etc.)"
+            ],
+            [
+              "手伝う",
+              "てつだう / tetsudau",
+              "[te-tsu-da-u]",
+              "Ajudar / Auxiliar (Forma Te: 手伝って / tetsudatte)"
+            ],
+            [
+              "教える",
+              "おしえる / oshieru",
+              "[o-shi-e-ru]",
+              "Ensinar / Informar (Forma Te: 教えて / oshiete)"
+            ],
+            [
+              "送る",
+              "おくる / okuru",
+              "[o-ku-ru]",
+              "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)"
+            ],
+            [
+              "持つ",
+              "もつ / motsu",
+              "[mo-tsu]",
+              "Segurar / Carregar (Forma Te: 持って / motte)"
+            ],
+            [
+              "直す",
+              "なおす / naosu",
+              "[na-o-su]",
+              "Consertar / Corrigir (Forma Te: 直して / naoshite)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "誕生日に 姉（あね）から 時計（とけい）を もらいました。 (Tanjoubi ni ane kara tokei o moraimashita.) — Ganhei um relógio da minha irmã mais velha no meu aniversário.",
+            "日本人の 友達が 漢字（かんじ）を 教えて くれました。 (Nihonjin no tomodachi ga kanji o oshiete kuremashita.) — Meu amigo japonês me ensinou kanji (gentilmente).",
+            "先生に 日本語の レポートを 直して もらいました。 (Sensei ni nihongo no repooto o naoshite moraimashita.) — Pedi para o professor corrigir meu relatório em japonês.",
+            "すみません、ちょっと 手伝って もらえますか。 (Sumimasen, chotto tetsudatte moraemasu ka?) — Com licença, você poderia me ajudar um instante?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo no Hotel / Estação"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、この 切符（きっぷ）の 買い方（かいかた）を 教えて もらえますか。 (Sumimasen, kono kippu no kaikata o oshiete moraemasu ka?) — Com licença, poderia me ensinar como comprar este bilhete?",
+            "Funcionário: はい、いいですよ。わたしが やって あげましょうか… あ、ここを 押して ください。 (Hai, ii desu yo. Watashi ga yatte agemashou ka... a, koko o oshite kudasai.) — Sim, claro. Quer que eu faça para você? Ah, aperte aqui, por favor.",
+            "Rafael: ありがとうございます。とても 助かりました（たすかりました）！ (Arigatou gozaimasu. Totemo tasukarimashita!) — Muito obrigado. Foi uma grande ajuda!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural & Hábitos Locais: A Arte de Presentear no Japão (Omiyage e Oseibo)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, dar e receber presentes é um pilar fundamental das relações sociais e profissionais, muito além de datas pessoais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Omiyage (お土産): Sempre que alguém viaja (mesmo a trabalho), espera-se que traga caixas de doces ou snacks típicos da região visitada embalados individualmente para distribuir aos colegas de trabalho, amigos e familiares. É uma forma de agradecer por terem \"cuidado das coisas\" enquanto você estava fora.",
+            "Oseibo (お歳暮) em Dezembro: Estamos justamente no mês de Oseibo! Entre o início e meados de dezembro, os japoneses enviam presentes formais (como frutas nobres, carnes, cervejas artesanais ou óleos finos) para pessoas a quem devem gratidão durante o ano — chefes, clientes, professores e sogros. (A versão de meio de ano, em julho, chama-se Ochūgen お中元).",
+            "Etiqueta ao Entregar e Receber: Nunca entregue um presente de forma casual com uma mão só. Segure com ambas as mãos, faça uma leve reverência e diga 「つまらないものですが…」 (Tsumaranai mono desu ga... — literalmente \"É pouca coisa / algo simples, mas...\"), uma expressão tradicional de modéstia japonesa. Ao receber, também use as duas mãos e não abra imediatamente na frente de quem deu, a menos que a pessoa peça — rasgar o embrulho na hora é visto como falta de delicadeza.",
+            "Agradecer com \"Sumimasen\": Quando alguém te faz um favor (〜てくれる), além de Arigatou gozaimasu, é muito comum os japoneses dizerem 「すみません」 (Sumimasen) para reconhecer o esforço e o incômodo que a outra pessoa teve para ajudar."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases abaixo escolhendo a opção correta e traduzindo o sentido:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Escolha o verbo correto (あげました / くれました / もらいました):",
+            "a) わたしは 友達に 日本の お菓子（おかし）を ＿＿＿＿＿＿。 (Eu dei doces japoneses ao meu amigo.)",
+            "b) 友達が わたしに 駅（えき）の 地図（ちず）を ＿＿＿＿＿＿。 (Meu amigo me deu o mapa da estação.)",
+            "c) わたしは 先生（せんせい）に 本（ほん）を ＿＿＿＿＿＿。 (Eu recebi um livro do professor.)",
+            "Transforme o pedido abaixo usando 〜てもらえますか (forma mais natural e polida):",
+            "Pedir para alguém tirar uma foto sua: 写真（しゃしん）を 撮（と）る ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿？",
+            "Qual é a reação culturalmente mais adequada se você quiser oferecer ajuda para carregar a mala pesada de um senhor idoso no trem?",
+            "a) 「荷物を持ってあげます！」",
+            "b) 「荷物を持ちましょうか。」"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Gabarito Comentado"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Verbos adequados:",
+            "a) あげました — Indica uma ação de dentro para fora (você deu para alguém).",
+            "b) くれました — Alguém deu algo diretamente para você (direção para mim).",
+            "c) もらいました — A perspectiva é focada no recebedor (você recebeu do professor).",
+            "2. Pedido polido:",
+            "写真を撮ってもらえますか。 (Shashin o totte moraemasu ka?) — Como o verbo 撮る pertence ao Grupo 1 (Godan terminado em -ru com som antecedente diferente de i/e), sua Forma Te é 撮って (totte).",
+            "3. Etiqueta cultural:",
+            "Alternativa correta: b) 「荷物を持ちましょうか。」 — Oferecer com a terminação 〜ましょうか soa cortês e respeitoso. A estrutura 〜てあげます transmite a ideia de impor um favor, soando indelicada ou arrogante diante de desconhecidos e idosos."
+          ]
+        }
+      ]
+    }
+  ]
+}

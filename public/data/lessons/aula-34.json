@@ -1,0 +1,832 @@
+{
+  "id": 34,
+  "slug": "aula-34",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Elementos e Orientação Espacial (火, 水, 金, 土, 上, 下, 中) & Dias da Semana em Ideogramas",
+  "summary": "Dando continuidade aos ideogramas fundamentais do nível N5, hoje aprenderemos os 4 Kanjis dos elementos clássicos que completam a escrita dos dias da semana e os 3 Kanjis fundamen…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "火曜日",
+      "romaji": "Kayoubi",
+      "pt": "Terça-feira (Dia do Fogo)"
+    },
+    {
+      "jp": "火山",
+      "romaji": "kazan",
+      "pt": "Vulcão (Fogo 火 + Montanha 山)"
+    },
+    {
+      "jp": "花火",
+      "romaji": "hanabi",
+      "pt": "Fogos de artifício (Flor 花 + Fogo 火)"
+    },
+    {
+      "jp": "火事",
+      "romaji": "kaji",
+      "pt": "Incêndio"
+    },
+    {
+      "jp": "水",
+      "romaji": "mizu",
+      "pt": "Água"
+    },
+    {
+      "jp": "水曜日",
+      "romaji": "Suiyoubi",
+      "pt": "Quarta-feira (Dia da Água)"
+    },
+    {
+      "jp": "水泳",
+      "romaji": "suiei",
+      "pt": "Natação (Água 水 + Nadar 泳)"
+    },
+    {
+      "jp": "水道",
+      "romaji": "suidou",
+      "pt": "Água encanada / Rede de abastecimento"
+    },
+    {
+      "jp": "お金",
+      "romaji": "okane",
+      "pt": "Dinheiro (com o prefixo honorífico polido お)"
+    },
+    {
+      "jp": "金曜日",
+      "romaji": "Kinyoubi",
+      "pt": "Sexta-feira (Dia do Ouro / Metal)"
+    },
+    {
+      "jp": "金",
+      "romaji": "kin",
+      "pt": "Ouro (metal precioso)"
+    },
+    {
+      "jp": "料金",
+      "romaji": "ryoukin",
+      "pt": "Taxa / Tarifa / Preço de serviço"
+    },
+    {
+      "jp": "土",
+      "romaji": "tsuchi",
+      "pt": "Terra / Solo"
+    },
+    {
+      "jp": "土曜日",
+      "romaji": "Doyoubi",
+      "pt": "Sábado (Dia da Terra)"
+    },
+    {
+      "jp": "土地",
+      "romaji": "tochi",
+      "pt": "Terreno / Propriedade de terra"
+    },
+    {
+      "jp": "お土産",
+      "romaji": "omiyage",
+      "pt": "Lembrança típica de viagem"
+    },
+    {
+      "jp": "月曜日",
+      "romaji": "Getsuyoubi",
+      "pt": "🌙 Lua (月)"
+    },
+    {
+      "jp": "木曜日",
+      "romaji": "Mokuyoubi",
+      "pt": "🌲 Madeira (木)"
+    },
+    {
+      "jp": "日曜日",
+      "romaji": "Nichiyoubi",
+      "pt": "☀️ Sol (日)"
+    },
+    {
+      "jp": "上",
+      "romaji": "ue",
+      "pt": "Em cima / Acima"
+    },
+    {
+      "jp": "上手",
+      "romaji": "jouzu",
+      "pt": "Habilidoso / Bom em (literalmente \"mãos superiores\" 上 + 手!)"
+    },
+    {
+      "jp": "上着",
+      "romaji": "uwagi",
+      "pt": "Casaco / Jaqueta superior"
+    },
+    {
+      "jp": "屋上",
+      "romaji": "okujou",
+      "pt": "Terraço / Cobertura de edifício"
+    },
+    {
+      "jp": "下",
+      "romaji": "shita",
+      "pt": "Embaixo / Abaixo"
+    },
+    {
+      "jp": "下手",
+      "romaji": "heta",
+      "pt": "Ruim em / Inábil (literalmente \"mãos inferiores\" 下 + 手!)"
+    },
+    {
+      "jp": "地下鉄",
+      "romaji": "chikatetsu",
+      "pt": "Metrô (Terra 地 + Abaixo 下 + Ferro 鉄)"
+    },
+    {
+      "jp": "靴下",
+      "romaji": "kutsushita",
+      "pt": "Meias (Calçado 靴 + Abaixo 下)"
+    },
+    {
+      "jp": "中",
+      "romaji": "naka",
+      "pt": "Dentro / No meio"
+    },
+    {
+      "jp": "中国",
+      "romaji": "Chuugoku",
+      "pt": "China (O \"País do Meio\" 中 + 国)"
+    },
+    {
+      "jp": "一日中",
+      "romaji": "ichinichijuu",
+      "pt": "O dia inteiro / Durante o dia todo"
+    },
+    {
+      "jp": "中学校",
+      "romaji": "chuugakkou",
+      "pt": "Escola de ensino fundamental II"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-34-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Elementos e Orientação Espacial (火, 水, 金, 土, 上, 下, 中) & Dias da Semana em Ideogramas",
+      "lead": "Dando continuidade aos ideogramas fundamentais do nível N5, hoje aprenderemos os 4 Kanjis dos elementos clássicos que completam a escrita dos dias da semana e os 3 Kanjis fundamentais de posição espacial.",
+      "previewItems": [
+        {
+          "jp": "火曜日",
+          "romaji": "Kayoubi",
+          "pt": "Terça-feira (Dia do Fogo)"
+        },
+        {
+          "jp": "火山",
+          "romaji": "kazan",
+          "pt": "Vulcão (Fogo 火 + Montanha 山)"
+        },
+        {
+          "jp": "花火",
+          "romaji": "hanabi",
+          "pt": "Fogos de artifício (Flor 花 + Fogo 火)"
+        },
+        {
+          "jp": "火事",
+          "romaji": "kaji",
+          "pt": "Incêndio"
+        },
+        {
+          "jp": "水",
+          "romaji": "mizu",
+          "pt": "Água"
+        },
+        {
+          "jp": "水曜日",
+          "romaji": "Suiyoubi",
+          "pt": "Quarta-feira (Dia da Água)"
+        }
+      ]
+    },
+    {
+      "id": "aula-34-sec-0",
+      "kind": "conceito",
+      "title": "Os 4 Kanjis de Elementos da Natureza & Dias da Semana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "火 (Fogo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa as chamas de uma fogueira ardendo no centro com duas faíscas estalando nas laterais.",
+            "Número de Traços: 4 traços (pingo esquerdo ➔ pingo direito ➔ descida curva central para a esquerda ➔ perna diagonal para a direita).",
+            "Leitura On'yomi: KA",
+            "Leitura Kun'yomi: hi, -bi, ho-",
+            "Vocabulário Prático:",
+            "火曜日 (Kayoubi) = Terça-feira (Dia do Fogo)",
+            "火山 (kazan) = Vulcão (Fogo 火 + Montanha 山)",
+            "花火 (hanabi) = Fogos de artifício (Flor 花 + Fogo 火)",
+            "火事 (kaji) = Incêndio"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "水 (Água)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a correnteza central de um córrego límpido com gotas de água respingando nas duas margens. (Origina o radical de água 氵 encontrado em dezenas de outros Kanjis).",
+            "Número de Traços: 4 traços (linha vertical central com gancho ➔ traço superior esquerdo que dobra ➔ perna diagonal superior direita ➔ descida diagonal direita).",
+            "Leitura On'yomi: SUI",
+            "Leitura Kun'yomi: mizu",
+            "Vocabulário Prático:",
+            "水 (mizu) = Água",
+            "水曜日 (Suiyoubi) = Quarta-feira (Dia da Água)",
+            "水泳 (suiei) = Natação (Água 水 + Nadar 泳)",
+            "水道 (suidou) = Água encanada / Rede de abastecimento"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "金 (Ouro / Metal / Dinheiro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra um telhado cobrindo a terra onde duas pepitas preciosas de ouro jazem protegidas nas camadas do subsolo.",
+            "Número de Traços: 8 traços (telhado em duas pernas ➔ traço horizontal ➔ traço horizontal com vertical ➔ duas gotas internas ➔ traço de fechamento da base).",
+            "Leitura On'yomi: KIN, KON",
+            "Leitura Kun'yomi: kane, -gane",
+            "Vocabulário Prático:",
+            "お金 (okane) = Dinheiro (com o prefixo honorífico polido お)",
+            "金曜日 (Kinyoubi) = Sexta-feira (Dia do Ouro / Metal)",
+            "金 (kin) = Ouro (metal precioso)",
+            "料金 (ryoukin) = Taxa / Tarifa / Preço de serviço"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "土 (Terra / Solo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um broto ou monte fértil de terra emergindo da linha horizontal do chão.",
+            "Número de Traços: 3 traços (traço horizontal superior curto ➔ barra vertical central ➔ traço horizontal longo na base).",
+            "⚠️ Atenção Visual Crítica: No Kanji 土 (Terra), o traço de baixo é mais longo que o de cima. Se o traço superior fosse mais longo, o caractere seria 士 (samurai / guerreiro).",
+            "Leitura On'yomi: DO, TO",
+            "Leitura Kun'yomi: tsuchi",
+            "Vocabulário Prático:",
+            "土 (tsuchi) = Terra / Solo",
+            "土曜日 (Doyoubi) = Sábado (Dia da Terra)",
+            "土地 (tochi) = Terreno / Propriedade de terra",
+            "お土産 (omiyage) = Lembrança típica de viagem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-34-sec-1",
+      "kind": "tabela",
+      "title": "A Consolidação Definitiva: Os 7 Dias da Semana em Kanjis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com os Kanjis estudados hoje e na Aula 33, você já domina a leitura e escrita completa dos 7 dias da semana no padrão oficial japonês:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia da Semana",
+            "Kanji Completo",
+            "Romaji",
+            "Elemento Cosmológico"
+          ],
+          "rows": [
+            [
+              "Segunda-feira",
+              "月曜日",
+              "Getsuyoubi",
+              "🌙 Lua (月)"
+            ],
+            [
+              "Terça-feira",
+              "火曜日",
+              "Kayoubi",
+              "🔥 Fogo (火)"
+            ],
+            [
+              "Quarta-feira",
+              "水曜日",
+              "Suiyoubi",
+              "💧 Água (水)"
+            ],
+            [
+              "Quinta-feira",
+              "木曜日",
+              "Mokuyoubi",
+              "🌲 Madeira (木)"
+            ],
+            [
+              "Sexta-feira",
+              "金曜日",
+              "Kinyoubi",
+              "💰 Ouro / Metal (金)"
+            ],
+            [
+              "Sábado",
+              "土曜日",
+              "Doyoubi",
+              "⛰️ Terra (土)"
+            ],
+            [
+              "Domingo",
+              "日曜日",
+              "Nichiyoubi",
+              "☀️ Sol (日)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Em agendas, placas e cardápios no Japão: Frequentemente os dias da semana aparecem abreviados apenas pelo primeiro Kanji entre parênteses: (月), (火), (水), (木), (金), (土), (日)."
+        }
+      ]
+    },
+    {
+      "id": "aula-34-sec-2",
+      "kind": "conceito",
+      "title": "Os 3 Kanjis de Orientação Espacial Fundamental",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente dos pictogramas de coisas físicas, estes três caracteres são Ideogramas Puros (Shiji-moji 指事文字): representam conceitos abstratos de posição no espaço a partir de uma linha de referência."
+        },
+        {
+          "type": "subheading",
+          "text": "上 (Cima / Acima / Superior)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Uma linha de base horizontal com uma haste e um indicador apontando para cima.",
+            "Número de Traços: 3 traços (linha vertical central ➔ traço horizontal curto à direita ➔ linha de base longa horizontal).",
+            "Leitura On'yomi: JOU",
+            "Leitura Kun'yomi: ue, uwa-, a(garu), nobo(ru)",
+            "Vocabulário Prático:",
+            "上 (ue) = Em cima / Acima",
+            "上手 (jouzu) = Habilidoso / Bom em (literalmente \"mãos superiores\" 上 + 手!)",
+            "上着 (uwagi) = Casaco / Jaqueta superior",
+            "屋上 (okujou) = Terraço / Cobertura de edifício"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "下 (Baixo / Abaixo / Inferior)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Uma linha de teto horizontal com uma haste vertical e um indicador apontando para baixo.",
+            "Número de Traços: 3 traços (traço horizontal superior longo ➔ barra vertical descendo ➔ traço diagonal curto à direita).",
+            "Leitura On'yomi: KA, GE",
+            "Leitura Kun'yomi: shita, shimo, sa(garu), kuda(ru)",
+            "Vocabulário Prático:",
+            "下 (shita) = Embaixo / Abaixo",
+            "下手 (heta) = Ruim em / Inábil (literalmente \"mãos inferiores\" 下 + 手!)",
+            "地下鉄 (chikatetsu) = Metrô (Terra 地 + Abaixo 下 + Ferro 鉄)",
+            "靴下 (kutsushita) = Meias (Calçado 靴 + Abaixo 下)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "中 (Meio / Centro / Dentro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Um quadrado ou espaço fechado atravessado exatamente no centro por uma linha vertical reta.",
+            "Número de Traços: 4 traços (vertical esquerda ➔ topo horizontal descendo em 90° ➔ traço horizontal de fechamento ➔ linha vertical central longa cortando ao meio de cima a baixo).",
+            "Leitura On'yomi: CHUU, JUU",
+            "Leitura Kun'yomi: naka",
+            "Vocabulário Prático:",
+            "中 (naka) = Dentro / No meio",
+            "中国 (Chuugoku) = China (O \"País do Meio\" 中 + 国)",
+            "一日中 (ichinichijuu) = O dia inteiro / Durante o dia todo",
+            "中学校 (chuugakkou) = Escola de ensino fundamental II"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-34-sec-3",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "水 を ください。 Mizu o kudasai. ➔ Água, por favor.",
+            "机 の 上 に お金 が あります。 Tsukue no ue ni okane ga arimasu. ➔ Em cima da mesa há dinheiro.",
+            "火曜日 と 金曜日 に 日本語 を 勉強 します。 Kayoubi to Kinyoubi ni nihongo o benkyou shimasu. ➔ Estudo japonês às terças e sextas-feiras.",
+            "地下鉄 で 行きます。 Chikatetsu de ikimasu. ➔ Vou de metrô."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-34-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: O Respeito ao Dinheiro Vivo (Okane お金 / Genkin 現金)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Cultura de Cédulas Impecáveis: Mesmo sendo um país hipertecnológico, o Japão mantém uma relação de extremo respeito e cuidado com o dinheiro físico (Genkin). As cédulas de ienes circulam quase sempre limpas, desamassadas e sem rasgos.",
+            "As Notas Novas (新札 - Shin-satsu): Em celebrações solenes como casamentos (Goshugi ご祝儀) ou presentes de Ano Novo para crianças (Otoshidama お年玉), é obrigatório utilizar notas novas recém-saídas do banco, entregues dentro de envelopes decorativos especiais (Shugibukuro). Entregar cédulas amassadas em ocasiões formais é considerado uma gafe imperdoável.",
+            "A Bandeja do Caixa (Tsuri-sen tore): Lembre-se sempre de colocar suas cédulas e moedas sobre a bandeja plástica no balcão de lojas e restaurantes. O operador contará o troco à sua vista em voz alta e entregará as notas desdobradas e moedas com ambas as mãos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-34-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l34-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "靴下",
+        "promptRomaji": "kutsushita",
+        "options": [
+          "Incêndio",
+          "Vulcão (Fogo 火 + Montanha 山)",
+          "Meias (Calçado 靴 + Abaixo 下)",
+          "Terça-feira (Dia do Fogo)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 靴下 (kutsushita) corresponde a \"Meias (Calçado 靴 + Abaixo 下)\".",
+        "feedbackWrong": "Quase! 靴下 (kutsushita) significa \"Meias (Calçado 靴 + Abaixo 下)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-34-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l34-q2",
+        "question": "Como se escreve em japonês: \"Sábado (Dia da Terra)\"?",
+        "options": [
+          "土曜日",
+          "水泳",
+          "金",
+          "上"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Sábado (Dia da Terra)\" se escreve 土曜日 (Doyoubi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Sábado (Dia da Terra)\" é 土曜日 (Doyoubi)."
+      }
+    },
+    {
+      "id": "aula-34-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l34-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "土",
+        "options": [
+          "Mokuyoubi",
+          "kin",
+          "kazan",
+          "tsuchi"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 土 se lê \"tsuchi\" (Terra / Solo).",
+        "feedbackWrong": "Atenção à leitura: 土 se pronuncia \"tsuchi\" (Terra / Solo)."
+      }
+    },
+    {
+      "id": "aula-34-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l34-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "中",
+        "promptRomaji": "naka",
+        "options": [
+          "Dentro / No meio",
+          "O dia inteiro / Durante o dia todo",
+          "Fogos de artifício (Flor 花 + Fogo 火)",
+          "Água"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 中 (naka) corresponde a \"Dentro / No meio\".",
+        "feedbackWrong": "Quase! 中 (naka) significa \"Dentro / No meio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-34-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 34 e adicionou 31 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "火曜日",
+          "romaji": "Kayoubi",
+          "pt": "Terça-feira (Dia do Fogo)"
+        },
+        {
+          "jp": "火山",
+          "romaji": "kazan",
+          "pt": "Vulcão (Fogo 火 + Montanha 山)"
+        },
+        {
+          "jp": "花火",
+          "romaji": "hanabi",
+          "pt": "Fogos de artifício (Flor 花 + Fogo 火)"
+        },
+        {
+          "jp": "火事",
+          "romaji": "kaji",
+          "pt": "Incêndio"
+        },
+        {
+          "jp": "水",
+          "romaji": "mizu",
+          "pt": "Água"
+        },
+        {
+          "jp": "水曜日",
+          "romaji": "Suiyoubi",
+          "pt": "Quarta-feira (Dia da Água)"
+        },
+        {
+          "jp": "水泳",
+          "romaji": "suiei",
+          "pt": "Natação (Água 水 + Nadar 泳)"
+        },
+        {
+          "jp": "水道",
+          "romaji": "suidou",
+          "pt": "Água encanada / Rede de abastecimento"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 4 Kanjis de Elementos da Natureza & Dias da Semana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "火 (Fogo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa as chamas de uma fogueira ardendo no centro com duas faíscas estalando nas laterais.",
+            "Número de Traços: 4 traços (pingo esquerdo ➔ pingo direito ➔ descida curva central para a esquerda ➔ perna diagonal para a direita).",
+            "Leitura On'yomi: KA",
+            "Leitura Kun'yomi: hi, -bi, ho-",
+            "Vocabulário Prático:",
+            "火曜日 (Kayoubi) = Terça-feira (Dia do Fogo)",
+            "火山 (kazan) = Vulcão (Fogo 火 + Montanha 山)",
+            "花火 (hanabi) = Fogos de artifício (Flor 花 + Fogo 火)",
+            "火事 (kaji) = Incêndio"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "水 (Água)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a correnteza central de um córrego límpido com gotas de água respingando nas duas margens. (Origina o radical de água 氵 encontrado em dezenas de outros Kanjis).",
+            "Número de Traços: 4 traços (linha vertical central com gancho ➔ traço superior esquerdo que dobra ➔ perna diagonal superior direita ➔ descida diagonal direita).",
+            "Leitura On'yomi: SUI",
+            "Leitura Kun'yomi: mizu",
+            "Vocabulário Prático:",
+            "水 (mizu) = Água",
+            "水曜日 (Suiyoubi) = Quarta-feira (Dia da Água)",
+            "水泳 (suiei) = Natação (Água 水 + Nadar 泳)",
+            "水道 (suidou) = Água encanada / Rede de abastecimento"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "金 (Ouro / Metal / Dinheiro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra um telhado cobrindo a terra onde duas pepitas preciosas de ouro jazem protegidas nas camadas do subsolo.",
+            "Número de Traços: 8 traços (telhado em duas pernas ➔ traço horizontal ➔ traço horizontal com vertical ➔ duas gotas internas ➔ traço de fechamento da base).",
+            "Leitura On'yomi: KIN, KON",
+            "Leitura Kun'yomi: kane, -gane",
+            "Vocabulário Prático:",
+            "お金 (okane) = Dinheiro (com o prefixo honorífico polido お)",
+            "金曜日 (Kinyoubi) = Sexta-feira (Dia do Ouro / Metal)",
+            "金 (kin) = Ouro (metal precioso)",
+            "料金 (ryoukin) = Taxa / Tarifa / Preço de serviço"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "土 (Terra / Solo)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um broto ou monte fértil de terra emergindo da linha horizontal do chão.",
+            "Número de Traços: 3 traços (traço horizontal superior curto ➔ barra vertical central ➔ traço horizontal longo na base).",
+            "⚠️ Atenção Visual Crítica: No Kanji 土 (Terra), o traço de baixo é mais longo que o de cima. Se o traço superior fosse mais longo, o caractere seria 士 (samurai / guerreiro).",
+            "Leitura On'yomi: DO, TO",
+            "Leitura Kun'yomi: tsuchi",
+            "Vocabulário Prático:",
+            "土 (tsuchi) = Terra / Solo",
+            "土曜日 (Doyoubi) = Sábado (Dia da Terra)",
+            "土地 (tochi) = Terreno / Propriedade de terra",
+            "お土産 (omiyage) = Lembrança típica de viagem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Consolidação Definitiva: Os 7 Dias da Semana em Kanjis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Com os Kanjis estudados hoje e na Aula 33, você já domina a leitura e escrita completa dos 7 dias da semana no padrão oficial japonês:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia da Semana",
+            "Kanji Completo",
+            "Romaji",
+            "Elemento Cosmológico"
+          ],
+          "rows": [
+            [
+              "Segunda-feira",
+              "月曜日",
+              "Getsuyoubi",
+              "🌙 Lua (月)"
+            ],
+            [
+              "Terça-feira",
+              "火曜日",
+              "Kayoubi",
+              "🔥 Fogo (火)"
+            ],
+            [
+              "Quarta-feira",
+              "水曜日",
+              "Suiyoubi",
+              "💧 Água (水)"
+            ],
+            [
+              "Quinta-feira",
+              "木曜日",
+              "Mokuyoubi",
+              "🌲 Madeira (木)"
+            ],
+            [
+              "Sexta-feira",
+              "金曜日",
+              "Kinyoubi",
+              "💰 Ouro / Metal (金)"
+            ],
+            [
+              "Sábado",
+              "土曜日",
+              "Doyoubi",
+              "⛰️ Terra (土)"
+            ],
+            [
+              "Domingo",
+              "日曜日",
+              "Nichiyoubi",
+              "☀️ Sol (日)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Em agendas, placas e cardápios no Japão: Frequentemente os dias da semana aparecem abreviados apenas pelo primeiro Kanji entre parênteses: (月), (火), (水), (木), (金), (土), (日)."
+        }
+      ]
+    },
+    {
+      "title": "Os 3 Kanjis de Orientação Espacial Fundamental",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Diferente dos pictogramas de coisas físicas, estes três caracteres são Ideogramas Puros (Shiji-moji 指事文字): representam conceitos abstratos de posição no espaço a partir de uma linha de referência."
+        },
+        {
+          "type": "subheading",
+          "text": "上 (Cima / Acima / Superior)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Uma linha de base horizontal com uma haste e um indicador apontando para cima.",
+            "Número de Traços: 3 traços (linha vertical central ➔ traço horizontal curto à direita ➔ linha de base longa horizontal).",
+            "Leitura On'yomi: JOU",
+            "Leitura Kun'yomi: ue, uwa-, a(garu), nobo(ru)",
+            "Vocabulário Prático:",
+            "上 (ue) = Em cima / Acima",
+            "上手 (jouzu) = Habilidoso / Bom em (literalmente \"mãos superiores\" 上 + 手!)",
+            "上着 (uwagi) = Casaco / Jaqueta superior",
+            "屋上 (okujou) = Terraço / Cobertura de edifício"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "下 (Baixo / Abaixo / Inferior)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Uma linha de teto horizontal com uma haste vertical e um indicador apontando para baixo.",
+            "Número de Traços: 3 traços (traço horizontal superior longo ➔ barra vertical descendo ➔ traço diagonal curto à direita).",
+            "Leitura On'yomi: KA, GE",
+            "Leitura Kun'yomi: shita, shimo, sa(garu), kuda(ru)",
+            "Vocabulário Prático:",
+            "下 (shita) = Embaixo / Abaixo",
+            "下手 (heta) = Ruim em / Inábil (literalmente \"mãos inferiores\" 下 + 手!)",
+            "地下鉄 (chikatetsu) = Metrô (Terra 地 + Abaixo 下 + Ferro 鉄)",
+            "靴下 (kutsushita) = Meias (Calçado 靴 + Abaixo 下)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "中 (Meio / Centro / Dentro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Lógica Visual: Um quadrado ou espaço fechado atravessado exatamente no centro por uma linha vertical reta.",
+            "Número de Traços: 4 traços (vertical esquerda ➔ topo horizontal descendo em 90° ➔ traço horizontal de fechamento ➔ linha vertical central longa cortando ao meio de cima a baixo).",
+            "Leitura On'yomi: CHUU, JUU",
+            "Leitura Kun'yomi: naka",
+            "Vocabulário Prático:",
+            "中 (naka) = Dentro / No meio",
+            "中国 (Chuugoku) = China (O \"País do Meio\" 中 + 国)",
+            "一日中 (ichinichijuu) = O dia inteiro / Durante o dia todo",
+            "中学校 (chuugakkou) = Escola de ensino fundamental II"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "水 を ください。 Mizu o kudasai. ➔ Água, por favor.",
+            "机 の 上 に お金 が あります。 Tsukue no ue ni okane ga arimasu. ➔ Em cima da mesa há dinheiro.",
+            "火曜日 と 金曜日 に 日本語 を 勉強 します。 Kayoubi to Kinyoubi ni nihongo o benkyou shimasu. ➔ Estudo japonês às terças e sextas-feiras.",
+            "地下鉄 で 行きます。 Chikatetsu de ikimasu. ➔ Vou de metrô."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: O Respeito ao Dinheiro Vivo (Okane お金 / Genkin 現金)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Cultura de Cédulas Impecáveis: Mesmo sendo um país hipertecnológico, o Japão mantém uma relação de extremo respeito e cuidado com o dinheiro físico (Genkin). As cédulas de ienes circulam quase sempre limpas, desamassadas e sem rasgos.",
+            "As Notas Novas (新札 - Shin-satsu): Em celebrações solenes como casamentos (Goshugi ご祝儀) ou presentes de Ano Novo para crianças (Otoshidama お年玉), é obrigatório utilizar notas novas recém-saídas do banco, entregues dentro de envelopes decorativos especiais (Shugibukuro). Entregar cédulas amassadas em ocasiões formais é considerado uma gafe imperdoável.",
+            "A Bandeja do Caixa (Tsuri-sen tore): Lembre-se sempre de colocar suas cédulas e moedas sobre a bandeja plástica no balcão de lojas e restaurantes. O operador contará o troco à sua vista em voz alta e entregará as notas desdobradas e moedas com ambas as mãos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Decodificação de Dias da Semana: Identifique os dias da semana correspondentes a cada ideograma:",
+            "火曜日: _",
+            "金曜日: _",
+            "水曜日: _",
+            "土曜日: _",
+            "Relação de Antônimos em Ideogramas: Sabendo que 手 é mão, como os ideogramas 上 (cima) e 下 (baixo) explicam a formação lógica de:",
+            "上手 (jouzu): _",
+            "下手 (heta): _",
+            "Leitura e Significado: O que significa a palavra 地下鉄 (chikatetsu) a partir dos Kanjis que a compõem (地 terra + 下 abaixo + 鉄 ferro)? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

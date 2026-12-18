@@ -1,0 +1,561 @@
+{
+  "id": 53,
+  "slug": "aula-53",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Aula 53 — Expressando Razão, Causa e Explicação (〜から, 〜ので e 〜んです)",
+  "summary": "Em japonês, a causa ou motivo vem sempre antes do resultado ou da conclusão. Dependendo do nível de polidez e da sua intenção comunicativa, você escolherá entre 〜から, 〜ので ou 〜んです.",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "〜から",
+      "romaji": "-kara",
+      "pt": "[ka-ra] — Porque / Por isso (direto)."
+    },
+    {
+      "jp": "〜ので",
+      "romaji": "-node",
+      "pt": "[no-de] — Como / Já que (suave e polido)."
+    },
+    {
+      "jp": "〜んです",
+      "romaji": "-n desu",
+      "pt": "[n-dess] — É que... (explicativo)."
+    },
+    {
+      "jp": "どうして",
+      "romaji": "doushite",
+      "pt": "[dô-u-shi-te] — Por quê?"
+    },
+    {
+      "jp": "遅刻する",
+      "romaji": "ちこくする / chikoku suru",
+      "pt": "[chi-ko-ku su-ru] — Chegar atrasado."
+    },
+    {
+      "jp": "遅れる",
+      "romaji": "おくれる / okureru",
+      "pt": "[o-ku-re-ru] — Atrasar-se (trem, pessoa)."
+    },
+    {
+      "jp": "お腹が痛い",
+      "romaji": "おなかがいたい / onaka ga itai",
+      "pt": "[o-na-ka ga i-tai] — Estar com dor de barriga."
+    },
+    {
+      "jp": "熱がある",
+      "romaji": "ねつがある / netsu ga aru",
+      "pt": "[ne-tsu ga a-ru] — Estar com febre."
+    },
+    {
+      "jp": "道に迷う",
+      "romaji": "みちにまよう / michi ni mayou",
+      "pt": "[mi-chi ni ma-yo-u] — Perder-se no caminho."
+    },
+    {
+      "jp": "故障",
+      "romaji": "こしょう / koshou",
+      "pt": "[ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi)."
+    },
+    {
+      "jp": "ここは 静かなので、勉強しやすいです。",
+      "romaji": "Koko wa shizuka na node, benkyou shiyasui desu.",
+      "pt": "Como aqui é silencioso, é fácil de estudar."
+    },
+    {
+      "jp": "どうして 日本語を 勉強しているんですか。",
+      "romaji": "Doushite nihongo o benkyou shite iru n desu ka?",
+      "pt": "Por que você está estudando japonês?"
+    },
+    {
+      "jp": "来年、東京へ 旅行（りょこう）に 行くんです。",
+      "romaji": "Rainen, Toukyou e ryokou ni iku n desu.",
+      "pt": "É que no ano que vem vou viajar para Tóquio."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-53-s0",
+      "kind": "abertura",
+      "title": "Aula 53 — Expressando Razão, Causa e Explicação (〜から, 〜ので e 〜んです)",
+      "lead": "Em japonês, a causa ou motivo vem sempre antes do resultado ou da conclusão. Dependendo do nível de polidez e da sua intenção comunicativa, você escolherá entre 〜から, 〜ので ou 〜んです.",
+      "previewItems": [
+        {
+          "jp": "〜から",
+          "romaji": "-kara",
+          "pt": "[ka-ra] — Porque / Por isso (direto)."
+        },
+        {
+          "jp": "〜ので",
+          "romaji": "-node",
+          "pt": "[no-de] — Como / Já que (suave e polido)."
+        },
+        {
+          "jp": "〜んです",
+          "romaji": "-n desu",
+          "pt": "[n-dess] — É que... (explicativo)."
+        },
+        {
+          "jp": "どうして",
+          "romaji": "doushite",
+          "pt": "[dô-u-shi-te] — Por quê?"
+        },
+        {
+          "jp": "遅刻する",
+          "romaji": "ちこくする / chikoku suru",
+          "pt": "[chi-ko-ku su-ru] — Chegar atrasado."
+        },
+        {
+          "jp": "遅れる",
+          "romaji": "おくれる / okureru",
+          "pt": "[o-ku-re-ru] — Atrasar-se (trem, pessoa)."
+        }
+      ]
+    },
+    {
+      "id": "aula-53-sec-0",
+      "kind": "conceito",
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, a causa ou motivo vem sempre antes do resultado ou da conclusão. Dependendo do nível de polidez e da sua intenção comunicativa, você escolherá entre 〜から, 〜ので ou 〜んです."
+        },
+        {
+          "type": "subheading",
+          "text": "A. 〜から (kara) — O \"Porque\" Direto e Subjetivo"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Motivo (Forma Polida ou Simples)] + から、[Resultado]",
+            "Quando usar: Para dar justificativas pessoais, opiniões, intenções ou em conversas com amigos e família. Pode soar um pouco direto demais em desculpas formais.",
+            "Exemplos:",
+            "明日 テストが ありますから、今晩 勉強します。 (Porque tenho prova amanhã, vou estudar hoje à noite.)",
+            "もう 遅（おそ）いですから、帰りましょう。 (Já está tarde, então vamos voltar para casa.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. 〜ので (node) — O \"Já que / Como\" Suave e Polido"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Motivo na Forma Simples] + ので、[Resultado]",
+            "Regra de ligação fundamental:",
+            "Verbos e Adjetivos-I: ligam-se diretamente na forma simples (行くので, 忙しいので).",
+            "Substantivos e Adjetivos-Na: trocam だ por な ➔ なので (雨なので, 暇なので).",
+            "Quando usar: Para causas objetivas, desculpas educadas e pedidos formais a desconhecidos, professores ou chefes. Como ので suaviza o tom, você não parece estar \"dando uma desculpa\", mas sim explicando um fato com cortesia.",
+            "Exemplos:",
+            "電車が 遅（おく）れたので、遅刻（ちこく）しました。 (Como o trem atrasou, cheguei atrasado.)",
+            "明日 仕事が 休みなので、京都へ 行きます。 (Como amanhã é folga do trabalho, vou para Kyoto.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "C. 〜んです (-n desu / escrita formal: 〜のです) — A Explicação Empática"
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta é uma das estruturas mais naturais e frequentes do japonês falado! Ela envolve a frase em um tom explicativo (\"é que...\") ou de interesse genuíno ao perguntar."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de ligação (igual ao ので):",
+            "Verbos e Adjetivos-I: Forma Simples + んです (行くんです, 高いんです).",
+            "Substantivos e Adjetivos-Na: Palavra + なんです (雨なんです, 好きなんです).",
+            "Os 3 Usos Principais de 〜んです:",
+            "Explicar o motivo de algo visível ou perguntado:",
+            "A: どうして 食べないんですか。 (Por que você não está comendo?)",
+            "B: お腹（なか）が 痛（いた）いんです。 (É que estou com dor de barriga.)",
+            "Introduzir um contexto antes de pedir ajuda (〜んですが、…):",
+            "すみません、駅へ 行きたいんですが、どこですか。 (Com licença, é que quero ir à estação, onde fica?)",
+            "Confirmar algo com surpresa ou empatia:",
+            "あ、明日 日本へ 行くんですか！ (Ah, você vai para o Japão amanhã?!)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-53-sec-1",
+      "kind": "conceito",
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "〜から (-kara) — [ka-ra] — Porque / Por isso (direto).",
+            "〜ので (-node) — [no-de] — Como / Já que (suave e polido).",
+            "〜んです (-n desu) — [n-dess] — É que... (explicativo).",
+            "どうして (doushite) — [dô-u-shi-te] — Por quê?",
+            "遅刻する (ちこくする / chikoku suru) — [chi-ko-ku su-ru] — Chegar atrasado.",
+            "遅れる (おくれる / okureru) — [o-ku-re-ru] — Atrasar-se (trem, pessoa).",
+            "お腹が痛い (おなかがいたい / onaka ga itai) — [o-na-ka ga i-tai] — Estar com dor de barriga.",
+            "熱がある (ねつがある / netsu ga aru) — [ne-tsu ga a-ru] — Estar com febre.",
+            "道に迷う (みちにまよう / michi ni mayou) — [mi-chi ni ma-yo-u] — Perder-se no caminho.",
+            "故障 (こしょう / koshou) — [ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-53-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "体調（たいちょう）が 悪（わる）いので、今日 早く 帰っても いいですか。 (Taichou ga warui node, kyou hayaku kaettemo ii desu ka?) — Como não estou me sentindo bem, posso voltar para casa mais cedo hoje?",
+            "ここは 静かなので、勉強しやすいです。 (Koko wa shizuka na node, benkyou shiyasui desu.) — Como aqui é silencioso, é fácil de estudar.",
+            "どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) — Por que você está estudando japonês?",
+            "来年、東京へ 旅行（りょこう）に 行くんです。 (Rainen, Toukyou e ryokou ni iku n desu.) — É que no ano que vem vou viajar para Tóquio."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo na Recepção do Hotel"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、部屋の エアコンが 故障（こしょう）しているんですが…。 (Sumimasen, heya no eakon ga koshou shite iru n desu ga...) — Com licença, é que o ar-condicionado do quarto está com defeito...",
+            "Recepcionista: 申し訳ございません（もうしわけございません）。すぐ 確認（かくにん）しますね。 (Moushiwake gozaimasen. Sugu kakunin shimasu ne.) — Peço imensas desculpas. Vou verificar imediatamente.",
+            "Rafael: お願いします。あと、明日 朝 早（はや）いので、６時に タクシーを 呼（よ）んで もらえますか。 (Onegai shimasu. Ato, ashita asa hayai node, rokuji ni takushii o yonde moraemasu ka?) — Por favor. Além disso, como amanhã saio cedo, poderia chamar um táxi às 6h?"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "ここは 静かなので、勉強しやすいです。",
+          "romaji": "Koko wa shizuka na node, benkyou shiyasui desu.",
+          "pt": "Como aqui é silencioso, é fácil de estudar."
+        },
+        {
+          "jp": "どうして 日本語を 勉強しているんですか。",
+          "romaji": "Doushite nihongo o benkyou shite iru n desu ka?",
+          "pt": "Por que você está estudando japonês?"
+        },
+        {
+          "jp": "来年、東京へ 旅行（りょこう）に 行くんです。",
+          "romaji": "Rainen, Toukyou e ryokou ni iku n desu.",
+          "pt": "É que no ano que vem vou viajar para Tóquio."
+        }
+      ]
+    },
+    {
+      "id": "aula-53-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural & Hábitos Locais: Suavidade ao Justificar (〜ので e 〜んです)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a forma como você apresenta um problema ou recusa faz toda a diferença para manter a harmonia (Wa 和):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Por que evitar から em desculpas formais: Dizer \"Não fui porque estava cansado\" usando から pode soar como se você estivesse defendendo seu lado com firmeza excessiva. Ao usar 〜ので, você coloca a causa como uma circunstância externa mais suave, demonstrando respeito e humildade ao pedir desculpas ou favores.",
+            "O poder do 〜んですが… ao pedir ajuda: Se você abordar alguém na rua ou no balcão de informações e apenas perguntar direto \"Onde fica o banheiro?\", funciona, mas começar com すみません、ちょっと 聞きたいんですが… (\"Com licença, é que eu gostaria de perguntar uma coisinha...\") cria uma ponte empática imediata. O が no final deixa a frase em aberto, convidando a outra pessoa a ajudar de forma gentil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-53-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l53-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜から",
+        "promptRomaji": "-kara",
+        "options": [
+          "[ka-ra] — Porque / Por isso (direto).",
+          "[ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi).",
+          "[no-de] — Como / Já que (suave e polido).",
+          "[n-dess] — É que... (explicativo)."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜から (-kara) corresponde a \"[ka-ra] — Porque / Por isso (direto).\".",
+        "feedbackWrong": "Quase! 〜から (-kara) significa \"[ka-ra] — Porque / Por isso (direto).\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-53-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l53-q2",
+        "question": "Como se escreve em japonês: \"[n-dess] — É que... (explicativo).\"?",
+        "options": [
+          "お腹が痛い",
+          "〜んです",
+          "〜ので",
+          "来年、東京へ 旅行（りょこう）に 行くんです。"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"[n-dess] — É que... (explicativo).\" se escreve 〜んです (-n desu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"[n-dess] — É que... (explicativo).\" é 〜んです (-n desu)."
+      }
+    },
+    {
+      "id": "aula-53-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l53-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "ここは 静かなので、勉強しやすいです。",
+        "options": [
+          "Koko wa shizuka na node, benkyou shiyasui desu.",
+          "おなかがいたい / onaka ga itai",
+          "-n desu",
+          "-kara"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! ここは 静かなので、勉強しやすいです。 se lê \"Koko wa shizuka na node, benkyou shiyasui desu.\" (Como aqui é silencioso, é fácil de estudar.).",
+        "feedbackWrong": "Atenção à leitura: ここは 静かなので、勉強しやすいです。 se pronuncia \"Koko wa shizuka na node, benkyou shiyasui desu.\" (Como aqui é silencioso, é fácil de estudar.)."
+      }
+    },
+    {
+      "id": "aula-53-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l53-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "どうして 日本語を 勉強しているんですか。",
+        "promptRomaji": "Doushite nihongo o benkyou shite iru n desu ka?",
+        "options": [
+          "[ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi).",
+          "Por que você está estudando japonês?",
+          "Como aqui é silencioso, é fácil de estudar.",
+          "[dô-u-shi-te] — Por quê?"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) corresponde a \"Por que você está estudando japonês?\".",
+        "feedbackWrong": "Quase! どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) significa \"Por que você está estudando japonês?\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-53-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 53 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜から",
+          "romaji": "-kara",
+          "pt": "[ka-ra] — Porque / Por isso (direto)."
+        },
+        {
+          "jp": "〜ので",
+          "romaji": "-node",
+          "pt": "[no-de] — Como / Já que (suave e polido)."
+        },
+        {
+          "jp": "〜んです",
+          "romaji": "-n desu",
+          "pt": "[n-dess] — É que... (explicativo)."
+        },
+        {
+          "jp": "どうして",
+          "romaji": "doushite",
+          "pt": "[dô-u-shi-te] — Por quê?"
+        },
+        {
+          "jp": "遅刻する",
+          "romaji": "ちこくする / chikoku suru",
+          "pt": "[chi-ko-ku su-ru] — Chegar atrasado."
+        },
+        {
+          "jp": "遅れる",
+          "romaji": "おくれる / okureru",
+          "pt": "[o-ku-re-ru] — Atrasar-se (trem, pessoa)."
+        },
+        {
+          "jp": "お腹が痛い",
+          "romaji": "おなかがいたい / onaka ga itai",
+          "pt": "[o-na-ka ga i-tai] — Estar com dor de barriga."
+        },
+        {
+          "jp": "熱がある",
+          "romaji": "ねつがある / netsu ga aru",
+          "pt": "[ne-tsu ga a-ru] — Estar com febre."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, a causa ou motivo vem sempre antes do resultado ou da conclusão. Dependendo do nível de polidez e da sua intenção comunicativa, você escolherá entre 〜から, 〜ので ou 〜んです."
+        },
+        {
+          "type": "subheading",
+          "text": "A. 〜から (kara) — O \"Porque\" Direto e Subjetivo"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Motivo (Forma Polida ou Simples)] + から、[Resultado]",
+            "Quando usar: Para dar justificativas pessoais, opiniões, intenções ou em conversas com amigos e família. Pode soar um pouco direto demais em desculpas formais.",
+            "Exemplos:",
+            "明日 テストが ありますから、今晩 勉強します。 (Porque tenho prova amanhã, vou estudar hoje à noite.)",
+            "もう 遅（おそ）いですから、帰りましょう。 (Já está tarde, então vamos voltar para casa.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. 〜ので (node) — O \"Já que / Como\" Suave e Polido"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Motivo na Forma Simples] + ので、[Resultado]",
+            "Regra de ligação fundamental:",
+            "Verbos e Adjetivos-I: ligam-se diretamente na forma simples (行くので, 忙しいので).",
+            "Substantivos e Adjetivos-Na: trocam だ por な ➔ なので (雨なので, 暇なので).",
+            "Quando usar: Para causas objetivas, desculpas educadas e pedidos formais a desconhecidos, professores ou chefes. Como ので suaviza o tom, você não parece estar \"dando uma desculpa\", mas sim explicando um fato com cortesia.",
+            "Exemplos:",
+            "電車が 遅（おく）れたので、遅刻（ちこく）しました。 (Como o trem atrasou, cheguei atrasado.)",
+            "明日 仕事が 休みなので、京都へ 行きます。 (Como amanhã é folga do trabalho, vou para Kyoto.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "C. 〜んです (-n desu / escrita formal: 〜のです) — A Explicação Empática"
+        },
+        {
+          "type": "paragraph",
+          "text": "Esta é uma das estruturas mais naturais e frequentes do japonês falado! Ela envolve a frase em um tom explicativo (\"é que...\") ou de interesse genuíno ao perguntar."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de ligação (igual ao ので):",
+            "Verbos e Adjetivos-I: Forma Simples + んです (行くんです, 高いんです).",
+            "Substantivos e Adjetivos-Na: Palavra + なんです (雨なんです, 好きなんです).",
+            "Os 3 Usos Principais de 〜んです:",
+            "Explicar o motivo de algo visível ou perguntado:",
+            "A: どうして 食べないんですか。 (Por que você não está comendo?)",
+            "B: お腹（なか）が 痛（いた）いんです。 (É que estou com dor de barriga.)",
+            "Introduzir um contexto antes de pedir ajuda (〜んですが、…):",
+            "すみません、駅へ 行きたいんですが、どこですか。 (Com licença, é que quero ir à estação, onde fica?)",
+            "Confirmar algo com surpresa ou empatia:",
+            "あ、明日 日本へ 行くんですか！ (Ah, você vai para o Japão amanhã?!)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "〜から (-kara) — [ka-ra] — Porque / Por isso (direto).",
+            "〜ので (-node) — [no-de] — Como / Já que (suave e polido).",
+            "〜んです (-n desu) — [n-dess] — É que... (explicativo).",
+            "どうして (doushite) — [dô-u-shi-te] — Por quê?",
+            "遅刻する (ちこくする / chikoku suru) — [chi-ko-ku su-ru] — Chegar atrasado.",
+            "遅れる (おくれる / okureru) — [o-ku-re-ru] — Atrasar-se (trem, pessoa).",
+            "お腹が痛い (おなかがいたい / onaka ga itai) — [o-na-ka ga i-tai] — Estar com dor de barriga.",
+            "熱がある (ねつがある / netsu ga aru) — [ne-tsu ga a-ru] — Estar com febre.",
+            "道に迷う (みちにまよう / michi ni mayou) — [mi-chi ni ma-yo-u] — Perder-se no caminho.",
+            "故障 (こしょう / koshou) — [ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "体調（たいちょう）が 悪（わる）いので、今日 早く 帰っても いいですか。 (Taichou ga warui node, kyou hayaku kaettemo ii desu ka?) — Como não estou me sentindo bem, posso voltar para casa mais cedo hoje?",
+            "ここは 静かなので、勉強しやすいです。 (Koko wa shizuka na node, benkyou shiyasui desu.) — Como aqui é silencioso, é fácil de estudar.",
+            "どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) — Por que você está estudando japonês?",
+            "来年、東京へ 旅行（りょこう）に 行くんです。 (Rainen, Toukyou e ryokou ni iku n desu.) — É que no ano que vem vou viajar para Tóquio."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo na Recepção do Hotel"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、部屋の エアコンが 故障（こしょう）しているんですが…。 (Sumimasen, heya no eakon ga koshou shite iru n desu ga...) — Com licença, é que o ar-condicionado do quarto está com defeito...",
+            "Recepcionista: 申し訳ございません（もうしわけございません）。すぐ 確認（かくにん）しますね。 (Moushiwake gozaimasen. Sugu kakunin shimasu ne.) — Peço imensas desculpas. Vou verificar imediatamente.",
+            "Rafael: お願いします。あと、明日 朝 早（はや）いので、６時に タクシーを 呼（よ）んで もらえますか。 (Onegai shimasu. Ato, ashita asa hayai node, rokuji ni takushii o yonde moraemasu ka?) — Por favor. Além disso, como amanhã saio cedo, poderia chamar um táxi às 6h?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural & Hábitos Locais: Suavidade ao Justificar (〜ので e 〜んです)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a forma como você apresenta um problema ou recusa faz toda a diferença para manter a harmonia (Wa 和):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Por que evitar から em desculpas formais: Dizer \"Não fui porque estava cansado\" usando から pode soar como se você estivesse defendendo seu lado com firmeza excessiva. Ao usar 〜ので, você coloca a causa como uma circunstância externa mais suave, demonstrando respeito e humildade ao pedir desculpas ou favores.",
+            "O poder do 〜んですが… ao pedir ajuda: Se você abordar alguém na rua ou no balcão de informações e apenas perguntar direto \"Onde fica o banheiro?\", funciona, mas começar com すみません、ちょっと 聞きたいんですが… (\"Com licença, é que eu gostaria de perguntar uma coisinha...\") cria uma ponte empática imediata. O が no final deixa a frase em aberto, convidando a outra pessoa a ajudar de forma gentil."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conecte as frases usando 〜ので (atenção à regra do なので para substantivos e adjetivos-Na!):",
+            "a) 病気（びょうき） (doença — substantivo) + 会社を 休みます ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+            "b) 頭（あたま）が 痛い (dor de cabeça — Adj-I) + 薬を 飲みます ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+            "Transforme as explicações abaixo usando 〜んです (ou 〜なんです):",
+            "a) 電車が 来ません。 (O trem não vem.) ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+            "b) 今日、誕生日（たんじょうび）です。 (Hoje é aniversário.) ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+            "Qual frase é mais educada para pedir para sair mais cedo ao seu chefe japonês?",
+            "a) 用事がありますから、帰ります。",
+            "b) 用事があるので、帰ってもいいですか。"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Gabarito Comentado"
+        },
+        {
+          "type": "list",
+          "items": [
+            "a) 病気なので、会社を 休みます。(Byouki na node, kaisha o yasumimasu.) | b) 頭が 痛いので、薬を 飲みます。(Atama ga itai node, kusuri o nomimasu.)",
+            "a) 電車が 来ないんです。(Densha ga konai n desu.) | b) 今日、誕生日なんです。(Kyou, tanjoubi na n desu.)",
+            "b) 用事があるので、帰ってもいいですか。 — Combina a suavidade de 〜ので com o pedido de permissão 〜てもいいですか (Aula 43)."
+          ]
+        }
+      ]
+    }
+  ]
+}

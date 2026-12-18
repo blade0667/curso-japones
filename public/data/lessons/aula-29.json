@@ -1,0 +1,634 @@
+{
+  "id": 29,
+  "slug": "aula-29",
+  "moduleId": 6,
+  "moduleTitle": "Adjetivos, Desejos e Expressões",
+  "jlpt": "N5",
+  "title": "Passado e Negação dos Adjetivos-I e Adjetivos-Na (〜くない, 〜かった / 〜じゃない, 〜でした)",
+  "summary": "Na aula anterior aprendemos a usar os adjetivos no presente afirmativo. Hoje você aprenderá a negar e falar no passado, permitindo relatar impressões de viagens, refeições, hosped…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "たかい です",
+      "romaji": "takai desu",
+      "pt": "É caro"
+    },
+    {
+      "jp": "たかくない です",
+      "romaji": "takakunai desu",
+      "pt": "Não é caro"
+    },
+    {
+      "jp": "たかかった です",
+      "romaji": "takakatta desu",
+      "pt": "Foi / Era caro"
+    },
+    {
+      "jp": "たかくなかった です",
+      "romaji": "takakunakatta desu",
+      "pt": "Não foi / Não era caro"
+    },
+    {
+      "jp": "Negativo: よくない です (yokunai desu",
+      "pt": "não é bom) ➔ Nunca se diz \"ikunai\"!"
+    },
+    {
+      "jp": "Passado: よかった です (yokatta desu",
+      "pt": "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+    },
+    {
+      "jp": "しずか です",
+      "romaji": "shizuka desu",
+      "pt": "É calmo"
+    },
+    {
+      "jp": "しずか じゃ ありません",
+      "romaji": "shizuka ja arimasen",
+      "pt": "Não é calmo"
+    },
+    {
+      "jp": "しずか でした",
+      "romaji": "shizuka deshita",
+      "pt": "Foi / Era calmo"
+    },
+    {
+      "jp": "Com a pegadinha きれい (kirei",
+      "pt": "bonito / limpo):"
+    },
+    {
+      "jp": "Passado: きれい でした (kirei deshita",
+      "pt": "estava limpo / era bonito)."
+    },
+    {
+      "jp": "たのしい",
+      "romaji": "tanoshii",
+      "pt": "divertido / alegre"
+    },
+    {
+      "jp": "さむい",
+      "romaji": "samui",
+      "pt": "frio (clima)"
+    },
+    {
+      "jp": "おいしい",
+      "romaji": "oishii",
+      "pt": "gostoso / delicioso"
+    },
+    {
+      "jp": "しずか",
+      "romaji": "shizuka",
+      "pt": "calmo / silencioso [Adj-Na]"
+    },
+    {
+      "jp": "りょこう",
+      "romaji": "ryokou",
+      "pt": "viagem"
+    },
+    {
+      "jp": "てんき",
+      "romaji": "tenki",
+      "pt": "clima / tempo meteorológico"
+    },
+    {
+      "jp": "よかった です",
+      "romaji": "yokatta desu",
+      "pt": "foi bom / que bom!"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-29-s0",
+      "kind": "abertura",
+      "title": "Passado e Negação dos Adjetivos-I e Adjetivos-Na (〜くない, 〜かった / 〜じゃない, 〜でした)",
+      "lead": "Na aula anterior aprendemos a usar os adjetivos no presente afirmativo. Hoje você aprenderá a negar e falar no passado, permitindo relatar impressões de viagens, refeições, hospedagens e experiências cotidianas.",
+      "previewItems": [
+        {
+          "jp": "たかい です",
+          "romaji": "takai desu",
+          "pt": "É caro"
+        },
+        {
+          "jp": "たかくない です",
+          "romaji": "takakunai desu",
+          "pt": "Não é caro"
+        },
+        {
+          "jp": "たかかった です",
+          "romaji": "takakatta desu",
+          "pt": "Foi / Era caro"
+        },
+        {
+          "jp": "たかくなかった です",
+          "romaji": "takakunakatta desu",
+          "pt": "Não foi / Não era caro"
+        },
+        {
+          "jp": "Negativo: よくない です (yokunai desu",
+          "pt": "não é bom) ➔ Nunca se diz \"ikunai\"!"
+        },
+        {
+          "jp": "Passado: よかった です (yokatta desu",
+          "pt": "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+        }
+      ]
+    },
+    {
+      "id": "aula-29-sec-0",
+      "kind": "tabela",
+      "title": "As 4 Formas dos Adjetivos-I (い形容詞)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como os Adjetivos-I possuem flexão própria (como se fossem pequenos verbos), a mudança ocorre na terminação do próprio adjetivo, removendo-se o い (-i) final da raiz:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com たかい (Caro / Alto)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + い です",
+              "たかい です (takai desu)",
+              "É caro"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + くない です",
+              "たかくない です (takakunai desu)",
+              "Não é caro"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + かった です",
+              "たかかった です (takakatta desu)",
+              "Foi / Era caro"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + くなかった です",
+              "たかくなかった です (takakunakatta desu)",
+              "Não foi / Não era caro"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Única Exceção Irregular do Japonês: O Adjetivo いい (ii = Bom / Bem): A forma de dicionário histórica desse adjetivo é よい (yoi).No presente afirmativo, usa-se いい です (ii desu). Porém, em todas as outras 3 flexões, a raiz muda obrigatoriamente para よ- (yo-):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Negativo: よくない です (yokunai desu = não é bom) ➔ Nunca se diz \"ikunai\"!",
+            "Passado: よかった です (yokatta desu = foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!",
+            "Passado Negativo: よくなかった です (yokunakatta desu = não foi bom)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-29-sec-1",
+      "kind": "tabela",
+      "title": "As 4 Formas dos Adjetivos-Na (な形容詞)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Adjetivos-Na, a raiz da palavra não se altera. O que se flexiona é exclusivamente a cópula です (desu):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com しずか (Calmo / Silencioso)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + です",
+              "しずか です (shizuka desu)",
+              "É calmo"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + じゃ ありません",
+              "しずか じゃ ありません (shizuka ja arimasen)",
+              "Não é calmo"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + でした",
+              "しずか でした (shizuka deshita)",
+              "Foi / Era calmo"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + じゃ ありませんでした",
+              "しずか じゃ ありませんでした (shizuka ja arimasen deshita)",
+              "Não foi / Não era calmo"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com a pegadinha きれい (kirei = bonito / limpo):",
+            "Passado: きれい でした (kirei deshita = estava limpo / era bonito).",
+            "Negativo: きれい じゃ ありません (kirei ja arimasen = não é limpo)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-29-sec-2",
+      "kind": "conceito",
+      "title": "Perguntando sobre Experiências Passadas: どう でした か (Dou deshita ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Viagem / Evento] は どう でした か。 (Dou deshita ka. — Como foi?)"
+        }
+      ]
+    },
+    {
+      "id": "aula-29-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たのしい (tanoshii) = divertido / alegre",
+            "さむい (samui) = frio (clima)",
+            "おいしい (oishii) = gostoso / delicioso",
+            "しずか (shizuka) = calmo / silencioso [Adj-Na]",
+            "りょこう (ryokou) = viagem",
+            "てんき (tenki) = clima / tempo meteorológico",
+            "よかった です (yokatta desu) = foi bom / que bom!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Retorno de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 の りょこう は どう でした か。 (Nihon no ryokou wa dou deshita ka. — Como foi a viagem ao Japão?) — とても たのしかった です！そして、食べ物 は おいしかった です。 (Totemo tanoshikatta desu! Soshite, tabemono wa oishikatta desu. — Foi muito divertida! E a comida estava deliciosa.) — 天気 は どう でした か。さむかった です か。 (Tenki wa dou deshita ka. Samukatta desu ka. — Como estava o tempo? Estava frio?) — いいえ、あまり さむくなかった です。 (Iie, amari samukunakatta desu. — Não, não estava muito frio.) — それ は よかった です ね！ (Sore wa yokatta desu ne! — Que ótimo ouvir isso / que bom!)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "たのしい",
+          "romaji": "tanoshii",
+          "pt": "divertido / alegre"
+        },
+        {
+          "jp": "さむい",
+          "romaji": "samui",
+          "pt": "frio (clima)"
+        },
+        {
+          "jp": "おいしい",
+          "romaji": "oishii",
+          "pt": "gostoso / delicioso"
+        },
+        {
+          "jp": "しずか",
+          "romaji": "shizuka",
+          "pt": "calmo / silencioso [Adj-Na]"
+        },
+        {
+          "jp": "りょこう",
+          "romaji": "ryokou",
+          "pt": "viagem"
+        },
+        {
+          "jp": "てんき",
+          "romaji": "tenki",
+          "pt": "clima / tempo meteorológico"
+        },
+        {
+          "jp": "よかった です",
+          "romaji": "yokatta desu",
+          "pt": "foi bom / que bom!"
+        }
+      ]
+    },
+    {
+      "id": "aula-29-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Expressão \"Yokatta!\" (よかった！) & O Retorno com Omiyage (お土産)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Força da Expressão よかった (Yokatta!): Ao ouvir um amigo ou colega relatar que a viagem correu bem ou que um problema foi superado, a reação imediata e afetuosa é dizer: よかった です ね！ (Yokatta desu ne! = \"Que alívio!\", \"Que bom!\", \"Fico feliz por você!\").",
+            "A Etiqueta Social Pós-Viagem (Omiyage): Ao retornar de uma viagem de férias ao trabalho ou círculo de amigos no Japão, é costume levar uma caixa de doces típicos da região visitada (Omiyage - お土産), embalados individualmente, para distribuir aos colegas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-29-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l29-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "たかくない です",
+        "promptRomaji": "takakunai desu",
+        "options": [
+          "Não é caro",
+          "não é bom) ➔ Nunca se diz \"ikunai\"!",
+          "estava limpo / era bonito).",
+          "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! たかくない です (takakunai desu) corresponde a \"Não é caro\".",
+        "feedbackWrong": "Quase! たかくない です (takakunai desu) significa \"Não é caro\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-29-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l29-q2",
+        "question": "Como se escreve em japonês: \"É calmo\"?",
+        "options": [
+          "たかかった です",
+          "しずか です",
+          "おいしい",
+          "たのしい"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"É calmo\" se escreve しずか です (shizuka desu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"É calmo\" é しずか です (shizuka desu)."
+      }
+    },
+    {
+      "id": "aula-29-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l29-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "たのしい",
+        "options": [
+          "tanoshii",
+          "yokatta desu",
+          "shizuka desu",
+          "takakunai desu"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! たのしい se lê \"tanoshii\" (divertido / alegre).",
+        "feedbackWrong": "Atenção à leitura: たのしい se pronuncia \"tanoshii\" (divertido / alegre)."
+      }
+    },
+    {
+      "id": "aula-29-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l29-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "Negativo: よくない です (yokunai desu",
+        "options": [
+          "Foi / Era caro",
+          "não é bom) ➔ Nunca se diz \"ikunai\"!",
+          "viagem",
+          "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! Negativo: よくない です (yokunai desu corresponde a \"não é bom) ➔ Nunca se diz \"ikunai\"!\".",
+        "feedbackWrong": "Quase! Negativo: よくない です (yokunai desu significa \"não é bom) ➔ Nunca se diz \"ikunai\"!\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-29-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 29 e adicionou 18 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "たかい です",
+          "romaji": "takai desu",
+          "pt": "É caro"
+        },
+        {
+          "jp": "たかくない です",
+          "romaji": "takakunai desu",
+          "pt": "Não é caro"
+        },
+        {
+          "jp": "たかかった です",
+          "romaji": "takakatta desu",
+          "pt": "Foi / Era caro"
+        },
+        {
+          "jp": "たかくなかった です",
+          "romaji": "takakunakatta desu",
+          "pt": "Não foi / Não era caro"
+        },
+        {
+          "jp": "Negativo: よくない です (yokunai desu",
+          "pt": "não é bom) ➔ Nunca se diz \"ikunai\"!"
+        },
+        {
+          "jp": "Passado: よかった です (yokatta desu",
+          "pt": "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+        },
+        {
+          "jp": "しずか です",
+          "romaji": "shizuka desu",
+          "pt": "É calmo"
+        },
+        {
+          "jp": "しずか じゃ ありません",
+          "romaji": "shizuka ja arimasen",
+          "pt": "Não é calmo"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "As 4 Formas dos Adjetivos-I (い形容詞)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como os Adjetivos-I possuem flexão própria (como se fossem pequenos verbos), a mudança ocorre na terminação do próprio adjetivo, removendo-se o い (-i) final da raiz:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com たかい (Caro / Alto)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + い です",
+              "たかい です (takai desu)",
+              "É caro"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + くない です",
+              "たかくない です (takakunai desu)",
+              "Não é caro"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + かった です",
+              "たかかった です (takakatta desu)",
+              "Foi / Era caro"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + くなかった です",
+              "たかくなかった です (takakunakatta desu)",
+              "Não foi / Não era caro"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Única Exceção Irregular do Japonês: O Adjetivo いい (ii = Bom / Bem): A forma de dicionário histórica desse adjetivo é よい (yoi).No presente afirmativo, usa-se いい です (ii desu). Porém, em todas as outras 3 flexões, a raiz muda obrigatoriamente para よ- (yo-):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Negativo: よくない です (yokunai desu = não é bom) ➔ Nunca se diz \"ikunai\"!",
+            "Passado: よかった です (yokatta desu = foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!",
+            "Passado Negativo: よくなかった です (yokunakatta desu = não foi bom)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "As 4 Formas dos Adjetivos-Na (な形容詞)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos Adjetivos-Na, a raiz da palavra não se altera. O que se flexiona é exclusivamente a cópula です (desu):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com しずか (Calmo / Silencioso)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + です",
+              "しずか です (shizuka desu)",
+              "É calmo"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + じゃ ありません",
+              "しずか じゃ ありません (shizuka ja arimasen)",
+              "Não é calmo"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + でした",
+              "しずか でした (shizuka deshita)",
+              "Foi / Era calmo"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + じゃ ありませんでした",
+              "しずか じゃ ありませんでした (shizuka ja arimasen deshita)",
+              "Não foi / Não era calmo"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com a pegadinha きれい (kirei = bonito / limpo):",
+            "Passado: きれい でした (kirei deshita = estava limpo / era bonito).",
+            "Negativo: きれい じゃ ありません (kirei ja arimasen = não é limpo)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Perguntando sobre Experiências Passadas: どう でした か (Dou deshita ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Viagem / Evento] は どう でした か。 (Dou deshita ka. — Como foi?)"
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たのしい (tanoshii) = divertido / alegre",
+            "さむい (samui) = frio (clima)",
+            "おいしい (oishii) = gostoso / delicioso",
+            "しずか (shizuka) = calmo / silencioso [Adj-Na]",
+            "りょこう (ryokou) = viagem",
+            "てんき (tenki) = clima / tempo meteorológico",
+            "よかった です (yokatta desu) = foi bom / que bom!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Retorno de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 の りょこう は どう でした か。 (Nihon no ryokou wa dou deshita ka. — Como foi a viagem ao Japão?) — とても たのしかった です！そして、食べ物 は おいしかった です。 (Totemo tanoshikatta desu! Soshite, tabemono wa oishikatta desu. — Foi muito divertida! E a comida estava deliciosa.) — 天気 は どう でした か。さむかった です か。 (Tenki wa dou deshita ka. Samukatta desu ka. — Como estava o tempo? Estava frio?) — いいえ、あまり さむくなかった です。 (Iie, amari samukunakatta desu. — Não, não estava muito frio.) — それ は よかった です ね！ (Sore wa yokatta desu ne! — Que ótimo ouvir isso / que bom!)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Expressão \"Yokatta!\" (よかった！) & O Retorno com Omiyage (お土産)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Força da Expressão よかった (Yokatta!): Ao ouvir um amigo ou colega relatar que a viagem correu bem ou que um problema foi superado, a reação imediata e afetuosa é dizer: よかった です ね！ (Yokatta desu ne! = \"Que alívio!\", \"Que bom!\", \"Fico feliz por você!\").",
+            "A Etiqueta Social Pós-Viagem (Omiyage): Ao retornar de uma viagem de férias ao trabalho ou círculo de amigos no Japão, é costume levar uma caixa de doces típicos da região visitada (Omiyage - お土産), embalados individualmente, para distribuir aos colegas."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Flexão de Adjetivos-I: Preencha as flexões do adjetivo おいしい (oishii = gostoso):",
+            "Presente Negativo: \"Não é gostoso\" ➔",
+            "Passado Afirmativo: \"Estava gostoso / Foi gostoso\" ➔",
+            "Passado Negativo: \"Não estava gostoso\" ➔",
+            "A Exceção de いい (ii = bom):",
+            "Como se diz em japonês \"O tempo/clima não estava bom\"? (Dica: tempo = tenki): .",
+            "Flexão de Adjetivo-Na:",
+            "Como você diria em japonês: \"O hotel era muito silencioso / calmo\" utilizando しずか (shizuka) no passado? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

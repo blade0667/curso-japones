@@ -1,0 +1,64 @@
+:root {
+  /* Washi & Sumi (Light) */
+  --bg: #f6f2e9;
+  --surface: #fcf9f2;
+  --surface-subtle: #ede7da;
+  --surface-hover: #e7dfd0;
+  --ink: #1c1b18;
+  --muted: #5c584f;
+  --border: rgba(28, 27, 24, 0.13);
+  --border-strong: rgba(28, 27, 24, 0.24);
+
+  /* Brand & semantic accents */
+  --accent: #b93829;
+  --accent-hover: #9f2d20;
+  --accent-soft: rgba(185, 56, 41, 0.09);
+  --indigo: #26436e;
+  --indigo-soft: rgba(38, 67, 110, 0.09);
+  --success: #2d6a4f;
+  --success-soft: rgba(45, 106, 79, 0.11);
+  --error: #a63232;
+  --error-soft: rgba(166, 50, 50, 0.1);
+  --gold: #8a6420;
+  --gold-soft: rgba(138, 100, 32, 0.11);
+
+  /* Typography — 2 families only */
+  --font-serif: 'Shippori Mincho', Georgia, serif;
+  --font-sans: 'Noto Sans JP', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Motion */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+
+  /* Layout */
+  --max-width: 1120px;
+  --lesson-width: 820px;
+  --header-h: 64px;
+}
+
+[data-theme='dark'] {
+  --bg: #141311;
+  --surface: #1d1b18;
+  --surface-subtle: #262420;
+  --surface-hover: #302d28;
+  --ink: #eae4d7;
+  --muted: #a8a195;
+  --border: rgba(234, 228, 215, 0.13);
+  --border-strong: rgba(234, 228, 215, 0.24);
+
+  --accent: #d95b4a;
+  --accent-hover: #e46e5e;
+  --accent-soft: rgba(217, 91, 74, 0.14);
+  --indigo: #7aa3d9;
+  --indigo-soft: rgba(122, 163, 217, 0.13);
+  --success: #5ba882;
+  --success-soft: rgba(91, 168, 130, 0.15);
+  --error: #e06c6c;
+  --error-soft: rgba(224, 108, 108, 0.14);
+  --gold: #d4aa5a;
+  --gold-soft: rgba(212, 170, 90, 0.14);
+}

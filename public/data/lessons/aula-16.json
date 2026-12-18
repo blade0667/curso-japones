@@ -1,0 +1,603 @@
+{
+  "id": 16,
+  "slug": "aula-16",
+  "moduleId": 3,
+  "moduleTitle": "Estrutura Gramatical Básica",
+  "jlpt": "N5",
+  "title": "Negação Polida (〜じゃありません / 〜ではありません) & A Partícula Interrogativa か",
+  "summary": "Na aula anterior aprendemos a afirmar identidade com a cópula です (desu). Hoje aprenderemos a negar e a formular qualquer pergunta básica no idioma.",
+  "estimatedMinutes": 20,
+  "vocab": [
+    {
+      "jp": "はい、[B] です。",
+      "romaji": "Hai, [B] desu. (Sim, sou/é [B].)",
+      "pt": "Hai, [B] desu. (Sim, sou/é [B].)"
+    },
+    {
+      "jp": "いいえ、[B] じゃ ありません。",
+      "romaji": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)",
+      "pt": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)"
+    },
+    {
+      "jp": "せんせい",
+      "romaji": "sensei",
+      "pt": "Professor / Mestre / Médico"
+    },
+    {
+      "jp": "いしゃ",
+      "romaji": "isha",
+      "pt": "Médico"
+    },
+    {
+      "jp": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "Funcionário de empresa"
+    },
+    {
+      "jp": "はい",
+      "romaji": "hai",
+      "pt": "Sim"
+    },
+    {
+      "jp": "いいえ",
+      "romaji": "iie",
+      "pt": "Não"
+    },
+    {
+      "jp": "あなた",
+      "romaji": "anata",
+      "pt": "Você (costuma-se preferir usar o sobrenome + -san)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-16-s0",
+      "kind": "abertura",
+      "title": "Negação Polida (〜じゃありません / 〜ではありません) & A Partícula Interrogativa か",
+      "lead": "Na aula anterior aprendemos a afirmar identidade com a cópula です (desu). Hoje aprenderemos a negar e a formular qualquer pergunta básica no idioma.",
+      "previewItems": [
+        {
+          "jp": "はい、[B] です。",
+          "romaji": "Hai, [B] desu. (Sim, sou/é [B].)",
+          "pt": "Hai, [B] desu. (Sim, sou/é [B].)"
+        },
+        {
+          "jp": "いいえ、[B] じゃ ありません。",
+          "romaji": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)",
+          "pt": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)"
+        },
+        {
+          "jp": "せんせい",
+          "romaji": "sensei",
+          "pt": "Professor / Mestre / Médico"
+        },
+        {
+          "jp": "いしゃ",
+          "romaji": "isha",
+          "pt": "Médico"
+        },
+        {
+          "jp": "かいしゃいん",
+          "romaji": "kaishain",
+          "pt": "Funcionário de empresa"
+        },
+        {
+          "jp": "はい",
+          "romaji": "hai",
+          "pt": "Sim"
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-0",
+      "kind": "conceito",
+      "title": "Como Negar: Transformando です em Negação Polida",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No estilo polido padrão (Teineigo), a cópula です é substituída por duas formas negativas:"
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-1",
+      "kind": "conceito",
+      "title": "Forma Cotidiana e Conversacional: 〜じゃ ありません (ja arimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "É a forma mais natural e frequente em diálogos do dia a dia, compras, hotéis e conversas comuns:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] じゃ ありません (A não é B)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は がくせい じゃ ありません。 Watashi wa gakusei ja arimasen. ➔ Eu não sou estudante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-2",
+      "kind": "conceito",
+      "title": "Forma Formal e Escrita: 〜では ありません (dewa arimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Utilizada em discursos formais, apresentações de negócios e textos escritos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Atenção ortográfica: É escrita com o caractere do Hiragana は, mas pronunciada estritamente como wa (dewa arimasen)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-3",
+      "kind": "conceito",
+      "title": "Formulando Perguntas: A Partícula Interrogativa か (ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O japonês não inverte o sujeito e o verbo para fazer perguntas. A estrutura da frase permanece exatamente a mesma; basta adicionar a partícula か (ka) no final da oração:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] です か。 (A é B?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たなかさん は せんせい です か。 Tanaka-san wa sensei desu ka. ➔ O Sr. Tanaka é professor?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A pronúncia ganha uma leve entonação ascendente no final da frase. No japonês formal/tradicional, a partícula か já cumpre a função do ponto de interrogação, sendo comum encerrar a frase apenas com o ponto final circular (。)."
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-4",
+      "kind": "tabela",
+      "title": "Respondendo a Perguntas",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo de Resposta",
+            "Estrutura em Japonês",
+            "Romaji & Tradução"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "はい、[B] です。",
+              "Hai, [B] desu. (Sim, sou/é [B].)"
+            ],
+            [
+              "Negativa",
+              "いいえ、[B] じゃ ありません。",
+              "Iie, [B] ja arimasen. (Não, não sou/não é [B].)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-5",
+      "kind": "conceito",
+      "title": "O Sufixo de Respeito: 〜さん (-san) & A Regra de Ouro da Modéstia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao se referir a terceiros de forma educada, acrescenta-se sempre o honorífico 〜さん (-san) após o sobrenome ou nome da pessoa (ex.: Tanaka-san, Yamada-san).REGRA DE OURO ABSOLUTA: NUNCA use 〜さん (-san) para falar de si mesmo! Dizer \"Watashi wa Rafael-san desu\" soa estranho e pretensioso. Na língua japonesa, os honoríficos existem para elevar o outro, enquanto você mantém uma postura de humildade (Kenjou)."
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-6",
+      "kind": "tabela",
+      "title": "Vocabulário Prático & Diálogos do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Termo em Hiragana",
+            "Romaji",
+            "Significado em Português"
+          ],
+          "rows": [
+            [
+              "せんせい",
+              "sensei",
+              "Professor / Mestre / Médico"
+            ],
+            [
+              "いしゃ",
+              "isha",
+              "Médico"
+            ],
+            [
+              "かいしゃいん",
+              "kaishain",
+              "Funcionário de empresa"
+            ],
+            [
+              "はい",
+              "hai",
+              "Sim"
+            ],
+            [
+              "いいえ",
+              "iie",
+              "Não"
+            ],
+            [
+              "あなた",
+              "anata",
+              "Você (costuma-se preferir usar o sobrenome + -san)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "— たなかさん は がくせい です か。 (Tanaka-san wa gakusei desu ka. — O Sr. Tanaka é estudante?) — いいえ、がくせい じゃ ありません。せんせい です。 (Iie, gakusei ja arimasen. Sensei desu. — Não, não é estudante. É professor.)"
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "— アメリカじん です か。 (Amerika-jin desu ka. — Você é americano?) — いいえ、アメリカじん じゃ ありません。ブラジルじん です。 (Iie, Amerika-jin ja arimasen. Burajiru-jin desu. — Não, não sou americano. Sou brasileiro.)"
+        }
+      ]
+    },
+    {
+      "id": "aula-16-sec-7",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Arte de Evitar o \"Não\" Direto (Chotto... ちょっと…)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a preservação da harmonia coletiva (Wa - 和) orienta as relações interpessoais. Dizer um \"Não\" direto e seco (いいえ / Iie) para recusar um convite, oferta ou solicitação é percebido como rude ou confrontativo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A recusa indireta: Em vez de dizer \"Não posso ir\" ou \"Não quero\", o falante nativo costuma hesitar, inclinar a cabeça levemente para o lado, às vezes colocar a mão na nuca e dizer: ちょっと… (Chotto... = \"É um pouco... [complicado / inconveniente]\").",
+            "A compreensão mútua: O interlocutor entende imediatamente que aquilo representa uma recusa polida e não insiste mais. Essa capacidade de ler as entrelinhas e a linguagem corporal é chamada de Kuuki o yomu (空気を読む - \"ler o ar\")."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-16-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l16-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "はい、[B] です。",
+        "promptRomaji": "Hai, [B] desu. (Sim, sou/é [B].)",
+        "options": [
+          "Médico",
+          "Professor / Mestre / Médico",
+          "Iie, [B] ja arimasen. (Não, não sou/não é [B].)",
+          "Hai, [B] desu. (Sim, sou/é [B].)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! はい、[B] です。 (Hai, [B] desu. (Sim, sou/é [B].)) corresponde a \"Hai, [B] desu. (Sim, sou/é [B].)\".",
+        "feedbackWrong": "Quase! はい、[B] です。 (Hai, [B] desu. (Sim, sou/é [B].)) significa \"Hai, [B] desu. (Sim, sou/é [B].)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-16-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l16-q2",
+        "question": "Como se escreve em japonês: \"Funcionário de empresa\"?",
+        "options": [
+          "かいしゃいん",
+          "あなた",
+          "いしゃ",
+          "いいえ、[B] じゃ ありません。"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Funcionário de empresa\" se escreve かいしゃいん (kaishain).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Funcionário de empresa\" é かいしゃいん (kaishain)."
+      }
+    },
+    {
+      "id": "aula-16-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l16-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "せんせい",
+        "options": [
+          "hai",
+          "anata",
+          "sensei",
+          "isha"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! せんせい se lê \"sensei\" (Professor / Mestre / Médico).",
+        "feedbackWrong": "Atenção à leitura: せんせい se pronuncia \"sensei\" (Professor / Mestre / Médico)."
+      }
+    },
+    {
+      "id": "aula-16-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l16-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "はい",
+        "promptRomaji": "hai",
+        "options": [
+          "Sim",
+          "Funcionário de empresa",
+          "Médico",
+          "Não"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! はい (hai) corresponde a \"Sim\".",
+        "feedbackWrong": "Quase! はい (hai) significa \"Sim\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-16-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 16 e adicionou 8 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "はい、[B] です。",
+          "romaji": "Hai, [B] desu. (Sim, sou/é [B].)",
+          "pt": "Hai, [B] desu. (Sim, sou/é [B].)"
+        },
+        {
+          "jp": "いいえ、[B] じゃ ありません。",
+          "romaji": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)",
+          "pt": "Iie, [B] ja arimasen. (Não, não sou/não é [B].)"
+        },
+        {
+          "jp": "せんせい",
+          "romaji": "sensei",
+          "pt": "Professor / Mestre / Médico"
+        },
+        {
+          "jp": "いしゃ",
+          "romaji": "isha",
+          "pt": "Médico"
+        },
+        {
+          "jp": "かいしゃいん",
+          "romaji": "kaishain",
+          "pt": "Funcionário de empresa"
+        },
+        {
+          "jp": "はい",
+          "romaji": "hai",
+          "pt": "Sim"
+        },
+        {
+          "jp": "いいえ",
+          "romaji": "iie",
+          "pt": "Não"
+        },
+        {
+          "jp": "あなた",
+          "romaji": "anata",
+          "pt": "Você (costuma-se preferir usar o sobrenome + -san)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Negar: Transformando です em Negação Polida",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No estilo polido padrão (Teineigo), a cópula です é substituída por duas formas negativas:"
+        }
+      ]
+    },
+    {
+      "title": "Forma Cotidiana e Conversacional: 〜じゃ ありません (ja arimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "É a forma mais natural e frequente em diálogos do dia a dia, compras, hotéis e conversas comuns:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] じゃ ありません (A não é B)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は がくせい じゃ ありません。 Watashi wa gakusei ja arimasen. ➔ Eu não sou estudante."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Forma Formal e Escrita: 〜では ありません (dewa arimasen)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Utilizada em discursos formais, apresentações de negócios e textos escritos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Atenção ortográfica: É escrita com o caractere do Hiragana は, mas pronunciada estritamente como wa (dewa arimasen)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Formulando Perguntas: A Partícula Interrogativa か (ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O japonês não inverte o sujeito e o verbo para fazer perguntas. A estrutura da frase permanece exatamente a mesma; basta adicionar a partícula か (ka) no final da oração:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] です か。 (A é B?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たなかさん は せんせい です か。 Tanaka-san wa sensei desu ka. ➔ O Sr. Tanaka é professor?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A pronúncia ganha uma leve entonação ascendente no final da frase. No japonês formal/tradicional, a partícula か já cumpre a função do ponto de interrogação, sendo comum encerrar a frase apenas com o ponto final circular (。)."
+        }
+      ]
+    },
+    {
+      "title": "Respondendo a Perguntas",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo de Resposta",
+            "Estrutura em Japonês",
+            "Romaji & Tradução"
+          ],
+          "rows": [
+            [
+              "Afirmativa",
+              "はい、[B] です。",
+              "Hai, [B] desu. (Sim, sou/é [B].)"
+            ],
+            [
+              "Negativa",
+              "いいえ、[B] じゃ ありません。",
+              "Iie, [B] ja arimasen. (Não, não sou/não é [B].)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Sufixo de Respeito: 〜さん (-san) & A Regra de Ouro da Modéstia",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao se referir a terceiros de forma educada, acrescenta-se sempre o honorífico 〜さん (-san) após o sobrenome ou nome da pessoa (ex.: Tanaka-san, Yamada-san).REGRA DE OURO ABSOLUTA: NUNCA use 〜さん (-san) para falar de si mesmo! Dizer \"Watashi wa Rafael-san desu\" soa estranho e pretensioso. Na língua japonesa, os honoríficos existem para elevar o outro, enquanto você mantém uma postura de humildade (Kenjou)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Diálogos do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Termo em Hiragana",
+            "Romaji",
+            "Significado em Português"
+          ],
+          "rows": [
+            [
+              "せんせい",
+              "sensei",
+              "Professor / Mestre / Médico"
+            ],
+            [
+              "いしゃ",
+              "isha",
+              "Médico"
+            ],
+            [
+              "かいしゃいん",
+              "kaishain",
+              "Funcionário de empresa"
+            ],
+            [
+              "はい",
+              "hai",
+              "Sim"
+            ],
+            [
+              "いいえ",
+              "iie",
+              "Não"
+            ],
+            [
+              "あなた",
+              "anata",
+              "Você (costuma-se preferir usar o sobrenome + -san)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "— たなかさん は がくせい です か。 (Tanaka-san wa gakusei desu ka. — O Sr. Tanaka é estudante?) — いいえ、がくせい じゃ ありません。せんせい です。 (Iie, gakusei ja arimasen. Sensei desu. — Não, não é estudante. É professor.)"
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "— アメリカじん です か。 (Amerika-jin desu ka. — Você é americano?) — いいえ、アメリカじん じゃ ありません。ブラジルじん です。 (Iie, Amerika-jin ja arimasen. Burajiru-jin desu. — Não, não sou americano. Sou brasileiro.)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Arte de Evitar o \"Não\" Direto (Chotto... ちょっと…)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a preservação da harmonia coletiva (Wa - 和) orienta as relações interpessoais. Dizer um \"Não\" direto e seco (いいえ / Iie) para recusar um convite, oferta ou solicitação é percebido como rude ou confrontativo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A recusa indireta: Em vez de dizer \"Não posso ir\" ou \"Não quero\", o falante nativo costuma hesitar, inclinar a cabeça levemente para o lado, às vezes colocar a mão na nuca e dizer: ちょっと… (Chotto... = \"É um pouco... [complicado / inconveniente]\").",
+            "A compreensão mútua: O interlocutor entende imediatamente que aquilo representa uma recusa polida e não insiste mais. Essa capacidade de ler as entrelinhas e a linguagem corporal é chamada de Kuuki o yomu (空気を読む - \"ler o ar\")."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Fluidez: Leia em voz alta os diálogos da seção 5, prestando atenção na entonação ascendente da partícula か.",
+            "Transformação de Frases: Transforme a frase afirmativa わたし は かいしゃいん です。 (Eu sou funcionário de empresa) na sua forma negativa polida em japonês: わたし は かいしゃいん じゃ ありません。 (ou では ありません)",
+            "Formulação de Pergunta: Como você perguntaria de forma educada se a pessoa à sua frente é japonesa? にほんじん です か。 (ou [Nome da pessoa]-san wa nihonjin desu ka?)"
+          ]
+        }
+      ]
+    }
+  ]
+}

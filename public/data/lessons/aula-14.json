@@ -1,0 +1,485 @@
+{
+  "id": 14,
+  "slug": "aula-14",
+  "moduleId": 2,
+  "moduleTitle": "Primeiros Passos e Etiqueta de Viagem",
+  "jlpt": "N5",
+  "title": "Saudações Cotidianas (Aisatsu 挨拶), Expressões de Sobrevivência & A Filosofia de よろしく お願い します",
+  "summary": "Depois de consolidar o Hiragana e o Katakana no Módulo 1, entramos na linguagem falada e nas interações sociais reais. No Japão, o cumprimento (Aisatsu) não é apenas educação bási…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "おはよう ございます",
+      "romaji": "Ohayou gozaimasu",
+      "pt": "Bom dia (utilizado até ~11h)",
+      "note": "Polido padrão (com estranhos, lojas e trabalho). A forma curta おはよう (Ohayou) é restrita a amigos e familiares íntimos."
+    },
+    {
+      "jp": "こんにちは",
+      "romaji": "Konnichiwa",
+      "pt": "Boa tarde / Olá (a partir das 11h até o entardecer)",
+      "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa é escrito com o caractere は (resquício histórico de partícula)."
+    },
+    {
+      "jp": "こんばんは",
+      "romaji": "Konbanwa",
+      "pt": "Boa noite (ao encontrar alguém após o anoitecer)",
+      "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa também é escrito com は."
+    },
+    {
+      "jp": "おやすみなさい",
+      "romaji": "Oyasuminasai",
+      "pt": "Boa noite (ao se despedir para dormir)",
+      "note": "Polido padrão. A forma casual para pessoas íntimas é apenas おやすみ (Oyasumi)."
+    },
+    {
+      "jp": "じゃ、また (Ja, mata) / また ね",
+      "romaji": "Mata ne",
+      "pt": "\"Até mais / Até logo\" (o formato padrão casual entre amigos)."
+    },
+    {
+      "jp": "ありがとう ございます",
+      "romaji": "Arigatou gozaimasu",
+      "pt": "Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada)."
+    },
+    {
+      "jp": "すみません",
+      "romaji": "Sumimasen",
+      "pt": "A palavra mais versátil do Japão:"
+    },
+    {
+      "jp": "ごめんなさい",
+      "romaji": "Gomen nasai",
+      "pt": "Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen)."
+    },
+    {
+      "jp": "どうぞ",
+      "romaji": "Douzo",
+      "pt": "Por favor / Fique à vontade (ao oferecer um assento, dar passagem na porta ou servir algo)."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-14-s0",
+      "kind": "abertura",
+      "title": "Saudações Cotidianas (Aisatsu 挨拶), Expressões de Sobrevivência & A Filosofia de よろしく お願い します",
+      "lead": "Depois de consolidar o Hiragana e o Katakana no Módulo 1, entramos na linguagem falada e nas interações sociais reais. No Japão, o cumprimento (Aisatsu) não é apenas educação básica; é a base da coesão e harmonia social (Wa - 和).",
+      "previewItems": [
+        {
+          "jp": "おはよう ございます",
+          "romaji": "Ohayou gozaimasu",
+          "pt": "Bom dia (utilizado até ~11h)",
+          "note": "Polido padrão (com estranhos, lojas e trabalho). A forma curta おはよう (Ohayou) é restrita a amigos e familiares íntimos."
+        },
+        {
+          "jp": "こんにちは",
+          "romaji": "Konnichiwa",
+          "pt": "Boa tarde / Olá (a partir das 11h até o entardecer)",
+          "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa é escrito com o caractere は (resquício histórico de partícula)."
+        },
+        {
+          "jp": "こんばんは",
+          "romaji": "Konbanwa",
+          "pt": "Boa noite (ao encontrar alguém após o anoitecer)",
+          "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa também é escrito com は."
+        },
+        {
+          "jp": "おやすみなさい",
+          "romaji": "Oyasuminasai",
+          "pt": "Boa noite (ao se despedir para dormir)",
+          "note": "Polido padrão. A forma casual para pessoas íntimas é apenas おやすみ (Oyasumi)."
+        },
+        {
+          "jp": "じゃ、また (Ja, mata) / また ね",
+          "romaji": "Mata ne",
+          "pt": "\"Até mais / Até logo\" (o formato padrão casual entre amigos)."
+        },
+        {
+          "jp": "ありがとう ございます",
+          "romaji": "Arigatou gozaimasu",
+          "pt": "Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada)."
+        }
+      ]
+    },
+    {
+      "id": "aula-14-sec-0",
+      "kind": "tabela",
+      "title": "As Quatro Saudações Fundamentais do Dia",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão em Kana",
+            "Romaji",
+            "Tradução / Uso",
+            "Nível de Polidez"
+          ],
+          "rows": [
+            [
+              "おはよう ございます",
+              "Ohayou gozaimasu",
+              "Bom dia (utilizado até ~11h)",
+              "Polido padrão (com estranhos, lojas e trabalho). A forma curta おはよう (Ohayou) é restrita a amigos e familiares íntimos."
+            ],
+            [
+              "こんにちは",
+              "Konnichiwa",
+              "Boa tarde / Olá (a partir das 11h até o entardecer)",
+              "Polido geral. ⚠️ Atenção à escrita: O som final wa é escrito com o caractere は (resquício histórico de partícula)."
+            ],
+            [
+              "こんばんは",
+              "Konbanwa",
+              "Boa noite (ao encontrar alguém após o anoitecer)",
+              "Polido geral. ⚠️ Atenção à escrita: O som final wa também é escrito com は."
+            ],
+            [
+              "おやすみなさい",
+              "Oyasuminasai",
+              "Boa noite (ao se despedir para dormir)",
+              "Polido padrão. A forma casual para pessoas íntimas é apenas おやすみ (Oyasumi)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-sec-1",
+      "kind": "conceito",
+      "title": "Como se Despedir no Mundo Real (O Mito do Sayounara)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um dos maiores equívocos de estrangeiros é usar さようなら (Sayounara) para qualquer despedida:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "さようなら (Sayounara): Possui um peso emocional equivalente a \"Adeus\" (quando você não verá a pessoa por muito tempo ou talvez nunca mais). Não é usado entre amigos ou colegas de trabalho ao final do dia.",
+            "じゃ、また (Ja, mata) / また ね (Mata ne): \"Até mais / Até logo\" (o formato padrão casual entre amigos).",
+            "しつれい します (Shitsurei shimasu): Literalmente \"estou cometendo uma indelicadeza\". É a forma polida utilizada para se despedir em ambientes de trabalho, ao sair de uma sala ou ao encerrar uma ligação telefônica."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-sec-2",
+      "kind": "conceito",
+      "title": "As Expressões Universais de Sobrevivência",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ありがとう ございます (Arigatou gozaimasu) = Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada).",
+            "すみません (Sumimasen) = A palavra mais versátil do Japão:",
+            "Com licença (para passar na multidão ou abrir caminho).",
+            "Por favor (para chamar a atenção do garçom no restaurante).",
+            "Desculpe-me (por esbarrar em alguém ou causar um pequeno transtorno).",
+            "Muito obrigado (ao agradecer alguém por um favor que deu trabalho à pessoa).",
+            "ごめんなさい (Gomen nasai) = Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).",
+            "どうぞ (Douzo) = Por favor / Fique à vontade (ao oferecer um assento, dar passagem na porta ou servir algo)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-sec-3",
+      "kind": "conceito",
+      "title": "A Filosofia de よろしく お願い します (Yoroshiku Onegai Shimasu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esta é uma das expressões mais profundas e intraduzíveis da cultura japonesa:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Significado essencial: \"Por favor, cuide bem de mim\", \"Conto com a sua cooperação e benevolência\" ou \"Seja gentil comigo\".",
+            "Onde e quando usar:",
+            "Ao se apresentar a alguém: Equivale ao nosso \"Muito prazer em conhecê-lo\".",
+            "Ao delegar ou pedir um favor/serviço: Ao entregar a mala no hotel, pedir uma corrida ao taxista ou solicitar uma informação no balcão.",
+            "Ao iniciar uma parceria: No trabalho, em treinos de artes marciais ou novos projetos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: Por que Japoneses Dizem Sumimasen para Agradecer?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao receber ajuda de um desconhecido (como alguém que recolhe algo que você deixou cair na rua ou segura o elevador), você ouvirá frequentemente すみません (Sumimasen) em vez de Arigatou gozaimasu:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A mentalidade do Meiwaku (迷惑 - não incomodar o próximo): Na cultura japonesa, fazer alguém despender tempo e energia para ajudá-lo gera uma sensação de ter \"incomodado\" aquela pessoa.",
+            "O significado duplo: Ao dizer Sumimasen, o falante expressa: \"Peço desculpas por tê-lo feito se incomodar por minha causa, e sou profundamente grato pelo seu gesto\". É o ápice da cortesia interpessoal japonesa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l14-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "こんにちは",
+        "promptRomaji": "Konnichiwa",
+        "options": [
+          "A palavra mais versátil do Japão:",
+          "Boa tarde / Olá (a partir das 11h até o entardecer)",
+          "Boa noite (ao se despedir para dormir)",
+          "\"Até mais / Até logo\" (o formato padrão casual entre amigos)."
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! こんにちは (Konnichiwa) corresponde a \"Boa tarde / Olá (a partir das 11h até o entardecer)\".",
+        "feedbackWrong": "Quase! こんにちは (Konnichiwa) significa \"Boa tarde / Olá (a partir das 11h até o entardecer)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-14-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l14-q2",
+        "question": "Como se escreve em japonês: \"A palavra mais versátil do Japão:\"?",
+        "options": [
+          "じゃ、また (Ja, mata) / また ね",
+          "おはよう ございます",
+          "すみません",
+          "こんばんは"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"A palavra mais versátil do Japão:\" se escreve すみません (Sumimasen).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"A palavra mais versátil do Japão:\" é すみません (Sumimasen)."
+      }
+    },
+    {
+      "id": "aula-14-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l14-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "こんばんは",
+        "options": [
+          "Ohayou gozaimasu",
+          "Mata ne",
+          "Douzo",
+          "Konbanwa"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! こんばんは se lê \"Konbanwa\" (Boa noite (ao encontrar alguém após o anoitecer)).",
+        "feedbackWrong": "Atenção à leitura: こんばんは se pronuncia \"Konbanwa\" (Boa noite (ao encontrar alguém após o anoitecer))."
+      }
+    },
+    {
+      "id": "aula-14-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l14-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ごめんなさい",
+        "promptRomaji": "Gomen nasai",
+        "options": [
+          "Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen…",
+          "Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada).",
+          "Boa noite (ao encontrar alguém após o anoitecer)",
+          "A palavra mais versátil do Japão:"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ごめんなさい (Gomen nasai) corresponde a \"Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).\".",
+        "feedbackWrong": "Quase! ごめんなさい (Gomen nasai) significa \"Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-14-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 14 e adicionou 9 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "おはよう ございます",
+          "romaji": "Ohayou gozaimasu",
+          "pt": "Bom dia (utilizado até ~11h)",
+          "note": "Polido padrão (com estranhos, lojas e trabalho). A forma curta おはよう (Ohayou) é restrita a amigos e familiares íntimos."
+        },
+        {
+          "jp": "こんにちは",
+          "romaji": "Konnichiwa",
+          "pt": "Boa tarde / Olá (a partir das 11h até o entardecer)",
+          "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa é escrito com o caractere は (resquício histórico de partícula)."
+        },
+        {
+          "jp": "こんばんは",
+          "romaji": "Konbanwa",
+          "pt": "Boa noite (ao encontrar alguém após o anoitecer)",
+          "note": "Polido geral. ⚠️ Atenção à escrita: O som final wa também é escrito com は."
+        },
+        {
+          "jp": "おやすみなさい",
+          "romaji": "Oyasuminasai",
+          "pt": "Boa noite (ao se despedir para dormir)",
+          "note": "Polido padrão. A forma casual para pessoas íntimas é apenas おやすみ (Oyasumi)."
+        },
+        {
+          "jp": "じゃ、また (Ja, mata) / また ね",
+          "romaji": "Mata ne",
+          "pt": "\"Até mais / Até logo\" (o formato padrão casual entre amigos)."
+        },
+        {
+          "jp": "ありがとう ございます",
+          "romaji": "Arigatou gozaimasu",
+          "pt": "Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada)."
+        },
+        {
+          "jp": "すみません",
+          "romaji": "Sumimasen",
+          "pt": "A palavra mais versátil do Japão:"
+        },
+        {
+          "jp": "ごめんなさい",
+          "romaji": "Gomen nasai",
+          "pt": "Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "As Quatro Saudações Fundamentais do Dia",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão em Kana",
+            "Romaji",
+            "Tradução / Uso",
+            "Nível de Polidez"
+          ],
+          "rows": [
+            [
+              "おはよう ございます",
+              "Ohayou gozaimasu",
+              "Bom dia (utilizado até ~11h)",
+              "Polido padrão (com estranhos, lojas e trabalho). A forma curta おはよう (Ohayou) é restrita a amigos e familiares íntimos."
+            ],
+            [
+              "こんにちは",
+              "Konnichiwa",
+              "Boa tarde / Olá (a partir das 11h até o entardecer)",
+              "Polido geral. ⚠️ Atenção à escrita: O som final wa é escrito com o caractere は (resquício histórico de partícula)."
+            ],
+            [
+              "こんばんは",
+              "Konbanwa",
+              "Boa noite (ao encontrar alguém após o anoitecer)",
+              "Polido geral. ⚠️ Atenção à escrita: O som final wa também é escrito com は."
+            ],
+            [
+              "おやすみなさい",
+              "Oyasuminasai",
+              "Boa noite (ao se despedir para dormir)",
+              "Polido padrão. A forma casual para pessoas íntimas é apenas おやすみ (Oyasumi)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como se Despedir no Mundo Real (O Mito do Sayounara)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um dos maiores equívocos de estrangeiros é usar さようなら (Sayounara) para qualquer despedida:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "さようなら (Sayounara): Possui um peso emocional equivalente a \"Adeus\" (quando você não verá a pessoa por muito tempo ou talvez nunca mais). Não é usado entre amigos ou colegas de trabalho ao final do dia.",
+            "じゃ、また (Ja, mata) / また ね (Mata ne): \"Até mais / Até logo\" (o formato padrão casual entre amigos).",
+            "しつれい します (Shitsurei shimasu): Literalmente \"estou cometendo uma indelicadeza\". É a forma polida utilizada para se despedir em ambientes de trabalho, ao sair de uma sala ou ao encerrar uma ligação telefônica."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "As Expressões Universais de Sobrevivência",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ありがとう ございます (Arigatou gozaimasu) = Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada).",
+            "すみません (Sumimasen) = A palavra mais versátil do Japão:",
+            "Com licença (para passar na multidão ou abrir caminho).",
+            "Por favor (para chamar a atenção do garçom no restaurante).",
+            "Desculpe-me (por esbarrar em alguém ou causar um pequeno transtorno).",
+            "Muito obrigado (ao agradecer alguém por um favor que deu trabalho à pessoa).",
+            "ごめんなさい (Gomen nasai) = Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).",
+            "どうぞ (Douzo) = Por favor / Fique à vontade (ao oferecer um assento, dar passagem na porta ou servir algo)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Filosofia de よろしく お願い します (Yoroshiku Onegai Shimasu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esta é uma das expressões mais profundas e intraduzíveis da cultura japonesa:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Significado essencial: \"Por favor, cuide bem de mim\", \"Conto com a sua cooperação e benevolência\" ou \"Seja gentil comigo\".",
+            "Onde e quando usar:",
+            "Ao se apresentar a alguém: Equivale ao nosso \"Muito prazer em conhecê-lo\".",
+            "Ao delegar ou pedir um favor/serviço: Ao entregar a mala no hotel, pedir uma corrida ao taxista ou solicitar uma informação no balcão.",
+            "Ao iniciar uma parceria: No trabalho, em treinos de artes marciais ou novos projetos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: Por que Japoneses Dizem Sumimasen para Agradecer?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao receber ajuda de um desconhecido (como alguém que recolhe algo que você deixou cair na rua ou segura o elevador), você ouvirá frequentemente すみません (Sumimasen) em vez de Arigatou gozaimasu:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A mentalidade do Meiwaku (迷惑 - não incomodar o próximo): Na cultura japonesa, fazer alguém despender tempo e energia para ajudá-lo gera uma sensação de ter \"incomodado\" aquela pessoa.",
+            "O significado duplo: Ao dizer Sumimasen, o falante expressa: \"Peço desculpas por tê-lo feito se incomodar por minha causa, e sou profundamente grato pelo seu gesto\". É o ápice da cortesia interpessoal japonesa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Pronúncia: Leia em voz alta:",
+            "おはよう ございます",
+            "こんにちは",
+            "こんばんは",
+            "すみません",
+            "よろしく おねがい します",
+            "Atenção Ortográfica: Com qual caractere do Hiragana se escreve o som final wa das palavras Konnichiwa e Konbanwa?",
+            "Aplicação Prática no Cotidiano: Em qual situação você deve preferir dizer しつれい します (Shitsurei shimasu) em vez de さようなら (Sayounara)?"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,766 @@
+{
+  "id": 40,
+  "slug": "aula-40",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Direções Cardeais, Entradas e Movimentos (東, 西, 南, 北, 出, 入) & Revisão Geral N5",
+  "summary": "Com esta aula, fechamos com chave de ouro o Módulo 7 e concluímos toda a Fase 1 (Nível N5 — Fundamentos Essenciais)! Hoje aprenderemos os 6 Kanjis que orientam direções cardeais,…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "東",
+      "romaji": "higashi",
+      "pt": "Leste"
+    },
+    {
+      "jp": "東京",
+      "romaji": "Toukyou",
+      "pt": "Tóquio (literalmente \"Capital do Leste\": 東 + 京)"
+    },
+    {
+      "jp": "東口",
+      "romaji": "higashiguchi",
+      "pt": "Saída Leste (em estações de trem!)"
+    },
+    {
+      "jp": "関東",
+      "romaji": "Kantou",
+      "pt": "Região de Kanto (região metropolitana de Tóquio)"
+    },
+    {
+      "jp": "西",
+      "romaji": "nishi",
+      "pt": "Oeste"
+    },
+    {
+      "jp": "西口",
+      "romaji": "nishiguchi",
+      "pt": "Saída Oeste"
+    },
+    {
+      "jp": "関西",
+      "romaji": "Kansai",
+      "pt": "Região de Kansai (região de Osaka, Kyoto e Nara)"
+    },
+    {
+      "jp": "西洋",
+      "romaji": "seiyou",
+      "pt": "Ocidente / Mundo ocidental"
+    },
+    {
+      "jp": "南",
+      "romaji": "minami",
+      "pt": "Sul"
+    },
+    {
+      "jp": "南口",
+      "romaji": "minamiguchi",
+      "pt": "Saída Sul"
+    },
+    {
+      "jp": "南米",
+      "romaji": "Nanbei",
+      "pt": "América do Sul (Sul 南 + América 米)"
+    },
+    {
+      "jp": "東南アジア",
+      "romaji": "Tounan Ajia",
+      "pt": "Sudeste Asiático"
+    },
+    {
+      "jp": "北",
+      "romaji": "kita",
+      "pt": "Norte"
+    },
+    {
+      "jp": "北口",
+      "romaji": "kitaguchi",
+      "pt": "Saída Norte"
+    },
+    {
+      "jp": "北海道",
+      "romaji": "Hokkaidou",
+      "pt": "Hokkaido (literalmente \"Circuito do Mar do Norte\")"
+    },
+    {
+      "jp": "東北",
+      "romaji": "Touhoku",
+      "pt": "Região Nordeste do Japão"
+    },
+    {
+      "jp": "出る / 出ます",
+      "romaji": "deru / demasu",
+      "pt": "Sair (intransitivo: sair de um lugar)"
+    },
+    {
+      "jp": "出す / 出します",
+      "romaji": "dasu / dashimasu",
+      "pt": "Tirar para fora / Enviar / Entregar (transitivo)"
+    },
+    {
+      "jp": "出口",
+      "romaji": "deguchi",
+      "pt": "Saída (Sair 出 + Boca 口)"
+    },
+    {
+      "jp": "出発",
+      "romaji": "shuppatsu",
+      "pt": "Partida / Embarque (em aeroportos e estações)"
+    },
+    {
+      "jp": "入る / 入ります",
+      "romaji": "hairu / hairimasu",
+      "pt": "Entrar (⚠️ atenção: apesar de terminar em -iru, é Grupo 1 Godan!)"
+    },
+    {
+      "jp": "入れる / 入れます",
+      "romaji": "ireru / iremasu",
+      "pt": "Colocar dentro (Grupo 2 Ichidan)"
+    },
+    {
+      "jp": "入口",
+      "romaji": "iriguchi",
+      "pt": "Entrada (Entrar 入 + Boca 口)"
+    },
+    {
+      "jp": "入学",
+      "romaji": "nyuugaku",
+      "pt": "Ingresso escolar / Matrícula"
+    },
+    {
+      "jp": "中央口",
+      "romaji": "Chuuouguchi",
+      "pt": "Saída Central"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-40-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Direções Cardeais, Entradas e Movimentos (東, 西, 南, 北, 出, 入) & Revisão Geral N5",
+      "lead": "Com esta aula, fechamos com chave de ouro o Módulo 7 e concluímos toda a Fase 1 (Nível N5 — Fundamentos Essenciais)! Hoje aprenderemos os 6 Kanjis que orientam direções cardeais, regiões geográficas e acessos em qualquer lugar do Japão, al…",
+      "previewItems": [
+        {
+          "jp": "東",
+          "romaji": "higashi",
+          "pt": "Leste"
+        },
+        {
+          "jp": "東京",
+          "romaji": "Toukyou",
+          "pt": "Tóquio (literalmente \"Capital do Leste\": 東 + 京)"
+        },
+        {
+          "jp": "東口",
+          "romaji": "higashiguchi",
+          "pt": "Saída Leste (em estações de trem!)"
+        },
+        {
+          "jp": "関東",
+          "romaji": "Kantou",
+          "pt": "Região de Kanto (região metropolitana de Tóquio)"
+        },
+        {
+          "jp": "西",
+          "romaji": "nishi",
+          "pt": "Oeste"
+        },
+        {
+          "jp": "西口",
+          "romaji": "nishiguchi",
+          "pt": "Saída Oeste"
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-0",
+      "kind": "conceito",
+      "title": "Os 4 Pontos Cardeais em Kanjis: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "東 (Leste / Oriente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa o Sol (日) nascendo atrás de uma árvore (木), exatamente na direção do amanhecer no Leste.",
+            "Número de Traços: 8 traços (traço horizontal superior ➔ caixa de 日 no centro ➔ traço vertical central cortando tudo ➔ perna esquerda e perna direita na base).",
+            "Leitura On'yomi: TOU",
+            "Leitura Kun'yomi: higashi",
+            "Vocabulário Prático:",
+            "東 (higashi) = Leste",
+            "東京 (Toukyou) = Tóquio (literalmente \"Capital do Leste\": 東 + 京)",
+            "東口 (higashiguchi) = Saída Leste (em estações de trem!)",
+            "関東 (Kantou) = Região de Kanto (região metropolitana de Tóquio)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "西 (Oeste / Ocidente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um pássaro pousando em seu ninho ao entardecer, momento em que o sol se põe no Oeste.",
+            "Número de Traços: 6 traços (traço horizontal superior ➔ barra esquerda ➔ topo dobrando à direita ➔ dois traços internos ➔ fechamento da base).",
+            "Leitura On'yomi: SEI, SAI",
+            "Leitura Kun'yomi: nishi",
+            "Vocabulário Prático:",
+            "西 (nishi) = Oeste",
+            "西口 (nishiguchi) = Saída Oeste",
+            "関西 (Kansai) = Região de Kansai (região de Osaka, Kyoto e Nara)",
+            "西洋 (seiyou) = Ocidente / Mundo ocidental"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "南 (Sul)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma tenda aberta ou planta crescendo vigorosamente voltada para o calor do Sul.",
+            "Número de Traços: 9 traços (traço horizontal superior ➔ vertical central ➔ moldura externa ➔ dois pontos internos e cruz interna).",
+            "Leitura On'yomi: NAN",
+            "Leitura Kun'yomi: minami",
+            "Vocabulário Prático:",
+            "南 (minami) = Sul",
+            "南口 (minamiguchi) = Saída Sul",
+            "南米 (Nanbei) = América do Sul (Sul 南 + América 米)",
+            "東南アジア (Tounan Ajia) = Sudeste Asiático"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "北 (Norte)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra duas pessoas sentadas de costas uma para a outra protegendo-se do vento frio que sopra do Norte.",
+            "Número de Traços: 5 traços (vertical esquerda e dois horizontais curtos à esquerda ➔ traço curvo e vertical com gancho à direita).",
+            "Leitura On'yomi: HOKU",
+            "Leitura Kun'yomi: kita",
+            "Vocabulário Prático:",
+            "北 (kita) = Norte",
+            "北口 (kitaguchi) = Saída Norte",
+            "北海道 (Hokkaidou) = Hokkaido (literalmente \"Circuito do Mar do Norte\")",
+            "東北 (Touhoku) = Região Nordeste do Japão"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-1",
+      "kind": "tabela",
+      "title": "Resumo dos Pontos Cardeais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "On'yomi",
+            "Kun'yomi",
+            "Exemplo Chave"
+          ],
+          "rows": [
+            [
+              "東",
+              "Leste",
+              "TOU",
+              "higashi",
+              "東京 (Toukyou)"
+            ],
+            [
+              "西",
+              "Oeste",
+              "SEI / SAI",
+              "nishi",
+              "関西 (Kansai)"
+            ],
+            [
+              "南",
+              "Sul",
+              "NAN",
+              "minami",
+              "南 (minami)"
+            ],
+            [
+              "北",
+              "Norte",
+              "HOKU",
+              "kita",
+              "北海道 (Hokkaidou)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-2",
+      "kind": "conceito",
+      "title": "Os 2 Kanjis de Movimento de Entrada e Saída",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "出 (Sair / Partir / Colocar para fora)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um broto emergindo da terra ou duas montanhas saindo uma de dentro da outra para o exterior.",
+            "Número de Traços: 5 traços (vertical central longo ➔ curva esquerda fechando em U quadrado ➔ curva inferior fechando).",
+            "Leitura On'yomi: SHUTSU",
+            "Leitura Kun'yomi: de(ru), da(su)",
+            "Vocabulário Prático:",
+            "出る / 出ます (deru / demasu) = Sair (intransitivo: sair de um lugar)",
+            "出す / 出します (dasu / dashimasu) = Tirar para fora / Enviar / Entregar (transitivo)",
+            "出口 (deguchi) = Saída (Sair 出 + Boca 口)",
+            "出発 (shuppatsu) = Partida / Embarque (em aeroportos e estações)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "入 (Entrar / Inserir / Colocar para dentro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a ponta de uma flecha ou raízes penetrando para dentro da terra.",
+            "⚠️ Atenção Visual Crítica (人 vs 入): No Kanji de pessoa (人), o traço da esquerda é o que vem do topo e apoia o da direita. No Kanji de entrar (入), o traço da direita é o que começa no topo mais alto e cobre o da esquerda!",
+            "Número de Traços: 2 traços (traço curto diagonal esquerdo ➔ traço longo diagonal direito começando no topo).",
+            "Leitura On'yomi: NYUU",
+            "Leitura Kun'yomi: hai(ru), i(reru)",
+            "Vocabulário Prático:",
+            "入る / 入ります (hairu / hairimasu) = Entrar (⚠️ atenção: apesar de terminar em -iru, é Grupo 1 Godan!)",
+            "入れる / 入れます (ireru / iremasu) = Colocar dentro (Grupo 2 Ichidan)",
+            "入口 (iriguchi) = Entrada (Entrar 入 + Boca 口)",
+            "入学 (nyuugaku) = Ingresso escolar / Matrícula"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-3",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Orientação Urbana",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "東京駅 の 東口 から 出ます。 Toukyou-eki no higashiguchi kara demasu. ➔ Vou sair pela Saída Leste da Estação de Tóquio.",
+            "入口 は あちら です。 Iriguchi wa achira desu. ➔ A entrada é por ali.",
+            "来年、北海道 へ 旅行 に 行きたい です。 Rainen, Hokkaidou e ryokou ni ikitai desu. ➔ Ano que vem quero viajar para Hokkaido.",
+            "この 箱 の 中 に 本 を 入れました。 Kono hako no naka ni hon o iremashita. ➔ Coloquei o livro dentro desta caixa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: Navegando pelas Saídas Cardeais (Deguchi 出口) nas Estações",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Sistema Cardeal das Grandes Estações: Estações gigantescas como Shinjuku, Shibuya, Tóquio e Kyoto possuem dezenas de plataformas e corredores subterrâneos. As saídas principais são identificadas justamente pelos 4 pontos cardeais seguidos de 口 (guchi = boca/saída):",
+            "東口 (Higashiguchi): Saída Leste",
+            "西口 (Nishiguchi): Saída Oeste",
+            "南口 (Minamiguchi): Saída Sul",
+            "北口 (Kitaguchi): Saída Norte",
+            "中央口 (Chuuouguchi): Saída Central",
+            "Fluxo Disciplinado: Nas placas de 入口 (Iriguchi) e 出口 (Deguchi) de lojas, santuários e vagões de trem, os japoneses respeitam rigorosamente a mão indicada para evitar choques em horários de pico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-sec-5",
+      "kind": "conceito",
+      "title": "🏆 Revisão Geral da Fase 1 (Nível N5 Concluído!)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao completar estas 40 aulas, você construiu toda a base estrutural do japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Escrita e Fonética: Hiragana completo, Katakana completo (incluindo Youon, Sokuon e adaptações ocidentais) e ~40 Kanjis essenciais do N5 com leituras On'yomi e Kun'yomi.",
+            "Gramática Fundamental: Partículas (は, が, を, に, で, へ, の, と, も, か, から, まで), demonstrativos (Ko-So-A-Do), os 3 grupos verbais na forma polida (〜ます), adjetivos-I e adjetivos-Na no presente/passado/negativo, preferências (好き/上手) e desejos (〜たい/ほしい).",
+            "Imersão Cultural: Etiqueta de reverência (Ojigi), transporte público, restaurantes (Izakaya/Konbini), banhos termais (Onsen), Hanami, templos/santuários e dinâmica social Uchi-Soto."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Na próxima aula, inauguraremos oficialmente a Fase 2: Nível N4 — Intermediário Inicial, começando pelo domínio da poderosa Forma Te 〜て!)"
+        }
+      ]
+    },
+    {
+      "id": "aula-40-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l40-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "東京",
+        "promptRomaji": "Toukyou",
+        "options": [
+          "Oeste",
+          "Leste",
+          "Saída Leste (em estações de trem!)",
+          "Tóquio (literalmente \"Capital do Leste\": 東 + 京)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 東京 (Toukyou) corresponde a \"Tóquio (literalmente \"Capital do Leste\": 東 + 京)\".",
+        "feedbackWrong": "Quase! 東京 (Toukyou) significa \"Tóquio (literalmente \"Capital do Leste\": 東 + 京)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-40-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l40-q2",
+        "question": "Como se escreve em japonês: \"Região de Kanto (região metropolitana de Tóquio)\"?",
+        "options": [
+          "南米",
+          "南口",
+          "関東",
+          "東口"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Região de Kanto (região metropolitana de Tóquio)\" se escreve 関東 (Kantou).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Região de Kanto (região metropolitana de Tóquio)\" é 関東 (Kantou)."
+      }
+    },
+    {
+      "id": "aula-40-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l40-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "出口",
+        "options": [
+          "Toukyou",
+          "deguchi",
+          "minamiguchi",
+          "Tounan Ajia"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 出口 se lê \"deguchi\" (Saída (Sair 出 + Boca 口)).",
+        "feedbackWrong": "Atenção à leitura: 出口 se pronuncia \"deguchi\" (Saída (Sair 出 + Boca 口))."
+      }
+    },
+    {
+      "id": "aula-40-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l40-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "西口",
+        "promptRomaji": "nishiguchi",
+        "options": [
+          "Saída Oeste",
+          "Leste",
+          "Saída (Sair 出 + Boca 口)",
+          "Saída Leste (em estações de trem!)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 西口 (nishiguchi) corresponde a \"Saída Oeste\".",
+        "feedbackWrong": "Quase! 西口 (nishiguchi) significa \"Saída Oeste\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-40-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 40 e adicionou 25 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "東",
+          "romaji": "higashi",
+          "pt": "Leste"
+        },
+        {
+          "jp": "東京",
+          "romaji": "Toukyou",
+          "pt": "Tóquio (literalmente \"Capital do Leste\": 東 + 京)"
+        },
+        {
+          "jp": "東口",
+          "romaji": "higashiguchi",
+          "pt": "Saída Leste (em estações de trem!)"
+        },
+        {
+          "jp": "関東",
+          "romaji": "Kantou",
+          "pt": "Região de Kanto (região metropolitana de Tóquio)"
+        },
+        {
+          "jp": "西",
+          "romaji": "nishi",
+          "pt": "Oeste"
+        },
+        {
+          "jp": "西口",
+          "romaji": "nishiguchi",
+          "pt": "Saída Oeste"
+        },
+        {
+          "jp": "関西",
+          "romaji": "Kansai",
+          "pt": "Região de Kansai (região de Osaka, Kyoto e Nara)"
+        },
+        {
+          "jp": "西洋",
+          "romaji": "seiyou",
+          "pt": "Ocidente / Mundo ocidental"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 4 Pontos Cardeais em Kanjis: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "東 (Leste / Oriente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa o Sol (日) nascendo atrás de uma árvore (木), exatamente na direção do amanhecer no Leste.",
+            "Número de Traços: 8 traços (traço horizontal superior ➔ caixa de 日 no centro ➔ traço vertical central cortando tudo ➔ perna esquerda e perna direita na base).",
+            "Leitura On'yomi: TOU",
+            "Leitura Kun'yomi: higashi",
+            "Vocabulário Prático:",
+            "東 (higashi) = Leste",
+            "東京 (Toukyou) = Tóquio (literalmente \"Capital do Leste\": 東 + 京)",
+            "東口 (higashiguchi) = Saída Leste (em estações de trem!)",
+            "関東 (Kantou) = Região de Kanto (região metropolitana de Tóquio)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "西 (Oeste / Ocidente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um pássaro pousando em seu ninho ao entardecer, momento em que o sol se põe no Oeste.",
+            "Número de Traços: 6 traços (traço horizontal superior ➔ barra esquerda ➔ topo dobrando à direita ➔ dois traços internos ➔ fechamento da base).",
+            "Leitura On'yomi: SEI, SAI",
+            "Leitura Kun'yomi: nishi",
+            "Vocabulário Prático:",
+            "西 (nishi) = Oeste",
+            "西口 (nishiguchi) = Saída Oeste",
+            "関西 (Kansai) = Região de Kansai (região de Osaka, Kyoto e Nara)",
+            "西洋 (seiyou) = Ocidente / Mundo ocidental"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "南 (Sul)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma tenda aberta ou planta crescendo vigorosamente voltada para o calor do Sul.",
+            "Número de Traços: 9 traços (traço horizontal superior ➔ vertical central ➔ moldura externa ➔ dois pontos internos e cruz interna).",
+            "Leitura On'yomi: NAN",
+            "Leitura Kun'yomi: minami",
+            "Vocabulário Prático:",
+            "南 (minami) = Sul",
+            "南口 (minamiguchi) = Saída Sul",
+            "南米 (Nanbei) = América do Sul (Sul 南 + América 米)",
+            "東南アジア (Tounan Ajia) = Sudeste Asiático"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "北 (Norte)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra duas pessoas sentadas de costas uma para a outra protegendo-se do vento frio que sopra do Norte.",
+            "Número de Traços: 5 traços (vertical esquerda e dois horizontais curtos à esquerda ➔ traço curvo e vertical com gancho à direita).",
+            "Leitura On'yomi: HOKU",
+            "Leitura Kun'yomi: kita",
+            "Vocabulário Prático:",
+            "北 (kita) = Norte",
+            "北口 (kitaguchi) = Saída Norte",
+            "北海道 (Hokkaidou) = Hokkaido (literalmente \"Circuito do Mar do Norte\")",
+            "東北 (Touhoku) = Região Nordeste do Japão"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Resumo dos Pontos Cardeais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "On'yomi",
+            "Kun'yomi",
+            "Exemplo Chave"
+          ],
+          "rows": [
+            [
+              "東",
+              "Leste",
+              "TOU",
+              "higashi",
+              "東京 (Toukyou)"
+            ],
+            [
+              "西",
+              "Oeste",
+              "SEI / SAI",
+              "nishi",
+              "関西 (Kansai)"
+            ],
+            [
+              "南",
+              "Sul",
+              "NAN",
+              "minami",
+              "南 (minami)"
+            ],
+            [
+              "北",
+              "Norte",
+              "HOKU",
+              "kita",
+              "北海道 (Hokkaidou)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Os 2 Kanjis de Movimento de Entrada e Saída",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "出 (Sair / Partir / Colocar para fora)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um broto emergindo da terra ou duas montanhas saindo uma de dentro da outra para o exterior.",
+            "Número de Traços: 5 traços (vertical central longo ➔ curva esquerda fechando em U quadrado ➔ curva inferior fechando).",
+            "Leitura On'yomi: SHUTSU",
+            "Leitura Kun'yomi: de(ru), da(su)",
+            "Vocabulário Prático:",
+            "出る / 出ます (deru / demasu) = Sair (intransitivo: sair de um lugar)",
+            "出す / 出します (dasu / dashimasu) = Tirar para fora / Enviar / Entregar (transitivo)",
+            "出口 (deguchi) = Saída (Sair 出 + Boca 口)",
+            "出発 (shuppatsu) = Partida / Embarque (em aeroportos e estações)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "入 (Entrar / Inserir / Colocar para dentro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a ponta de uma flecha ou raízes penetrando para dentro da terra.",
+            "⚠️ Atenção Visual Crítica (人 vs 入): No Kanji de pessoa (人), o traço da esquerda é o que vem do topo e apoia o da direita. No Kanji de entrar (入), o traço da direita é o que começa no topo mais alto e cobre o da esquerda!",
+            "Número de Traços: 2 traços (traço curto diagonal esquerdo ➔ traço longo diagonal direito começando no topo).",
+            "Leitura On'yomi: NYUU",
+            "Leitura Kun'yomi: hai(ru), i(reru)",
+            "Vocabulário Prático:",
+            "入る / 入ります (hairu / hairimasu) = Entrar (⚠️ atenção: apesar de terminar em -iru, é Grupo 1 Godan!)",
+            "入れる / 入れます (ireru / iremasu) = Colocar dentro (Grupo 2 Ichidan)",
+            "入口 (iriguchi) = Entrada (Entrar 入 + Boca 口)",
+            "入学 (nyuugaku) = Ingresso escolar / Matrícula"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Orientação Urbana",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "東京駅 の 東口 から 出ます。 Toukyou-eki no higashiguchi kara demasu. ➔ Vou sair pela Saída Leste da Estação de Tóquio.",
+            "入口 は あちら です。 Iriguchi wa achira desu. ➔ A entrada é por ali.",
+            "来年、北海道 へ 旅行 に 行きたい です。 Rainen, Hokkaidou e ryokou ni ikitai desu. ➔ Ano que vem quero viajar para Hokkaido.",
+            "この 箱 の 中 に 本 を 入れました。 Kono hako no naka ni hon o iremashita. ➔ Coloquei o livro dentro desta caixa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: Navegando pelas Saídas Cardeais (Deguchi 出口) nas Estações",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Sistema Cardeal das Grandes Estações: Estações gigantescas como Shinjuku, Shibuya, Tóquio e Kyoto possuem dezenas de plataformas e corredores subterrâneos. As saídas principais são identificadas justamente pelos 4 pontos cardeais seguidos de 口 (guchi = boca/saída):",
+            "東口 (Higashiguchi): Saída Leste",
+            "西口 (Nishiguchi): Saída Oeste",
+            "南口 (Minamiguchi): Saída Sul",
+            "北口 (Kitaguchi): Saída Norte",
+            "中央口 (Chuuouguchi): Saída Central",
+            "Fluxo Disciplinado: Nas placas de 入口 (Iriguchi) e 出口 (Deguchi) de lojas, santuários e vagões de trem, os japoneses respeitam rigorosamente a mão indicada para evitar choques em horários de pico."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🏆 Revisão Geral da Fase 1 (Nível N5 Concluído!)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao completar estas 40 aulas, você construiu toda a base estrutural do japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Escrita e Fonética: Hiragana completo, Katakana completo (incluindo Youon, Sokuon e adaptações ocidentais) e ~40 Kanjis essenciais do N5 com leituras On'yomi e Kun'yomi.",
+            "Gramática Fundamental: Partículas (は, が, を, に, で, へ, の, と, も, か, から, まで), demonstrativos (Ko-So-A-Do), os 3 grupos verbais na forma polida (〜ます), adjetivos-I e adjetivos-Na no presente/passado/negativo, preferências (好き/上手) e desejos (〜たい/ほしい).",
+            "Imersão Cultural: Etiqueta de reverência (Ojigi), transporte público, restaurantes (Izakaya/Konbini), banhos termais (Onsen), Hanami, templos/santuários e dinâmica social Uchi-Soto."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "(Na próxima aula, inauguraremos oficialmente a Fase 2: Nível N4 — Intermediário Inicial, começando pelo domínio da poderosa Forma Te 〜て!)"
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura de Placas de Estação: Identifique para qual saída você está indo ao ler as placas abaixo:",
+            "西口: Person",
+            "南口: Person",
+            "北口: Person",
+            "Diferenciação Visual (人 vs 入): Qual é a diferença de traçado entre 人 (hito = pessoa) e 入 (hairu = entrar)? Person",
+            "Tradução de Frase Completa em Kanji: Leia em voz alta e traduza para o português:",
+            "昨日、大きい 店 に 入りました。: Person"
+          ]
+        }
+      ]
+    }
+  ]
+}

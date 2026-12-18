@@ -1,0 +1,707 @@
+{
+  "id": 23,
+  "slug": "aula-23",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "Verbos de Deslocamento (いく, くる, かえる), As Partículas de Direção へ / に & Meios de Transporte com で",
+  "summary": "Hoje você aprenderá como expressar movimentação no espaço, perguntar e informar destinos e indicar meios de transporte, habilidades vitais para transitar pelo Japão.",
+  "estimatedMinutes": 20,
+  "vocab": [
+    {
+      "jp": "いきます",
+      "romaji": "iku",
+      "pt": "Ir (afastar-se do ponto atual em direção a outro)"
+    },
+    {
+      "jp": "きます",
+      "romaji": "kuru",
+      "pt": "Vir (aproximar-se do ponto onde o falante está)"
+    },
+    {
+      "jp": "かえります",
+      "romaji": "kaeru",
+      "pt": "Voltar / Retornar (ao lar, hotel ou país de origem)"
+    },
+    {
+      "jp": "とうきょう へ いきます。",
+      "romaji": "Toukyou e ikimasu.",
+      "pt": "Vou para Tóquio / Vou rumo a Tóquio."
+    },
+    {
+      "jp": "うち に かえります。",
+      "romaji": "Uchi ni kaerimasu.",
+      "pt": "Volto para casa."
+    },
+    {
+      "jp": "でんしゃ で いきます。",
+      "romaji": "Densha de ikimasu.",
+      "pt": "Vou de trem."
+    },
+    {
+      "jp": "ちかてつ で いきます。",
+      "romaji": "Chikatetsu de ikimasu.",
+      "pt": "Vou de metrô."
+    },
+    {
+      "jp": "バス で きました。",
+      "romaji": "Basu de kimashita.",
+      "pt": "Vim de ônibus."
+    },
+    {
+      "jp": "タクシー で かえります。",
+      "romaji": "Takushii de kaerimasu.",
+      "pt": "Volto de táxi."
+    },
+    {
+      "jp": "しんかんせん で いきます。",
+      "romaji": "Shinkansen de ikimasu.",
+      "pt": "Vou de trem-bala."
+    },
+    {
+      "jp": "ひこうき で きました。",
+      "romaji": "Hikouki de kimashita.",
+      "pt": "Vim de avião."
+    },
+    {
+      "jp": "あるいて いきます。",
+      "romaji": "Aruite ikimasu.",
+      "pt": "Vou a pé / Vou caminhando."
+    },
+    {
+      "jp": "とうきょう",
+      "romaji": "toukyou",
+      "pt": "Tóquio"
+    },
+    {
+      "jp": "きょうと",
+      "romaji": "kyouto",
+      "pt": "Kyoto"
+    },
+    {
+      "jp": "うち / いえ",
+      "romaji": "uchi / ie",
+      "pt": "casa / lar"
+    },
+    {
+      "jp": "でんしゃ",
+      "romaji": "densha",
+      "pt": "trem urbano"
+    },
+    {
+      "jp": "ちかてつ",
+      "romaji": "chikatetsu",
+      "pt": "metrô"
+    },
+    {
+      "jp": "バス",
+      "romaji": "basu",
+      "pt": "ônibus"
+    },
+    {
+      "jp": "タクシー",
+      "romaji": "takushii",
+      "pt": "táxi"
+    },
+    {
+      "jp": "ひこうき",
+      "romaji": "hikouki",
+      "pt": "avião"
+    },
+    {
+      "jp": "しんかんせん",
+      "romaji": "shinkansen",
+      "pt": "trem-bala"
+    },
+    {
+      "jp": "あるいて",
+      "romaji": "aruite",
+      "pt": "a pé"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-23-s0",
+      "kind": "abertura",
+      "title": "Verbos de Deslocamento (いく, くる, かえる), As Partículas de Direção へ / に & Meios de Transporte com で",
+      "lead": "Hoje você aprenderá como expressar movimentação no espaço, perguntar e informar destinos e indicar meios de transporte, habilidades vitais para transitar pelo Japão.",
+      "previewItems": [
+        {
+          "jp": "いきます",
+          "romaji": "iku",
+          "pt": "Ir (afastar-se do ponto atual em direção a outro)"
+        },
+        {
+          "jp": "きます",
+          "romaji": "kuru",
+          "pt": "Vir (aproximar-se do ponto onde o falante está)"
+        },
+        {
+          "jp": "かえります",
+          "romaji": "kaeru",
+          "pt": "Voltar / Retornar (ao lar, hotel ou país de origem)"
+        },
+        {
+          "jp": "とうきょう へ いきます。",
+          "romaji": "Toukyou e ikimasu.",
+          "pt": "Vou para Tóquio / Vou rumo a Tóquio."
+        },
+        {
+          "jp": "うち に かえります。",
+          "romaji": "Uchi ni kaerimasu.",
+          "pt": "Volto para casa."
+        },
+        {
+          "jp": "でんしゃ で いきます。",
+          "romaji": "Densha de ikimasu.",
+          "pt": "Vou de trem."
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-0",
+      "kind": "tabela",
+      "title": "A Tríade Fundamental dos Verbos de Movimento",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os três verbos essenciais para ir, vir e voltar funcionam como o eixo do transporte no idioma:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo no Dicionário",
+            "Romaji",
+            "Grupo Verbal",
+            "Forma Polida (〜ます)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "いく",
+              "iku",
+              "Grupo 1 (Godan)",
+              "いきます (ikimasu)",
+              "Ir (afastar-se do ponto atual em direção a outro)"
+            ],
+            [
+              "くる",
+              "kuru",
+              "Grupo 3 (Irregular)",
+              "きます (kimasu)",
+              "Vir (aproximar-se do ponto onde o falante está)"
+            ],
+            [
+              "かえる",
+              "kaeru",
+              "⚠️ Grupo 1 (Godan)",
+              "かえります (kaerimasu)",
+              "Voltar / Retornar (ao lar, hotel ou país de origem)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção à exceção do verbo かえる (kaeru): Embora termine com o som -eru, ele não pertence ao Grupo 2. É uma exceção histórica clássica que pertence ao Grupo 1 (Godan). Por isso, conjuga-se trocando o ru por ri: かえります (kaerimasu), e nunca \"kaemasu\"."
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-1",
+      "kind": "conceito",
+      "title": "Indicando Destino e Direção: As Partículas へ (e) e に (ni)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para indicar para onde você está indo, usamos as partículas へ ou に imediatamente após o destino:"
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-2",
+      "kind": "conceito",
+      "title": "A Partícula de Direção: へ (pronunciada E)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "⚠️ Atenção à pronúncia: É escrita com o caractere do Hiragana へ (he), mas quando atua como partícula gramatical, é pronunciada estritamente como E.",
+            "Indica a direção / vetor de movimento (\"em direção a\", \"rumo a\"):",
+            "とうきょう へ いきます。 (Toukyou e ikimasu. = Vou para Tóquio / Vou rumo a Tóquio.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-3",
+      "kind": "conceito",
+      "title": "A Partícula de Destino Exato: に (ni)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Foca no ponto final de chegada:",
+            "うち に かえります。 (Uchi ni kaerimasu. = Volto para casa.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-4",
+      "kind": "conceito",
+      "title": "Indicando Meios de Transporte: A Partícula de Instrumento で (de)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula で (de) marca o meio, ferramenta ou método utilizado para realizar uma ação:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Meio de Transporte] で [Verbo de Movimento]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "でんしゃ で いきます。 (Densha de ikimasu. = Vou de trem.)",
+            "ちかてつ で いきます。 (Chikatetsu de ikimasu. = Vou de metrô.)",
+            "バス で きました。 (Basu de kimashita. = Vim de ônibus.)",
+            "タクシー で かえります。 (Takushii de kaerimasu. = Volto de táxi.)",
+            "しんかんせん で いきます。 (Shinkansen de ikimasu. = Vou de trem-bala.)",
+            "ひこうき で きました。 (Hikouki de kimashita. = Vim de avião.)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "⚠️ A Exceção de \"A pé\" (あるいて - Aruite):Para dizer que vai caminhando/a pé, não se usa a partícula で. Utiliza-se diretamente a expressão adverbial あるいて (aruite):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あるいて いきます。 (Aruite ikimasu. = Vou a pé / Vou caminhando.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-5",
+      "kind": "conceito",
+      "title": "Perguntas de Viagem & A Negação Absoluta",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para onde você vai? どこ へ いきます か。 (Doko e ikimasu ka.)",
+            "De que meio de transporte você vai? なん で いきます か。 (Nan de ikimasu ka.)",
+            "Negação Absoluta (Não vou a lugar nenhum): どこ へ も いきません。 (Doko e mo ikimasen. = Não vou a lugar nenhum.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-6",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Deslocamento",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "とうきょう (toukyou) = Tóquio",
+            "きょうと (kyouto) = Kyoto",
+            "うち / いえ (uchi / ie) = casa / lar",
+            "でんしゃ (densha) = trem urbano",
+            "ちかてつ (chikatetsu) = metrô",
+            "バス (basu) = ônibus",
+            "タクシー (takushii) = táxi",
+            "ひこうき (hikouki) = avião",
+            "しんかんせん (shinkansen) = trem-bala",
+            "あるいて (aruite) = a pé"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あした どこ へ いきます か。 (Ashita doko e ikimasu ka. — Para onde você vai amanhã?) — きょうと へ いきます。 (Kyouto e ikimasu. — Vou para Kyoto.) — なん で いきます か。 (Nan de ikimasu ka. — De que meio de transporte você vai?) — しんかんせん で いきます。 (Shinkansen de ikimasu. — Vou de trem-bala.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "とうきょう",
+          "romaji": "toukyou",
+          "pt": "Tóquio"
+        },
+        {
+          "jp": "きょうと",
+          "romaji": "kyouto",
+          "pt": "Kyoto"
+        },
+        {
+          "jp": "うち / いえ",
+          "romaji": "uchi / ie",
+          "pt": "casa / lar"
+        },
+        {
+          "jp": "でんしゃ",
+          "romaji": "densha",
+          "pt": "trem urbano"
+        },
+        {
+          "jp": "ちかてつ",
+          "romaji": "chikatetsu",
+          "pt": "metrô"
+        },
+        {
+          "jp": "バス",
+          "romaji": "basu",
+          "pt": "ônibus"
+        },
+        {
+          "jp": "タクシー",
+          "romaji": "takushii",
+          "pt": "táxi"
+        },
+        {
+          "jp": "ひこうき",
+          "romaji": "hikouki",
+          "pt": "avião"
+        },
+        {
+          "jp": "しんかんせん",
+          "romaji": "shinkansen",
+          "pt": "trem-bala"
+        },
+        {
+          "jp": "あるいて",
+          "romaji": "aruite",
+          "pt": "a pé"
+        }
+      ]
+    },
+    {
+      "id": "aula-23-sec-7",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Os Cartões Inteligentes de Transporte (IC Cards: Suica, Pasmo, Icoca)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Sistema Contactless (IC Cards): Os passageiros utilizam cartões recarregáveis sem contato, como o Suica e o Pasmo (na região de Tóquio/Kanto) ou o Icoca (na região de Osaka/Kyoto/Kansai). Um cartão Suica adquirido em Tóquio funciona perfeitamente nas catracas do metrô de Kyoto ou nos ônibus de Hiroshima.",
+            "Moeda Digital para Todo o Cotidiano: Além do transporte, os cartões IC são aceitos para compras rápidas em máquinas automáticas de bebidas (Jidouhanbaiki), lojas de conveniência (Konbini) e armários de bagagem nas estações (Coin Lockers)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l23-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "あるいて",
+        "promptRomaji": "aruite",
+        "options": [
+          "Vou para Tóquio / Vou rumo a Tóquio.",
+          "Vir (aproximar-se do ponto onde o falante está)",
+          "a pé",
+          "trem-bala"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! あるいて (aruite) corresponde a \"a pé\".",
+        "feedbackWrong": "Quase! あるいて (aruite) significa \"a pé\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-23-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l23-q2",
+        "question": "Como se escreve em japonês: \"ônibus\"?",
+        "options": [
+          "うち に かえります。",
+          "あるいて",
+          "ちかてつ で いきます。",
+          "バス"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"ônibus\" se escreve バス (basu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ônibus\" é バス (basu)."
+      }
+    },
+    {
+      "id": "aula-23-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l23-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "でんしゃ で いきます。",
+        "options": [
+          "aruite",
+          "kuru",
+          "Densha de ikimasu.",
+          "hikouki"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! でんしゃ で いきます。 se lê \"Densha de ikimasu.\" (Vou de trem.).",
+        "feedbackWrong": "Atenção à leitura: でんしゃ で いきます。 se pronuncia \"Densha de ikimasu.\" (Vou de trem.)."
+      }
+    },
+    {
+      "id": "aula-23-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l23-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "しんかんせん で いきます。",
+        "promptRomaji": "Shinkansen de ikimasu.",
+        "options": [
+          "trem urbano",
+          "Volto de táxi.",
+          "Vou para Tóquio / Vou rumo a Tóquio.",
+          "Vou de trem-bala."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! しんかんせん で いきます。 (Shinkansen de ikimasu.) corresponde a \"Vou de trem-bala.\".",
+        "feedbackWrong": "Quase! しんかんせん で いきます。 (Shinkansen de ikimasu.) significa \"Vou de trem-bala.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-23-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 23 e adicionou 22 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "いきます",
+          "romaji": "iku",
+          "pt": "Ir (afastar-se do ponto atual em direção a outro)"
+        },
+        {
+          "jp": "きます",
+          "romaji": "kuru",
+          "pt": "Vir (aproximar-se do ponto onde o falante está)"
+        },
+        {
+          "jp": "かえります",
+          "romaji": "kaeru",
+          "pt": "Voltar / Retornar (ao lar, hotel ou país de origem)"
+        },
+        {
+          "jp": "とうきょう へ いきます。",
+          "romaji": "Toukyou e ikimasu.",
+          "pt": "Vou para Tóquio / Vou rumo a Tóquio."
+        },
+        {
+          "jp": "うち に かえります。",
+          "romaji": "Uchi ni kaerimasu.",
+          "pt": "Volto para casa."
+        },
+        {
+          "jp": "でんしゃ で いきます。",
+          "romaji": "Densha de ikimasu.",
+          "pt": "Vou de trem."
+        },
+        {
+          "jp": "ちかてつ で いきます。",
+          "romaji": "Chikatetsu de ikimasu.",
+          "pt": "Vou de metrô."
+        },
+        {
+          "jp": "バス で きました。",
+          "romaji": "Basu de kimashita.",
+          "pt": "Vim de ônibus."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Tríade Fundamental dos Verbos de Movimento",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os três verbos essenciais para ir, vir e voltar funcionam como o eixo do transporte no idioma:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo no Dicionário",
+            "Romaji",
+            "Grupo Verbal",
+            "Forma Polida (〜ます)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "いく",
+              "iku",
+              "Grupo 1 (Godan)",
+              "いきます (ikimasu)",
+              "Ir (afastar-se do ponto atual em direção a outro)"
+            ],
+            [
+              "くる",
+              "kuru",
+              "Grupo 3 (Irregular)",
+              "きます (kimasu)",
+              "Vir (aproximar-se do ponto onde o falante está)"
+            ],
+            [
+              "かえる",
+              "kaeru",
+              "⚠️ Grupo 1 (Godan)",
+              "かえります (kaerimasu)",
+              "Voltar / Retornar (ao lar, hotel ou país de origem)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção à exceção do verbo かえる (kaeru): Embora termine com o som -eru, ele não pertence ao Grupo 2. É uma exceção histórica clássica que pertence ao Grupo 1 (Godan). Por isso, conjuga-se trocando o ru por ri: かえります (kaerimasu), e nunca \"kaemasu\"."
+        }
+      ]
+    },
+    {
+      "title": "Indicando Destino e Direção: As Partículas へ (e) e に (ni)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para indicar para onde você está indo, usamos as partículas へ ou に imediatamente após o destino:"
+        }
+      ]
+    },
+    {
+      "title": "A Partícula de Direção: へ (pronunciada E)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "⚠️ Atenção à pronúncia: É escrita com o caractere do Hiragana へ (he), mas quando atua como partícula gramatical, é pronunciada estritamente como E.",
+            "Indica a direção / vetor de movimento (\"em direção a\", \"rumo a\"):",
+            "とうきょう へ いきます。 (Toukyou e ikimasu. = Vou para Tóquio / Vou rumo a Tóquio.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Partícula de Destino Exato: に (ni)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Foca no ponto final de chegada:",
+            "うち に かえります。 (Uchi ni kaerimasu. = Volto para casa.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indicando Meios de Transporte: A Partícula de Instrumento で (de)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula で (de) marca o meio, ferramenta ou método utilizado para realizar uma ação:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Meio de Transporte] で [Verbo de Movimento]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "でんしゃ で いきます。 (Densha de ikimasu. = Vou de trem.)",
+            "ちかてつ で いきます。 (Chikatetsu de ikimasu. = Vou de metrô.)",
+            "バス で きました。 (Basu de kimashita. = Vim de ônibus.)",
+            "タクシー で かえります。 (Takushii de kaerimasu. = Volto de táxi.)",
+            "しんかんせん で いきます。 (Shinkansen de ikimasu. = Vou de trem-bala.)",
+            "ひこうき で きました。 (Hikouki de kimashita. = Vim de avião.)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "⚠️ A Exceção de \"A pé\" (あるいて - Aruite):Para dizer que vai caminhando/a pé, não se usa a partícula で. Utiliza-se diretamente a expressão adverbial あるいて (aruite):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あるいて いきます。 (Aruite ikimasu. = Vou a pé / Vou caminhando.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Perguntas de Viagem & A Negação Absoluta",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para onde você vai? どこ へ いきます か。 (Doko e ikimasu ka.)",
+            "De que meio de transporte você vai? なん で いきます か。 (Nan de ikimasu ka.)",
+            "Negação Absoluta (Não vou a lugar nenhum): どこ へ も いきません。 (Doko e mo ikimasen. = Não vou a lugar nenhum.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Deslocamento",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "とうきょう (toukyou) = Tóquio",
+            "きょうと (kyouto) = Kyoto",
+            "うち / いえ (uchi / ie) = casa / lar",
+            "でんしゃ (densha) = trem urbano",
+            "ちかてつ (chikatetsu) = metrô",
+            "バス (basu) = ônibus",
+            "タクシー (takushii) = táxi",
+            "ひこうき (hikouki) = avião",
+            "しんかんせん (shinkansen) = trem-bala",
+            "あるいて (aruite) = a pé"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あした どこ へ いきます か。 (Ashita doko e ikimasu ka. — Para onde você vai amanhã?) — きょうと へ いきます。 (Kyouto e ikimasu. — Vou para Kyoto.) — なん で いきます か。 (Nan de ikimasu ka. — De que meio de transporte você vai?) — しんかんせん で いきます。 (Shinkansen de ikimasu. — Vou de trem-bala.)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Os Cartões Inteligentes de Transporte (IC Cards: Suica, Pasmo, Icoca)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Sistema Contactless (IC Cards): Os passageiros utilizam cartões recarregáveis sem contato, como o Suica e o Pasmo (na região de Tóquio/Kanto) ou o Icoca (na região de Osaka/Kyoto/Kansai). Um cartão Suica adquirido em Tóquio funciona perfeitamente nas catracas do metrô de Kyoto ou nos ônibus de Hiroshima.",
+            "Moeda Digital para Todo o Cotidiano: Além do transporte, os cartões IC são aceitos para compras rápidas em máquinas automáticas de bebidas (Jidouhanbaiki), lojas de conveniência (Konbini) e armários de bagagem nas estações (Coin Lockers)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conjugação e Exceção: Conjugue para a forma polida afirmativa (〜ます) o verbo かえる (kaeru = voltar/retornar): .",
+            "Construção de Frases com Partículas: Escreva em japonês:",
+            "\"Vou a Tóquio de trem\": .",
+            "\"Volto para casa a pé\": .",
+            "Compreensão de Diálogo: Se alguém lhe perguntar \"Doko e ikimasu ka?\" e você quiser responder \"Não vou a lugar nenhum\", como formula essa resposta em japonês?: ."
+          ]
+        }
+      ]
+    }
+  ]
+}

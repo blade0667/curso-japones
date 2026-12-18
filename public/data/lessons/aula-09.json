@@ -1,0 +1,725 @@
+{
+  "id": 9,
+  "slug": "aula-09",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Sons Compostos (Youon 拗音), O Pequeno Tsu (Sokuon 促音) & Vogais Longas (Chouon 長音)",
+  "summary": "Agora que você domina os 46 caracteres básicos do Hiragana, entramos nos modificadores fonéticos avançados. Eles são cruciais para a pronúncia correta e para a compreensão de pala…",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "jp": "びよういん",
+      "romaji": "bi-yo-u-i-n — 4 caracteres normais",
+      "pt": "Salão de beleza"
+    },
+    {
+      "jp": "びょういん",
+      "romaji": "byo-u-i-n — com ょ pequeno",
+      "pt": "Hospital"
+    },
+    {
+      "jp": "ちょっと",
+      "romaji": "chotto = um pouco / um momento",
+      "pt": "Trava a língua no céu da boca antes de pronunciar o to (chot...to)."
+    },
+    {
+      "jp": "がっこう",
+      "romaji": "gakkou = escola",
+      "pt": "Trava a garganta antes de soltar o kou (gak...kou)."
+    },
+    {
+      "jp": "きょう",
+      "romaji": "kyou",
+      "pt": "Hoje"
+    },
+    {
+      "jp": "おちゃ",
+      "romaji": "ocha",
+      "pt": "Chá verde japonês"
+    },
+    {
+      "jp": "ちょっと まって ください",
+      "romaji": "chotto matte kudasai",
+      "pt": "\"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)"
+    },
+    {
+      "jp": "きっぷ",
+      "romaji": "kippu",
+      "pt": "Bilhete / Passagem"
+    },
+    {
+      "jp": "りょかん",
+      "romaji": "ryokan",
+      "pt": "Hospedaria tradicional japonesa com tatame e onsen"
+    },
+    {
+      "jp": "ありがとう",
+      "romaji": "arigatou",
+      "pt": "Obrigado / Agradecido"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-09-s0",
+      "kind": "abertura",
+      "title": "Sons Compostos (Youon 拗音), O Pequeno Tsu (Sokuon 促音) & Vogais Longas (Chouon 長音)",
+      "lead": "Agora que você domina os 46 caracteres básicos do Hiragana, entramos nos modificadores fonéticos avançados. Eles são cruciais para a pronúncia correta e para a compreensão de palavras reais do cotidiano.",
+      "previewItems": [
+        {
+          "jp": "びよういん",
+          "romaji": "bi-yo-u-i-n — 4 caracteres normais",
+          "pt": "Salão de beleza"
+        },
+        {
+          "jp": "びょういん",
+          "romaji": "byo-u-i-n — com ょ pequeno",
+          "pt": "Hospital"
+        },
+        {
+          "jp": "ちょっと",
+          "romaji": "chotto = um pouco / um momento",
+          "pt": "Trava a língua no céu da boca antes de pronunciar o to (chot...to)."
+        },
+        {
+          "jp": "がっこう",
+          "romaji": "gakkou = escola",
+          "pt": "Trava a garganta antes de soltar o kou (gak...kou)."
+        },
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "Hoje"
+        },
+        {
+          "jp": "おちゃ",
+          "romaji": "ocha",
+          "pt": "Chá verde japonês"
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p1",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando combinamos qualquer caractere da coluna I (き, し, ち, に, ひ, み, り e suas variações com Dakuten/Handakuten) com os caracteres や (ya), ゆ (yu), よ (yo) escritos em tamanho reduzido (ゃ, ゅ, ょ), criamos um som único fundido."
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p2",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 2)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regra de ouro rítmica: O conjunto conta como um único tempo fonético (1 mora), e não duas sílabas separadas (ex.: pronuncia-se kya, e não ki-ya)."
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p3",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 3)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Tabela Principal de Youon"
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p4",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Coluna",
+            "Com ゃ (ya)",
+            "Com ゅ (yu)",
+            "Com ょ (yo)",
+            "Pronúncia aproximada"
+          ],
+          "rows": [
+            [
+              "K",
+              "きゃ (kya)",
+              "きゅ (kyu)",
+              "きょ (kyo)",
+              "Como em cuiá rápido / kyoto"
+            ],
+            [
+              "S",
+              "しゃ (sha)",
+              "しゅ (shu)",
+              "しょ (sho)",
+              "Som de xá, xú, xó em português"
+            ],
+            [
+              "T",
+              "ちゃ (cha)",
+              "ちゅ (chu)",
+              "ちょ (cho)",
+              "Som de tchá, tchú, tchó (tchau)"
+            ],
+            [
+              "N",
+              "にゃ (nya)",
+              "にゅ (nyu)",
+              "にょ (nyo)",
+              "Som nasal de nha, nhu, nho"
+            ],
+            [
+              "H",
+              "ひゃ (hya)",
+              "ひゅ (hyu)",
+              "ひょ (hyo)",
+              "H aspirado suave seguido de ia, iu, io"
+            ],
+            [
+              "M",
+              "みゃ (mya)",
+              "みゅ (myu)",
+              "みょ (myo)",
+              "Mia, miu, mio em tempo único"
+            ],
+            [
+              "R",
+              "りゃ (rya)",
+              "りゅ (ryu)",
+              "りょ (ryo)",
+              "R brando com ia, iu, io (ex.: ryokan)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p5",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 5)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Coluna",
+            "Com ゃ (ya)",
+            "Com ゅ (yu)",
+            "Com ょ (yo)",
+            "Pronúncia aproximada"
+          ],
+          "rows": [
+            [
+              "G (Dakuten)",
+              "ぎゃ (gya)",
+              "ぎゅ (gyu)",
+              "ぎょ (gyo)",
+              "Som gutural (gato) fundido com ia, iu, io"
+            ],
+            [
+              "J (Dakuten)",
+              "じゃ (ja)",
+              "じゅ (ju)",
+              "じょ (jo)",
+              "Som de dja, dju, djo"
+            ],
+            [
+              "B (Dakuten)",
+              "びゃ (bya)",
+              "びゅ (byu)",
+              "びょ (byo)",
+              "Som de bia, biu, bio em 1 tempo"
+            ],
+            [
+              "P (Handakuten)",
+              "ぴゃ (pya)",
+              "ぴゅ (pyu)",
+              "ぴょ (pyo)",
+              "Som plosivo pia, piu, pio em 1 tempo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p6",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 6)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cuidado com o tamanho do caractere! O tamanho altera totalmente o significado da palavra:"
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-0-p7",
+      "kind": "tabela",
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos (parte 7)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "びよういん (bi-yo-u-i-n — 4 caracteres normais) = Salão de beleza",
+            "びょういん (byo-u-i-n — com ょ pequeno) = Hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-1",
+      "kind": "conceito",
+      "title": "A Pausa Glotal: O Pequeno Tsu (Sokuon - 促音: っ)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O caractere つ (tsu), quando escrito em tamanho reduzido (っ), perde sua pronúncia de \"tsu\" e funciona como um travamento súbito do ar (pausa glotal de 1 tempo), duplicando a consoante seguinte (K, S, T, P):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きっぷ (kippu = bilhete/passagem): Em vez de pronunciar contínuo, você trava os lábios em silêncio por uma fração de segundo antes de soltar o pu (kip...pu).",
+            "ちょっと (chotto = um pouco / um momento): Trava a língua no céu da boca antes de pronunciar o to (chot...to).",
+            "がっこう (gakkou = escola): Trava a garganta antes de soltar o kou (gak...kou)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-2",
+      "kind": "conceito",
+      "title": "Vogais Longas no Hiragana (Chouon - 長音)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, segurar uma vogal pelo dobro do tempo muda completamente o sentido das palavras:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O som O longo é escrito no Hiragana adicionando う (ex.: ありがとう arigatou = obrigado; とうきょう toukyou = Tóquio).",
+            "O som E longo é geralmente escrito adicionando い (ex.: せんせい sensei = professor)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou) = Hoje",
+            "おちゃ (ocha) = Chá verde japonês",
+            "ちょっと (chotto) = Um pouco / Um momento",
+            "ちょっと まって ください (chotto matte kudasai) = \"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)",
+            "がっこう (gakkou) = Escola",
+            "きっぷ (kippu) = Bilhete / Passagem",
+            "りょかん (ryokan) = Hospedaria tradicional japonesa com tatame e onsen",
+            "ありがとう (arigatou) = Obrigado / Agradecido"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "Hoje"
+        },
+        {
+          "jp": "おちゃ",
+          "romaji": "ocha",
+          "pt": "Chá verde japonês"
+        },
+        {
+          "jp": "ちょっと",
+          "romaji": "chotto",
+          "pt": "Um pouco / Um momento"
+        },
+        {
+          "jp": "ちょっと まって ください",
+          "romaji": "chotto matte kudasai",
+          "pt": "\"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)"
+        },
+        {
+          "jp": "がっこう",
+          "romaji": "gakkou",
+          "pt": "Escola"
+        },
+        {
+          "jp": "きっぷ",
+          "romaji": "kippu",
+          "pt": "Bilhete / Passagem"
+        },
+        {
+          "jp": "りょかん",
+          "romaji": "ryokan",
+          "pt": "Hospedaria tradicional japonesa com tatame e onsen"
+        },
+        {
+          "jp": "ありがとう",
+          "romaji": "arigatou",
+          "pt": "Obrigado / Agradecido"
+        }
+      ]
+    },
+    {
+      "id": "aula-09-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Rigorosa Pontualidade e a Regra dos 5 Minutos (5-fun mae koudou)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a pontualidade é vista como uma demonstração direta de integridade e consideração pelo tempo alheio:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A regra do 5-fun mae koudou (5分前行動): O padrão social japonês determina que você deve chegar a qualquer compromisso, reunião ou ponto de encontro de 5 a 10 minutos antes do horário combinado. Chegar exatamente no minuto marcado já é considerado estar no limite do atraso.",
+            "A precisão dos trens e o \"Atestado de Atraso\" (Chien Shoumeisho - 遅延証明書): O sistema ferroviário japonês é tão pontual que, caso um trem atrase míseros 1 a 3 minutos, os operadores de estação distribuem pequenos bilhetes impressos (ou QR codes) chamados Chien Shoumeisho na catraca para que os passageiros possam comprovar à sua empresa ou escola que o atraso decorreu do transporte público e não de falha pessoal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l9-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "きっぷ",
+        "promptRomaji": "kippu",
+        "options": [
+          "Bilhete / Passagem",
+          "Trava a garganta antes de soltar o kou (gak...kou).",
+          "Obrigado / Agradecido",
+          "Chá verde japonês"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! きっぷ (kippu) corresponde a \"Bilhete / Passagem\".",
+        "feedbackWrong": "Quase! きっぷ (kippu) significa \"Bilhete / Passagem\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-09-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l9-q2",
+        "question": "Como se escreve em japonês: \"Chá verde japonês\"?",
+        "options": [
+          "ちょっと",
+          "びよういん",
+          "おちゃ",
+          "がっこう"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Chá verde japonês\" se escreve おちゃ (ocha).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Chá verde japonês\" é おちゃ (ocha)."
+      }
+    },
+    {
+      "id": "aula-09-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l9-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "がっこう",
+        "options": [
+          "kippu",
+          "byo-u-i-n — com ょ pequeno",
+          "gakkou = escola",
+          "kyou"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! がっこう se lê \"gakkou = escola\" (Trava a garganta antes de soltar o kou (gak...kou).).",
+        "feedbackWrong": "Atenção à leitura: がっこう se pronuncia \"gakkou = escola\" (Trava a garganta antes de soltar o kou (gak...kou).)."
+      }
+    },
+    {
+      "id": "aula-09-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l9-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ありがとう",
+        "promptRomaji": "arigatou",
+        "options": [
+          "Hoje",
+          "Obrigado / Agradecido",
+          "\"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)",
+          "Hospital"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! ありがとう (arigatou) corresponde a \"Obrigado / Agradecido\".",
+        "feedbackWrong": "Quase! ありがとう (arigatou) significa \"Obrigado / Agradecido\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-09-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 09 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "びよういん",
+          "romaji": "bi-yo-u-i-n — 4 caracteres normais",
+          "pt": "Salão de beleza"
+        },
+        {
+          "jp": "びょういん",
+          "romaji": "byo-u-i-n — com ょ pequeno",
+          "pt": "Hospital"
+        },
+        {
+          "jp": "ちょっと",
+          "romaji": "chotto = um pouco / um momento",
+          "pt": "Trava a língua no céu da boca antes de pronunciar o to (chot...to)."
+        },
+        {
+          "jp": "がっこう",
+          "romaji": "gakkou = escola",
+          "pt": "Trava a garganta antes de soltar o kou (gak...kou)."
+        },
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "Hoje"
+        },
+        {
+          "jp": "おちゃ",
+          "romaji": "ocha",
+          "pt": "Chá verde japonês"
+        },
+        {
+          "jp": "ちょっと まって ください",
+          "romaji": "chotto matte kudasai",
+          "pt": "\"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)"
+        },
+        {
+          "jp": "きっぷ",
+          "romaji": "kippu",
+          "pt": "Bilhete / Passagem"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Sons Compostos (Youon - 拗音): Combinando com や, ゆ, よ Pequenos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando combinamos qualquer caractere da coluna I (き, し, ち, に, ひ, み, り e suas variações com Dakuten/Handakuten) com os caracteres や (ya), ゆ (yu), よ (yo) escritos em tamanho reduzido (ゃ, ゅ, ょ), criamos um som único fundido."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra de ouro rítmica: O conjunto conta como um único tempo fonético (1 mora), e não duas sílabas separadas (ex.: pronuncia-se kya, e não ki-ya)."
+        },
+        {
+          "type": "subheading",
+          "text": "Tabela Principal de Youon"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Coluna",
+            "Com ゃ (ya)",
+            "Com ゅ (yu)",
+            "Com ょ (yo)",
+            "Pronúncia aproximada"
+          ],
+          "rows": [
+            [
+              "K",
+              "きゃ (kya)",
+              "きゅ (kyu)",
+              "きょ (kyo)",
+              "Como em cuiá rápido / kyoto"
+            ],
+            [
+              "S",
+              "しゃ (sha)",
+              "しゅ (shu)",
+              "しょ (sho)",
+              "Som de xá, xú, xó em português"
+            ],
+            [
+              "T",
+              "ちゃ (cha)",
+              "ちゅ (chu)",
+              "ちょ (cho)",
+              "Som de tchá, tchú, tchó (tchau)"
+            ],
+            [
+              "N",
+              "にゃ (nya)",
+              "にゅ (nyu)",
+              "にょ (nyo)",
+              "Som nasal de nha, nhu, nho"
+            ],
+            [
+              "H",
+              "ひゃ (hya)",
+              "ひゅ (hyu)",
+              "ひょ (hyo)",
+              "H aspirado suave seguido de ia, iu, io"
+            ],
+            [
+              "M",
+              "みゃ (mya)",
+              "みゅ (myu)",
+              "みょ (myo)",
+              "Mia, miu, mio em tempo único"
+            ],
+            [
+              "R",
+              "りゃ (rya)",
+              "りゅ (ryu)",
+              "りょ (ryo)",
+              "R brando com ia, iu, io (ex.: ryokan)"
+            ],
+            [
+              "G (Dakuten)",
+              "ぎゃ (gya)",
+              "ぎゅ (gyu)",
+              "ぎょ (gyo)",
+              "Som gutural (gato) fundido com ia, iu, io"
+            ],
+            [
+              "J (Dakuten)",
+              "じゃ (ja)",
+              "じゅ (ju)",
+              "じょ (jo)",
+              "Som de dja, dju, djo"
+            ],
+            [
+              "B (Dakuten)",
+              "びゃ (bya)",
+              "びゅ (byu)",
+              "びょ (byo)",
+              "Som de bia, biu, bio em 1 tempo"
+            ],
+            [
+              "P (Handakuten)",
+              "ぴゃ (pya)",
+              "ぴゅ (pyu)",
+              "ぴょ (pyo)",
+              "Som plosivo pia, piu, pio em 1 tempo"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuidado com o tamanho do caractere! O tamanho altera totalmente o significado da palavra:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "びよういん (bi-yo-u-i-n — 4 caracteres normais) = Salão de beleza",
+            "びょういん (byo-u-i-n — com ょ pequeno) = Hospital"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Pausa Glotal: O Pequeno Tsu (Sokuon - 促音: っ)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O caractere つ (tsu), quando escrito em tamanho reduzido (っ), perde sua pronúncia de \"tsu\" e funciona como um travamento súbito do ar (pausa glotal de 1 tempo), duplicando a consoante seguinte (K, S, T, P):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きっぷ (kippu = bilhete/passagem): Em vez de pronunciar contínuo, você trava os lábios em silêncio por uma fração de segundo antes de soltar o pu (kip...pu).",
+            "ちょっと (chotto = um pouco / um momento): Trava a língua no céu da boca antes de pronunciar o to (chot...to).",
+            "がっこう (gakkou = escola): Trava a garganta antes de soltar o kou (gak...kou)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vogais Longas no Hiragana (Chouon - 長音)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, segurar uma vogal pelo dobro do tempo muda completamente o sentido das palavras:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O som O longo é escrito no Hiragana adicionando う (ex.: ありがとう arigatou = obrigado; とうきょう toukyou = Tóquio).",
+            "O som E longo é geralmente escrito adicionando い (ex.: せんせい sensei = professor)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou) = Hoje",
+            "おちゃ (ocha) = Chá verde japonês",
+            "ちょっと (chotto) = Um pouco / Um momento",
+            "ちょっと まって ください (chotto matte kudasai) = \"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)",
+            "がっこう (gakkou) = Escola",
+            "きっぷ (kippu) = Bilhete / Passagem",
+            "りょかん (ryokan) = Hospedaria tradicional japonesa com tatame e onsen",
+            "ありがとう (arigatou) = Obrigado / Agradecido"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Rigorosa Pontualidade e a Regra dos 5 Minutos (5-fun mae koudou)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a pontualidade é vista como uma demonstração direta de integridade e consideração pelo tempo alheio:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A regra do 5-fun mae koudou (5分前行動): O padrão social japonês determina que você deve chegar a qualquer compromisso, reunião ou ponto de encontro de 5 a 10 minutos antes do horário combinado. Chegar exatamente no minuto marcado já é considerado estar no limite do atraso.",
+            "A precisão dos trens e o \"Atestado de Atraso\" (Chien Shoumeisho - 遅延証明書): O sistema ferroviário japonês é tão pontual que, caso um trem atrase míseros 1 a 3 minutos, os operadores de estação distribuem pequenos bilhetes impressos (ou QR codes) chamados Chien Shoumeisho na catraca para que os passageiros possam comprovar à sua empresa ou escola que o atraso decorreu do transporte público e não de falha pessoal."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Ritmo: Leia em voz alta prestando atenção nas pausas e sons compostos:",
+            "きょう",
+            "おちゃ",
+            "ちょっと",
+            "りょかん",
+            "ありがとう",
+            "Diferenciação Crítica: Qual é a diferença na escrita e no significado entre びよういん e びょういん?",
+            "Escrita em Hiragana:",
+            "\"Hoje\": _",
+            "\"Chá verde\": _",
+            "\"Bilhete / Passagem\": _"
+          ]
+        }
+      ]
+    }
+  ]
+}

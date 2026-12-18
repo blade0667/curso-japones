@@ -1,0 +1,565 @@
+{
+  "id": 5,
+  "slug": "aula-05",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Na (な, に, ぬ, ね, の) & O Caractere Especial N (ん)",
+  "summary": "A linha do N combina a consoante nasal com as 5 vogais (A - I - U - E - O). Esta linha é completamente regular na pronúncia e não recebe modificadores de som como Dakuten (não exi…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "な",
+      "romaji": "na",
+      "pt": "na de navio",
+      "note": "4 traços: linha horizontal superior, corte diagonal à esquerda, um pequeno traço/ponto no canto superior direito e uma linha vertical descendo com laço na base."
+    },
+    {
+      "jp": "に",
+      "romaji": "ni",
+      "pt": "ni de nível",
+      "note": "3 traços: linha vertical esquerda com leve gancho e dois traços horizontais paralelos à direita (semelhantes ao caractere こ)."
+    },
+    {
+      "jp": "ぬ",
+      "romaji": "nu",
+      "pt": "nu de nuvem",
+      "note": "2 traços: linha diagonal cruzando e um traço curvo contínuo que dá a volta e fecha em um laço no canto inferior direito."
+    },
+    {
+      "jp": "ね",
+      "romaji": "ne",
+      "pt": "ne de neto",
+      "note": "2 traços: linha vertical reta à esquerda e um traço que faz um zigue-zague superior, desce curvando e termina em um laço à direita. (Dica: muito parecido com ぬ, mas possui a barra vertical reta)."
+    },
+    {
+      "jp": "の",
+      "romaji": "no",
+      "pt": "no de noite",
+      "note": "1 traço contínuo: começa diagonal no centro e faz um arco amplo circular em sentido horário (lembra o formato de uma espiral ou placa de proibição)."
+    },
+    {
+      "jp": "にほん",
+      "romaji": "nihon",
+      "pt": "Japão (termo indispensável!)"
+    },
+    {
+      "jp": "なに",
+      "romaji": "nani",
+      "pt": "O quê? / O que é? (interrogativo de alta frequência)"
+    },
+    {
+      "jp": "ねこ",
+      "romaji": "neko",
+      "pt": "Gato"
+    },
+    {
+      "jp": "いぬ",
+      "romaji": "inu",
+      "pt": "Cachorro"
+    },
+    {
+      "jp": "さかな",
+      "romaji": "sakana",
+      "pt": "Peixe"
+    },
+    {
+      "jp": "にく",
+      "romaji": "niku",
+      "pt": "Carne"
+    },
+    {
+      "jp": "てんき",
+      "romaji": "tenki",
+      "pt": "Clima / Tempo meteorológico"
+    },
+    {
+      "jp": "かんこく",
+      "romaji": "kankoku",
+      "pt": "Coreia do Sul"
+    },
+    {
+      "jp": "おんな",
+      "romaji": "onna",
+      "pt": "Mulher / Feminino"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-05-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Na (な, に, ぬ, ね, の) & O Caractere Especial N (ん)",
+      "lead": "A linha do N combina a consoante nasal com as 5 vogais (A - I - U - E - O). Esta linha é completamente regular na pronúncia e não recebe modificadores de som como Dakuten (não existem variações com traços ou círculos para a linha N).",
+      "previewItems": [
+        {
+          "jp": "な",
+          "romaji": "na",
+          "pt": "na de navio",
+          "note": "4 traços: linha horizontal superior, corte diagonal à esquerda, um pequeno traço/ponto no canto superior direito e uma linha vertical descendo com laço na base."
+        },
+        {
+          "jp": "に",
+          "romaji": "ni",
+          "pt": "ni de nível",
+          "note": "3 traços: linha vertical esquerda com leve gancho e dois traços horizontais paralelos à direita (semelhantes ao caractere こ)."
+        },
+        {
+          "jp": "ぬ",
+          "romaji": "nu",
+          "pt": "nu de nuvem",
+          "note": "2 traços: linha diagonal cruzando e um traço curvo contínuo que dá a volta e fecha em um laço no canto inferior direito."
+        },
+        {
+          "jp": "ね",
+          "romaji": "ne",
+          "pt": "ne de neto",
+          "note": "2 traços: linha vertical reta à esquerda e um traço que faz um zigue-zague superior, desce curvando e termina em um laço à direita. (Dica: muito parecido com ぬ, mas possui a barra vertical reta)."
+        },
+        {
+          "jp": "の",
+          "romaji": "no",
+          "pt": "no de noite",
+          "note": "1 traço contínuo: começa diagonal no centro e faz um arco amplo circular em sentido horário (lembra o formato de uma espiral ou placa de proibição)."
+        },
+        {
+          "jp": "にほん",
+          "romaji": "nihon",
+          "pt": "Japão (termo indispensável!)"
+        }
+      ]
+    },
+    {
+      "id": "aula-05-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Na",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do N combina a consoante nasal com as 5 vogais (A - I - U - E - O). Esta linha é completamente regular na pronúncia e não recebe modificadores de som como Dakuten (não existem variações com traços ou círculos para a linha N)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "な",
+              "na",
+              "Como o na de navio",
+              "4 traços: linha horizontal superior, corte diagonal à esquerda, um pequeno traço/ponto no canto superior direito e uma linha vertical descendo com laço na base."
+            ],
+            [
+              "に",
+              "ni",
+              "Como o ni de nível",
+              "3 traços: linha vertical esquerda com leve gancho e dois traços horizontais paralelos à direita (semelhantes ao caractere こ)."
+            ],
+            [
+              "ぬ",
+              "nu",
+              "Como o nu de nuvem",
+              "2 traços: linha diagonal cruzando e um traço curvo contínuo que dá a volta e fecha em um laço no canto inferior direito."
+            ],
+            [
+              "ね",
+              "ne",
+              "Como o ne de neto",
+              "2 traços: linha vertical reta à esquerda e um traço que faz um zigue-zague superior, desce curvando e termina em um laço à direita. (Dica: muito parecido com ぬ, mas possui a barra vertical reta)."
+            ],
+            [
+              "の",
+              "no",
+              "Como o no de noite",
+              "1 traço contínuo: começa diagonal no centro e faz um arco amplo circular em sentido horário (lembra o formato de uma espiral ou placa de proibição)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-05-sec-1",
+      "kind": "conceito",
+      "title": "O Caractere Especial: ん (N / M Nasal)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O ん é o único caractere isolado de consoante em todo o alfabeto japonês (não possui vogal acoplada)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pronúncia: É uma nasalização.",
+            "Antes de consoantes bilabiais (como B, P e M), o som é assimilado como M (ex.: senpai soa como \"sempai\", shinbun soa como \"shimbun\").",
+            "No final de palavras ou antes de outras consoantes, soa como um N nasal profundo (como a terminação nasal em canção).",
+            "Escrita: 1 traço contínuo: desce diagonalmente e sobe curvando suavemente (lembra a letra \"n\" cursiva em português ou a letra grega η).",
+            "Regra gramatical e fonética: O caractere ん nunca inicia uma palavra no japonês padrão."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-05-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as vogais e as linhas Ka, Sa, Ta e Na:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "にほん (nihon) = Japão (termo indispensável!)",
+            "なに (nani) = O quê? / O que é? (interrogativo de alta frequência)",
+            "ねこ (neko) = Gato",
+            "いぬ (inu) = Cachorro",
+            "さかな (sakana) = Peixe",
+            "にく (niku) = Carne",
+            "てんき (tenki) = Clima / Tempo meteorológico",
+            "かんこく (kankoku) = Coreia do Sul",
+            "おんな (onna) = Mulher / Feminino"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "にほん",
+          "romaji": "nihon",
+          "pt": "Japão (termo indispensável!)"
+        },
+        {
+          "jp": "なに",
+          "romaji": "nani",
+          "pt": "O quê? / O que é? (interrogativo de alta frequência)"
+        },
+        {
+          "jp": "ねこ",
+          "romaji": "neko",
+          "pt": "Gato"
+        },
+        {
+          "jp": "いぬ",
+          "romaji": "inu",
+          "pt": "Cachorro"
+        },
+        {
+          "jp": "さかな",
+          "romaji": "sakana",
+          "pt": "Peixe"
+        },
+        {
+          "jp": "にく",
+          "romaji": "niku",
+          "pt": "Carne"
+        },
+        {
+          "jp": "てんき",
+          "romaji": "tenki",
+          "pt": "Clima / Tempo meteorológico"
+        },
+        {
+          "jp": "かんこく",
+          "romaji": "kankoku",
+          "pt": "Coreia do Sul"
+        },
+        {
+          "jp": "おんな",
+          "romaji": "onna",
+          "pt": "Mulher / Feminino"
+        }
+      ]
+    },
+    {
+      "id": "aula-05-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Cultura de Gorjetas no Japão (Por que nunca dar gorjeta)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a prática de deixar gorjeta (chippu / tip) não existe e pode gerar constrangimento ou ser interpretada como desrespeito."
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Filosofia do Omotenashi (おもてなし): A cultura japonesa de hospitalidade baseia-se no princípio de que o atendimento com excelência e dedicação máxima já é o padrão esperado e está integralmente incluído no valor do serviço ou refeição.",
+            "O que acontece se deixar dinheiro extra: Se você deixar troco ou notas a mais na mesa de um restaurante, no balcão ou no táxi, o funcionário provavelmente correrá atrás de você na rua para devolver o \"dinheiro que você esqueceu\".",
+            "Formas corretas de expressar gratidão:",
+            "Uma leve reverência (Eshaku / ~15°).",
+            "Ao terminar uma refeição no restaurante: Diga ごちそうさまでした (Gochisousama deshita - \"Obrigado pela refeição / Foi um banquete\").",
+            "Em lojas e serviços: Diga ありがとうございます (Arigatou gozaimasu - \"Muito obrigado\")."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-05-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l5-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ね",
+        "promptRomaji": "ne",
+        "options": [
+          "ne de neto",
+          "Mulher / Feminino",
+          "Carne",
+          "no de noite"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ね (ne) corresponde a \"ne de neto\".",
+        "feedbackWrong": "Quase! ね (ne) significa \"ne de neto\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-05-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l5-q2",
+        "question": "Como se escreve em japonês: \"Peixe\"?",
+        "options": [
+          "かんこく",
+          "さかな",
+          "な",
+          "いぬ"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"Peixe\" se escreve さかな (sakana).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Peixe\" é さかな (sakana)."
+      }
+    },
+    {
+      "id": "aula-05-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l5-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "に",
+        "options": [
+          "ni",
+          "no",
+          "nu",
+          "nihon"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! に se lê \"ni\" (ni de nível).",
+        "feedbackWrong": "Atenção à leitura: に se pronuncia \"ni\" (ni de nível)."
+      }
+    },
+    {
+      "id": "aula-05-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l5-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "にく",
+        "promptRomaji": "niku",
+        "options": [
+          "Mulher / Feminino",
+          "Peixe",
+          "Carne",
+          "no de noite"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! にく (niku) corresponde a \"Carne\".",
+        "feedbackWrong": "Quase! にく (niku) significa \"Carne\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-05-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 05 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "な",
+          "romaji": "na",
+          "pt": "na de navio",
+          "note": "4 traços: linha horizontal superior, corte diagonal à esquerda, um pequeno traço/ponto no canto superior direito e uma linha vertical descendo com laço na base."
+        },
+        {
+          "jp": "に",
+          "romaji": "ni",
+          "pt": "ni de nível",
+          "note": "3 traços: linha vertical esquerda com leve gancho e dois traços horizontais paralelos à direita (semelhantes ao caractere こ)."
+        },
+        {
+          "jp": "ぬ",
+          "romaji": "nu",
+          "pt": "nu de nuvem",
+          "note": "2 traços: linha diagonal cruzando e um traço curvo contínuo que dá a volta e fecha em um laço no canto inferior direito."
+        },
+        {
+          "jp": "ね",
+          "romaji": "ne",
+          "pt": "ne de neto",
+          "note": "2 traços: linha vertical reta à esquerda e um traço que faz um zigue-zague superior, desce curvando e termina em um laço à direita. (Dica: muito parecido com ぬ, mas possui a barra vertical reta)."
+        },
+        {
+          "jp": "の",
+          "romaji": "no",
+          "pt": "no de noite",
+          "note": "1 traço contínuo: começa diagonal no centro e faz um arco amplo circular em sentido horário (lembra o formato de uma espiral ou placa de proibição)."
+        },
+        {
+          "jp": "にほん",
+          "romaji": "nihon",
+          "pt": "Japão (termo indispensável!)"
+        },
+        {
+          "jp": "なに",
+          "romaji": "nani",
+          "pt": "O quê? / O que é? (interrogativo de alta frequência)"
+        },
+        {
+          "jp": "ねこ",
+          "romaji": "neko",
+          "pt": "Gato"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Na",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do N combina a consoante nasal com as 5 vogais (A - I - U - E - O). Esta linha é completamente regular na pronúncia e não recebe modificadores de som como Dakuten (não existem variações com traços ou círculos para a linha N)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "な",
+              "na",
+              "Como o na de navio",
+              "4 traços: linha horizontal superior, corte diagonal à esquerda, um pequeno traço/ponto no canto superior direito e uma linha vertical descendo com laço na base."
+            ],
+            [
+              "に",
+              "ni",
+              "Como o ni de nível",
+              "3 traços: linha vertical esquerda com leve gancho e dois traços horizontais paralelos à direita (semelhantes ao caractere こ)."
+            ],
+            [
+              "ぬ",
+              "nu",
+              "Como o nu de nuvem",
+              "2 traços: linha diagonal cruzando e um traço curvo contínuo que dá a volta e fecha em um laço no canto inferior direito."
+            ],
+            [
+              "ね",
+              "ne",
+              "Como o ne de neto",
+              "2 traços: linha vertical reta à esquerda e um traço que faz um zigue-zague superior, desce curvando e termina em um laço à direita. (Dica: muito parecido com ぬ, mas possui a barra vertical reta)."
+            ],
+            [
+              "の",
+              "no",
+              "Como o no de noite",
+              "1 traço contínuo: começa diagonal no centro e faz um arco amplo circular em sentido horário (lembra o formato de uma espiral ou placa de proibição)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Caractere Especial: ん (N / M Nasal)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O ん é o único caractere isolado de consoante em todo o alfabeto japonês (não possui vogal acoplada)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pronúncia: É uma nasalização.",
+            "Antes de consoantes bilabiais (como B, P e M), o som é assimilado como M (ex.: senpai soa como \"sempai\", shinbun soa como \"shimbun\").",
+            "No final de palavras ou antes de outras consoantes, soa como um N nasal profundo (como a terminação nasal em canção).",
+            "Escrita: 1 traço contínuo: desce diagonalmente e sobe curvando suavemente (lembra a letra \"n\" cursiva em português ou a letra grega η).",
+            "Regra gramatical e fonética: O caractere ん nunca inicia uma palavra no japonês padrão."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as vogais e as linhas Ka, Sa, Ta e Na:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "にほん (nihon) = Japão (termo indispensável!)",
+            "なに (nani) = O quê? / O que é? (interrogativo de alta frequência)",
+            "ねこ (neko) = Gato",
+            "いぬ (inu) = Cachorro",
+            "さかな (sakana) = Peixe",
+            "にく (niku) = Carne",
+            "てんき (tenki) = Clima / Tempo meteorológico",
+            "かんこく (kankoku) = Coreia do Sul",
+            "おんな (onna) = Mulher / Feminino"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Cultura de Gorjetas no Japão (Por que nunca dar gorjeta)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a prática de deixar gorjeta (chippu / tip) não existe e pode gerar constrangimento ou ser interpretada como desrespeito."
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Filosofia do Omotenashi (おもてなし): A cultura japonesa de hospitalidade baseia-se no princípio de que o atendimento com excelência e dedicação máxima já é o padrão esperado e está integralmente incluído no valor do serviço ou refeição.",
+            "O que acontece se deixar dinheiro extra: Se você deixar troco ou notas a mais na mesa de um restaurante, no balcão ou no táxi, o funcionário provavelmente correrá atrás de você na rua para devolver o \"dinheiro que você esqueceu\".",
+            "Formas corretas de expressar gratidão:",
+            "Uma leve reverência (Eshaku / ~15°).",
+            "Ao terminar uma refeição no restaurante: Diga ごちそうさまでした (Gochisousama deshita - \"Obrigado pela refeição / Foi um banquete\").",
+            "Em lojas e serviços: Diga ありがとうございます (Arigatou gozaimasu - \"Muito obrigado\")."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "にほん",
+            "なに",
+            "ねこ",
+            "さかな",
+            "てんき",
+            "Escrita em Hiragana:",
+            "\"Japão\": _",
+            "\"Gato\": _",
+            "\"O quê?\": _",
+            "Peculiaridade estrutural: Qual é a regra do alfabeto japonês em relação ao posicionamento do caractere ん dentro de uma palavra?"
+          ]
+        }
+      ]
+    }
+  ]
+}

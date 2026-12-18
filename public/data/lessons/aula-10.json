@@ -1,0 +1,864 @@
+{
+  "id": 10,
+  "slug": "aula-10",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Introdução ao Katakana — Linhas A, Ka e Sa (ア, イ, ウ, エ, オ / カ, キ, ク, ケ, コ / サ, シ, ス, セ, ソ) & O Traço Prolongador (ー)",
+  "summary": "Com o Hiragana concluído, iniciamos o estudo do Katakana (カタカナ) — o segundo alfabeto fonético japonês.",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "jp": "ア",
+      "romaji": "a",
+      "pt": "Como a de casa",
+      "note": "2 traços: traço horizontal com dobra curta para baixo, seguido de uma curva diagonal ampla descendo para a esquerda."
+    },
+    {
+      "jp": "イ",
+      "romaji": "i",
+      "pt": "Como i de ilha",
+      "note": "2 traços: diagonal descendo para a esquerda e uma barra vertical reta descendo."
+    },
+    {
+      "jp": "ウ",
+      "romaji": "u",
+      "pt": "Como u relaxado de uva",
+      "note": "3 traços: ponto central no topo, traço vertical curto à esquerda e traço horizontal com dobra angular. (Muito parecido com o う do Hiragana, mas angular)."
+    },
+    {
+      "jp": "エ",
+      "romaji": "e",
+      "pt": "Como e de mesa",
+      "note": "3 traços: traço horizontal superior, barra vertical central e traço horizontal na base (lembra a letra romana \"I\" maiúscula com serifa ou a viga de um prédio)."
+    },
+    {
+      "jp": "オ",
+      "romaji": "o",
+      "pt": "de olho",
+      "note": "3 traços: traço horizontal superior, linha vertical com gancho na base e um traço diagonal descendo à esquerda."
+    },
+    {
+      "jp": "カ",
+      "romaji": "ka",
+      "pt": "ガ (ga)",
+      "note": "2 traços: praticamente idêntico ao か do Hiragana, porém sem o traço/pingo no canto superior direito."
+    },
+    {
+      "jp": "キ",
+      "romaji": "ki",
+      "pt": "ギ (gi)",
+      "note": "3 traços: duas linhas horizontais paralelas cortadas por uma diagonal reta (sem a curva na base presente no き do Hiragana)."
+    },
+    {
+      "jp": "ク",
+      "romaji": "ku",
+      "pt": "グ (gu)",
+      "note": "2 traços: traço diagonal curto no topo e um traço angular descendo e curvando para a esquerda (lembra o número 7 invertido)."
+    },
+    {
+      "jp": "ケ",
+      "romaji": "ke",
+      "pt": "ゲ (ge)",
+      "note": "3 traços: traço diagonal à esquerda, linha horizontal e uma perna longa descendo suavemente curvada à direita."
+    },
+    {
+      "jp": "コ",
+      "romaji": "ko",
+      "pt": "ゴ (go)",
+      "note": "2 traços: traço horizontal com descida em 90° e uma linha horizontal na base (lembra um retângulo aberto à esquerda)."
+    },
+    {
+      "jp": "サ",
+      "romaji": "sa",
+      "pt": "ザ (za)",
+      "note": "3 traços: traço horizontal cortado por dois pequenos traços verticais ligeiramente inclinados."
+    },
+    {
+      "jp": "シ",
+      "romaji": "shi",
+      "pt": "ジ (ji)",
+      "note": "3 traços: dois traços curtos quase horizontais e um traço longo que sobe de baixo para cima com cauda afinada. (Atenção: muito comum em placas e menus!)."
+    },
+    {
+      "jp": "ス",
+      "romaji": "su",
+      "pt": "ズ (zu)",
+      "note": "2 traços: traço horizontal que quebra em diagonal acentuada e um traço reto que desce cruzando à direita."
+    },
+    {
+      "jp": "セ",
+      "romaji": "se",
+      "pt": "ゼ (ze)",
+      "note": "2 traços: linha horizontal que dobra verticalmente para a direita e um traço vertical central em L aberto."
+    },
+    {
+      "jp": "ソ",
+      "romaji": "so",
+      "pt": "ゾ (zo)",
+      "note": "2 traços: traço curto superior inclinado e um traço longo que desce de cima para baixo."
+    },
+    {
+      "jp": "ケーキ",
+      "romaji": "keeki",
+      "pt": "Bolo (o traço prolonga a vogal \"e\" anterior por 2 tempos rítmicos)"
+    },
+    {
+      "jp": "コーラ",
+      "romaji": "koora",
+      "pt": "Coca-Cola / Refrigerante de cola (o traço prolonga a vogal \"o\")"
+    },
+    {
+      "jp": "スープ",
+      "romaji": "suupu",
+      "pt": "Sopa (o traço prolonga a vogal \"u\")"
+    },
+    {
+      "jp": "アイス",
+      "romaji": "aisu",
+      "pt": "Gelo / Sorvete (do inglês ice)"
+    },
+    {
+      "jp": "カフェ",
+      "romaji": "kafe",
+      "pt": "Café / Cafeteria"
+    },
+    {
+      "jp": "ガス",
+      "romaji": "gasu",
+      "pt": "Gás"
+    },
+    {
+      "jp": "タクシー",
+      "romaji": "takushii",
+      "pt": "Táxi"
+    },
+    {
+      "jp": "コーラ を ください",
+      "romaji": "koora o kudasai",
+      "pt": "\"Uma Coca-Cola, por favor\""
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-10-s0",
+      "kind": "abertura",
+      "title": "Introdução ao Katakana — Linhas A, Ka e Sa (ア, イ, ウ, エ, オ / カ, キ, ク, ケ, コ / サ, シ, ス, セ, ソ) & O Traço Prolongador (ー)",
+      "lead": "Com o Hiragana concluído, iniciamos o estudo do Katakana (カタカナ) — o segundo alfabeto fonético japonês.",
+      "previewItems": [
+        {
+          "jp": "ア",
+          "romaji": "a",
+          "pt": "Como a de casa",
+          "note": "2 traços: traço horizontal com dobra curta para baixo, seguido de uma curva diagonal ampla descendo para a esquerda."
+        },
+        {
+          "jp": "イ",
+          "romaji": "i",
+          "pt": "Como i de ilha",
+          "note": "2 traços: diagonal descendo para a esquerda e uma barra vertical reta descendo."
+        },
+        {
+          "jp": "ウ",
+          "romaji": "u",
+          "pt": "Como u relaxado de uva",
+          "note": "3 traços: ponto central no topo, traço vertical curto à esquerda e traço horizontal com dobra angular. (Muito parecido com o う do Hiragana, mas angular)."
+        },
+        {
+          "jp": "エ",
+          "romaji": "e",
+          "pt": "Como e de mesa",
+          "note": "3 traços: traço horizontal superior, barra vertical central e traço horizontal na base (lembra a letra romana \"I\" maiúscula com serifa ou a viga de um prédio)."
+        },
+        {
+          "jp": "オ",
+          "romaji": "o",
+          "pt": "de olho",
+          "note": "3 traços: traço horizontal superior, linha vertical com gancho na base e um traço diagonal descendo à esquerda."
+        },
+        {
+          "jp": "カ",
+          "romaji": "ka",
+          "pt": "ガ (ga)",
+          "note": "2 traços: praticamente idêntico ao か do Hiragana, porém sem o traço/pingo no canto superior direito."
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-0",
+      "kind": "conceito",
+      "title": "O que é o Katakana e Quando Ele é Usado?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto o Hiragana possui formas arredondadas e fluidas, o Katakana é caracterizado por traços retos, angulares e geométricos (historicamente derivados de fragmentos de ideogramas Kanji)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ele representa exatamente os mesmos sons do Hiragana, mas com funções específicas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Palavras de origem estrangeira (Gairaigo - 外来語): Termos importados de outros idiomas, principalmente inglês, português, francês e alemão (ex.: Koora / Coca-Cola, Pan / Pão).",
+            "Nomes próprios estrangeiros: O seu nome, nomes de países e cidades ocidentais são obrigatoriamente escritos em Katakana.",
+            "Onomatopeias e sons: Ruídos de máquinas, animais ou ações em mangás e placas.",
+            "Ênfase visual: Funciona de forma similar ao nosso itálico ou NEGRITO em placas comerciais, menus e embalagens."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p1",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha A (Vogais: A - I - U - E - O)"
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p2",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana (parte 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Traçado e Dicas Visuais"
+          ],
+          "rows": [
+            [
+              "ア",
+              "a",
+              "Como a de casa",
+              "2 traços: traço horizontal com dobra curta para baixo, seguido de uma curva diagonal ampla descendo para a esquerda."
+            ],
+            [
+              "イ",
+              "i",
+              "Como i de ilha",
+              "2 traços: diagonal descendo para a esquerda e uma barra vertical reta descendo."
+            ],
+            [
+              "ウ",
+              "u",
+              "Como u relaxado de uva",
+              "3 traços: ponto central no topo, traço vertical curto à esquerda e traço horizontal com dobra angular. (Muito parecido com o う do Hiragana, mas angular)."
+            ],
+            [
+              "エ",
+              "e",
+              "Como e de mesa",
+              "3 traços: traço horizontal superior, barra vertical central e traço horizontal na base (lembra a letra romana \"I\" maiúscula com serifa ou a viga de um prédio)."
+            ],
+            [
+              "オ",
+              "o",
+              "Como o de olho",
+              "3 traços: traço horizontal superior, linha vertical com gancho na base e um traço diagonal descendo à esquerda."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p3",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana (parte 3)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ka (K ➔ G com Dakuten)"
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p4",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana (parte 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "カ",
+              "ka",
+              "ガ (ga)",
+              "2 traços: praticamente idêntico ao か do Hiragana, porém sem o traço/pingo no canto superior direito."
+            ],
+            [
+              "キ",
+              "ki",
+              "ギ (gi)",
+              "3 traços: duas linhas horizontais paralelas cortadas por uma diagonal reta (sem a curva na base presente no き do Hiragana)."
+            ],
+            [
+              "ク",
+              "ku",
+              "グ (gu)",
+              "2 traços: traço diagonal curto no topo e um traço angular descendo e curvando para a esquerda (lembra o número 7 invertido)."
+            ],
+            [
+              "ケ",
+              "ke",
+              "ゲ (ge)",
+              "3 traços: traço diagonal à esquerda, linha horizontal e uma perna longa descendo suavemente curvada à direita."
+            ],
+            [
+              "コ",
+              "ko",
+              "ゴ (go)",
+              "2 traços: traço horizontal com descida em 90° e uma linha horizontal na base (lembra um retângulo aberto à esquerda)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p5",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana (parte 5)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Sa (S ➔ Z / JI com Dakuten)"
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-1-p6",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana (parte 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "サ",
+              "sa",
+              "ザ (za)",
+              "3 traços: traço horizontal cortado por dois pequenos traços verticais ligeiramente inclinados."
+            ],
+            [
+              "シ",
+              "shi",
+              "ジ (ji)",
+              "3 traços: dois traços curtos quase horizontais e um traço longo que sobe de baixo para cima com cauda afinada. (Atenção: muito comum em placas e menus!)."
+            ],
+            [
+              "ス",
+              "su",
+              "ズ (zu)",
+              "2 traços: traço horizontal que quebra em diagonal acentuada e um traço reto que desce cruzando à direita."
+            ],
+            [
+              "セ",
+              "se",
+              "ゼ (ze)",
+              "2 traços: linha horizontal que dobra verticalmente para a direita e um traço vertical central em L aberto."
+            ],
+            [
+              "ソ",
+              "so",
+              "ゾ (zo)",
+              "2 traços: traço curto superior inclinado e um traço longo que desce de cima para baixo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-2",
+      "kind": "conceito",
+      "title": "O Traço Prolongador de Vogais: Chouonpu (長音符: ー)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Katakana, as vogais longas não são indicadas adicionando vogais extras como no Hiragana (う ou い). Elas utilizam um traço horizontal longo (ー):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ケーキ (keeki) = Bolo (o traço prolonga a vogal \"e\" anterior por 2 tempos rítmicos)",
+            "コーラ (koora) = Coca-Cola / Refrigerante de cola (o traço prolonga a vogal \"o\")",
+            "スープ (suupu) = Sopa (o traço prolonga a vogal \"u\")"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Frases de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "アイス (aisu) = Gelo / Sorvete (do inglês ice)",
+            "カフェ (kafe) = Café / Cafeteria",
+            "ケーキ (keeki) = Bolo (do inglês cake)",
+            "コーラ (koora) = Coca-Cola / Refrigerante de cola",
+            "ガス (gasu) = Gás",
+            "スープ (suupu) = Sopa",
+            "タクシー (takushii) = Táxi",
+            "コーラ を ください (koora o kudasai) = \"Uma Coca-Cola, por favor\""
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "アイス",
+          "romaji": "aisu",
+          "pt": "Gelo / Sorvete (do inglês ice)"
+        },
+        {
+          "jp": "カフェ",
+          "romaji": "kafe",
+          "pt": "Café / Cafeteria"
+        },
+        {
+          "jp": "ケーキ",
+          "romaji": "keeki",
+          "pt": "Bolo (do inglês cake)"
+        },
+        {
+          "jp": "コーラ",
+          "romaji": "koora",
+          "pt": "Coca-Cola / Refrigerante de cola"
+        },
+        {
+          "jp": "ガス",
+          "romaji": "gasu",
+          "pt": "Gás"
+        },
+        {
+          "jp": "スープ",
+          "romaji": "suupu",
+          "pt": "Sopa"
+        },
+        {
+          "jp": "タクシー",
+          "romaji": "takushii",
+          "pt": "Táxi"
+        },
+        {
+          "jp": "コーラ を ください",
+          "romaji": "koora o kudasai",
+          "pt": "\"Uma Coca-Cola, por favor\""
+        }
+      ]
+    },
+    {
+      "id": "aula-10-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Etiqueta das Escadas Rolantes no Japão (Tóquio vs. Osaka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao utilizar o metrô e as estações de trem no Japão, você notará uma regra de fluxo de pedestres muito rígida nas escadas rolantes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Divisão Regional:",
+            "Região de Kanto (Tóquio, Yokohama): Fique parado sempre no lado ESQUERDO. O lado direito deve ficar totalmente livre para pessoas que precisam subir ou descer com pressa.",
+            "Região de Kansai (Osaka, Kyoto): O costume histórico é o inverso: fique parado no lado DIREITO, mantendo a esquerda desimpedida para ultrapassagens.",
+            "Dica prática para viagens: Quando desembarcar em qualquer estação ou aeroporto, basta olhar para as 2 ou 3 pessoas à sua frente na fila e alinhar-se ao mesmo lado.",
+            "Bagagens volumosas: Se estiver com malas de rodinhas grandes, mantenha-as sempre no mesmo degrau à sua frente ou atrás de você, nunca no degrau lateral para não obstruir a pista de passagem."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l10-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ス",
+        "promptRomaji": "su",
+        "options": [
+          "Como i de ilha",
+          "de olho",
+          "ズ (zu)",
+          "Como e de mesa"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! ス (su) corresponde a \"ズ (zu)\".",
+        "feedbackWrong": "Quase! ス (su) significa \"ズ (zu)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-10-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l10-q2",
+        "question": "Como se escreve em japonês: \"ゴ (go)\"?",
+        "options": [
+          "コ",
+          "スープ",
+          "ケーキ",
+          "ウ"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"ゴ (go)\" se escreve コ (ko).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ゴ (go)\" é コ (ko)."
+      }
+    },
+    {
+      "id": "aula-10-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l10-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "スープ",
+        "options": [
+          "ki",
+          "e",
+          "koora o kudasai",
+          "suupu"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! スープ se lê \"suupu\" (Sopa (o traço prolonga a vogal \"u\")).",
+        "feedbackWrong": "Atenção à leitura: スープ se pronuncia \"suupu\" (Sopa (o traço prolonga a vogal \"u\"))."
+      }
+    },
+    {
+      "id": "aula-10-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l10-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "セ",
+        "promptRomaji": "se",
+        "options": [
+          "ゼ (ze)",
+          "ザ (za)",
+          "de olho",
+          "Como a de casa"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! セ (se) corresponde a \"ゼ (ze)\".",
+        "feedbackWrong": "Quase! セ (se) significa \"ゼ (ze)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-10-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 10 e adicionou 23 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ア",
+          "romaji": "a",
+          "pt": "Como a de casa",
+          "note": "2 traços: traço horizontal com dobra curta para baixo, seguido de uma curva diagonal ampla descendo para a esquerda."
+        },
+        {
+          "jp": "イ",
+          "romaji": "i",
+          "pt": "Como i de ilha",
+          "note": "2 traços: diagonal descendo para a esquerda e uma barra vertical reta descendo."
+        },
+        {
+          "jp": "ウ",
+          "romaji": "u",
+          "pt": "Como u relaxado de uva",
+          "note": "3 traços: ponto central no topo, traço vertical curto à esquerda e traço horizontal com dobra angular. (Muito parecido com o う do Hiragana, mas angular)."
+        },
+        {
+          "jp": "エ",
+          "romaji": "e",
+          "pt": "Como e de mesa",
+          "note": "3 traços: traço horizontal superior, barra vertical central e traço horizontal na base (lembra a letra romana \"I\" maiúscula com serifa ou a viga de um prédio)."
+        },
+        {
+          "jp": "オ",
+          "romaji": "o",
+          "pt": "de olho",
+          "note": "3 traços: traço horizontal superior, linha vertical com gancho na base e um traço diagonal descendo à esquerda."
+        },
+        {
+          "jp": "カ",
+          "romaji": "ka",
+          "pt": "ガ (ga)",
+          "note": "2 traços: praticamente idêntico ao か do Hiragana, porém sem o traço/pingo no canto superior direito."
+        },
+        {
+          "jp": "キ",
+          "romaji": "ki",
+          "pt": "ギ (gi)",
+          "note": "3 traços: duas linhas horizontais paralelas cortadas por uma diagonal reta (sem a curva na base presente no き do Hiragana)."
+        },
+        {
+          "jp": "ク",
+          "romaji": "ku",
+          "pt": "グ (gu)",
+          "note": "2 traços: traço diagonal curto no topo e um traço angular descendo e curvando para a esquerda (lembra o número 7 invertido)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O que é o Katakana e Quando Ele é Usado?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto o Hiragana possui formas arredondadas e fluidas, o Katakana é caracterizado por traços retos, angulares e geométricos (historicamente derivados de fragmentos de ideogramas Kanji)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ele representa exatamente os mesmos sons do Hiragana, mas com funções específicas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Palavras de origem estrangeira (Gairaigo - 外来語): Termos importados de outros idiomas, principalmente inglês, português, francês e alemão (ex.: Koora / Coca-Cola, Pan / Pão).",
+            "Nomes próprios estrangeiros: O seu nome, nomes de países e cidades ocidentais são obrigatoriamente escritos em Katakana.",
+            "Onomatopeias e sons: Ruídos de máquinas, animais ou ações em mangás e placas.",
+            "Ênfase visual: Funciona de forma similar ao nosso itálico ou NEGRITO em placas comerciais, menus e embalagens."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita e Fonética: As Três Primeiras Linhas do Katakana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha A (Vogais: A - I - U - E - O)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Traçado e Dicas Visuais"
+          ],
+          "rows": [
+            [
+              "ア",
+              "a",
+              "Como a de casa",
+              "2 traços: traço horizontal com dobra curta para baixo, seguido de uma curva diagonal ampla descendo para a esquerda."
+            ],
+            [
+              "イ",
+              "i",
+              "Como i de ilha",
+              "2 traços: diagonal descendo para a esquerda e uma barra vertical reta descendo."
+            ],
+            [
+              "ウ",
+              "u",
+              "Como u relaxado de uva",
+              "3 traços: ponto central no topo, traço vertical curto à esquerda e traço horizontal com dobra angular. (Muito parecido com o う do Hiragana, mas angular)."
+            ],
+            [
+              "エ",
+              "e",
+              "Como e de mesa",
+              "3 traços: traço horizontal superior, barra vertical central e traço horizontal na base (lembra a letra romana \"I\" maiúscula com serifa ou a viga de um prédio)."
+            ],
+            [
+              "オ",
+              "o",
+              "Como o de olho",
+              "3 traços: traço horizontal superior, linha vertical com gancho na base e um traço diagonal descendo à esquerda."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Ka (K ➔ G com Dakuten)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "カ",
+              "ka",
+              "ガ (ga)",
+              "2 traços: praticamente idêntico ao か do Hiragana, porém sem o traço/pingo no canto superior direito."
+            ],
+            [
+              "キ",
+              "ki",
+              "ギ (gi)",
+              "3 traços: duas linhas horizontais paralelas cortadas por uma diagonal reta (sem a curva na base presente no き do Hiragana)."
+            ],
+            [
+              "ク",
+              "ku",
+              "グ (gu)",
+              "2 traços: traço diagonal curto no topo e um traço angular descendo e curvando para a esquerda (lembra o número 7 invertido)."
+            ],
+            [
+              "ケ",
+              "ke",
+              "ゲ (ge)",
+              "3 traços: traço diagonal à esquerda, linha horizontal e uma perna longa descendo suavemente curvada à direita."
+            ],
+            [
+              "コ",
+              "ko",
+              "ゴ (go)",
+              "2 traços: traço horizontal com descida em 90° e uma linha horizontal na base (lembra um retângulo aberto à esquerda)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Sa (S ➔ Z / JI com Dakuten)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "サ",
+              "sa",
+              "ザ (za)",
+              "3 traços: traço horizontal cortado por dois pequenos traços verticais ligeiramente inclinados."
+            ],
+            [
+              "シ",
+              "shi",
+              "ジ (ji)",
+              "3 traços: dois traços curtos quase horizontais e um traço longo que sobe de baixo para cima com cauda afinada. (Atenção: muito comum em placas e menus!)."
+            ],
+            [
+              "ス",
+              "su",
+              "ズ (zu)",
+              "2 traços: traço horizontal que quebra em diagonal acentuada e um traço reto que desce cruzando à direita."
+            ],
+            [
+              "セ",
+              "se",
+              "ゼ (ze)",
+              "2 traços: linha horizontal que dobra verticalmente para a direita e um traço vertical central em L aberto."
+            ],
+            [
+              "ソ",
+              "so",
+              "ゾ (zo)",
+              "2 traços: traço curto superior inclinado e um traço longo que desce de cima para baixo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Traço Prolongador de Vogais: Chouonpu (長音符: ー)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Katakana, as vogais longas não são indicadas adicionando vogais extras como no Hiragana (う ou い). Elas utilizam um traço horizontal longo (ー):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ケーキ (keeki) = Bolo (o traço prolonga a vogal \"e\" anterior por 2 tempos rítmicos)",
+            "コーラ (koora) = Coca-Cola / Refrigerante de cola (o traço prolonga a vogal \"o\")",
+            "スープ (suupu) = Sopa (o traço prolonga a vogal \"u\")"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Frases de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "アイス (aisu) = Gelo / Sorvete (do inglês ice)",
+            "カフェ (kafe) = Café / Cafeteria",
+            "ケーキ (keeki) = Bolo (do inglês cake)",
+            "コーラ (koora) = Coca-Cola / Refrigerante de cola",
+            "ガス (gasu) = Gás",
+            "スープ (suupu) = Sopa",
+            "タクシー (takushii) = Táxi",
+            "コーラ を ください (koora o kudasai) = \"Uma Coca-Cola, por favor\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Etiqueta das Escadas Rolantes no Japão (Tóquio vs. Osaka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao utilizar o metrô e as estações de trem no Japão, você notará uma regra de fluxo de pedestres muito rígida nas escadas rolantes:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Divisão Regional:",
+            "Região de Kanto (Tóquio, Yokohama): Fique parado sempre no lado ESQUERDO. O lado direito deve ficar totalmente livre para pessoas que precisam subir ou descer com pressa.",
+            "Região de Kansai (Osaka, Kyoto): O costume histórico é o inverso: fique parado no lado DIREITO, mantendo a esquerda desimpedida para ultrapassagens.",
+            "Dica prática para viagens: Quando desembarcar em qualquer estação ou aeroporto, basta olhar para as 2 ou 3 pessoas à sua frente na fila e alinhar-se ao mesmo lado.",
+            "Bagagens volumosas: Se estiver com malas de rodinhas grandes, mantenha-as sempre no mesmo degrau à sua frente ou atrás de você, nunca no degrau lateral para não obstruir a pista de passagem."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "アイス",
+            "ケーキ",
+            "コーラ",
+            "スープ",
+            "コーラ を ください",
+            "Identificação e Escrita:",
+            "Como se escreve \"Bolo\" em Katakana? _",
+            "Como se escreve \"Coca-Cola\" em Katakana? _",
+            "Como se escreve \"Gelo / Sorvete\" em Katakana? _",
+            "Regra de escrita: Qual é a função do traço horizontal ー no Katakana e qual é a diferença entre prolongar uma vogal no Katakana versus no Hiragana?"
+          ]
+        }
+      ]
+    }
+  ]
+}

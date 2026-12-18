@@ -1,0 +1,1051 @@
+{
+  "id": 44,
+  "slug": "aula-44",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "A Forma Nai (〜ない形 - Negativo Informal) & Pedidos Negativos (〜ないでください)",
+  "summary": "Dando continuidade às formas verbais do Módulo 8 (Nível N4), hoje aprenderemos a Forma Nai (〜ない形 - Nai-kei). Além de ser a forma negativa usada em conversas informais, ela é a bas…",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "jp": "食べない",
+      "romaji": "taberu (comer)",
+      "pt": "taberu (comer)"
+    },
+    {
+      "jp": "見ない",
+      "romaji": "miru (ver)",
+      "pt": "miru (ver)"
+    },
+    {
+      "jp": "忘れない",
+      "romaji": "wasureru (esquecer)",
+      "pt": "wasureru (esquecer)"
+    },
+    {
+      "jp": "しない",
+      "romaji": "suru (fazer)",
+      "pt": "suru (fazer)",
+      "note": "Ex.: 心配する ➔ 心配しない (não se preocupar)"
+    },
+    {
+      "jp": "来ない",
+      "romaji": "kuru (vir)",
+      "pt": "kuru (vir)",
+      "note": "⚠️ Atenção: a leitura do kanji 来 muda para こ / ko!"
+    },
+    {
+      "jp": "書かない",
+      "romaji": "kakanai (não escrever)",
+      "pt": "kakanai (não escrever)"
+    },
+    {
+      "jp": "飲まない",
+      "romaji": "nomanai (não beber)",
+      "pt": "nomanai (não beber)"
+    },
+    {
+      "jp": "話さない",
+      "romaji": "hanasanai (não falar)",
+      "pt": "hanasanai (não falar)"
+    },
+    {
+      "jp": "待たない",
+      "romaji": "matanai (não esperar)",
+      "pt": "matanai (não esperar)"
+    },
+    {
+      "jp": "乗らない",
+      "romaji": "noranai (não embarcar)",
+      "pt": "noranai (não embarcar)"
+    },
+    {
+      "jp": "泳がない",
+      "romaji": "oyoganai (não nadar)",
+      "pt": "oyoganai (não nadar)"
+    },
+    {
+      "jp": "行かない",
+      "romaji": "ikanai (regular no Grupo 1!)",
+      "pt": "ikanai (regular no Grupo 1!)"
+    },
+    {
+      "jp": "買う (kau",
+      "pt": "comprar) ➔ 買わない (kawanai)"
+    },
+    {
+      "jp": "会う (au",
+      "pt": "encontrar) ➔ 会わない (awanai)"
+    },
+    {
+      "jp": "吸う (suu",
+      "pt": "fumar) ➔ 吸わない (suwanai)"
+    },
+    {
+      "jp": "O verbo ある",
+      "romaji": "aru = existir inanimado",
+      "pt": "Na forma negativa informal, ele não vira \"aranai\" — transforma-se diretamente em ない (nai)!"
+    },
+    {
+      "jp": "写真 を 撮っては いけません (É proibido tirar fotos).",
+      "pt": "Regra rígida ou proibição absoluta (\"É proibido...\")."
+    },
+    {
+      "jp": "写真 を 撮らないで ください (Por favor, não tire fotos).",
+      "pt": "Pedido cortês e orientação educada (\"Por favor, não...\")."
+    },
+    {
+      "jp": "忘れる",
+      "romaji": "wasureru ➔ 忘れない wasurenai",
+      "pt": "esquecer"
+    },
+    {
+      "jp": "無理をする",
+      "romaji": "muri o suru ➔ 無理をしない muri o shinai",
+      "pt": "esforçar-se além da conta / exagerar"
+    },
+    {
+      "jp": "心配する",
+      "romaji": "shinpai suru ➔ 心配しない shinpai shinai",
+      "pt": "preocupar-se"
+    },
+    {
+      "jp": "走る",
+      "romaji": "hashiru ➔ 走らない hashiranai",
+      "pt": "correr (⚠️ Grupo 1 Godan!)"
+    },
+    {
+      "jp": "触る",
+      "romaji": "sawaru ➔ 触らない sawaranai",
+      "pt": "tocar / mexer"
+    },
+    {
+      "jp": "消す",
+      "romaji": "kesu ➔ 消さない kesanai",
+      "pt": "apagar / desligar"
+    },
+    {
+      "jp": "👤 訪客",
+      "romaji": "Visitante",
+      "pt": "わかりました。ありがとう ございます。 Wakarimashita. Arigatou gozaimasu. (Entendi. Muito obrigado.)"
+    },
+    {
+      "jp": "「ホーム で 走らないで ください。」",
+      "romaji": "Hoomu de hashiranaide kudasai.",
+      "pt": "Por favor, não corra na plataforma."
+    },
+    {
+      "jp": "「フラッシュ を 使わないで ください。」",
+      "romaji": "Furasshu o tsukawanaide kudasai.",
+      "pt": "Por favor, não use flash."
+    },
+    {
+      "jp": "買う",
+      "romaji": "kau = comprar",
+      "pt": "買わない (kawanai)"
+    },
+    {
+      "jp": "来る",
+      "romaji": "kuru = vir",
+      "pt": "来ない (konai)"
+    },
+    {
+      "jp": "話す",
+      "romaji": "hanasu = falar",
+      "pt": "話さない (hanasanai)"
+    },
+    {
+      "jp": "見る",
+      "romaji": "miru = ver",
+      "pt": "見ない (minai)"
+    },
+    {
+      "jp": "ある",
+      "romaji": "aru = existir inanimado",
+      "pt": "ない (nai)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-44-s0",
+      "kind": "abertura",
+      "title": "A Forma Nai (〜ない形 - Negativo Informal) & Pedidos Negativos (〜ないでください)",
+      "lead": "Dando continuidade às formas verbais do Módulo 8 (Nível N4), hoje aprenderemos a Forma Nai (〜ない形 - Nai-kei). Além de ser a forma negativa usada em conversas informais, ela é a base obrigatória para construir pedidos negativos educados, exp…",
+      "previewItems": [
+        {
+          "jp": "食べない",
+          "romaji": "taberu (comer)",
+          "pt": "taberu (comer)"
+        },
+        {
+          "jp": "見ない",
+          "romaji": "miru (ver)",
+          "pt": "miru (ver)"
+        },
+        {
+          "jp": "忘れない",
+          "romaji": "wasureru (esquecer)",
+          "pt": "wasureru (esquecer)"
+        },
+        {
+          "jp": "しない",
+          "romaji": "suru (fazer)",
+          "pt": "suru (fazer)",
+          "note": "Ex.: 心配する ➔ 心配しない (não se preocupar)"
+        },
+        {
+          "jp": "来ない",
+          "romaji": "kuru (vir)",
+          "pt": "kuru (vir)",
+          "note": "⚠️ Atenção: a leitura do kanji 来 muda para こ / ko!"
+        },
+        {
+          "jp": "書かない",
+          "romaji": "kakanai (não escrever)",
+          "pt": "kakanai (não escrever)"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-0",
+      "kind": "conceito",
+      "title": "O que é a Forma Nai (〜ない形)?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Nai corresponde ao negativo neutro/informal dos verbos no presente e no futuro (equivalente ao 〜ません na fala cotidiana entre amigos e familiares). Na gramática do N4, dominar essa raiz desbloqueia estruturas essenciais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pedidos negativos educados (〜ないでください): \"Por favor, não faça isso.\"",
+            "Obrigações (〜なければなりません): \"Tenho que fazer isso.\"",
+            "Dispensa (〜なくてもいいです): \"Não precisa fazer isso.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p1",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan — Terminados em -eru / -iru)"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p2",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 2)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regra direta: remova o る (ru) do final do verbo no dicionário e adicione ない (nai):"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p3",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 3)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Leitura / Significado",
+            "Forma Nai (〜ない形)",
+            "Leitura / Significado"
+          ],
+          "rows": [
+            [
+              "食べる",
+              "taberu (comer)",
+              "食べない",
+              "tabenai (não como)"
+            ],
+            [
+              "見る",
+              "miru (ver)",
+              "見ない",
+              "minai (não vejo)"
+            ],
+            [
+              "忘れる",
+              "wasureru (esquecer)",
+              "忘れない",
+              "wasurenai (não esqueço)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p4",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 4)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares — Apenas 2 verbos)"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p5",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 5)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Leitura / Significado",
+            "Forma Nai (〜ない形)",
+            "Notas de Leitura"
+          ],
+          "rows": [
+            [
+              "する",
+              "suru (fazer)",
+              "しない (shinai)",
+              "Ex.: 心配する ➔ 心配しない (não se preocupar)"
+            ],
+            [
+              "来る",
+              "kuru (vir)",
+              "来ない (konai)",
+              "⚠️ Atenção: a leitura do kanji 来 muda para こ / ko!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p6",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 6)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan — Terminações em U)"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p7",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 7)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Troque a vogal final U pela vogal correspondente na coluna A da tabela do Hiragana e adicione ない (nai):"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p8",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 8)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Alteração da Raiz",
+            "Forma Nai (〜ない形)",
+            "Leitura / Significado"
+          ],
+          "rows": [
+            [
+              "書く",
+              "kaku (escrever)",
+              "書かない",
+              "kakanai (não escrever)"
+            ],
+            [
+              "飲む",
+              "nomu (beber)",
+              "飲まない",
+              "nomanai (não beber)"
+            ],
+            [
+              "話す",
+              "hanasu (falar)",
+              "話さない",
+              "hanasanai (não falar)"
+            ],
+            [
+              "待つ",
+              "matsu (esperar)",
+              "待たない",
+              "matanai (não esperar)"
+            ],
+            [
+              "乗る",
+              "noru (embarcar)",
+              "乗らない",
+              "noranai (não embarcar)"
+            ],
+            [
+              "泳ぐ",
+              "oyogu (nadar)",
+              "泳がない",
+              "oyoganai (não nadar)"
+            ],
+            [
+              "行く",
+              "iku (ir)",
+              "行かない",
+              "ikanai (regular no Grupo 1!)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p9",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 9)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Duas Exceções Obrigatórias do Grupo 1:"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-1-p10",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai (parte 10)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Verbos terminados em う (u) puro: O う não vira \"a\"; ele troca obrigatoriamente por わ (wa) + ない!",
+            "買う (kau = comprar) ➔ 買わない (kawanai)",
+            "会う (au = encontrar) ➔ 会わない (awanai)",
+            "吸う (suu = fumar) ➔ 吸わない (suwanai)",
+            "O verbo ある (aru = existir inanimado): Na forma negativa informal, ele não vira \"aranai\" — transforma-se diretamente em ない (nai)!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-2",
+      "kind": "tabela",
+      "title": "Pedidos Negativos Educados: Forma Nai + でください (-naide kudasai)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para pedir com educação a alguém que não faça determinada ação, colocamos o verbo na Forma Nai e acrescentamos で ください (de kudasai):[Verbo na Forma Nai] + で ください。 (Por favor, não [faça a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ここ で 写真 を 撮らないで ください。 Koko de shashin o toranaide kudasai. ➔ Por favor, não tire fotos aqui.",
+            "ここ に 触らないで ください。 Koko ni sawaranaide kudasai. ➔ Por favor, não toque aqui.",
+            "パスポート を 忘れないで ください。 Pasupooto o wasurenaide kudasai. ➔ Por favor, não se esqueça do passaporte.",
+            "無理 を しないで ください。 Muri o shinaide kudasai. ➔ Por favor, não se esforce demais / não exagere."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diferença Prática de Uso:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Tom & Aplicação",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "〜てはいけません (Aula 43)",
+              "Regra rígida ou proibição absoluta (\"É proibido...\").",
+              "写真 を 撮っては いけません (É proibido tirar fotos)."
+            ],
+            [
+              "〜ないでください (Aula 44)",
+              "Pedido cortês e orientação educada (\"Por favor, não...\").",
+              "写真 を 撮らないで ください (Por favor, não tire fotos)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No atendimento ao cliente e no convívio social no Japão, é muito mais comum e educado usar 〜ないでください ao orientar visitantes e clientes."
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "忘れる (wasureru ➔ 忘れない wasurenai) = esquecer",
+            "無理をする (muri o suru ➔ 無理をしない muri o shinai) = esforçar-se além da conta / exagerar",
+            "心配する (shinpai suru ➔ 心配しない shinpai shinai) = preocupar-se",
+            "走る (hashiru ➔ 走らない hashiranai) = correr (⚠️ Grupo 1 Godan!)",
+            "触る (sawaru ➔ 触らない sawaranai) = tocar / mexer",
+            "消す (kesu ➔ 消さない kesanai) = apagar / desligar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real em Hotel / Estação:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "👤 訪客 (Visitante): すみません、この 荷物（にもつ） は ここ に 置いても いい です か。 Sumimasen, kono nimotsu wa koko ni oite mo ii desu ka. (Com licença, posso deixar esta bagagem aqui?)",
+            "👤 スタッフ (Funcionário): すみません、ドア の 前 に は 置かないで ください。あちら に 置いて ください。 Sumimasen, doa no mae ni wa okanaide kudasai. Achira ni oite kudasai. (Desculpe, por favor não deixe em frente à porta. Deixe ali, por favor.)",
+            "👤 訪客 (Visitante): わかりました。ありがとう ございます。 Wakarimashita. Arigatou gozaimasu. (Entendi. Muito obrigado.)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "忘れる",
+          "romaji": "wasureru ➔ 忘れない wasurenai",
+          "pt": "esquecer"
+        },
+        {
+          "jp": "無理をする",
+          "romaji": "muri o suru ➔ 無理をしない muri o shinai",
+          "pt": "esforçar-se além da conta / exagerar"
+        },
+        {
+          "jp": "心配する",
+          "romaji": "shinpai suru ➔ 心配しない shinpai shinai",
+          "pt": "preocupar-se"
+        },
+        {
+          "jp": "走る",
+          "romaji": "hashiru ➔ 走らない hashiranai",
+          "pt": "correr (⚠️ Grupo 1 Godan!)"
+        },
+        {
+          "jp": "触る",
+          "romaji": "sawaru ➔ 触らない sawaranai",
+          "pt": "tocar / mexer"
+        },
+        {
+          "jp": "消す",
+          "romaji": "kesu ➔ 消さない kesanai",
+          "pt": "apagar / desligar"
+        },
+        {
+          "jp": "👤 訪客",
+          "romaji": "Visitante",
+          "pt": "わかりました。ありがとう ございます。 Wakarimashita. Arigatou gozaimasu. (Entendi. Muito obrigado.)"
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Suavidade dos Avisos Públicos (Onegai) & O Cuidado Mútuo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Pedidos gentis no lugar de ordens secas: Ao caminhar por estações de metrô, parques e museus no Japão, você notará que até placas de restrição costumam evitar o tom autoritário. Em vez de ordens diretas, elas trazem a estrutura 「〜ないでください」 (\"Por favor, não...\") acompanhada de \"Onegai shimasu\":",
+            "「ホーム で 走らないで ください。」 (Hoomu de hashiranaide kudasai. = Por favor, não corra na plataforma.)",
+            "「フラッシュ を 使わないで ください。」 (Furasshu o tsukawanaide kudasai. = Por favor, não use flash.)",
+            "Expressões cotidianas de zelo pelo próximo: No dia a dia japonês, usar 「心配しないでください」 (Shinpai shinaide kudasai = Não se preocupar / Não se preocupe) e 「無理をしないでください」 (Muri o shinaide kudasai = Não se sobrecarregue) demonstra atenção genuína e cuidado ao bem-estar do interlocutor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-5",
+      "kind": "conceito",
+      "title": "Conjugação para a Forma Nai:",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Passe os seguintes verbos para a Forma Nai:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "買う (kau = comprar): 買わない (kawanai)",
+            "来る (kuru = vir): 来ない (konai)",
+            "話す (hanasu = falar): 話さない (hanasanai)",
+            "見る (miru = ver): 見ない (minai)",
+            "ある (aru = existir inanimado): ない (nai)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-6",
+      "kind": "conceito",
+      "title": "Pedidos Negativos (〜ないでください):",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases abaixo com a forma adequada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Por favor, não esqueça o guarda-chuva.\" (傘 kasa = guarda-chuva; 忘れる wasureru = esquecer) ➔ 傘 を 忘れないで ください。 (Kasa o wasurenaide kudasai.)",
+            "\"Por favor, não fume aqui.\" (たばこ を 吸う tabako o suu = fumar) ➔ ここ で たばこ を 吸わないで ください。 (Koko de tabako o suwanaide kudasai.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-sec-7",
+      "kind": "conceito",
+      "title": "Diferenciação de Uso:",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Qual é a diferença de tom entre dizer 「写真 を 撮っては いけません」 e 「写真 を 撮らないで ください」?"
+        },
+        {
+          "type": "paragraph",
+          "text": "➔ Resposta: 「写真 を 撮っては いけません」 expressa uma proibição formal, direta e severa (\"É proibido tirar fotos\" / \"Não pode tirar fotos\"). Por outro lado, 「写真 を 撮らないで ください」 é um pedido cortês e educado (\"Por favor, não tire fotos\"), adequado para orientar clientes, convidados e pessoas em geral de forma respeitosa."
+        }
+      ]
+    },
+    {
+      "id": "aula-44-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l44-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "触る",
+        "promptRomaji": "sawaru ➔ 触らない sawaranai",
+        "options": [
+          "matanai (não esperar)",
+          "apagar / desligar",
+          "taberu (comer)",
+          "tocar / mexer"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 触る (sawaru ➔ 触らない sawaranai) corresponde a \"tocar / mexer\".",
+        "feedbackWrong": "Quase! 触る (sawaru ➔ 触らない sawaranai) significa \"tocar / mexer\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-44-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l44-q2",
+        "question": "Como se escreve em japonês: \"fumar) ➔ 吸わない (suwanai)\"?",
+        "options": [
+          "吸う (suu",
+          "見ない",
+          "会う (au",
+          "見る"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"fumar) ➔ 吸わない (suwanai)\" se escreve 吸う (suu.",
+        "feedbackWrong": "Não exatamente. A forma correta para \"fumar) ➔ 吸わない (suwanai)\" é 吸う (suu."
+      }
+    },
+    {
+      "id": "aula-44-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l44-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "「フラッシュ を 使わないで ください。」",
+        "options": [
+          "wasureru (esquecer)",
+          "Furasshu o tsukawanaide kudasai.",
+          "hanasu = falar",
+          "matanai (não esperar)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 「フラッシュ を 使わないで ください。」 se lê \"Furasshu o tsukawanaide kudasai.\" (Por favor, não use flash.).",
+        "feedbackWrong": "Atenção à leitura: 「フラッシュ を 使わないで ください。」 se pronuncia \"Furasshu o tsukawanaide kudasai.\" (Por favor, não use flash.)."
+      }
+    },
+    {
+      "id": "aula-44-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l44-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "来ない",
+        "promptRomaji": "kuru (vir)",
+        "options": [
+          "kuru (vir)",
+          "hanasanai (não falar)",
+          "見ない (minai)",
+          "suru (fazer)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 来ない (kuru (vir)) corresponde a \"kuru (vir)\".",
+        "feedbackWrong": "Quase! 来ない (kuru (vir)) significa \"kuru (vir)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-44-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 44 e adicionou 32 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "食べない",
+          "romaji": "taberu (comer)",
+          "pt": "taberu (comer)"
+        },
+        {
+          "jp": "見ない",
+          "romaji": "miru (ver)",
+          "pt": "miru (ver)"
+        },
+        {
+          "jp": "忘れない",
+          "romaji": "wasureru (esquecer)",
+          "pt": "wasureru (esquecer)"
+        },
+        {
+          "jp": "しない",
+          "romaji": "suru (fazer)",
+          "pt": "suru (fazer)",
+          "note": "Ex.: 心配する ➔ 心配しない (não se preocupar)"
+        },
+        {
+          "jp": "来ない",
+          "romaji": "kuru (vir)",
+          "pt": "kuru (vir)",
+          "note": "⚠️ Atenção: a leitura do kanji 来 muda para こ / ko!"
+        },
+        {
+          "jp": "書かない",
+          "romaji": "kakanai (não escrever)",
+          "pt": "kakanai (não escrever)"
+        },
+        {
+          "jp": "飲まない",
+          "romaji": "nomanai (não beber)",
+          "pt": "nomanai (não beber)"
+        },
+        {
+          "jp": "話さない",
+          "romaji": "hanasanai (não falar)",
+          "pt": "hanasanai (não falar)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O que é a Forma Nai (〜ない形)?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Nai corresponde ao negativo neutro/informal dos verbos no presente e no futuro (equivalente ao 〜ません na fala cotidiana entre amigos e familiares). Na gramática do N4, dominar essa raiz desbloqueia estruturas essenciais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pedidos negativos educados (〜ないでください): \"Por favor, não faça isso.\"",
+            "Obrigações (〜なければなりません): \"Tenho que fazer isso.\"",
+            "Dispensa (〜なくてもいいです): \"Não precisa fazer isso.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Nai",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan — Terminados em -eru / -iru)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra direta: remova o る (ru) do final do verbo no dicionário e adicione ない (nai):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Leitura / Significado",
+            "Forma Nai (〜ない形)",
+            "Leitura / Significado"
+          ],
+          "rows": [
+            [
+              "食べる",
+              "taberu (comer)",
+              "食べない",
+              "tabenai (não como)"
+            ],
+            [
+              "見る",
+              "miru (ver)",
+              "見ない",
+              "minai (não vejo)"
+            ],
+            [
+              "忘れる",
+              "wasureru (esquecer)",
+              "忘れない",
+              "wasurenai (não esqueço)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares — Apenas 2 verbos)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Leitura / Significado",
+            "Forma Nai (〜ない形)",
+            "Notas de Leitura"
+          ],
+          "rows": [
+            [
+              "する",
+              "suru (fazer)",
+              "しない (shinai)",
+              "Ex.: 心配する ➔ 心配しない (não se preocupar)"
+            ],
+            [
+              "来る",
+              "kuru (vir)",
+              "来ない (konai)",
+              "⚠️ Atenção: a leitura do kanji 来 muda para こ / ko!"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan — Terminações em U)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Troque a vogal final U pela vogal correspondente na coluna A da tabela do Hiragana e adicione ない (nai):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Verbo (Dicionário)",
+            "Alteração da Raiz",
+            "Forma Nai (〜ない形)",
+            "Leitura / Significado"
+          ],
+          "rows": [
+            [
+              "書く",
+              "kaku (escrever)",
+              "書かない",
+              "kakanai (não escrever)"
+            ],
+            [
+              "飲む",
+              "nomu (beber)",
+              "飲まない",
+              "nomanai (não beber)"
+            ],
+            [
+              "話す",
+              "hanasu (falar)",
+              "話さない",
+              "hanasanai (não falar)"
+            ],
+            [
+              "待つ",
+              "matsu (esperar)",
+              "待たない",
+              "matanai (não esperar)"
+            ],
+            [
+              "乗る",
+              "noru (embarcar)",
+              "乗らない",
+              "noranai (não embarcar)"
+            ],
+            [
+              "泳ぐ",
+              "oyogu (nadar)",
+              "泳がない",
+              "oyoganai (não nadar)"
+            ],
+            [
+              "行く",
+              "iku (ir)",
+              "行かない",
+              "ikanai (regular no Grupo 1!)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Duas Exceções Obrigatórias do Grupo 1:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Verbos terminados em う (u) puro: O う não vira \"a\"; ele troca obrigatoriamente por わ (wa) + ない!",
+            "買う (kau = comprar) ➔ 買わない (kawanai)",
+            "会う (au = encontrar) ➔ 会わない (awanai)",
+            "吸う (suu = fumar) ➔ 吸わない (suwanai)",
+            "O verbo ある (aru = existir inanimado): Na forma negativa informal, ele não vira \"aranai\" — transforma-se diretamente em ない (nai)!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pedidos Negativos Educados: Forma Nai + でください (-naide kudasai)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para pedir com educação a alguém que não faça determinada ação, colocamos o verbo na Forma Nai e acrescentamos で ください (de kudasai):[Verbo na Forma Nai] + で ください。 (Por favor, não [faça a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ここ で 写真 を 撮らないで ください。 Koko de shashin o toranaide kudasai. ➔ Por favor, não tire fotos aqui.",
+            "ここ に 触らないで ください。 Koko ni sawaranaide kudasai. ➔ Por favor, não toque aqui.",
+            "パスポート を 忘れないで ください。 Pasupooto o wasurenaide kudasai. ➔ Por favor, não se esqueça do passaporte.",
+            "無理 を しないで ください。 Muri o shinaide kudasai. ➔ Por favor, não se esforce demais / não exagere."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diferença Prática de Uso:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Tom & Aplicação",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "〜てはいけません (Aula 43)",
+              "Regra rígida ou proibição absoluta (\"É proibido...\").",
+              "写真 を 撮っては いけません (É proibido tirar fotos)."
+            ],
+            [
+              "〜ないでください (Aula 44)",
+              "Pedido cortês e orientação educada (\"Por favor, não...\").",
+              "写真 を 撮らないで ください (Por favor, não tire fotos)."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No atendimento ao cliente e no convívio social no Japão, é muito mais comum e educado usar 〜ないでください ao orientar visitantes e clientes."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "忘れる (wasureru ➔ 忘れない wasurenai) = esquecer",
+            "無理をする (muri o suru ➔ 無理をしない muri o shinai) = esforçar-se além da conta / exagerar",
+            "心配する (shinpai suru ➔ 心配しない shinpai shinai) = preocupar-se",
+            "走る (hashiru ➔ 走らない hashiranai) = correr (⚠️ Grupo 1 Godan!)",
+            "触る (sawaru ➔ 触らない sawaranai) = tocar / mexer",
+            "消す (kesu ➔ 消さない kesanai) = apagar / desligar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real em Hotel / Estação:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "👤 訪客 (Visitante): すみません、この 荷物（にもつ） は ここ に 置いても いい です か。 Sumimasen, kono nimotsu wa koko ni oite mo ii desu ka. (Com licença, posso deixar esta bagagem aqui?)",
+            "👤 スタッフ (Funcionário): すみません、ドア の 前 に は 置かないで ください。あちら に 置いて ください。 Sumimasen, doa no mae ni wa okanaide kudasai. Achira ni oite kudasai. (Desculpe, por favor não deixe em frente à porta. Deixe ali, por favor.)",
+            "👤 訪客 (Visitante): わかりました。ありがとう ございます。 Wakarimashita. Arigatou gozaimasu. (Entendi. Muito obrigado.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Suavidade dos Avisos Públicos (Onegai) & O Cuidado Mútuo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Pedidos gentis no lugar de ordens secas: Ao caminhar por estações de metrô, parques e museus no Japão, você notará que até placas de restrição costumam evitar o tom autoritário. Em vez de ordens diretas, elas trazem a estrutura 「〜ないでください」 (\"Por favor, não...\") acompanhada de \"Onegai shimasu\":",
+            "「ホーム で 走らないで ください。」 (Hoomu de hashiranaide kudasai. = Por favor, não corra na plataforma.)",
+            "「フラッシュ を 使わないで ください。」 (Furasshu o tsukawanaide kudasai. = Por favor, não use flash.)",
+            "Expressões cotidianas de zelo pelo próximo: No dia a dia japonês, usar 「心配しないでください」 (Shinpai shinaide kudasai = Não se preocupar / Não se preocupe) e 「無理をしないでください」 (Muri o shinaide kudasai = Não se sobrecarregue) demonstra atenção genuína e cuidado ao bem-estar do interlocutor."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conjugação para a Forma Nai:",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Passe os seguintes verbos para a Forma Nai:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "買う (kau = comprar): 買わない (kawanai)",
+            "来る (kuru = vir): 来ない (konai)",
+            "話す (hanasu = falar): 話さない (hanasanai)",
+            "見る (miru = ver): 見ない (minai)",
+            "ある (aru = existir inanimado): ない (nai)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pedidos Negativos (〜ないでください):",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases abaixo com a forma adequada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Por favor, não esqueça o guarda-chuva.\" (傘 kasa = guarda-chuva; 忘れる wasureru = esquecer) ➔ 傘 を 忘れないで ください。 (Kasa o wasurenaide kudasai.)",
+            "\"Por favor, não fume aqui.\" (たばこ を 吸う tabako o suu = fumar) ➔ ここ で たばこ を 吸わないで ください。 (Koko de tabako o suwanaide kudasai.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diferenciação de Uso:",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Qual é a diferença de tom entre dizer 「写真 を 撮っては いけません」 e 「写真 を 撮らないで ください」?"
+        },
+        {
+          "type": "paragraph",
+          "text": "➔ Resposta: 「写真 を 撮っては いけません」 expressa uma proibição formal, direta e severa (\"É proibido tirar fotos\" / \"Não pode tirar fotos\"). Por outro lado, 「写真 を 撮らないで ください」 é um pedido cortês e educado (\"Por favor, não tire fotos\"), adequado para orientar clientes, convidados e pessoas em geral de forma respeitosa."
+        }
+      ]
+    }
+  ]
+}

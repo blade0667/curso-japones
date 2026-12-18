@@ -1,0 +1,584 @@
+{
+  "id": 13,
+  "slug": "aula-13",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Katakana Avançado — Sons Compostos (Youon), Combinações Especiais para Palavras Ocidentais & O Pequeno Tsu (ッ) [Conclusão do Módulo 1]",
+  "summary": "Com esta aula, encerramos oficialmente o Módulo 1: Sistemas de Escrita & Fonética. Agora você aprenderá como o Katakana moderno se adapta para transcrever com precisão sons de idi…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "シャ (sha), シュ (shu), ショ (sho)",
+      "romaji": "ex.: シャツ shatsu",
+      "pt": "camisa social"
+    },
+    {
+      "jp": "チャ (cha), チュ (chu), チョ (cho)",
+      "romaji": "ex.: チョコ choko",
+      "pt": "chocolate"
+    },
+    {
+      "jp": "ジャ (ja), ジュ (ju), ジョ (jo)",
+      "romaji": "ex.: ジュース juusu",
+      "pt": "suco"
+    },
+    {
+      "jp": "ファ, フィ, フェ, フォ",
+      "romaji": "fa, fi, fe, fo",
+      "pt": "カフェ (kafe = cafeteria), フォーク (fooku = garfo)"
+    },
+    {
+      "jp": "ティ, ディ",
+      "romaji": "ti, di",
+      "pt": "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+    },
+    {
+      "jp": "ウィ, ウェ, ウォ",
+      "romaji": "wi, we, wo",
+      "pt": "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)"
+    },
+    {
+      "jp": "チェ",
+      "romaji": "che",
+      "pt": "チェックイン (chekkuin = check-in)"
+    },
+    {
+      "jp": "ヴァ, ヴィ, ヴェ, ヴォ",
+      "romaji": "va, vi, ve, vo",
+      "pt": "ヴァイオリン (vaiorin = violino) (frequentemente adaptado para B pelos falantes nativos)."
+    },
+    {
+      "jp": "チケット",
+      "romaji": "chiketto",
+      "pt": "Ingresso / Bilhete de entrada (pausa antes do to)"
+    },
+    {
+      "jp": "ベッド",
+      "romaji": "beddo",
+      "pt": "Cama (pausa antes do do)"
+    },
+    {
+      "jp": "カップ",
+      "romaji": "kappu",
+      "pt": "Xícara / Copo (pausa antes do pu)"
+    },
+    {
+      "jp": "カフェ",
+      "romaji": "kafe",
+      "pt": "Cafeteria / Café"
+    },
+    {
+      "jp": "チェックイン",
+      "romaji": "chekkuin",
+      "pt": "Check-in (hotel ou aeroporto)"
+    },
+    {
+      "jp": "パーティー",
+      "romaji": "paatii",
+      "pt": "Festa"
+    },
+    {
+      "jp": "スマートフォン",
+      "romaji": "sumaatofon",
+      "pt": "Smartphone / Celular moderno"
+    },
+    {
+      "jp": "インフォメーション",
+      "romaji": "infomeeshon",
+      "pt": "Balcão de informações (em estações e aeroportos)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-13-s0",
+      "kind": "abertura",
+      "title": "Katakana Avançado — Sons Compostos (Youon), Combinações Especiais para Palavras Ocidentais & O Pequeno Tsu (ッ) [Conclusão do Módulo 1]",
+      "lead": "Com esta aula, encerramos oficialmente o Módulo 1: Sistemas de Escrita & Fonética. Agora você aprenderá como o Katakana moderno se adapta para transcrever com precisão sons de idiomas estrangeiros que não existiam no japonês clássico.",
+      "previewItems": [
+        {
+          "jp": "シャ (sha), シュ (shu), ショ (sho)",
+          "romaji": "ex.: シャツ shatsu",
+          "pt": "camisa social"
+        },
+        {
+          "jp": "チャ (cha), チュ (chu), チョ (cho)",
+          "romaji": "ex.: チョコ choko",
+          "pt": "chocolate"
+        },
+        {
+          "jp": "ジャ (ja), ジュ (ju), ジョ (jo)",
+          "romaji": "ex.: ジュース juusu",
+          "pt": "suco"
+        },
+        {
+          "jp": "ファ, フィ, フェ, フォ",
+          "romaji": "fa, fi, fe, fo",
+          "pt": "カフェ (kafe = cafeteria), フォーク (fooku = garfo)"
+        },
+        {
+          "jp": "ティ, ディ",
+          "romaji": "ti, di",
+          "pt": "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+        },
+        {
+          "jp": "ウィ, ウェ, ウォ",
+          "romaji": "wi, we, wo",
+          "pt": "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)"
+        }
+      ]
+    },
+    {
+      "id": "aula-13-sec-0",
+      "kind": "conceito",
+      "title": "Sons Compostos Padrão no Katakana (Youon - 拗音)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como no Hiragana, combinamos os caracteres da coluna I com os pequenos ャ (ya), ュ (yu), ョ (yo) em um único tempo rítmico (1 mora):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "キャ (kya), キュ (kyu), キョ (kyo)",
+            "シャ (sha), シュ (shu), ショ (sho) (ex.: シャツ shatsu = camisa social)",
+            "チャ (cha), チュ (chu), チョ (cho) (ex.: チョコ choko = chocolate)",
+            "ジャ (ja), ジュ (ju), ジョ (jo) (ex.: ジュース juusu = suco)",
+            "ピャ (pya), リュ (ryu), ミュ (myu)..."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-13-sec-1",
+      "kind": "tabela",
+      "title": "As Combinações Especiais Modernas para Fonemas Ocidentais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como o japonês tradicional não possuía sons como Fa, Fi, Ti, Di, Wi ou sons com V, o Katakana desenvolveu combinações utilizando vogais pequenas (ァ, ィ, ゥ, ェ, ォ) acopladas a caracteres específicos:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Família Fonética",
+            "Caracteres em Katakana",
+            "Romaji",
+            "Exemplos Práticos do Cotidiano"
+          ],
+          "rows": [
+            [
+              "Família F",
+              "ファ, フィ, フェ, フォ",
+              "fa, fi, fe, fo",
+              "カフェ (kafe = cafeteria), フォーク (fooku = garfo)"
+            ],
+            [
+              "Família TI / DI",
+              "ティ, ディ",
+              "ti, di",
+              "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+            ],
+            [
+              "Família W",
+              "ウィ, ウェ, ウォ",
+              "wi, we, wo",
+              "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)"
+            ],
+            [
+              "Som CHE",
+              "チェ",
+              "che",
+              "チェックイン (chekkuin = check-in)"
+            ],
+            [
+              "Família V (com ヴ)",
+              "ヴァ, ヴィ, ヴェ, ヴォ",
+              "va, vi, ve, vo",
+              "ヴァイオリン (vaiorin = violino) (frequentemente adaptado para B pelos falantes nativos)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-13-sec-2",
+      "kind": "conceito",
+      "title": "O Pequeno Tsu no Katakana: Sokuon (促音: ッ)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O ッ em miniatura cria a mesma pausa glotal rápida (consoante duplicada) vista no Hiragana:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "チケット (chiketto) = Ingresso / Bilhete de entrada (pausa antes do to)",
+            "ベッド (beddo) = Cama (pausa antes do do)",
+            "カップ (kappu) = Xícara / Copo (pausa antes do pu)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-13-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático de Viagem & Expressões",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "カフェ (kafe) = Cafeteria / Café",
+            "チェックイン (chekkuin) = Check-in (hotel ou aeroporto)",
+            "チケット (chiketto) = Ingresso / Bilhete",
+            "パーティー (paatii) = Festa",
+            "スマートフォン (sumaatofon) = Smartphone / Celular moderno",
+            "インフォメーション (infomeeshon) = Balcão de informações (em estações e aeroportos)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase de Ouro para a Recepção do Hotel:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "チェックイン を おねがい します (chekkuin o onegai shimasu) ➔ \"Gostaria de fazer o check-in, por favor.\""
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "カフェ",
+          "romaji": "kafe",
+          "pt": "Cafeteria / Café"
+        },
+        {
+          "jp": "チェックイン",
+          "romaji": "chekkuin",
+          "pt": "Check-in (hotel ou aeroporto)"
+        },
+        {
+          "jp": "チケット",
+          "romaji": "chiketto",
+          "pt": "Ingresso / Bilhete"
+        },
+        {
+          "jp": "パーティー",
+          "romaji": "paatii",
+          "pt": "Festa"
+        },
+        {
+          "jp": "スマートフォン",
+          "romaji": "sumaatofon",
+          "pt": "Smartphone / Celular moderno"
+        },
+        {
+          "jp": "インフォメーション",
+          "romaji": "infomeeshon",
+          "pt": "Balcão de informações (em estações e aeroportos)"
+        }
+      ]
+    },
+    {
+      "id": "aula-13-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta de Hospedagem no Japão & A Regra Vital do Yukata (浴衣)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao se hospedar em hotéis ocidentais ou em pousadas tradicionais (Ryokan), há protocolos específicos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apresentação de Passaporte: Por exigência legal no Japão, todo turista estrangeiro sem residência fixa deve apresentar o passaporte na recepção de qualquer meio de hospedagem no momento do check-in para que uma cópia seja arquivada.",
+            "Chegada ao Ryokan (Pousada Tradicional): Retire os calçados logo no Genkan da entrada principal. O anfitrião fornecerá chinelos para as áreas de madeira e conduzirá você ao quarto com piso de tatame (onde você entrará apenas descalço ou de meias).",
+            "⚠️ A Regra Absoluta de Vestimenta do Yukata (Migi-mae / Yori-hidari): No quarto, você encontrará o Yukata (veste tradicional de algodão leve para usar após o banho termal e para dormir).",
+            "A REGRA: Cruze SEMPRE o lado ESQUERDO por cima do lado DIREITO ao fechar a vestimenta na frente do corpo.",
+            "O TABU: Nunca cruze o lado direito por cima do esquerdo. Essa forma invertida (Migi-mae) é reservada exclusivamente para vestir cadáveres em rituais funerários antes da cremação."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-13-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l13-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ウィ, ウェ, ウォ",
+        "promptRomaji": "wi, we, wo",
+        "options": [
+          "カフェ (kafe = cafeteria), フォーク (fooku = garfo)",
+          "ヴァイオリン (vaiorin = violino) (frequentemente adaptado para B pelos falantes nativ…",
+          "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)",
+          "chocolate"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! ウィ, ウェ, ウォ (wi, we, wo) corresponde a \"ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)\".",
+        "feedbackWrong": "Quase! ウィ, ウェ, ウォ (wi, we, wo) significa \"ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-13-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l13-q2",
+        "question": "Como se escreve em japonês: \"チェックイン (chekkuin = check-in)\"?",
+        "options": [
+          "ジャ (ja), ジュ (ju), ジョ (jo)",
+          "チェ",
+          "シャ (sha), シュ (shu), ショ (sho)",
+          "カップ"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"チェックイン (chekkuin = check-in)\" se escreve チェ (che).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"チェックイン (chekkuin = check-in)\" é チェ (che)."
+      }
+    },
+    {
+      "id": "aula-13-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l13-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "チャ (cha), チュ (chu), チョ (cho)",
+        "options": [
+          "ex.: チョコ choko",
+          "kappu",
+          "infomeeshon",
+          "paatii"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! チャ (cha), チュ (chu), チョ (cho) se lê \"ex.: チョコ choko\" (chocolate).",
+        "feedbackWrong": "Atenção à leitura: チャ (cha), チュ (chu), チョ (cho) se pronuncia \"ex.: チョコ choko\" (chocolate)."
+      }
+    },
+    {
+      "id": "aula-13-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l13-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "カップ",
+        "promptRomaji": "kappu",
+        "options": [
+          "suco",
+          "Xícara / Copo (pausa antes do pu)",
+          "チェックイン (chekkuin = check-in)",
+          "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! カップ (kappu) corresponde a \"Xícara / Copo (pausa antes do pu)\".",
+        "feedbackWrong": "Quase! カップ (kappu) significa \"Xícara / Copo (pausa antes do pu)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-13-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 13 e adicionou 16 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "シャ (sha), シュ (shu), ショ (sho)",
+          "romaji": "ex.: シャツ shatsu",
+          "pt": "camisa social"
+        },
+        {
+          "jp": "チャ (cha), チュ (chu), チョ (cho)",
+          "romaji": "ex.: チョコ choko",
+          "pt": "chocolate"
+        },
+        {
+          "jp": "ジャ (ja), ジュ (ju), ジョ (jo)",
+          "romaji": "ex.: ジュース juusu",
+          "pt": "suco"
+        },
+        {
+          "jp": "ファ, フィ, フェ, フォ",
+          "romaji": "fa, fi, fe, fo",
+          "pt": "カフェ (kafe = cafeteria), フォーク (fooku = garfo)"
+        },
+        {
+          "jp": "ティ, ディ",
+          "romaji": "ti, di",
+          "pt": "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+        },
+        {
+          "jp": "ウィ, ウェ, ウォ",
+          "romaji": "wi, we, wo",
+          "pt": "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)"
+        },
+        {
+          "jp": "チェ",
+          "romaji": "che",
+          "pt": "チェックイン (chekkuin = check-in)"
+        },
+        {
+          "jp": "ヴァ, ヴィ, ヴェ, ヴォ",
+          "romaji": "va, vi, ve, vo",
+          "pt": "ヴァイオリン (vaiorin = violino) (frequentemente adaptado para B pelos falantes nativos)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Sons Compostos Padrão no Katakana (Youon - 拗音)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como no Hiragana, combinamos os caracteres da coluna I com os pequenos ャ (ya), ュ (yu), ョ (yo) em um único tempo rítmico (1 mora):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "キャ (kya), キュ (kyu), キョ (kyo)",
+            "シャ (sha), シュ (shu), ショ (sho) (ex.: シャツ shatsu = camisa social)",
+            "チャ (cha), チュ (chu), チョ (cho) (ex.: チョコ choko = chocolate)",
+            "ジャ (ja), ジュ (ju), ジョ (jo) (ex.: ジュース juusu = suco)",
+            "ピャ (pya), リュ (ryu), ミュ (myu)..."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "As Combinações Especiais Modernas para Fonemas Ocidentais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como o japonês tradicional não possuía sons como Fa, Fi, Ti, Di, Wi ou sons com V, o Katakana desenvolveu combinações utilizando vogais pequenas (ァ, ィ, ゥ, ェ, ォ) acopladas a caracteres específicos:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Família Fonética",
+            "Caracteres em Katakana",
+            "Romaji",
+            "Exemplos Práticos do Cotidiano"
+          ],
+          "rows": [
+            [
+              "Família F",
+              "ファ, フィ, フェ, フォ",
+              "fa, fi, fe, fo",
+              "カフェ (kafe = cafeteria), フォーク (fooku = garfo)"
+            ],
+            [
+              "Família TI / DI",
+              "ティ, ディ",
+              "ti, di",
+              "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+            ],
+            [
+              "Família W",
+              "ウィ, ウェ, ウォ",
+              "wi, we, wo",
+              "ウィスキー (wisukii = uísque), ウェブ (webu = web/internet)"
+            ],
+            [
+              "Som CHE",
+              "チェ",
+              "che",
+              "チェックイン (chekkuin = check-in)"
+            ],
+            [
+              "Família V (com ヴ)",
+              "ヴァ, ヴィ, ヴェ, ヴォ",
+              "va, vi, ve, vo",
+              "ヴァイオリン (vaiorin = violino) (frequentemente adaptado para B pelos falantes nativos)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Pequeno Tsu no Katakana: Sokuon (促音: ッ)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O ッ em miniatura cria a mesma pausa glotal rápida (consoante duplicada) vista no Hiragana:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "チケット (chiketto) = Ingresso / Bilhete de entrada (pausa antes do to)",
+            "ベッド (beddo) = Cama (pausa antes do do)",
+            "カップ (kappu) = Xícara / Copo (pausa antes do pu)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático de Viagem & Expressões",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "カフェ (kafe) = Cafeteria / Café",
+            "チェックイン (chekkuin) = Check-in (hotel ou aeroporto)",
+            "チケット (chiketto) = Ingresso / Bilhete",
+            "パーティー (paatii) = Festa",
+            "スマートフォン (sumaatofon) = Smartphone / Celular moderno",
+            "インフォメーション (infomeeshon) = Balcão de informações (em estações e aeroportos)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase de Ouro para a Recepção do Hotel:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "チェックイン を おねがい します (chekkuin o onegai shimasu) ➔ \"Gostaria de fazer o check-in, por favor.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta de Hospedagem no Japão & A Regra Vital do Yukata (浴衣)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao se hospedar em hotéis ocidentais ou em pousadas tradicionais (Ryokan), há protocolos específicos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Apresentação de Passaporte: Por exigência legal no Japão, todo turista estrangeiro sem residência fixa deve apresentar o passaporte na recepção de qualquer meio de hospedagem no momento do check-in para que uma cópia seja arquivada.",
+            "Chegada ao Ryokan (Pousada Tradicional): Retire os calçados logo no Genkan da entrada principal. O anfitrião fornecerá chinelos para as áreas de madeira e conduzirá você ao quarto com piso de tatame (onde você entrará apenas descalço ou de meias).",
+            "⚠️ A Regra Absoluta de Vestimenta do Yukata (Migi-mae / Yori-hidari): No quarto, você encontrará o Yukata (veste tradicional de algodão leve para usar após o banho termal e para dormir).",
+            "A REGRA: Cruze SEMPRE o lado ESQUERDO por cima do lado DIREITO ao fechar a vestimenta na frente do corpo.",
+            "O TABU: Nunca cruze o lado direito por cima do esquerdo. Essa forma invertida (Migi-mae) é reservada exclusivamente para vestir cadáveres em rituais funerários antes da cremação."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Pronúncia: Leia em voz alta:",
+            "カフェ",
+            "チェックイン",
+            "チケット",
+            "インフォメーション",
+            "チェックイン を おねがい します",
+            "Decodificação de Estrangeirismos: Transcreva para o português o significado das seguintes palavras em Katakana:",
+            "パーティー: _",
+            "スマートフォン: _",
+            "Regra de Sobrevivência Cultural: Como se deve cruzar a gola de um Yukata ao vesti-lo no hotel/ryokan, e por que a ordem dos lados não pode ser invertida?"
+          ]
+        }
+      ]
+    }
+  ]
+}

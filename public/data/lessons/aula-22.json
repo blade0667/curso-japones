@@ -1,0 +1,660 @@
+{
+  "id": 22,
+  "slug": "aula-22",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "Introdução aos Verbos Japoneses (Os 3 Grupos Verbais: Godan, Ichidan e Irregulares) & A Forma Polida 〜ます (Masu)",
+  "summary": "Entramos agora em uma das etapas mais recompensadoras do aprendizado: a estrutura verbal. A gramática verbal japonesa é muito mais simples e lógica do que a do português.",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "かく (kaku",
+      "pt": "escrever) ➔ かき + ます = かきます (kakimasu)"
+    },
+    {
+      "jp": "のむ (nomu",
+      "pt": "beber) ➔ のみ + ます = のみます (nomimasu)"
+    },
+    {
+      "jp": "はなす (hanasu",
+      "pt": "falar) ➔ はなし + ます = はなします (hanashimasu)"
+    },
+    {
+      "jp": "まつ (matsu",
+      "pt": "esperar) ➔ まち + ます = まちます (machimasu)"
+    },
+    {
+      "jp": "いく (iku",
+      "pt": "ir) ➔ いき + ます = いきます (ikimasu)"
+    },
+    {
+      "jp": "たべる (taberu",
+      "pt": "comer) ➔ たべ + ます = たべます (tabemasu)"
+    },
+    {
+      "jp": "みる (miru",
+      "pt": "ver / assistir) ➔ み + ます = みます (mimasu)"
+    },
+    {
+      "jp": "ねる (neru",
+      "pt": "dormir) ➔ ね + ます = ねます (nemasu)"
+    },
+    {
+      "jp": "くる (kuru",
+      "pt": "vir) ➔ きます (kimasu)"
+    },
+    {
+      "jp": "たべます",
+      "romaji": "tabemasu",
+      "pt": "Como / Comerei"
+    },
+    {
+      "jp": "たべません",
+      "romaji": "tabemasen",
+      "pt": "Não como / Não comerei"
+    },
+    {
+      "jp": "たべました",
+      "romaji": "tabemashita",
+      "pt": "Comi"
+    },
+    {
+      "jp": "たべませんでした",
+      "romaji": "tabemasen deshita",
+      "pt": "Não comi"
+    },
+    {
+      "jp": "みず を のみます。",
+      "romaji": "Mizu o nomimasu.",
+      "pt": "Bebo água."
+    },
+    {
+      "jp": "すし を たべました。",
+      "romaji": "Sushi o tabemashita.",
+      "pt": "Comi sushi."
+    },
+    {
+      "jp": "のみます",
+      "romaji": "nomimasu",
+      "pt": "beber"
+    },
+    {
+      "jp": "みます",
+      "romaji": "mimasu",
+      "pt": "ver / assistir"
+    },
+    {
+      "jp": "かきます",
+      "romaji": "kakimasu",
+      "pt": "escrever"
+    },
+    {
+      "jp": "べんきょう します",
+      "romaji": "benkyou shimasu",
+      "pt": "estudar"
+    },
+    {
+      "jp": "ごはん",
+      "romaji": "gohan",
+      "pt": "arroz cozido / refeição"
+    },
+    {
+      "jp": "おちゃ",
+      "romaji": "ocha",
+      "pt": "chá verde"
+    },
+    {
+      "jp": "おさけ",
+      "romaji": "osake",
+      "pt": "bebida alcoólica / saquê"
+    }
+  ],
+  "quizCount": 3,
+  "steps": [
+    {
+      "id": "aula-22-s0",
+      "kind": "abertura",
+      "title": "Introdução aos Verbos Japoneses (Os 3 Grupos Verbais: Godan, Ichidan e Irregulares) & A Forma Polida 〜ます (Masu)",
+      "lead": "Entramos agora em uma das etapas mais recompensadoras do aprendizado: a estrutura verbal. A gramática verbal japonesa é muito mais simples e lógica do que a do português.",
+      "previewItems": [
+        {
+          "jp": "かく (kaku",
+          "pt": "escrever) ➔ かき + ます = かきます (kakimasu)"
+        },
+        {
+          "jp": "のむ (nomu",
+          "pt": "beber) ➔ のみ + ます = のみます (nomimasu)"
+        },
+        {
+          "jp": "はなす (hanasu",
+          "pt": "falar) ➔ はなし + ます = はなします (hanashimasu)"
+        },
+        {
+          "jp": "まつ (matsu",
+          "pt": "esperar) ➔ まち + ます = まちます (machimasu)"
+        },
+        {
+          "jp": "いく (iku",
+          "pt": "ir) ➔ いき + ます = いきます (ikimasu)"
+        },
+        {
+          "jp": "たべる (taberu",
+          "pt": "comer) ➔ たべ + ます = たべます (tabemasu)"
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-0",
+      "kind": "conceito",
+      "title": "As Grandes Vantagens dos Verbos em Japonês",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Não há conjugação por pessoa: Ao contrário do português (eu como, você come, nós comemos), em japonês a forma verbal é rigorosamente a mesma para todas as pessoas (eu, você, ele, nós, eles usam o mesmo verbo).",
+            "Não há flexão de gênero ou número: Não existe verbo masculino, feminino ou plural.",
+            "Terminação padrão: No dicionário (forma neutra/infinitivo), todos os verbos japoneses terminam com som de \"U\" (ex.: taberu, nomu, iku, miru, suru)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-1",
+      "kind": "conceito",
+      "title": "A Chave-Mestra: Os 3 Grupos Verbais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para conjugar qualquer verbo para a Forma Polida 〜ます (-masu) (usada em conversas respeitosas no dia a dia, viagens e trabalho), dividimos os verbos em 3 grupos:"
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1: Verbos Godan (五段動詞 - Verbos da Linha Consoante)"
+        },
+        {
+          "type": "paragraph",
+          "text": "São verbos terminados em u, ku, gu, su, tsu, nu, bu, mu, ou em ru precedido das vogais a, o, u."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de conjugação: Troca-se o som da vogal final \"U\" pelo som correspondente da coluna \"I\" e acrescenta-se 〜ます (-masu):",
+            "かく (kaku = escrever) ➔ かき + ます = かきます (kakimasu)",
+            "のむ (nomu = beber) ➔ のみ + ます = のみます (nomimasu)",
+            "はなす (hanasu = falar) ➔ はなし + ます = はなします (hanashimasu)",
+            "まつ (matsu = esperar) ➔ まち + ます = まちます (machimasu)",
+            "いく (iku = ir) ➔ いき + ます = いきます (ikimasu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 2: Verbos Ichidan (一段動詞 - Verbos de Vogal)"
+        },
+        {
+          "type": "paragraph",
+          "text": "São verbos terminados estritamente em る (ru) precedido de som I (-iru) ou som E (-eru)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de conjugação: É a mais direta do idioma! Basta remover o る (ru) e adicionar 〜ます (-masu):",
+            "たべる (taberu = comer) ➔ たべ + ます = たべます (tabemasu)",
+            "みる (miru = ver / assistir) ➔ み + ます = みます (mimasu)",
+            "ねる (neru = dormir) ➔ ね + ます = ねます (nemasu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3: Verbos Irregulares (Apenas DOIS em todo o idioma!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Existem apenas dois verbos irregulares no japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "する (suru = fazer) ➔ します (shimasu) (Substantivo + します = realizar a ação, ex.: べんきょう します benkyou shimasu = estudar).",
+            "くる (kuru = vir) ➔ きます (kimasu)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-2",
+      "kind": "tabela",
+      "title": "As 4 Flexões Temporais da Forma 〜ます",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Terminação",
+            "Exemplo com たべる (Comer)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente / Futuro Afirmativo",
+              "〜ます (-masu)",
+              "たべます (tabemasu)",
+              "Como / Comerei"
+            ],
+            [
+              "Presente / Futuro Negativo",
+              "〜ません (-masen)",
+              "たべません (tabemasen)",
+              "Não como / Não comerei"
+            ],
+            [
+              "Passado Afirmativo",
+              "〜ました (-mashita)",
+              "たべました (tabemashita)",
+              "Comi"
+            ],
+            [
+              "Passado Negativo",
+              "〜ませんでした (-masen deshita)",
+              "たべませんでした (tabemasen deshita)",
+              "Não comi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-3",
+      "kind": "conceito",
+      "title": "A Partícula de Objeto Direto: を (o)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para indicar o que você come, bebe ou faz, usamos a partícula を (pronunciada o):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Objeto] を [Verbo]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "みず を のみます。 (Mizu o nomimasu. = Bebo água.)",
+            "すし を たべました。 (Sushi o tabemashita. = Comi sushi.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たべます (tabemasu) = comer",
+            "のみます (nomimasu) = beber",
+            "みます (mimasu) = ver / assistir",
+            "かきます (kakimasu) = escrever",
+            "べんきょう します (benkyou shimasu) = estudar",
+            "ごはん (gohan) = arroz cozido / refeição",
+            "おちゃ (ocha) = chá verde",
+            "おさけ (osake) = bebida alcoólica / saquê"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Refeição / Cotidiano"
+        },
+        {
+          "type": "paragraph",
+          "text": "— きょう なに を たべます か。 (Kyou nani o tabemasu ka. — O que você vai comer hoje?) — ラーメン を たべます。 (Raamen o tabemasu. — Vou comer lámen.) — おさけ を のみます か。 (Osake o nomimasu ka. — Você bebe bebida alcoólica/saquê?) — いいえ、のみません。おちゃ を のみます。 (Iie, nomimasen. Ocha o nomimasu. — Não, não bebo. Bebo chá.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "たべます",
+          "romaji": "tabemasu",
+          "pt": "comer"
+        },
+        {
+          "jp": "のみます",
+          "romaji": "nomimasu",
+          "pt": "beber"
+        },
+        {
+          "jp": "みます",
+          "romaji": "mimasu",
+          "pt": "ver / assistir"
+        },
+        {
+          "jp": "かきます",
+          "romaji": "kakimasu",
+          "pt": "escrever"
+        },
+        {
+          "jp": "べんきょう します",
+          "romaji": "benkyou shimasu",
+          "pt": "estudar"
+        },
+        {
+          "jp": "ごはん",
+          "romaji": "gohan",
+          "pt": "arroz cozido / refeição"
+        },
+        {
+          "jp": "おちゃ",
+          "romaji": "ocha",
+          "pt": "chá verde"
+        },
+        {
+          "jp": "おさけ",
+          "romaji": "osake",
+          "pt": "bebida alcoólica / saquê"
+        }
+      ]
+    },
+    {
+      "id": "aula-22-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Cultura do \"Gohan\" (ご飯) & O Equilíbrio do Ichijuu-sansai",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A centralidade do arroz na culinária: No Japão, a palavra ごはん (gohan) significa literalmente \"arroz branco cozido\", mas também é o termo padrão para \"refeição\" (Asa-gohan = café da manhã; Hiru-gohan = almoço; Ban-gohan = jantar).",
+            "A fórmula clássica do Ichijuu-sansai (一汁三菜): A base da alimentação tradicional japonesa consiste em uma tigela de arroz, uma sopa de missô (shiru) e três pratos de acompanhamento (sai)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 3",
+      "quiz": {
+        "id": "l22-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "かく (kaku",
+        "options": [
+          "comer) ➔ たべ + ます = たべます (tabemasu)",
+          "escrever) ➔ かき + ます = かきます (kakimasu)",
+          "beber) ➔ のみ + ます = のみます (nomimasu)",
+          "Como / Comerei"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! かく (kaku corresponde a \"escrever) ➔ かき + ます = かきます (kakimasu)\".",
+        "feedbackWrong": "Quase! かく (kaku significa \"escrever) ➔ かき + ます = かきます (kakimasu)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-22-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 3",
+      "quiz": {
+        "id": "l22-q2",
+        "question": "Como se escreve em japonês: \"ver / assistir) ➔ み + ます = みます (mimasu)\"?",
+        "options": [
+          "みる (miru",
+          "ねる (neru",
+          "のむ (nomu",
+          "おさけ"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"ver / assistir) ➔ み + ます = みます (mimasu)\" se escreve みる (miru.",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ver / assistir) ➔ み + ます = みます (mimasu)\" é みる (miru."
+      }
+    },
+    {
+      "id": "aula-22-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 3",
+      "quiz": {
+        "id": "l22-q3",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "みる (miru",
+        "options": [
+          "Comi",
+          "ir) ➔ いき + ます = いきます (ikimasu)",
+          "falar) ➔ はなし + ます = はなします (hanashimasu)",
+          "ver / assistir) ➔ み + ます = みます (mimasu)"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! みる (miru corresponde a \"ver / assistir) ➔ み + ます = みます (mimasu)\".",
+        "feedbackWrong": "Quase! みる (miru significa \"ver / assistir) ➔ み + ます = みます (mimasu)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-22-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 22 e adicionou 22 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "かく (kaku",
+          "pt": "escrever) ➔ かき + ます = かきます (kakimasu)"
+        },
+        {
+          "jp": "のむ (nomu",
+          "pt": "beber) ➔ のみ + ます = のみます (nomimasu)"
+        },
+        {
+          "jp": "はなす (hanasu",
+          "pt": "falar) ➔ はなし + ます = はなします (hanashimasu)"
+        },
+        {
+          "jp": "まつ (matsu",
+          "pt": "esperar) ➔ まち + ます = まちます (machimasu)"
+        },
+        {
+          "jp": "いく (iku",
+          "pt": "ir) ➔ いき + ます = いきます (ikimasu)"
+        },
+        {
+          "jp": "たべる (taberu",
+          "pt": "comer) ➔ たべ + ます = たべます (tabemasu)"
+        },
+        {
+          "jp": "みる (miru",
+          "pt": "ver / assistir) ➔ み + ます = みます (mimasu)"
+        },
+        {
+          "jp": "ねる (neru",
+          "pt": "dormir) ➔ ね + ます = ねます (nemasu)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "As Grandes Vantagens dos Verbos em Japonês",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Não há conjugação por pessoa: Ao contrário do português (eu como, você come, nós comemos), em japonês a forma verbal é rigorosamente a mesma para todas as pessoas (eu, você, ele, nós, eles usam o mesmo verbo).",
+            "Não há flexão de gênero ou número: Não existe verbo masculino, feminino ou plural.",
+            "Terminação padrão: No dicionário (forma neutra/infinitivo), todos os verbos japoneses terminam com som de \"U\" (ex.: taberu, nomu, iku, miru, suru)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Chave-Mestra: Os 3 Grupos Verbais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para conjugar qualquer verbo para a Forma Polida 〜ます (-masu) (usada em conversas respeitosas no dia a dia, viagens e trabalho), dividimos os verbos em 3 grupos:"
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1: Verbos Godan (五段動詞 - Verbos da Linha Consoante)"
+        },
+        {
+          "type": "paragraph",
+          "text": "São verbos terminados em u, ku, gu, su, tsu, nu, bu, mu, ou em ru precedido das vogais a, o, u."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de conjugação: Troca-se o som da vogal final \"U\" pelo som correspondente da coluna \"I\" e acrescenta-se 〜ます (-masu):",
+            "かく (kaku = escrever) ➔ かき + ます = かきます (kakimasu)",
+            "のむ (nomu = beber) ➔ のみ + ます = のみます (nomimasu)",
+            "はなす (hanasu = falar) ➔ はなし + ます = はなします (hanashimasu)",
+            "まつ (matsu = esperar) ➔ まち + ます = まちます (machimasu)",
+            "いく (iku = ir) ➔ いき + ます = いきます (ikimasu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 2: Verbos Ichidan (一段動詞 - Verbos de Vogal)"
+        },
+        {
+          "type": "paragraph",
+          "text": "São verbos terminados estritamente em る (ru) precedido de som I (-iru) ou som E (-eru)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Regra de conjugação: É a mais direta do idioma! Basta remover o る (ru) e adicionar 〜ます (-masu):",
+            "たべる (taberu = comer) ➔ たべ + ます = たべます (tabemasu)",
+            "みる (miru = ver / assistir) ➔ み + ます = みます (mimasu)",
+            "ねる (neru = dormir) ➔ ね + ます = ねます (nemasu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3: Verbos Irregulares (Apenas DOIS em todo o idioma!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Existem apenas dois verbos irregulares no japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "する (suru = fazer) ➔ します (shimasu) (Substantivo + します = realizar a ação, ex.: べんきょう します benkyou shimasu = estudar).",
+            "くる (kuru = vir) ➔ きます (kimasu)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "As 4 Flexões Temporais da Forma 〜ます",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Terminação",
+            "Exemplo com たべる (Comer)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente / Futuro Afirmativo",
+              "〜ます (-masu)",
+              "たべます (tabemasu)",
+              "Como / Comerei"
+            ],
+            [
+              "Presente / Futuro Negativo",
+              "〜ません (-masen)",
+              "たべません (tabemasen)",
+              "Não como / Não comerei"
+            ],
+            [
+              "Passado Afirmativo",
+              "〜ました (-mashita)",
+              "たべました (tabemashita)",
+              "Comi"
+            ],
+            [
+              "Passado Negativo",
+              "〜ませんでした (-masen deshita)",
+              "たべませんでした (tabemasen deshita)",
+              "Não comi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Partícula de Objeto Direto: を (o)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para indicar o que você come, bebe ou faz, usamos a partícula を (pronunciada o):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Objeto] を [Verbo]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "みず を のみます。 (Mizu o nomimasu. = Bebo água.)",
+            "すし を たべました。 (Sushi o tabemashita. = Comi sushi.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たべます (tabemasu) = comer",
+            "のみます (nomimasu) = beber",
+            "みます (mimasu) = ver / assistir",
+            "かきます (kakimasu) = escrever",
+            "べんきょう します (benkyou shimasu) = estudar",
+            "ごはん (gohan) = arroz cozido / refeição",
+            "おちゃ (ocha) = chá verde",
+            "おさけ (osake) = bebida alcoólica / saquê"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Refeição / Cotidiano"
+        },
+        {
+          "type": "paragraph",
+          "text": "— きょう なに を たべます か。 (Kyou nani o tabemasu ka. — O que você vai comer hoje?) — ラーメン を たべます。 (Raamen o tabemasu. — Vou comer lámen.) — おさけ を のみます か。 (Osake o nomimasu ka. — Você bebe bebida alcoólica/saquê?) — いいえ、のみません。おちゃ を のみます。 (Iie, nomimasen. Ocha o nomimasu. — Não, não bebo. Bebo chá.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Cultura do \"Gohan\" (ご飯) & O Equilíbrio do Ichijuu-sansai",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A centralidade do arroz na culinária: No Japão, a palavra ごはん (gohan) significa literalmente \"arroz branco cozido\", mas também é o termo padrão para \"refeição\" (Asa-gohan = café da manhã; Hiru-gohan = almoço; Ban-gohan = jantar).",
+            "A fórmula clássica do Ichijuu-sansai (一汁三菜): A base da alimentação tradicional japonesa consiste em uma tigela de arroz, uma sopa de missô (shiru) e três pratos de acompanhamento (sai)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conjugação para a Forma 〜ます: Conjugue os seguintes verbos:",
+            "のむ (nomu = beber - Grupo 1):",
+            "みる (miru = ver - Grupo 2):",
+            "する (suru = fazer - Grupo 3):",
+            "Flexão Temporal: Como você diria em japonês:",
+            "\"Comi\" (passado afirmativo):",
+            "\"Não bebi\" (passado negativo):",
+            "Construção de Frases com を: Escreva em japonês: \"Bebo chá verde\" ."
+          ]
+        }
+      ]
+    }
+  ]
+}

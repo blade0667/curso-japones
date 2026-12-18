@@ -1,0 +1,541 @@
+{
+  "id": 15,
+  "slug": "aula-15",
+  "moduleId": 2,
+  "moduleTitle": "Primeiros Passos e Etiqueta de Viagem",
+  "jlpt": "N5",
+  "title": "Apresentação Pessoal Completa (Jikoshoukai 自己紹介), A Cópula です (Desu) & A Partícula de Tópico は (Wa)",
+  "summary": "Nesta aula, montaremos sua primeira estrutura gramatical completa no japonês e o roteiro formal de apresentação pessoal (Jikoshoukai), utilizado em viagens, hotéis, eventos sociai…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "ブラジル (Burajiru) + じん = ブラジルじん",
+      "romaji": "Burajiru",
+      "pt": "jin = brasileiro"
+    },
+    {
+      "jp": "にほん (Nihon) + じん = にほんじん",
+      "romaji": "Nihon",
+      "pt": "jin = japonês"
+    },
+    {
+      "jp": "アメリカ (Amerika) + じん = アメリカじん",
+      "romaji": "Amerika",
+      "pt": "jin = americano/estadunidense"
+    },
+    {
+      "jp": "はじめまして。",
+      "romaji": "Hajimemashite.",
+      "pt": "Muito prazer / É a primeira vez que nos encontramos."
+    },
+    {
+      "jp": "わたし は ラファエル です。",
+      "romaji": "Watashi wa Rafaeru desu.",
+      "pt": "Eu sou o Rafael."
+    },
+    {
+      "jp": "ブラジルじん です。",
+      "romaji": "Burajiru",
+      "pt": "jin desu. — Sou brasileiro."
+    },
+    {
+      "jp": "どうぞ よろしく おねがい します。",
+      "romaji": "Douzo yoroshiku onegai shimasu.",
+      "pt": "Por favor, conto com a sua gentileza / Prazer em conhecê-lo."
+    },
+    {
+      "jp": "はじめまして",
+      "romaji": "hajimemashite",
+      "pt": "Muito prazer (saudação exclusiva de primeiro encontro)"
+    },
+    {
+      "jp": "わたし",
+      "romaji": "watashi",
+      "pt": "Eu"
+    },
+    {
+      "jp": "なまえ",
+      "romaji": "namae",
+      "pt": "Nome"
+    },
+    {
+      "jp": "がくせい",
+      "romaji": "gakusei",
+      "pt": "Estudante / Aluno"
+    },
+    {
+      "jp": "エンジニア",
+      "romaji": "enjinia",
+      "pt": "Engenheiro / Especialista técnico"
+    },
+    {
+      "jp": "かいしゃいん",
+      "romaji": "kaishain",
+      "pt": "Funcionário de empresa / Trabalhador de escritório"
+    },
+    {
+      "jp": "どうぞ",
+      "romaji": "douzo",
+      "pt": "Por favor / Fique à vontade"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-15-s0",
+      "kind": "abertura",
+      "title": "Apresentação Pessoal Completa (Jikoshoukai 自己紹介), A Cópula です (Desu) & A Partícula de Tópico は (Wa)",
+      "lead": "Nesta aula, montaremos sua primeira estrutura gramatical completa no japonês e o roteiro formal de apresentação pessoal (Jikoshoukai), utilizado em viagens, hotéis, eventos sociais e ambientes profissionais.",
+      "previewItems": [
+        {
+          "jp": "ブラジル (Burajiru) + じん = ブラジルじん",
+          "romaji": "Burajiru",
+          "pt": "jin = brasileiro"
+        },
+        {
+          "jp": "にほん (Nihon) + じん = にほんじん",
+          "romaji": "Nihon",
+          "pt": "jin = japonês"
+        },
+        {
+          "jp": "アメリカ (Amerika) + じん = アメリカじん",
+          "romaji": "Amerika",
+          "pt": "jin = americano/estadunidense"
+        },
+        {
+          "jp": "はじめまして。",
+          "romaji": "Hajimemashite.",
+          "pt": "Muito prazer / É a primeira vez que nos encontramos."
+        },
+        {
+          "jp": "わたし は ラファエル です。",
+          "romaji": "Watashi wa Rafaeru desu.",
+          "pt": "Eu sou o Rafael."
+        },
+        {
+          "jp": "ブラジルじん です。",
+          "romaji": "Burajiru",
+          "pt": "jin desu. — Sou brasileiro."
+        }
+      ]
+    },
+    {
+      "id": "aula-15-sec-0",
+      "kind": "conceito",
+      "title": "A Estrutura Base do Idioma: [A] は [B] です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A oração afirmativa fundamental do japonês segue a fórmula:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] です (Quanto a A, é B / A é B)"
+        },
+        {
+          "type": "subheading",
+          "text": "Os Dois Elementos-Chave:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Partícula de Tópico は (pronunciada WA):",
+            "Embora escrita com o caractere do Hiragana は (ha), quando funciona como partícula gramatical, sua pronúncia é estritamente WA.",
+            "Sua função é definir o tópico central sobre o qual se falará: \"Falando sobre [A]...\" ou \"No que diz respeito a [A]...\".",
+            "A Cópula Polida です (pronunciada DESS):",
+            "Equivale ao verbo de ligação \"ser/estar\" no presente afirmativo com nível de polidez educado (Teineigo).",
+            "⚠️ Dica de pronúncia: No japonês padrão moderno, a vogal \"u\" final é desvozeada (quase inaudível), soando naturalmente como \"dess\"."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-sec-1",
+      "kind": "conceito",
+      "title": "O Sufixo de Nacionalidade: 〜じん (-jin / Kanji: 人)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer a nacionalidade de alguém, basta adicionar o sufixo じん (-jin — que significa \"pessoa/cidadão\") imediatamente após o nome do país:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ブラジル (Burajiru) + じん = ブラジルじん (Burajiru-jin = brasileiro)",
+            "にほん (Nihon) + じん = にほんじん (Nihon-jin = japonês)",
+            "アメリカ (Amerika) + じん = アメリカじん (Amerika-jin = americano/estadunidense)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-sec-2",
+      "kind": "conceito",
+      "title": "O Roteiro Clássico do Jikoshoukai (自己紹介)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Uma apresentação pessoal completa e polida no Japão é composta por 4 passos padronizados:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "はじめまして。 (Hajimemashite. — Muito prazer / É a primeira vez que nos encontramos.)",
+            "わたし は ラファエル です。 (Watashi wa Rafaeru desu. — Eu sou o Rafael.)",
+            "ブラジルじん です。 (Burajiru-jin desu. — Sou brasileiro.)",
+            "どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu. — Por favor, conto com a sua gentileza / Prazer em conhecê-lo.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-sec-3",
+      "kind": "tabela",
+      "title": "Vocabulário Prático do Cotidiano & Ocupações",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Japonês",
+            "Romaji",
+            "Significado em Português"
+          ],
+          "rows": [
+            [
+              "はじめまして",
+              "hajimemashite",
+              "Muito prazer (saudação exclusiva de primeiro encontro)"
+            ],
+            [
+              "わたし",
+              "watashi",
+              "Eu"
+            ],
+            [
+              "なまえ",
+              "namae",
+              "Nome"
+            ],
+            [
+              "がくせい",
+              "gakusei",
+              "Estudante / Aluno"
+            ],
+            [
+              "エンジニア",
+              "enjinia",
+              "Engenheiro / Especialista técnico"
+            ],
+            [
+              "かいしゃいん",
+              "kaishain",
+              "Funcionário de empresa / Trabalhador de escritório"
+            ],
+            [
+              "どうぞ",
+              "douzo",
+              "Por favor / Fique à vontade"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Sincronia entre a Fala e a Reverência (Goushou e Keirei)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao realizar o seu Jikoshoukai no Japão, a linguagem corporal é tão importante quanto a pronúncia correta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sem aperto de mão ou abraços: O contato físico com desconhecidos gera desconforto no espaço pessoal japonês. Mantenha os braços relaxados ao lado do corpo (para homens) ou com as mãos suavemente pousadas à frente na altura do abdômen (para mulheres).",
+            "A regra de não falar enquanto se curva:",
+            "Muitos estrangeiros tentam falar \"Douzo yoroshiku onegai shimasu\" com a cabeça apontada para o chão. Isso é incorreto e abafa a voz.",
+            "A ordem correta: Primeiro, fale a frase completa mantendo contato visual amigável. Imediatamente ao soltar a última sílaba (shimasu), incline a coluna reta a cerca de 30 graus (Keirei), segure a posição por 1 a 2 segundos em silêncio e retorne com calma à postura ereta."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l15-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "にほん (Nihon) + じん = にほんじん",
+        "promptRomaji": "Nihon",
+        "options": [
+          "jin = japonês",
+          "Muito prazer / É a primeira vez que nos encontramos.",
+          "Eu",
+          "Engenheiro / Especialista técnico"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! にほん (Nihon) + じん = にほんじん (Nihon) corresponde a \"jin = japonês\".",
+        "feedbackWrong": "Quase! にほん (Nihon) + じん = にほんじん (Nihon) significa \"jin = japonês\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-15-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l15-q2",
+        "question": "Como se escreve em japonês: \"Nome\"?",
+        "options": [
+          "どうぞ",
+          "どうぞ よろしく おねがい します。",
+          "アメリカ (Amerika) + じん = アメリカじん",
+          "なまえ"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Nome\" se escreve なまえ (namae).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Nome\" é なまえ (namae)."
+      }
+    },
+    {
+      "id": "aula-15-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l15-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "はじめまして。",
+        "options": [
+          "Hajimemashite.",
+          "namae",
+          "gakusei",
+          "Watashi wa Rafaeru desu."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! はじめまして。 se lê \"Hajimemashite.\" (Muito prazer / É a primeira vez que nos encontramos.).",
+        "feedbackWrong": "Atenção à leitura: はじめまして。 se pronuncia \"Hajimemashite.\" (Muito prazer / É a primeira vez que nos encontramos.)."
+      }
+    },
+    {
+      "id": "aula-15-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l15-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "どうぞ よろしく おねがい します。",
+        "promptRomaji": "Douzo yoroshiku onegai shimasu.",
+        "options": [
+          "jin = americano/estadunidense",
+          "Nome",
+          "Muito prazer (saudação exclusiva de primeiro encontro)",
+          "Por favor, conto com a sua gentileza / Prazer em conhecê-lo."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu.) corresponde a \"Por favor, conto com a sua gentileza / Prazer em conhecê-lo.\".",
+        "feedbackWrong": "Quase! どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu.) significa \"Por favor, conto com a sua gentileza / Prazer em conhecê-lo.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-15-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 15 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ブラジル (Burajiru) + じん = ブラジルじん",
+          "romaji": "Burajiru",
+          "pt": "jin = brasileiro"
+        },
+        {
+          "jp": "にほん (Nihon) + じん = にほんじん",
+          "romaji": "Nihon",
+          "pt": "jin = japonês"
+        },
+        {
+          "jp": "アメリカ (Amerika) + じん = アメリカじん",
+          "romaji": "Amerika",
+          "pt": "jin = americano/estadunidense"
+        },
+        {
+          "jp": "はじめまして。",
+          "romaji": "Hajimemashite.",
+          "pt": "Muito prazer / É a primeira vez que nos encontramos."
+        },
+        {
+          "jp": "わたし は ラファエル です。",
+          "romaji": "Watashi wa Rafaeru desu.",
+          "pt": "Eu sou o Rafael."
+        },
+        {
+          "jp": "ブラジルじん です。",
+          "romaji": "Burajiru",
+          "pt": "jin desu. — Sou brasileiro."
+        },
+        {
+          "jp": "どうぞ よろしく おねがい します。",
+          "romaji": "Douzo yoroshiku onegai shimasu.",
+          "pt": "Por favor, conto com a sua gentileza / Prazer em conhecê-lo."
+        },
+        {
+          "jp": "はじめまして",
+          "romaji": "hajimemashite",
+          "pt": "Muito prazer (saudação exclusiva de primeiro encontro)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Estrutura Base do Idioma: [A] は [B] です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A oração afirmativa fundamental do japonês segue a fórmula:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[A] は [B] です (Quanto a A, é B / A é B)"
+        },
+        {
+          "type": "subheading",
+          "text": "Os Dois Elementos-Chave:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Partícula de Tópico は (pronunciada WA):",
+            "Embora escrita com o caractere do Hiragana は (ha), quando funciona como partícula gramatical, sua pronúncia é estritamente WA.",
+            "Sua função é definir o tópico central sobre o qual se falará: \"Falando sobre [A]...\" ou \"No que diz respeito a [A]...\".",
+            "A Cópula Polida です (pronunciada DESS):",
+            "Equivale ao verbo de ligação \"ser/estar\" no presente afirmativo com nível de polidez educado (Teineigo).",
+            "⚠️ Dica de pronúncia: No japonês padrão moderno, a vogal \"u\" final é desvozeada (quase inaudível), soando naturalmente como \"dess\"."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Sufixo de Nacionalidade: 〜じん (-jin / Kanji: 人)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer a nacionalidade de alguém, basta adicionar o sufixo じん (-jin — que significa \"pessoa/cidadão\") imediatamente após o nome do país:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ブラジル (Burajiru) + じん = ブラジルじん (Burajiru-jin = brasileiro)",
+            "にほん (Nihon) + じん = にほんじん (Nihon-jin = japonês)",
+            "アメリカ (Amerika) + じん = アメリカじん (Amerika-jin = americano/estadunidense)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Roteiro Clássico do Jikoshoukai (自己紹介)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Uma apresentação pessoal completa e polida no Japão é composta por 4 passos padronizados:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "はじめまして。 (Hajimemashite. — Muito prazer / É a primeira vez que nos encontramos.)",
+            "わたし は ラファエル です。 (Watashi wa Rafaeru desu. — Eu sou o Rafael.)",
+            "ブラジルじん です。 (Burajiru-jin desu. — Sou brasileiro.)",
+            "どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu. — Por favor, conto com a sua gentileza / Prazer em conhecê-lo.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Ocupações",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Japonês",
+            "Romaji",
+            "Significado em Português"
+          ],
+          "rows": [
+            [
+              "はじめまして",
+              "hajimemashite",
+              "Muito prazer (saudação exclusiva de primeiro encontro)"
+            ],
+            [
+              "わたし",
+              "watashi",
+              "Eu"
+            ],
+            [
+              "なまえ",
+              "namae",
+              "Nome"
+            ],
+            [
+              "がくせい",
+              "gakusei",
+              "Estudante / Aluno"
+            ],
+            [
+              "エンジニア",
+              "enjinia",
+              "Engenheiro / Especialista técnico"
+            ],
+            [
+              "かいしゃいん",
+              "kaishain",
+              "Funcionário de empresa / Trabalhador de escritório"
+            ],
+            [
+              "どうぞ",
+              "douzo",
+              "Por favor / Fique à vontade"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Sincronia entre a Fala e a Reverência (Goushou e Keirei)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao realizar o seu Jikoshoukai no Japão, a linguagem corporal é tão importante quanto a pronúncia correta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Sem aperto de mão ou abraços: O contato físico com desconhecidos gera desconforto no espaço pessoal japonês. Mantenha os braços relaxados ao lado do corpo (para homens) ou com as mãos suavemente pousadas à frente na altura do abdômen (para mulheres).",
+            "A regra de não falar enquanto se curva:",
+            "Muitos estrangeiros tentam falar \"Douzo yoroshiku onegai shimasu\" com a cabeça apontada para o chão. Isso é incorreto e abafa a voz.",
+            "A ordem correta: Primeiro, fale a frase completa mantendo contato visual amigável. Imediatamente ao soltar a última sílaba (shimasu), incline a coluna reta a cerca de 30 graus (Keirei), segure a posição por 1 a 2 segundos em silêncio e retorne com calma à postura ereta."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Fluidez: Leia em voz alta o diálogo de apresentação pessoal:",
+            "はじめまして。",
+            "わたし は ラファエル です。",
+            "ブラジルじん です。",
+            "どうぞ よろしく おねがい します。",
+            "Construção Gramatical:",
+            "Como você diria em japonês: \"Eu sou estudante\"?",
+            "Como você diria em japonês: \"Eu sou engenheiro/técnico\"?",
+            "Regra de Pronúncia: Como se pronuncia a partícula de tópico escrita com o caractere は e como soa a terminação da cópula です na conversação cotidiana natural?"
+          ]
+        }
+      ]
+    }
+  ]
+}

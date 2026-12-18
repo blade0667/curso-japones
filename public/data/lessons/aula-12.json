@@ -1,0 +1,910 @@
+{
+  "id": 12,
+  "slug": "aula-12",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Katakana — Linhas Ma, Ya, Ra, Wa e o N (マ, ミ, ム, メ, モ / ヤ, ユ, ヨ / ラ, リ, ル, レ, ロ / ワ, ヲ, ン) & O Duelo Visual: ソ (So) vs ン (N) [Conclusão do Katakana Básico]",
+  "summary": "Com esta aula, atingimos outro grande marco: a conclusão dos 46 caracteres fundamentais do Katakana.",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "jp": "マ",
+      "romaji": "ma",
+      "pt": "Como ma de mapa",
+      "note": "2 traços: traço horizontal que dobra em diagonal para a esquerda, e um traço curto cortando na base."
+    },
+    {
+      "jp": "ミ",
+      "romaji": "mi",
+      "pt": "Como mi de mina",
+      "note": "3 traços: três linhas diagonais paralelas descendo da direita para a esquerda (lembra o número 3 em algarismos romanos inclinados)."
+    },
+    {
+      "jp": "ム",
+      "romaji": "mu",
+      "pt": "Como mu de muro",
+      "note": "2 traços: traço angular formando um triângulo aberto e um traço curto fechando no canto inferior direito."
+    },
+    {
+      "jp": "メ",
+      "romaji": "me",
+      "pt": "Como me de medo",
+      "note": "2 traços: traço diagonal descendo da direita para a esquerda, cortado por outro traço diagonal (lembra o kanji de mulher 女 simplificado ou uma espada cortando)."
+    },
+    {
+      "jp": "モ",
+      "romaji": "mo",
+      "pt": "Como mo de moda",
+      "note": "3 traços: duas linhas horizontais paralelas e uma linha vertical cortando que vira para a direita na base (muito similar ao も do Hiragana, mas com ângulos retos)."
+    },
+    {
+      "jp": "ヤ",
+      "romaji": "ya",
+      "pt": "Como ia de iate",
+      "note": "2 traços: traço horizontal com dobra diagonal para baixo e uma linha vertical cortando à direita. (Versão geométrica do や do Hiragana)."
+    },
+    {
+      "jp": "ユ",
+      "romaji": "yu",
+      "pt": "Como iu de iogurte",
+      "note": "2 traços: traço vertical descendo que vira 90° para a direita, com um traço horizontal mais longo na base cruzando (lembra uma chave ou caixa aberta)."
+    },
+    {
+      "jp": "ヨ",
+      "romaji": "yo",
+      "pt": "Como io de ioga",
+      "note": "3 traços: barra vertical longa à esquerda com três traços horizontais paralelos para a direita (lembra a letra romana \"E\" maiúscula invertida)."
+    },
+    {
+      "jp": "ラ",
+      "romaji": "ra",
+      "pt": "Como ra de arara",
+      "note": "2 traços: traço horizontal curto no topo e um traço curvo angular descendo (lembra a tampa e a perna do ら do Hiragana)."
+    },
+    {
+      "jp": "リ",
+      "romaji": "ri",
+      "pt": "Como ri de perigo",
+      "note": "2 traços: traço vertical curto à esquerda e linha vertical longa descendo com leve curva à direita. (Praticamente idêntico ao り do Hiragana, mas reto)."
+    },
+    {
+      "jp": "ル",
+      "romaji": "ru",
+      "pt": "Como ru de coruja",
+      "note": "2 traços: traço vertical inclinado à esquerda e uma perna longa à direita que desce e termina com um gancho para cima (lembra pernas caminhando)."
+    },
+    {
+      "jp": "レ",
+      "romaji": "re",
+      "pt": "Como re de careca",
+      "note": "1 traço contínuo: linha vertical descendo que quebra em subida diagonal para a direita (formato de \"check\" de confirmação ✔️)."
+    },
+    {
+      "jp": "ロ",
+      "romaji": "ro",
+      "pt": "Como ro de coro",
+      "note": "3 traços: um quadrado fechado perfeito (idêntico ao kanji de boca: 口)."
+    },
+    {
+      "jp": "ワ",
+      "romaji": "wa",
+      "pt": "Como ua de quase",
+      "note": "2 traços: traço vertical curto à esquerda e linha horizontal que quebra em 90° descendo à direita (lembra ウ sem o pingo superior)."
+    },
+    {
+      "jp": "ヲ",
+      "romaji": "wo / o",
+      "pt": "Som de o",
+      "note": "Raro no Katakana moderno; usado apenas para transcrever partículas gramaticais em textos estilizados ou nomes antigos."
+    },
+    {
+      "jp": "ン",
+      "romaji": "n",
+      "pt": "Som nasal",
+      "note": "2 traços: traço curto quase horizontal e um traço longo que sobe de baixo para cima."
+    },
+    {
+      "jp": "ラーメン",
+      "romaji": "raamen",
+      "pt": "Lámen / Ramen"
+    },
+    {
+      "jp": "レストラン",
+      "romaji": "resutoran",
+      "pt": "Restaurante"
+    },
+    {
+      "jp": "メニュー",
+      "romaji": "menyuu",
+      "pt": "Cardápio / Menu"
+    },
+    {
+      "jp": "マンション",
+      "romaji": "manshon",
+      "pt": "Apartamento moderno / Condomínio residencial"
+    },
+    {
+      "jp": "ワイン",
+      "romaji": "wain",
+      "pt": "Vinho"
+    },
+    {
+      "jp": "ヨーロッパ",
+      "romaji": "yooroppa",
+      "pt": "Europa"
+    },
+    {
+      "jp": "ミルク",
+      "romaji": "miruku",
+      "pt": "Leite (do inglês milk)"
+    },
+    {
+      "jp": "ゲーム",
+      "romaji": "geemu",
+      "pt": "Jogo / Videogame"
+    },
+    {
+      "jp": "メニュー を ください",
+      "romaji": "menyuu o kudasai",
+      "pt": "\"O cardápio, por favor.\""
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-12-s0",
+      "kind": "abertura",
+      "title": "Katakana — Linhas Ma, Ya, Ra, Wa e o N (マ, ミ, ム, メ, モ / ヤ, ユ, ヨ / ラ, リ, ル, レ, ロ / ワ, ヲ, ン) & O Duelo Visual: ソ (So) vs ン (N) [Conclusão do Katakana Básico]",
+      "lead": "Com esta aula, atingimos outro grande marco: a conclusão dos 46 caracteres fundamentais do Katakana.",
+      "previewItems": [
+        {
+          "jp": "マ",
+          "romaji": "ma",
+          "pt": "Como ma de mapa",
+          "note": "2 traços: traço horizontal que dobra em diagonal para a esquerda, e um traço curto cortando na base."
+        },
+        {
+          "jp": "ミ",
+          "romaji": "mi",
+          "pt": "Como mi de mina",
+          "note": "3 traços: três linhas diagonais paralelas descendo da direita para a esquerda (lembra o número 3 em algarismos romanos inclinados)."
+        },
+        {
+          "jp": "ム",
+          "romaji": "mu",
+          "pt": "Como mu de muro",
+          "note": "2 traços: traço angular formando um triângulo aberto e um traço curto fechando no canto inferior direito."
+        },
+        {
+          "jp": "メ",
+          "romaji": "me",
+          "pt": "Como me de medo",
+          "note": "2 traços: traço diagonal descendo da direita para a esquerda, cortado por outro traço diagonal (lembra o kanji de mulher 女 simplificado ou uma espada cortando)."
+        },
+        {
+          "jp": "モ",
+          "romaji": "mo",
+          "pt": "Como mo de moda",
+          "note": "3 traços: duas linhas horizontais paralelas e uma linha vertical cortando que vira para a direita na base (muito similar ao も do Hiragana, mas com ângulos retos)."
+        },
+        {
+          "jp": "ヤ",
+          "romaji": "ya",
+          "pt": "Como ia de iate",
+          "note": "2 traços: traço horizontal com dobra diagonal para baixo e uma linha vertical cortando à direita. (Versão geométrica do や do Hiragana)."
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p1",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ma (M)"
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p2",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "マ",
+              "ma",
+              "Como ma de mapa",
+              "2 traços: traço horizontal que dobra em diagonal para a esquerda, e um traço curto cortando na base."
+            ],
+            [
+              "ミ",
+              "mi",
+              "Como mi de mina",
+              "3 traços: três linhas diagonais paralelas descendo da direita para a esquerda (lembra o número 3 em algarismos romanos inclinados)."
+            ],
+            [
+              "ム",
+              "mu",
+              "Como mu de muro",
+              "2 traços: traço angular formando um triângulo aberto e um traço curto fechando no canto inferior direito."
+            ],
+            [
+              "メ",
+              "me",
+              "Como me de medo",
+              "2 traços: traço diagonal descendo da direita para a esquerda, cortado por outro traço diagonal (lembra o kanji de mulher 女 simplificado ou uma espada cortando)."
+            ],
+            [
+              "モ",
+              "mo",
+              "Como mo de moda",
+              "3 traços: duas linhas horizontais paralelas e uma linha vertical cortando que vira para a direita na base (muito similar ao も do Hiragana, mas com ângulos retos)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p3",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 3)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ya (Y — Apenas 3 caracteres)"
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p4",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ヤ",
+              "ya",
+              "Como ia de iate",
+              "2 traços: traço horizontal com dobra diagonal para baixo e uma linha vertical cortando à direita. (Versão geométrica do や do Hiragana)."
+            ],
+            [
+              "ユ",
+              "yu",
+              "Como iu de iogurte",
+              "2 traços: traço vertical descendo que vira 90° para a direita, com um traço horizontal mais longo na base cruzando (lembra uma chave ou caixa aberta)."
+            ],
+            [
+              "ヨ",
+              "yo",
+              "Como io de ioga",
+              "3 traços: barra vertical longa à esquerda com três traços horizontais paralelos para a direita (lembra a letra romana \"E\" maiúscula invertida)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p5",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 5)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ra (R — O som brando japonês)"
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p6",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ラ",
+              "ra",
+              "Como ra de arara",
+              "2 traços: traço horizontal curto no topo e um traço curvo angular descendo (lembra a tampa e a perna do ら do Hiragana)."
+            ],
+            [
+              "リ",
+              "ri",
+              "Como ri de perigo",
+              "2 traços: traço vertical curto à esquerda e linha vertical longa descendo com leve curva à direita. (Praticamente idêntico ao り do Hiragana, mas reto)."
+            ],
+            [
+              "ル",
+              "ru",
+              "Como ru de coruja",
+              "2 traços: traço vertical inclinado à esquerda e uma perna longa à direita que desce e termina com um gancho para cima (lembra pernas caminhando)."
+            ],
+            [
+              "レ",
+              "re",
+              "Como re de careca",
+              "1 traço contínuo: linha vertical descendo que quebra em subida diagonal para a direita (formato de \"check\" de confirmação ✔️)."
+            ],
+            [
+              "ロ",
+              "ro",
+              "Como ro de coro",
+              "3 traços: um quadrado fechado perfeito (idêntico ao kanji de boca: 口)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p7",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 7)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Wa, Wo e o N Especial"
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-0-p8",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana (parte 8)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Função e Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ワ",
+              "wa",
+              "Como ua de quase",
+              "2 traços: traço vertical curto à esquerda e linha horizontal que quebra em 90° descendo à direita (lembra ウ sem o pingo superior)."
+            ],
+            [
+              "ヲ",
+              "wo / o",
+              "Som de o",
+              "Raro no Katakana moderno; usado apenas para transcrever partículas gramaticais em textos estilizados ou nomes antigos."
+            ],
+            [
+              "ン",
+              "n",
+              "Som nasal",
+              "2 traços: traço curto quase horizontal e um traço longo que sobe de baixo para cima."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-1",
+      "kind": "conceito",
+      "title": "O Duelo Visual Definitivo: ソ (So) vs ン (N)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ン (N): Possui 1 traço curto quase deitado à esquerda. O traço longo parte de baixo e varre subindo para a direita com a ponta superior mais fina.",
+            "ソ (So): Possui 1 traço curto em pé (inclinado) no topo. O traço longo começa no topo e desce cortando para a esquerda/baixo com a base mais fina."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Regra Mnemônica Completa dos Quatro Caracteres:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Família que SOBE (de baixo para cima): シ (Shi) [2 pontos] e ン (N) [1 ponto].",
+            "Família que DESCE (de cima para baixo): ツ (Tsu) [2 pontos] e ソ (So) [1 ponto]."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ラーメン (raamen) = Lámen / Ramen",
+            "レストラン (resutoran) = Restaurante",
+            "メニュー (menyuu) = Cardápio / Menu",
+            "マンション (manshon) = Apartamento moderno / Condomínio residencial",
+            "ワイン (wain) = Vinho",
+            "ヨーロッパ (yooroppa) = Europa",
+            "ミルク (miruku) = Leite (do inglês milk)",
+            "ゲーム (geemu) = Jogo / Videogame"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase Prática para Restaurantes"
+        },
+        {
+          "type": "list",
+          "items": [
+            "メニュー を ください (menyuu o kudasai) = \"O cardápio, por favor.\""
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "ラーメン",
+          "romaji": "raamen",
+          "pt": "Lámen / Ramen"
+        },
+        {
+          "jp": "レストラン",
+          "romaji": "resutoran",
+          "pt": "Restaurante"
+        },
+        {
+          "jp": "メニュー",
+          "romaji": "menyuu",
+          "pt": "Cardápio / Menu"
+        },
+        {
+          "jp": "マンション",
+          "romaji": "manshon",
+          "pt": "Apartamento moderno / Condomínio residencial"
+        },
+        {
+          "jp": "ワイン",
+          "romaji": "wain",
+          "pt": "Vinho"
+        },
+        {
+          "jp": "ヨーロッパ",
+          "romaji": "yooroppa",
+          "pt": "Europa"
+        },
+        {
+          "jp": "ミルク",
+          "romaji": "miruku",
+          "pt": "Leite (do inglês milk)"
+        },
+        {
+          "jp": "ゲーム",
+          "romaji": "geemu",
+          "pt": "Jogo / Videogame"
+        },
+        {
+          "jp": "メニュー を ください",
+          "romaji": "menyuu o kudasai",
+          "pt": "\"O cardápio, por favor.\""
+        }
+      ]
+    },
+    {
+      "id": "aula-12-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Etiqueta de Pedidos em Restaurantes & O Botão de Chamada (Yobidashi Botan - 呼び出しボタン)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Botão de Chamada (Yobidashi Botan): Na grande maioria das mesas, você encontrará um pequeno dispositivo com botão de campainha. Quando estiver pronto para pedir, basta apertar o botão uma vez; o painel do balcão apitará com o número da sua mesa e o atendente virá imediatamente.",
+            "E se não houver botão? Em restaurantes tradicionais ou balcões pequenos (como casas de lámen), levante a mão na altura do ombro com discrição e diga em tom claro e firme: すみません (Sumimasen - \"Com licença / Por favor\").",
+            "A Comanda (Denpyou - 伝票): Quando os pratos são servidos, o garçom deixará um pequeno boleto/comanda em uma caneca ou preso em uma prancheta na sua mesa. Não se paga ao garçom na mesa. Quando terminar de comer, pegue essa comanda e dirija-se ao caixa (Kaikei) localizado perto da porta de saída para efetuar o pagamento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l12-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ミ",
+        "promptRomaji": "mi",
+        "options": [
+          "Como mo de moda",
+          "Restaurante",
+          "Como mu de muro",
+          "Como mi de mina"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! ミ (mi) corresponde a \"Como mi de mina\".",
+        "feedbackWrong": "Quase! ミ (mi) significa \"Como mi de mina\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-12-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l12-q2",
+        "question": "Como se escreve em japonês: \"Como me de medo\"?",
+        "options": [
+          "メ",
+          "マ",
+          "ヤ",
+          "ゲーム"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Como me de medo\" se escreve メ (me).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Como me de medo\" é メ (me)."
+      }
+    },
+    {
+      "id": "aula-12-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l12-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "ロ",
+        "options": [
+          "mu",
+          "ro",
+          "mi",
+          "manshon"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! ロ se lê \"ro\" (Como ro de coro).",
+        "feedbackWrong": "Atenção à leitura: ロ se pronuncia \"ro\" (Como ro de coro)."
+      }
+    },
+    {
+      "id": "aula-12-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l12-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ワ",
+        "promptRomaji": "wa",
+        "options": [
+          "Como ua de quase",
+          "Como ro de coro",
+          "Como mi de mina",
+          "Como mu de muro"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ワ (wa) corresponde a \"Como ua de quase\".",
+        "feedbackWrong": "Quase! ワ (wa) significa \"Como ua de quase\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-12-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 12 e adicionou 25 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "マ",
+          "romaji": "ma",
+          "pt": "Como ma de mapa",
+          "note": "2 traços: traço horizontal que dobra em diagonal para a esquerda, e um traço curto cortando na base."
+        },
+        {
+          "jp": "ミ",
+          "romaji": "mi",
+          "pt": "Como mi de mina",
+          "note": "3 traços: três linhas diagonais paralelas descendo da direita para a esquerda (lembra o número 3 em algarismos romanos inclinados)."
+        },
+        {
+          "jp": "ム",
+          "romaji": "mu",
+          "pt": "Como mu de muro",
+          "note": "2 traços: traço angular formando um triângulo aberto e um traço curto fechando no canto inferior direito."
+        },
+        {
+          "jp": "メ",
+          "romaji": "me",
+          "pt": "Como me de medo",
+          "note": "2 traços: traço diagonal descendo da direita para a esquerda, cortado por outro traço diagonal (lembra o kanji de mulher 女 simplificado ou uma espada cortando)."
+        },
+        {
+          "jp": "モ",
+          "romaji": "mo",
+          "pt": "Como mo de moda",
+          "note": "3 traços: duas linhas horizontais paralelas e uma linha vertical cortando que vira para a direita na base (muito similar ao も do Hiragana, mas com ângulos retos)."
+        },
+        {
+          "jp": "ヤ",
+          "romaji": "ya",
+          "pt": "Como ia de iate",
+          "note": "2 traços: traço horizontal com dobra diagonal para baixo e uma linha vertical cortando à direita. (Versão geométrica do や do Hiragana)."
+        },
+        {
+          "jp": "ユ",
+          "romaji": "yu",
+          "pt": "Como iu de iogurte",
+          "note": "2 traços: traço vertical descendo que vira 90° para a direita, com um traço horizontal mais longo na base cruzando (lembra uma chave ou caixa aberta)."
+        },
+        {
+          "jp": "ヨ",
+          "romaji": "yo",
+          "pt": "Como io de ioga",
+          "note": "3 traços: barra vertical longa à esquerda com três traços horizontais paralelos para a direita (lembra a letra romana \"E\" maiúscula invertida)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: As Linhas Finais do Katakana",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ma (M)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "マ",
+              "ma",
+              "Como ma de mapa",
+              "2 traços: traço horizontal que dobra em diagonal para a esquerda, e um traço curto cortando na base."
+            ],
+            [
+              "ミ",
+              "mi",
+              "Como mi de mina",
+              "3 traços: três linhas diagonais paralelas descendo da direita para a esquerda (lembra o número 3 em algarismos romanos inclinados)."
+            ],
+            [
+              "ム",
+              "mu",
+              "Como mu de muro",
+              "2 traços: traço angular formando um triângulo aberto e um traço curto fechando no canto inferior direito."
+            ],
+            [
+              "メ",
+              "me",
+              "Como me de medo",
+              "2 traços: traço diagonal descendo da direita para a esquerda, cortado por outro traço diagonal (lembra o kanji de mulher 女 simplificado ou uma espada cortando)."
+            ],
+            [
+              "モ",
+              "mo",
+              "Como mo de moda",
+              "3 traços: duas linhas horizontais paralelas e uma linha vertical cortando que vira para a direita na base (muito similar ao も do Hiragana, mas com ângulos retos)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Ya (Y — Apenas 3 caracteres)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ヤ",
+              "ya",
+              "Como ia de iate",
+              "2 traços: traço horizontal com dobra diagonal para baixo e uma linha vertical cortando à direita. (Versão geométrica do や do Hiragana)."
+            ],
+            [
+              "ユ",
+              "yu",
+              "Como iu de iogurte",
+              "2 traços: traço vertical descendo que vira 90° para a direita, com um traço horizontal mais longo na base cruzando (lembra uma chave ou caixa aberta)."
+            ],
+            [
+              "ヨ",
+              "yo",
+              "Como io de ioga",
+              "3 traços: barra vertical longa à esquerda com três traços horizontais paralelos para a direita (lembra a letra romana \"E\" maiúscula invertida)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Ra (R — O som brando japonês)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ラ",
+              "ra",
+              "Como ra de arara",
+              "2 traços: traço horizontal curto no topo e um traço curvo angular descendo (lembra a tampa e a perna do ら do Hiragana)."
+            ],
+            [
+              "リ",
+              "ri",
+              "Como ri de perigo",
+              "2 traços: traço vertical curto à esquerda e linha vertical longa descendo com leve curva à direita. (Praticamente idêntico ao り do Hiragana, mas reto)."
+            ],
+            [
+              "ル",
+              "ru",
+              "Como ru de coruja",
+              "2 traços: traço vertical inclinado à esquerda e uma perna longa à direita que desce e termina com um gancho para cima (lembra pernas caminhando)."
+            ],
+            [
+              "レ",
+              "re",
+              "Como re de careca",
+              "1 traço contínuo: linha vertical descendo que quebra em subida diagonal para a direita (formato de \"check\" de confirmação ✔️)."
+            ],
+            [
+              "ロ",
+              "ro",
+              "Como ro de coro",
+              "3 traços: um quadrado fechado perfeito (idêntico ao kanji de boca: 口)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Wa, Wo e o N Especial"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia",
+            "Função e Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ワ",
+              "wa",
+              "Como ua de quase",
+              "2 traços: traço vertical curto à esquerda e linha horizontal que quebra em 90° descendo à direita (lembra ウ sem o pingo superior)."
+            ],
+            [
+              "ヲ",
+              "wo / o",
+              "Som de o",
+              "Raro no Katakana moderno; usado apenas para transcrever partículas gramaticais em textos estilizados ou nomes antigos."
+            ],
+            [
+              "ン",
+              "n",
+              "Som nasal",
+              "2 traços: traço curto quase horizontal e um traço longo que sobe de baixo para cima."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Duelo Visual Definitivo: ソ (So) vs ン (N)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ン (N): Possui 1 traço curto quase deitado à esquerda. O traço longo parte de baixo e varre subindo para a direita com a ponta superior mais fina.",
+            "ソ (So): Possui 1 traço curto em pé (inclinado) no topo. O traço longo começa no topo e desce cortando para a esquerda/baixo com a base mais fina."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Regra Mnemônica Completa dos Quatro Caracteres:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Família que SOBE (de baixo para cima): シ (Shi) [2 pontos] e ン (N) [1 ponto].",
+            "Família que DESCE (de cima para baixo): ツ (Tsu) [2 pontos] e ソ (So) [1 ponto]."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ラーメン (raamen) = Lámen / Ramen",
+            "レストラン (resutoran) = Restaurante",
+            "メニュー (menyuu) = Cardápio / Menu",
+            "マンション (manshon) = Apartamento moderno / Condomínio residencial",
+            "ワイン (wain) = Vinho",
+            "ヨーロッパ (yooroppa) = Europa",
+            "ミルク (miruku) = Leite (do inglês milk)",
+            "ゲーム (geemu) = Jogo / Videogame"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase Prática para Restaurantes"
+        },
+        {
+          "type": "list",
+          "items": [
+            "メニュー を ください (menyuu o kudasai) = \"O cardápio, por favor.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Etiqueta de Pedidos em Restaurantes & O Botão de Chamada (Yobidashi Botan - 呼び出しボタン)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Botão de Chamada (Yobidashi Botan): Na grande maioria das mesas, você encontrará um pequeno dispositivo com botão de campainha. Quando estiver pronto para pedir, basta apertar o botão uma vez; o painel do balcão apitará com o número da sua mesa e o atendente virá imediatamente.",
+            "E se não houver botão? Em restaurantes tradicionais ou balcões pequenos (como casas de lámen), levante a mão na altura do ombro com discrição e diga em tom claro e firme: すみません (Sumimasen - \"Com licença / Por favor\").",
+            "A Comanda (Denpyou - 伝票): Quando os pratos são servidos, o garçom deixará um pequeno boleto/comanda em uma caneca ou preso em uma prancheta na sua mesa. Não se paga ao garçom na mesa. Quando terminar de comer, pegue essa comanda e dirija-se ao caixa (Kaikei) localizado perto da porta de saída para efetuar o pagamento."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "ラーメン",
+            "レストラン",
+            "メニュー",
+            "ワイン",
+            "メニュー を ください",
+            "Diferenciação Visual: Entre os caracteres ソ e ン, qual deles representa o som So e qual representa o N nasal? Como a direção do traço longo identifica cada um?",
+            "Escrita em Katakana:",
+            "\"Cardápio / Menu\": _",
+            "\"Lámen\": _",
+            "\"Restaurante\": _"
+          ]
+        }
+      ]
+    }
+  ]
+}

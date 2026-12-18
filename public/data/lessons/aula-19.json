@@ -1,0 +1,819 @@
+{
+  "id": 19,
+  "slug": "aula-19",
+  "moduleId": 4,
+  "moduleTitle": "Vocabulário do Dia a Dia e Números",
+  "jlpt": "N5",
+  "title": "Sistema Numérico Japonês (1 a 10.000), Preços em Ienes (円 - En) & A Pergunta de Custo (いくら です か)",
+  "summary": "Entender os números em japonês é imediato para quem viaja ou consome produtos japoneses: eles seguem uma estrutura estritamente lógica e decimal, com uma regra especial para grand…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "11 = じゅういち",
+      "romaji": "juu",
+      "pt": "ichi = 10 + 1"
+    },
+    {
+      "jp": "14 = じゅうよん",
+      "romaji": "juu",
+      "pt": "yon = 10 + 4"
+    },
+    {
+      "jp": "17 = じゅうなな",
+      "romaji": "juu",
+      "pt": "nana = 10 + 7"
+    },
+    {
+      "jp": "20 = にじゅう",
+      "romaji": "ni",
+      "pt": "juu = 2 × 10"
+    },
+    {
+      "jp": "50 = ごじゅう",
+      "romaji": "go",
+      "pt": "juu = 5 × 10"
+    },
+    {
+      "jp": "80 = はちじゅう",
+      "romaji": "hachi",
+      "pt": "juu = 8 × 10"
+    },
+    {
+      "jp": "35 = さんじゅうご",
+      "romaji": "san",
+      "pt": "juu-go = 3 × 10 + 5"
+    },
+    {
+      "jp": "99 = きゅうじゅうきゅう",
+      "romaji": "kyuu",
+      "pt": "juu-kyuu = 9 × 10 + 9"
+    },
+    {
+      "jp": "300: さんびゃく",
+      "romaji": "sanbyaku",
+      "pt": "recebe Dakuten"
+    },
+    {
+      "jp": "600: ろっぴゃく",
+      "romaji": "roppyaku",
+      "pt": "pausa com pequeno Tsu e Handakuten"
+    },
+    {
+      "jp": "800: はっぴゃく",
+      "romaji": "happyaku",
+      "pt": "pausa com pequeno Tsu e Handakuten"
+    },
+    {
+      "jp": "3.000: さんぜん",
+      "romaji": "sanzen",
+      "pt": "recebe Dakuten"
+    },
+    {
+      "jp": "8.000: はっせん",
+      "romaji": "hassen",
+      "pt": "pausa com pequeno Tsu"
+    },
+    {
+      "jp": "10.000 = いちまん",
+      "romaji": "ichiman",
+      "pt": "1 nota máxima japonesa"
+    },
+    {
+      "jp": "50.000 = ごまん",
+      "romaji": "go",
+      "pt": "man = 5 Man"
+    },
+    {
+      "jp": "100 ienes: ひゃくえん",
+      "romaji": "hyaku",
+      "pt": "en"
+    },
+    {
+      "jp": "1.500 ienes: せんごひゃくえん",
+      "romaji": "sengo",
+      "pt": "hyaku-en"
+    },
+    {
+      "jp": "10.000 ienes: いちまんえん",
+      "romaji": "ichiman",
+      "pt": "en"
+    },
+    {
+      "jp": "Resposta: [Valor] えん です。",
+      "romaji": "[Valor]",
+      "pt": "en desu. = Custa [Valor] ienes."
+    },
+    {
+      "jp": "いくら",
+      "romaji": "ikura",
+      "pt": "quanto custa?"
+    },
+    {
+      "jp": "えん",
+      "romaji": "en / 円",
+      "pt": "iene"
+    },
+    {
+      "jp": "おかいけい",
+      "romaji": "okaikei",
+      "pt": "a conta (no caixa)"
+    },
+    {
+      "jp": "ぜいこみ",
+      "romaji": "zeikomi / 税込",
+      "pt": "com imposto incluso"
+    },
+    {
+      "jp": "ぜいぬき",
+      "romaji": "zeinuki / 税抜",
+      "pt": "sem imposto"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-19-s0",
+      "kind": "abertura",
+      "title": "Sistema Numérico Japonês (1 a 10.000), Preços em Ienes (円 - En) & A Pergunta de Custo (いくら です か)",
+      "lead": "Entender os números em japonês é imediato para quem viaja ou consome produtos japoneses: eles seguem uma estrutura estritamente lógica e decimal, com uma regra especial para grandes valores.",
+      "previewItems": [
+        {
+          "jp": "11 = じゅういち",
+          "romaji": "juu",
+          "pt": "ichi = 10 + 1"
+        },
+        {
+          "jp": "14 = じゅうよん",
+          "romaji": "juu",
+          "pt": "yon = 10 + 4"
+        },
+        {
+          "jp": "17 = じゅうなな",
+          "romaji": "juu",
+          "pt": "nana = 10 + 7"
+        },
+        {
+          "jp": "20 = にじゅう",
+          "romaji": "ni",
+          "pt": "juu = 2 × 10"
+        },
+        {
+          "jp": "50 = ごじゅう",
+          "romaji": "go",
+          "pt": "juu = 5 × 10"
+        },
+        {
+          "jp": "80 = はちじゅう",
+          "romaji": "hachi",
+          "pt": "juu = 8 × 10"
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-0",
+      "kind": "cultura",
+      "title": "A Base: Os Números de 1 a 10 & Tabus Culturais de Sons",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Hiragana",
+            "Romaji",
+            "Particularidades de Uso e Pronúncia"
+          ],
+          "rows": [
+            [
+              "1",
+              "いち",
+              "ichi",
+              "Regular."
+            ],
+            [
+              "2",
+              "に",
+              "ni",
+              "Regular."
+            ],
+            [
+              "3",
+              "さん",
+              "san",
+              "Regular."
+            ],
+            [
+              "4",
+              "よん / し",
+              "yon / shi",
+              "O som shi soa idêntico à palavra \"morte\" (死 - shi). Por isso, para preços, contagem comum e telefones, usa-se quase exclusivamente よん (yon)."
+            ],
+            [
+              "5",
+              "ご",
+              "go",
+              "Regular."
+            ],
+            [
+              "6",
+              "ろく",
+              "roku",
+              "Regular."
+            ],
+            [
+              "7",
+              "なな / しち",
+              "nana / shichi",
+              "Prefere-se なな (nana) na maioria dos contextos para evitar confusão auditiva com ichi (1) e hachi (8)."
+            ],
+            [
+              "8",
+              "はち",
+              "hachi",
+              "Regular."
+            ],
+            [
+              "9",
+              "きゅう / く",
+              "kyuu / ku",
+              "O som ku pode remeter a \"dor/sofrimento\" (苦 - ku). Em compras e preços, utiliza-se predominantemente きゅう (kyuu)."
+            ],
+            [
+              "10",
+              "じゅう",
+              "juu",
+              "Vogal longa (ju-u)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-1",
+      "kind": "conceito",
+      "title": "Construindo Números de 11 a 99 (Soma e Multiplicação)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A formação dos números intermediários é perfeitamente matemática:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De 11 a 19 (10 + Unidade):",
+            "11 = じゅういち (juu-ichi = 10 + 1)",
+            "14 = じゅうよん (juu-yon = 10 + 4)",
+            "17 = じゅうなな (juu-nana = 10 + 7)",
+            "Dezenas de 20 a 90 (Unidade × 10):",
+            "20 = にじゅう (ni-juu = 2 × 10)",
+            "50 = ごじゅう (go-juu = 5 × 10)",
+            "80 = はちじゅう (hachi-juu = 8 × 10)",
+            "Números Compostos:",
+            "35 = さんじゅうご (san-juu-go = 3 × 10 + 5)",
+            "99 = きゅうじゅうきゅう (kyuu-juu-kyuu = 9 × 10 + 9)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-2",
+      "kind": "conceito",
+      "title": "Centenas (Hyaku), Milhares (Sen) e a Casa de 10.000 (Man)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Centenas: 100 = ひゃく (hyaku)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "100: ひゃく (hyaku)",
+            "200: にひゃく (nihyaku)",
+            "300: さんびゃく (sanbyaku — recebe Dakuten)",
+            "400: よんひゃく (yonhyaku)",
+            "500: ごひゃく (gohyaku)",
+            "600: ろっぴゃく (roppyaku — pausa com pequeno Tsu e Handakuten)",
+            "700: ななひゃく (nanahyaku)",
+            "800: はっぴゃく (happyaku — pausa com pequeno Tsu e Handakuten)",
+            "900: きゅうひゃく (kyuuhyaku)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Milhares: 1.000 = せん (sen)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1.000: せん (sen)",
+            "2.000: にせん (nisen)",
+            "3.000: さんぜん (sanzen — recebe Dakuten)",
+            "8.000: はっせん (hassen — pausa com pequeno Tsu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A Casa de 10.000: 万 (まん - man)"
+        },
+        {
+          "type": "paragraph",
+          "text": "O Sistema Quadridigital Japonês: No Ocidente, agrupamos os números de 3 em 3 zeros (milhares, milhões). No Japão, o agrupamento chave ocorre a cada 4 zeros (10.000 = 1 Man / いちまん):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "10.000 = いちまん (ichiman = 1 nota máxima japonesa)",
+            "50.000 = ごまん (go-man = 5 Man)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-3",
+      "kind": "conceito",
+      "title": "Preços em Ienes: O Kanji e Sufixo 円 (えん - en)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A moeda japonesa é o Iene, escrito com o kanji 円 e pronunciado simplesmente como えん (en) (sem o som de \"i\"):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "100 ienes: ひゃくえん (hyaku-en)",
+            "1.500 ienes: せんごひゃくえん (sengo-hyaku-en)",
+            "10.000 ienes: いちまんえん (ichiman-en)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A Pergunta de Ouro para Compras"
+        },
+        {
+          "type": "paragraph",
+          "text": "これ は いくら です か。 (Kore wa ikura desu ka. — Quanto custa isto?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Resposta: [Valor] えん です。 ([Valor]-en desu. = Custa [Valor] ienes.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Compras",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いくら (ikura) = quanto custa?",
+            "えん (en / 円) = iene",
+            "おかいけい (okaikei) = a conta (no caixa)",
+            "ぜいこみ (zeikomi / 税込) = com imposto incluso",
+            "ぜいぬき (zeinuki / 税抜) = sem imposto"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Compras"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、これ は いくら です か。 (Sumimasen, kore wa ikura desu ka. — Com licença, quanto custa isto?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— それ は にせんごひゃくえん です。 (Sore wa nisen gohyaku-en desu. — Isso custa 2.500 ienes.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— じゃ、これ を ください。 (Ja, kore o kudasai. — Então, vou querer este, por favor.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "いくら",
+          "romaji": "ikura",
+          "pt": "quanto custa?"
+        },
+        {
+          "jp": "えん",
+          "romaji": "en / 円",
+          "pt": "iene"
+        },
+        {
+          "jp": "おかいけい",
+          "romaji": "okaikei",
+          "pt": "a conta (no caixa)"
+        },
+        {
+          "jp": "ぜいこみ",
+          "romaji": "zeikomi / 税込",
+          "pt": "com imposto incluso"
+        },
+        {
+          "jp": "ぜいぬき",
+          "romaji": "zeinuki / 税抜",
+          "pt": "sem imposto"
+        }
+      ]
+    },
+    {
+      "id": "aula-19-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: As Lojas de 100 Ienes (Hyaku-en Shoppu) & O Imposto Zeikomi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao viajar pelo Japão, as lojas de 100 ienes (百均 - Hyakkin, como Daiso, Seria e Can Do) são paradas obrigatórias:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Variedade Imensa: Vendem desde adaptadores de tomada e itens de higiene de alta durabilidade até snacks, ferramentas e lembrancinhas.",
+            "A Pegadinha do Imposto de Consumo (Shouhizei - 10%): Nas prateleiras, você verá o número 100 em destaque, mas ao passar no caixa o valor cobrado será de 110 ienes.",
+            "Procure sempre nas etiquetas a palavra 税込 (Zeikomi), que mostra o valor final com o imposto de 10% incluso, em contraste com 税抜 (Zeinuki), que indica o valor líquido."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l19-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "8.000: はっせん",
+        "promptRomaji": "hassen",
+        "options": [
+          "pausa com pequeno Tsu",
+          "com imposto incluso",
+          "pausa com pequeno Tsu e Handakuten",
+          "iene"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 8.000: はっせん (hassen) corresponde a \"pausa com pequeno Tsu\".",
+        "feedbackWrong": "Quase! 8.000: はっせん (hassen) significa \"pausa com pequeno Tsu\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-19-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l19-q2",
+        "question": "Como se escreve em japonês: \"juu = 2 × 10\"?",
+        "options": [
+          "ぜいぬき",
+          "80 = はちじゅう",
+          "10.000 = いちまん",
+          "20 = にじゅう"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"juu = 2 × 10\" se escreve 20 = にじゅう (ni).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"juu = 2 × 10\" é 20 = にじゅう (ni)."
+      }
+    },
+    {
+      "id": "aula-19-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l19-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "11 = じゅういち",
+        "options": [
+          "juu",
+          "sengo",
+          "go",
+          "san"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 11 = じゅういち se lê \"juu\" (ichi = 10 + 1).",
+        "feedbackWrong": "Atenção à leitura: 11 = じゅういち se pronuncia \"juu\" (ichi = 10 + 1)."
+      }
+    },
+    {
+      "id": "aula-19-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l19-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "1.500 ienes: せんごひゃくえん",
+        "promptRomaji": "sengo",
+        "options": [
+          "juu-go = 3 × 10 + 5",
+          "a conta (no caixa)",
+          "yon = 10 + 4",
+          "hyaku-en"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 1.500 ienes: せんごひゃくえん (sengo) corresponde a \"hyaku-en\".",
+        "feedbackWrong": "Quase! 1.500 ienes: せんごひゃくえん (sengo) significa \"hyaku-en\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-19-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 19 e adicionou 24 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "11 = じゅういち",
+          "romaji": "juu",
+          "pt": "ichi = 10 + 1"
+        },
+        {
+          "jp": "14 = じゅうよん",
+          "romaji": "juu",
+          "pt": "yon = 10 + 4"
+        },
+        {
+          "jp": "17 = じゅうなな",
+          "romaji": "juu",
+          "pt": "nana = 10 + 7"
+        },
+        {
+          "jp": "20 = にじゅう",
+          "romaji": "ni",
+          "pt": "juu = 2 × 10"
+        },
+        {
+          "jp": "50 = ごじゅう",
+          "romaji": "go",
+          "pt": "juu = 5 × 10"
+        },
+        {
+          "jp": "80 = はちじゅう",
+          "romaji": "hachi",
+          "pt": "juu = 8 × 10"
+        },
+        {
+          "jp": "35 = さんじゅうご",
+          "romaji": "san",
+          "pt": "juu-go = 3 × 10 + 5"
+        },
+        {
+          "jp": "99 = きゅうじゅうきゅう",
+          "romaji": "kyuu",
+          "pt": "juu-kyuu = 9 × 10 + 9"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Base: Os Números de 1 a 10 & Tabus Culturais de Sons",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Número",
+            "Hiragana",
+            "Romaji",
+            "Particularidades de Uso e Pronúncia"
+          ],
+          "rows": [
+            [
+              "1",
+              "いち",
+              "ichi",
+              "Regular."
+            ],
+            [
+              "2",
+              "に",
+              "ni",
+              "Regular."
+            ],
+            [
+              "3",
+              "さん",
+              "san",
+              "Regular."
+            ],
+            [
+              "4",
+              "よん / し",
+              "yon / shi",
+              "O som shi soa idêntico à palavra \"morte\" (死 - shi). Por isso, para preços, contagem comum e telefones, usa-se quase exclusivamente よん (yon)."
+            ],
+            [
+              "5",
+              "ご",
+              "go",
+              "Regular."
+            ],
+            [
+              "6",
+              "ろく",
+              "roku",
+              "Regular."
+            ],
+            [
+              "7",
+              "なな / しち",
+              "nana / shichi",
+              "Prefere-se なな (nana) na maioria dos contextos para evitar confusão auditiva com ichi (1) e hachi (8)."
+            ],
+            [
+              "8",
+              "はち",
+              "hachi",
+              "Regular."
+            ],
+            [
+              "9",
+              "きゅう / く",
+              "kyuu / ku",
+              "O som ku pode remeter a \"dor/sofrimento\" (苦 - ku). Em compras e preços, utiliza-se predominantemente きゅう (kyuu)."
+            ],
+            [
+              "10",
+              "じゅう",
+              "juu",
+              "Vogal longa (ju-u)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Construindo Números de 11 a 99 (Soma e Multiplicação)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A formação dos números intermediários é perfeitamente matemática:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "De 11 a 19 (10 + Unidade):",
+            "11 = じゅういち (juu-ichi = 10 + 1)",
+            "14 = じゅうよん (juu-yon = 10 + 4)",
+            "17 = じゅうなな (juu-nana = 10 + 7)",
+            "Dezenas de 20 a 90 (Unidade × 10):",
+            "20 = にじゅう (ni-juu = 2 × 10)",
+            "50 = ごじゅう (go-juu = 5 × 10)",
+            "80 = はちじゅう (hachi-juu = 8 × 10)",
+            "Números Compostos:",
+            "35 = さんじゅうご (san-juu-go = 3 × 10 + 5)",
+            "99 = きゅうじゅうきゅう (kyuu-juu-kyuu = 9 × 10 + 9)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Centenas (Hyaku), Milhares (Sen) e a Casa de 10.000 (Man)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Centenas: 100 = ひゃく (hyaku)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "100: ひゃく (hyaku)",
+            "200: にひゃく (nihyaku)",
+            "300: さんびゃく (sanbyaku — recebe Dakuten)",
+            "400: よんひゃく (yonhyaku)",
+            "500: ごひゃく (gohyaku)",
+            "600: ろっぴゃく (roppyaku — pausa com pequeno Tsu e Handakuten)",
+            "700: ななひゃく (nanahyaku)",
+            "800: はっぴゃく (happyaku — pausa com pequeno Tsu e Handakuten)",
+            "900: きゅうひゃく (kyuuhyaku)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Milhares: 1.000 = せん (sen)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1.000: せん (sen)",
+            "2.000: にせん (nisen)",
+            "3.000: さんぜん (sanzen — recebe Dakuten)",
+            "8.000: はっせん (hassen — pausa com pequeno Tsu)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A Casa de 10.000: 万 (まん - man)"
+        },
+        {
+          "type": "paragraph",
+          "text": "O Sistema Quadridigital Japonês: No Ocidente, agrupamos os números de 3 em 3 zeros (milhares, milhões). No Japão, o agrupamento chave ocorre a cada 4 zeros (10.000 = 1 Man / いちまん):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "10.000 = いちまん (ichiman = 1 nota máxima japonesa)",
+            "50.000 = ごまん (go-man = 5 Man)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preços em Ienes: O Kanji e Sufixo 円 (えん - en)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A moeda japonesa é o Iene, escrito com o kanji 円 e pronunciado simplesmente como えん (en) (sem o som de \"i\"):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "100 ienes: ひゃくえん (hyaku-en)",
+            "1.500 ienes: せんごひゃくえん (sengo-hyaku-en)",
+            "10.000 ienes: いちまんえん (ichiman-en)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "A Pergunta de Ouro para Compras"
+        },
+        {
+          "type": "paragraph",
+          "text": "これ は いくら です か。 (Kore wa ikura desu ka. — Quanto custa isto?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Resposta: [Valor] えん です。 ([Valor]-en desu. = Custa [Valor] ienes.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Compras",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いくら (ikura) = quanto custa?",
+            "えん (en / 円) = iene",
+            "おかいけい (okaikei) = a conta (no caixa)",
+            "ぜいこみ (zeikomi / 税込) = com imposto incluso",
+            "ぜいぬき (zeinuki / 税抜) = sem imposto"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Compras"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、これ は いくら です か。 (Sumimasen, kore wa ikura desu ka. — Com licença, quanto custa isto?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— それ は にせんごひゃくえん です。 (Sore wa nisen gohyaku-en desu. — Isso custa 2.500 ienes.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— じゃ、これ を ください。 (Ja, kore o kudasai. — Então, vou querer este, por favor.)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: As Lojas de 100 Ienes (Hyaku-en Shoppu) & O Imposto Zeikomi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao viajar pelo Japão, as lojas de 100 ienes (百均 - Hyakkin, como Daiso, Seria e Can Do) são paradas obrigatórias:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Variedade Imensa: Vendem desde adaptadores de tomada e itens de higiene de alta durabilidade até snacks, ferramentas e lembrancinhas.",
+            "A Pegadinha do Imposto de Consumo (Shouhizei - 10%): Nas prateleiras, você verá o número 100 em destaque, mas ao passar no caixa o valor cobrado será de 110 ienes.",
+            "Procure sempre nas etiquetas a palavra 税込 (Zeikomi), que mostra o valor final com o imposto de 10% incluso, em contraste com 税抜 (Zeinuki), que indica o valor líquido."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Conversão de Preços: Leia em voz alta os seguintes valores em ienes:",
+            "さんびゃくえん (¥300)",
+            "せんはっぴゃくえん (¥1.800)",
+            "ごせんえん (¥5.000)",
+            "Construção Numérica:",
+            "Como se escreve/pronuncia o número 75 em japonês? .",
+            "Como se diz o valor de ¥10.000 (dez mil ienes) utilizando a unidade de contagem japonesa? .",
+            "Aplicação Prática: Aponte para um produto e escreva a frase em japonês para perguntar: \"Quanto custa isto?\": ?"
+          ]
+        }
+      ]
+    }
+  ]
+}

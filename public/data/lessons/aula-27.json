@@ -1,0 +1,575 @@
+{
+  "id": 27,
+  "slug": "aula-27",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "Convites e Propostas (〜ませんか / 〜ましょう) & A Vida Social Noturna (Izakaya & Nomikai) [Conclusão do Módulo 5]",
+  "summary": "Fazer amigos no Japão, socializar com colegas de trabalho e aproveitar viagens exige saber como convidar pessoas com a delicadeza e etiqueta esperadas pela cultura local.",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "Para Aceitar: いい です ね！いきましょう。",
+      "romaji": "Ii desu ne! Ikimashou.",
+      "pt": "Que boa ideia! Vamos sim!"
+    },
+    {
+      "jp": "いっしょに",
+      "romaji": "issho ni",
+      "pt": "juntos"
+    },
+    {
+      "jp": "いざかや",
+      "romaji": "izakaya",
+      "pt": "pub tradicional japonês"
+    },
+    {
+      "jp": "のみかい",
+      "romaji": "nomikai",
+      "pt": "encontro para beber / confraternização"
+    },
+    {
+      "jp": "ビール",
+      "romaji": "biiru",
+      "pt": "cerveja"
+    },
+    {
+      "jp": "カンパイ",
+      "romaji": "kanpai",
+      "pt": "saúde! / um brinde!"
+    },
+    {
+      "jp": "おとおし",
+      "romaji": "otooshi",
+      "pt": "aperitivo / couvert de boas-vindas"
+    },
+    {
+      "jp": "こんばん",
+      "romaji": "konban",
+      "pt": "esta noite"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-27-s0",
+      "kind": "abertura",
+      "title": "Convites e Propostas (〜ませんか / 〜ましょう) & A Vida Social Noturna (Izakaya & Nomikai) [Conclusão do Módulo 5]",
+      "lead": "Fazer amigos no Japão, socializar com colegas de trabalho e aproveitar viagens exige saber como convidar pessoas com a delicadeza e etiqueta esperadas pela cultura local.",
+      "previewItems": [
+        {
+          "jp": "Para Aceitar: いい です ね！いきましょう。",
+          "romaji": "Ii desu ne! Ikimashou.",
+          "pt": "Que boa ideia! Vamos sim!"
+        },
+        {
+          "jp": "いっしょに",
+          "romaji": "issho ni",
+          "pt": "juntos"
+        },
+        {
+          "jp": "いざかや",
+          "romaji": "izakaya",
+          "pt": "pub tradicional japonês"
+        },
+        {
+          "jp": "のみかい",
+          "romaji": "nomikai",
+          "pt": "encontro para beber / confraternização"
+        },
+        {
+          "jp": "ビール",
+          "romaji": "biiru",
+          "pt": "cerveja"
+        },
+        {
+          "jp": "カンパイ",
+          "romaji": "kanpai",
+          "pt": "saúde! / um brinde!"
+        }
+      ]
+    },
+    {
+      "id": "aula-27-sec-0",
+      "kind": "conceito",
+      "title": "Como Fazer um Convite Delicado: 〜ませんか (-masen ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para convidar alguém a fazer algo, unimos a raiz do verbo (a mesma usada na forma masu) à terminação negativa interrogativa 〜ませんか:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo (raiz)] + ませんか (Gostaria de...? / Que tal...? / Não gostaria de...?)"
+        },
+        {
+          "type": "subheading",
+          "text": "Por que o convite é feito no formato negativo?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No pensamento japonês, convidar no negativo (\"Você não gostaria de ir?\") demonstra extrema consideração pelo outro. Essa estrutura dá total liberdade para a outra pessoa recusar sem constrangimento caso já tenha outro compromisso, sem parecer uma imposição."
+        },
+        {
+          "type": "list",
+          "items": [
+            "いっしょに おひるごはん を たべませんか。 Issho ni ohirugohan o tabemasen ka. ➔ Que tal almoçarmos juntos?",
+            "こんばん ビール を のみませんか。 Konban biiru o nomimasen ka. ➔ Não gostaria de tomar uma cerveja esta noite?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Palavra-Chave dos Convites: Use sempre o advérbio いっしょに (issho ni), que significa \"juntos / em conjunto\"."
+        }
+      ]
+    },
+    {
+      "id": "aula-27-sec-1",
+      "kind": "conceito",
+      "title": "Como Fazer uma Proposta Entusiasmada: 〜ましょう (-mashou)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando você deseja tomar a iniciativa ou responder afirmativamente a um convite já feito, utiliza-se a terminação 〜ましょう:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo (raiz)] + ましょう (Vamos...! / Façamos...!)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ええ、いきましょう！ (Ee, ikimashou!) ➔ Sim, vamos!",
+            "ラーメン を たべましょう！ (Raamen o tabemashou!) ➔ Vamos comer lámen!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Proposta em Consulta: 〜ましょう か (-mashou ka)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Adicionar a partícula か transforma a proposta em uma consulta ao grupo (\"Vamos fazer...?\") ou em uma oferta de ajuda (\"Quer que eu faça...?\"):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "どこ で のみましょう か。 (Doko de nomimashou ka. ➔ Onde vamos beber / comemorar?)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-27-sec-2",
+      "kind": "conceito",
+      "title": "Como Aceitar e Recusar Convites no Mundo Real",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para Aceitar: いい です ね！いきましょう。 (Ii desu ne! Ikimashou. = Que boa ideia! Vamos sim!)",
+            "Para Recusar sem Quebrar a Harmonia Social (sem dizer \"não\"): すみません、きょう は ちょっと… (Sumimasen, kyou wa chotto... = Desculpe-me, hoje é um pouco complicado...)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-27-sec-3",
+      "kind": "tabela",
+      "title": "Vocabulário Prático do Cotidiano & Vida Social",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Vocabulário",
+            "Leitura / Rōmaji",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "いっしょに",
+              "issho ni",
+              "juntos"
+            ],
+            [
+              "いざかや",
+              "izakaya",
+              "pub tradicional japonês"
+            ],
+            [
+              "のみかい",
+              "nomikai",
+              "encontro para beber / confraternização"
+            ],
+            [
+              "ビール",
+              "biiru",
+              "cerveja"
+            ],
+            [
+              "カンパイ",
+              "kanpai",
+              "saúde! / um brinde!"
+            ],
+            [
+              "おとおし",
+              "otooshi",
+              "aperitivo / couvert de boas-vindas"
+            ],
+            [
+              "こんばん",
+              "konban",
+              "esta noite"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Convite e Comemoração"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん、こんばん いっしょに いざかや へ いきませんか。 (Rafaeru-san, konban issho ni izakaya e ikimasen ka. — Rafael, não gostaria de ir a um Izakaya juntos esta noite?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いい です ね！いきましょう。 (Ii desu ne! Ikimashou. — Que boa ideia! Vamos!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "(No Izakaya, com os copos servidos)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— じゃ、カンパイ！ (Ja, kanpai! — Então, um brinde / saúde!)"
+        }
+      ]
+    },
+    {
+      "id": "aula-27-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Etiqueta dos Izakayas (居酒屋) & A Regra do Tejaku (手酌)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os Izakayas são os espaços gastronômicos e sociais mais autênticos do Japão moderno:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Regra de Ouro: Nunca Encha o Próprio Copo (Tejaku): Em um Izakaya ou jantar em grupo, servir a própria bebida a partir de uma garrafa é considerado falta de atenção social. Observe os copos ao seu redor; quando o copo de alguém estiver quase vazio, segure a garrafa com as duas mãos e sirva a pessoa.",
+            "O Primeiro Gole Coletivo (Kanpai 乾杯): Ninguém bebe antes de todos na mesa terem sido servidos. Todos erguem os copos juntos, diz-se カンパイ (Kanpai!) em coro e só então dá-se o primeiro gole.",
+            "O Couvert Obrigatório (Otooshi お通し): Logo após sentar-se à mesa, o garçom trará um pequeno aperitivo sem que você tenha pedido. Esse prato é o Otooshi, uma taxa de assento tradicional (geralmente entre 300 e 500 ienes por pessoa)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-27-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l27-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いっしょに",
+        "promptRomaji": "issho ni",
+        "options": [
+          "cerveja",
+          "aperitivo / couvert de boas-vindas",
+          "juntos",
+          "pub tradicional japonês"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! いっしょに (issho ni) corresponde a \"juntos\".",
+        "feedbackWrong": "Quase! いっしょに (issho ni) significa \"juntos\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-27-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l27-q2",
+        "question": "Como se escreve em japonês: \"esta noite\"?",
+        "options": [
+          "Para Aceitar: いい です ね！いきましょう。",
+          "いざかや",
+          "ビール",
+          "こんばん"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"esta noite\" se escreve こんばん (konban).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"esta noite\" é こんばん (konban)."
+      }
+    },
+    {
+      "id": "aula-27-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l27-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "ビール",
+        "options": [
+          "konban",
+          "nomikai",
+          "biiru",
+          "issho ni"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! ビール se lê \"biiru\" (cerveja).",
+        "feedbackWrong": "Atenção à leitura: ビール se pronuncia \"biiru\" (cerveja)."
+      }
+    },
+    {
+      "id": "aula-27-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l27-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "カンパイ",
+        "promptRomaji": "kanpai",
+        "options": [
+          "pub tradicional japonês",
+          "juntos",
+          "esta noite",
+          "saúde! / um brinde!"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! カンパイ (kanpai) corresponde a \"saúde! / um brinde!\".",
+        "feedbackWrong": "Quase! カンパイ (kanpai) significa \"saúde! / um brinde!\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-27-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 27 e adicionou 8 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "Para Aceitar: いい です ね！いきましょう。",
+          "romaji": "Ii desu ne! Ikimashou.",
+          "pt": "Que boa ideia! Vamos sim!"
+        },
+        {
+          "jp": "いっしょに",
+          "romaji": "issho ni",
+          "pt": "juntos"
+        },
+        {
+          "jp": "いざかや",
+          "romaji": "izakaya",
+          "pt": "pub tradicional japonês"
+        },
+        {
+          "jp": "のみかい",
+          "romaji": "nomikai",
+          "pt": "encontro para beber / confraternização"
+        },
+        {
+          "jp": "ビール",
+          "romaji": "biiru",
+          "pt": "cerveja"
+        },
+        {
+          "jp": "カンパイ",
+          "romaji": "kanpai",
+          "pt": "saúde! / um brinde!"
+        },
+        {
+          "jp": "おとおし",
+          "romaji": "otooshi",
+          "pt": "aperitivo / couvert de boas-vindas"
+        },
+        {
+          "jp": "こんばん",
+          "romaji": "konban",
+          "pt": "esta noite"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Fazer um Convite Delicado: 〜ませんか (-masen ka)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para convidar alguém a fazer algo, unimos a raiz do verbo (a mesma usada na forma masu) à terminação negativa interrogativa 〜ませんか:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo (raiz)] + ませんか (Gostaria de...? / Que tal...? / Não gostaria de...?)"
+        },
+        {
+          "type": "subheading",
+          "text": "Por que o convite é feito no formato negativo?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No pensamento japonês, convidar no negativo (\"Você não gostaria de ir?\") demonstra extrema consideração pelo outro. Essa estrutura dá total liberdade para a outra pessoa recusar sem constrangimento caso já tenha outro compromisso, sem parecer uma imposição."
+        },
+        {
+          "type": "list",
+          "items": [
+            "いっしょに おひるごはん を たべませんか。 Issho ni ohirugohan o tabemasen ka. ➔ Que tal almoçarmos juntos?",
+            "こんばん ビール を のみませんか。 Konban biiru o nomimasen ka. ➔ Não gostaria de tomar uma cerveja esta noite?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Palavra-Chave dos Convites: Use sempre o advérbio いっしょに (issho ni), que significa \"juntos / em conjunto\"."
+        }
+      ]
+    },
+    {
+      "title": "Como Fazer uma Proposta Entusiasmada: 〜ましょう (-mashou)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando você deseja tomar a iniciativa ou responder afirmativamente a um convite já feito, utiliza-se a terminação 〜ましょう:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo (raiz)] + ましょう (Vamos...! / Façamos...!)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ええ、いきましょう！ (Ee, ikimashou!) ➔ Sim, vamos!",
+            "ラーメン を たべましょう！ (Raamen o tabemashou!) ➔ Vamos comer lámen!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Proposta em Consulta: 〜ましょう か (-mashou ka)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Adicionar a partícula か transforma a proposta em uma consulta ao grupo (\"Vamos fazer...?\") ou em uma oferta de ajuda (\"Quer que eu faça...?\"):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "どこ で のみましょう か。 (Doko de nomimashou ka. ➔ Onde vamos beber / comemorar?)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Aceitar e Recusar Convites no Mundo Real",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para Aceitar: いい です ね！いきましょう。 (Ii desu ne! Ikimashou. = Que boa ideia! Vamos sim!)",
+            "Para Recusar sem Quebrar a Harmonia Social (sem dizer \"não\"): すみません、きょう は ちょっと… (Sumimasen, kyou wa chotto... = Desculpe-me, hoje é um pouco complicado...)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Vida Social",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Vocabulário",
+            "Leitura / Rōmaji",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "いっしょに",
+              "issho ni",
+              "juntos"
+            ],
+            [
+              "いざかや",
+              "izakaya",
+              "pub tradicional japonês"
+            ],
+            [
+              "のみかい",
+              "nomikai",
+              "encontro para beber / confraternização"
+            ],
+            [
+              "ビール",
+              "biiru",
+              "cerveja"
+            ],
+            [
+              "カンパイ",
+              "kanpai",
+              "saúde! / um brinde!"
+            ],
+            [
+              "おとおし",
+              "otooshi",
+              "aperitivo / couvert de boas-vindas"
+            ],
+            [
+              "こんばん",
+              "konban",
+              "esta noite"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Convite e Comemoração"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん、こんばん いっしょに いざかや へ いきませんか。 (Rafaeru-san, konban issho ni izakaya e ikimasen ka. — Rafael, não gostaria de ir a um Izakaya juntos esta noite?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いい です ね！いきましょう。 (Ii desu ne! Ikimashou. — Que boa ideia! Vamos!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "(No Izakaya, com os copos servidos)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— じゃ、カンパイ！ (Ja, kanpai! — Então, um brinde / saúde!)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Etiqueta dos Izakayas (居酒屋) & A Regra do Tejaku (手酌)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os Izakayas são os espaços gastronômicos e sociais mais autênticos do Japão moderno:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Regra de Ouro: Nunca Encha o Próprio Copo (Tejaku): Em um Izakaya ou jantar em grupo, servir a própria bebida a partir de uma garrafa é considerado falta de atenção social. Observe os copos ao seu redor; quando o copo de alguém estiver quase vazio, segure a garrafa com as duas mãos e sirva a pessoa.",
+            "O Primeiro Gole Coletivo (Kanpai 乾杯): Ninguém bebe antes de todos na mesa terem sido servidos. Todos erguem os copos juntos, diz-se カンパイ (Kanpai!) em coro e só então dá-se o primeiro gole.",
+            "O Couvert Obrigatório (Otooshi お通し): Logo após sentar-se à mesa, o garçom trará um pequeno aperitivo sem que você tenha pedido. Esse prato é o Otooshi, uma taxa de assento tradicional (geralmente entre 300 e 500 ienes por pessoa)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "1. Transformação de Frases para Convite (〜ませんか): Transforme as frases em convites educados:",
+            "おちゃ を のみます。 (Bebo chá) ➔ ? (Que tal tomarmos um chá?)",
+            "きょうと へ いきます。 (Vou a Kyoto) ➔ ? (Não gostaria de ir a Kyoto juntos?)",
+            "2. Proposta e Entusiasmo (〜ましょう): Como você diria em japonês: \"Vamos descansar um pouco!\" utilizando o verbo やすみます (yasumimasu)? !",
+            "3. Etiqueta Social: Em um jantar em grupo em um Izakaya, qual é o protocolo correto quando a sua cerveja acabar na mesa?"
+          ]
+        }
+      ]
+    }
+  ]
+}

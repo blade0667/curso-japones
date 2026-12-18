@@ -1,0 +1,910 @@
+{
+  "id": 21,
+  "slug": "aula-21",
+  "moduleId": 4,
+  "moduleTitle": "Vocabulário do Dia a Dia e Números",
+  "jlpt": "N5",
+  "title": "Dias da Semana (Youbi 曜日), Dias do Mês & O Calendário Japonês [Conclusão do Módulo 4]",
+  "summary": "Organizar itinerários de viagem, reservar passagens e entender horários de funcionamento no Japão exige o domínio dos dias da semana e das datas no calendário.",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "げつようび",
+      "romaji": "Getsuyoubi",
+      "pt": "🌙 Lua (月 - getsu)"
+    },
+    {
+      "jp": "かようび",
+      "romaji": "Kayoubi",
+      "pt": "🔥 Fogo / Marte (火 - ka)"
+    },
+    {
+      "jp": "すいようび",
+      "romaji": "Suiyoubi",
+      "pt": "💧 Água / Mercúrio (水 - sui)"
+    },
+    {
+      "jp": "もくようび",
+      "romaji": "Mokuyoubi",
+      "pt": "🌲 Madeira / Árvore / Júpiter (木 - moku)"
+    },
+    {
+      "jp": "きんようび",
+      "romaji": "Kinyoubi",
+      "pt": "💰 Ouro / Metal / Vênus (金 - kin)"
+    },
+    {
+      "jp": "どようび",
+      "romaji": "Doyoubi",
+      "pt": "⛰️ Terra / Solo / Saturno (土 - do)"
+    },
+    {
+      "jp": "にちようび",
+      "romaji": "Nichiyoubi",
+      "pt": "☀️ Sol (日 - nichi)"
+    },
+    {
+      "jp": "きょう は きんようび です。",
+      "romaji": "Kyou wa kinyoubi desu.",
+      "pt": "Hoje é sexta-feira."
+    },
+    {
+      "jp": "⚠️ ついたち",
+      "romaji": "tsuitachi",
+      "pt": "Dia 6"
+    },
+    {
+      "jp": "⚠️ ふつか",
+      "romaji": "futsuka",
+      "pt": "Dia 7"
+    },
+    {
+      "jp": "⚠️ みっか",
+      "romaji": "mikka",
+      "pt": "Dia 8"
+    },
+    {
+      "jp": "⚠️ よっか",
+      "romaji": "yokka",
+      "pt": "Dia 9"
+    },
+    {
+      "jp": "⚠️ いつか",
+      "romaji": "itsuka",
+      "pt": "Dia 10"
+    },
+    {
+      "jp": "1月: いちがつ",
+      "romaji": "ichigatsu",
+      "pt": "Janeiro"
+    },
+    {
+      "jp": "2月: にがつ",
+      "romaji": "nigatsu",
+      "pt": "Fevereiro"
+    },
+    {
+      "jp": "3月: さんがつ",
+      "romaji": "sangatsu",
+      "pt": "Março"
+    },
+    {
+      "jp": "4月: ⚠️ しがつ",
+      "romaji": "shigatsu",
+      "pt": "Abril — fala-se shi, nunca \"yongatsu\""
+    },
+    {
+      "jp": "5月: ごがつ",
+      "romaji": "gogatsu",
+      "pt": "Maio"
+    },
+    {
+      "jp": "6月: ろくがつ",
+      "romaji": "rokugatsu",
+      "pt": "Junho"
+    },
+    {
+      "jp": "7月: ⚠️ しちがつ",
+      "romaji": "shichigatsu",
+      "pt": "Julho — fala-se shichi, não \"nanagatsu\""
+    },
+    {
+      "jp": "8月: はちがつ",
+      "romaji": "hachigatsu",
+      "pt": "Agosto"
+    },
+    {
+      "jp": "9月: ⚠️ くがつ",
+      "romaji": "kugatsu",
+      "pt": "Setembro — fala-se ku, não \"kyuugatsu\""
+    },
+    {
+      "jp": "10月: じゅうがつ",
+      "romaji": "juugatsu",
+      "pt": "Outubro"
+    },
+    {
+      "jp": "11月: じゅういちがつ",
+      "romaji": "juuichigatsu",
+      "pt": "Novembro"
+    },
+    {
+      "jp": "12月: じゅうにがつ",
+      "romaji": "juunigatsu",
+      "pt": "Dezembro"
+    },
+    {
+      "jp": "きょう",
+      "romaji": "kyou",
+      "pt": "hoje"
+    },
+    {
+      "jp": "あした",
+      "romaji": "ashita",
+      "pt": "amanhã"
+    },
+    {
+      "jp": "きのう",
+      "romaji": "kinou",
+      "pt": "ontem"
+    },
+    {
+      "jp": "なんようび",
+      "romaji": "nan'youbi",
+      "pt": "que dia da semana?"
+    },
+    {
+      "jp": "なんがつ",
+      "romaji": "nangatsu",
+      "pt": "que mês?"
+    },
+    {
+      "jp": "なんにち",
+      "romaji": "nannichi",
+      "pt": "que dia do mês?"
+    },
+    {
+      "jp": "やすみ",
+      "romaji": "yasumi",
+      "pt": "folga / descanso / dia de fechamento"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-21-s0",
+      "kind": "abertura",
+      "title": "Dias da Semana (Youbi 曜日), Dias do Mês & O Calendário Japonês [Conclusão do Módulo 4]",
+      "lead": "Organizar itinerários de viagem, reservar passagens e entender horários de funcionamento no Japão exige o domínio dos dias da semana e das datas no calendário.",
+      "previewItems": [
+        {
+          "jp": "げつようび",
+          "romaji": "Getsuyoubi",
+          "pt": "🌙 Lua (月 - getsu)"
+        },
+        {
+          "jp": "かようび",
+          "romaji": "Kayoubi",
+          "pt": "🔥 Fogo / Marte (火 - ka)"
+        },
+        {
+          "jp": "すいようび",
+          "romaji": "Suiyoubi",
+          "pt": "💧 Água / Mercúrio (水 - sui)"
+        },
+        {
+          "jp": "もくようび",
+          "romaji": "Mokuyoubi",
+          "pt": "🌲 Madeira / Árvore / Júpiter (木 - moku)"
+        },
+        {
+          "jp": "きんようび",
+          "romaji": "Kinyoubi",
+          "pt": "💰 Ouro / Metal / Vênus (金 - kin)"
+        },
+        {
+          "jp": "どようび",
+          "romaji": "Doyoubi",
+          "pt": "⛰️ Terra / Solo / Saturno (土 - do)"
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-0",
+      "kind": "tabela",
+      "title": "Os 7 Dias da Semana: 〜ようび (-youbi / Kanji: 曜日)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cada dia está associado a um astro ou elemento da cosmologia clássica:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia da Semana",
+            "Hiragana",
+            "Romaji",
+            "Elemento / Astro Associado"
+          ],
+          "rows": [
+            [
+              "Segunda-feira",
+              "げつようび",
+              "Getsuyoubi",
+              "🌙 Lua (月 - getsu)"
+            ],
+            [
+              "Terça-feira",
+              "かようび",
+              "Kayoubi",
+              "🔥 Fogo / Marte (火 - ka)"
+            ],
+            [
+              "Quarta-feira",
+              "すいようび",
+              "Suiyoubi",
+              "💧 Água / Mercúrio (水 - sui)"
+            ],
+            [
+              "Quinta-feira",
+              "もくようび",
+              "Mokuyoubi",
+              "🌲 Madeira / Árvore / Júpiter (木 - moku)"
+            ],
+            [
+              "Sexta-feira",
+              "きんようび",
+              "Kinyoubi",
+              "💰 Ouro / Metal / Vênus (金 - kin)"
+            ],
+            [
+              "Sábado",
+              "どようび",
+              "Doyoubi",
+              "⛰️ Terra / Solo / Saturno (土 - do)"
+            ],
+            [
+              "Domingo",
+              "にちようび",
+              "Nichiyoubi",
+              "☀️ Sol (日 - nichi)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como perguntar o dia da semana:"
+        },
+        {
+          "type": "paragraph",
+          "text": "きょう は なんようび です か。 (Kyou wa nan'youbi desu ka. — Que dia da semana é hoje?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きょう は きんようび です。 (Kyou wa kinyoubi desu. = Hoje é sexta-feira.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-1",
+      "kind": "tabela",
+      "title": "Os Dias do Mês: A Tabela de Exceções Nativas (Wago)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os 10 primeiros dias do mês e outras datas específicas utilizam leituras nativas japonesas (Wago) irregulares que você precisa memorizar:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia do Mês",
+            "Hiragana",
+            "Romaji",
+            "Dia do Mês",
+            "Hiragana",
+            "Romaji"
+          ],
+          "rows": [
+            [
+              "Dia 1",
+              "⚠️ ついたち",
+              "tsuitachi",
+              "Dia 6",
+              "⚠️ むいか",
+              "muika"
+            ],
+            [
+              "Dia 2",
+              "⚠️ ふつか",
+              "futsuka",
+              "Dia 7",
+              "⚠️ なのか",
+              "nanoka"
+            ],
+            [
+              "Dia 3",
+              "⚠️ みっか",
+              "mikka",
+              "Dia 8",
+              "⚠️ ようか",
+              "youka"
+            ],
+            [
+              "Dia 4",
+              "⚠️ よっか",
+              "yokka",
+              "Dia 9",
+              "⚠️ ここのか",
+              "kokonoka"
+            ],
+            [
+              "Dia 5",
+              "⚠️ いつか",
+              "itsuka",
+              "Dia 10",
+              "⚠️ とおか",
+              "tooka"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Três exceções adicionais no restante do mês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dia 14: ⚠️ じゅうよっか (juuyokka)",
+            "Dia 20: ⚠️ はつか (hatsuka)",
+            "Dia 24: ⚠️ にじゅうよっか (nijuuyokka)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Todos os outros dias do mês são estritamente regulares: Basta falar o número + にち (nichi):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dia 15 = じゅうごにち (juugonichi)",
+            "Dia 28 = にじゅうはちにち (nijuuhachinichi)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-2",
+      "kind": "conceito",
+      "title": "Os 12 Meses do Ano: O Sufixo 〜がつ (-gatsu / Kanji: 月)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dizer os meses é extremamente simples: basta o número de 1 a 12 seguido de がつ (gatsu), prestando atenção em 3 meses com fonética restrita:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1月: いちがつ (ichigatsu = Janeiro)",
+            "2月: にがつ (nigatsu = Fevereiro)",
+            "3月: さんがつ (sangatsu = Março)",
+            "4月: ⚠️ しがつ (shigatsu = Abril — fala-se shi, nunca \"yongatsu\")",
+            "5月: ごがつ (gogatsu = Maio)",
+            "6月: ろくがつ (rokugatsu = Junho)",
+            "7月: ⚠️ しちがつ (shichigatsu = Julho — fala-se shichi, não \"nanagatsu\")",
+            "8月: はちがつ (hachigatsu = Agosto)",
+            "9月: ⚠️ くがつ (kugatsu = Setembro — fala-se ku, não \"kyuugatsu\")",
+            "10月: じゅうがつ (juugatsu = Outubro)",
+            "11月: じゅういちがつ (juuichigatsu = Novembro)",
+            "12月: じゅうにがつ (juunigatsu = Dezembro)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-3",
+      "kind": "conceito",
+      "title": "Estrutura de Datas em Japonês (Do Maior para o Menor)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Ano 年] ➔ [Mês 月] ➔ [Dia 日] ➔ [Dia da Semana 曜日]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "2026年 10月 2日 (金曜日) Nisen nijuuroku-nen juugatsu futsuka (kinyoubi) ➔ 2 de outubro de 2026 (Sexta-feira)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou) = hoje",
+            "あした (ashita) = amanhã",
+            "きのう (kinou) = ontem",
+            "なんようび (nan'youbi) = que dia da semana?",
+            "なんがつ (nangatsu) = que mês?",
+            "なんにち (nannichi) = que dia do mês?",
+            "やすみ (yasumi) = folga / descanso / dia de fechamento"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Planejamento:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、おみせ の やすみ は なんようび です か。 (Sumimasen, omise no yasumi wa nan'youbi desu ka. — Com licença, qual é o dia de folga da loja?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— げつようび です。 (Getsuyoubi desu. — É segunda-feira.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あした は なんにち です か。 (Ashita wa nannichi desu ka. — Que dia do mês é amanhã?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— みっか です。 (Mikka desu. — É dia 3.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "hoje"
+        },
+        {
+          "jp": "あした",
+          "romaji": "ashita",
+          "pt": "amanhã"
+        },
+        {
+          "jp": "きのう",
+          "romaji": "kinou",
+          "pt": "ontem"
+        },
+        {
+          "jp": "なんようび",
+          "romaji": "nan'youbi",
+          "pt": "que dia da semana?"
+        },
+        {
+          "jp": "なんがつ",
+          "romaji": "nangatsu",
+          "pt": "que mês?"
+        },
+        {
+          "jp": "なんにち",
+          "romaji": "nannichi",
+          "pt": "que dia do mês?"
+        },
+        {
+          "jp": "やすみ",
+          "romaji": "yasumi",
+          "pt": "folga / descanso / dia de fechamento"
+        }
+      ]
+    },
+    {
+      "id": "aula-21-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: O Fechamento às Segundas (Teikyuubi) & A \"Golden Week\"",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Segunda-feira é dia de descanso cultural (Getsuyoubi): No Japão, a grande maioria dos museus públicos, galerias de arte e jardins imperiais fecha às segundas-feiras (Getsuyoubi). Se a segunda-feira coincidir com um feriado nacional, o local abrirá na segunda e transferirá o fechamento obrigatório para a terça-feira (Furikae kyuujitsu / 振替休日).",
+            "A Maratona da \"Golden Week\" (ゴールデンウィーク): Entre 29 de abril e 5 de maio ocorre uma sucessão de quatro feriados nacionais, quando o país inteiro viaja simultaneamente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l21-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "5月: ごがつ",
+        "promptRomaji": "gogatsu",
+        "options": [
+          "Maio",
+          "Novembro",
+          "Dia 7",
+          "que mês?"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 5月: ごがつ (gogatsu) corresponde a \"Maio\".",
+        "feedbackWrong": "Quase! 5月: ごがつ (gogatsu) significa \"Maio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-21-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l21-q2",
+        "question": "Como se escreve em japonês: \"💰 Ouro / Metal / Vênus (金 - kin)\"?",
+        "options": [
+          "げつようび",
+          "2月: にがつ",
+          "きんようび",
+          "3月: さんがつ"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"💰 Ouro / Metal / Vênus (金 - kin)\" se escreve きんようび (Kinyoubi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"💰 Ouro / Metal / Vênus (金 - kin)\" é きんようび (Kinyoubi)."
+      }
+    },
+    {
+      "id": "aula-21-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l21-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "⚠️ ふつか",
+        "options": [
+          "futsuka",
+          "hachigatsu",
+          "shichigatsu",
+          "tsuitachi"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! ⚠️ ふつか se lê \"futsuka\" (Dia 7).",
+        "feedbackWrong": "Atenção à leitura: ⚠️ ふつか se pronuncia \"futsuka\" (Dia 7)."
+      }
+    },
+    {
+      "id": "aula-21-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l21-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "どようび",
+        "promptRomaji": "Doyoubi",
+        "options": [
+          "Dia 7",
+          "⛰️ Terra / Solo / Saturno (土 - do)",
+          "Hoje é sexta-feira.",
+          "que dia do mês?"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! どようび (Doyoubi) corresponde a \"⛰️ Terra / Solo / Saturno (土 - do)\".",
+        "feedbackWrong": "Quase! どようび (Doyoubi) significa \"⛰️ Terra / Solo / Saturno (土 - do)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-21-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 21 e adicionou 32 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "げつようび",
+          "romaji": "Getsuyoubi",
+          "pt": "🌙 Lua (月 - getsu)"
+        },
+        {
+          "jp": "かようび",
+          "romaji": "Kayoubi",
+          "pt": "🔥 Fogo / Marte (火 - ka)"
+        },
+        {
+          "jp": "すいようび",
+          "romaji": "Suiyoubi",
+          "pt": "💧 Água / Mercúrio (水 - sui)"
+        },
+        {
+          "jp": "もくようび",
+          "romaji": "Mokuyoubi",
+          "pt": "🌲 Madeira / Árvore / Júpiter (木 - moku)"
+        },
+        {
+          "jp": "きんようび",
+          "romaji": "Kinyoubi",
+          "pt": "💰 Ouro / Metal / Vênus (金 - kin)"
+        },
+        {
+          "jp": "どようび",
+          "romaji": "Doyoubi",
+          "pt": "⛰️ Terra / Solo / Saturno (土 - do)"
+        },
+        {
+          "jp": "にちようび",
+          "romaji": "Nichiyoubi",
+          "pt": "☀️ Sol (日 - nichi)"
+        },
+        {
+          "jp": "きょう は きんようび です。",
+          "romaji": "Kyou wa kinyoubi desu.",
+          "pt": "Hoje é sexta-feira."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 7 Dias da Semana: 〜ようび (-youbi / Kanji: 曜日)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cada dia está associado a um astro ou elemento da cosmologia clássica:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia da Semana",
+            "Hiragana",
+            "Romaji",
+            "Elemento / Astro Associado"
+          ],
+          "rows": [
+            [
+              "Segunda-feira",
+              "げつようび",
+              "Getsuyoubi",
+              "🌙 Lua (月 - getsu)"
+            ],
+            [
+              "Terça-feira",
+              "かようび",
+              "Kayoubi",
+              "🔥 Fogo / Marte (火 - ka)"
+            ],
+            [
+              "Quarta-feira",
+              "すいようび",
+              "Suiyoubi",
+              "💧 Água / Mercúrio (水 - sui)"
+            ],
+            [
+              "Quinta-feira",
+              "もくようび",
+              "Mokuyoubi",
+              "🌲 Madeira / Árvore / Júpiter (木 - moku)"
+            ],
+            [
+              "Sexta-feira",
+              "きんようび",
+              "Kinyoubi",
+              "💰 Ouro / Metal / Vênus (金 - kin)"
+            ],
+            [
+              "Sábado",
+              "どようび",
+              "Doyoubi",
+              "⛰️ Terra / Solo / Saturno (土 - do)"
+            ],
+            [
+              "Domingo",
+              "にちようび",
+              "Nichiyoubi",
+              "☀️ Sol (日 - nichi)"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como perguntar o dia da semana:"
+        },
+        {
+          "type": "paragraph",
+          "text": "きょう は なんようび です か。 (Kyou wa nan'youbi desu ka. — Que dia da semana é hoje?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きょう は きんようび です。 (Kyou wa kinyoubi desu. = Hoje é sexta-feira.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Os Dias do Mês: A Tabela de Exceções Nativas (Wago)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os 10 primeiros dias do mês e outras datas específicas utilizam leituras nativas japonesas (Wago) irregulares que você precisa memorizar:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Dia do Mês",
+            "Hiragana",
+            "Romaji",
+            "Dia do Mês",
+            "Hiragana",
+            "Romaji"
+          ],
+          "rows": [
+            [
+              "Dia 1",
+              "⚠️ ついたち",
+              "tsuitachi",
+              "Dia 6",
+              "⚠️ むいか",
+              "muika"
+            ],
+            [
+              "Dia 2",
+              "⚠️ ふつか",
+              "futsuka",
+              "Dia 7",
+              "⚠️ なのか",
+              "nanoka"
+            ],
+            [
+              "Dia 3",
+              "⚠️ みっか",
+              "mikka",
+              "Dia 8",
+              "⚠️ ようか",
+              "youka"
+            ],
+            [
+              "Dia 4",
+              "⚠️ よっか",
+              "yokka",
+              "Dia 9",
+              "⚠️ ここのか",
+              "kokonoka"
+            ],
+            [
+              "Dia 5",
+              "⚠️ いつか",
+              "itsuka",
+              "Dia 10",
+              "⚠️ とおか",
+              "tooka"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Três exceções adicionais no restante do mês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dia 14: ⚠️ じゅうよっか (juuyokka)",
+            "Dia 20: ⚠️ はつか (hatsuka)",
+            "Dia 24: ⚠️ にじゅうよっか (nijuuyokka)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Todos os outros dias do mês são estritamente regulares: Basta falar o número + にち (nichi):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dia 15 = じゅうごにち (juugonichi)",
+            "Dia 28 = にじゅうはちにち (nijuuhachinichi)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Os 12 Meses do Ano: O Sufixo 〜がつ (-gatsu / Kanji: 月)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dizer os meses é extremamente simples: basta o número de 1 a 12 seguido de がつ (gatsu), prestando atenção em 3 meses com fonética restrita:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1月: いちがつ (ichigatsu = Janeiro)",
+            "2月: にがつ (nigatsu = Fevereiro)",
+            "3月: さんがつ (sangatsu = Março)",
+            "4月: ⚠️ しがつ (shigatsu = Abril — fala-se shi, nunca \"yongatsu\")",
+            "5月: ごがつ (gogatsu = Maio)",
+            "6月: ろくがつ (rokugatsu = Junho)",
+            "7月: ⚠️ しちがつ (shichigatsu = Julho — fala-se shichi, não \"nanagatsu\")",
+            "8月: はちがつ (hachigatsu = Agosto)",
+            "9月: ⚠️ くがつ (kugatsu = Setembro — fala-se ku, não \"kyuugatsu\")",
+            "10月: じゅうがつ (juugatsu = Outubro)",
+            "11月: じゅういちがつ (juuichigatsu = Novembro)",
+            "12月: じゅうにがつ (juunigatsu = Dezembro)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Estrutura de Datas em Japonês (Do Maior para o Menor)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "[Ano 年] ➔ [Mês 月] ➔ [Dia 日] ➔ [Dia da Semana 曜日]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "2026年 10月 2日 (金曜日) Nisen nijuuroku-nen juugatsu futsuka (kinyoubi) ➔ 2 de outubro de 2026 (Sexta-feira)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou) = hoje",
+            "あした (ashita) = amanhã",
+            "きのう (kinou) = ontem",
+            "なんようび (nan'youbi) = que dia da semana?",
+            "なんがつ (nangatsu) = que mês?",
+            "なんにち (nannichi) = que dia do mês?",
+            "やすみ (yasumi) = folga / descanso / dia de fechamento"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Planejamento:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、おみせ の やすみ は なんようび です か。 (Sumimasen, omise no yasumi wa nan'youbi desu ka. — Com licença, qual é o dia de folga da loja?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— げつようび です。 (Getsuyoubi desu. — É segunda-feira.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あした は なんにち です か。 (Ashita wa nannichi desu ka. — Que dia do mês é amanhã?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— みっか です。 (Mikka desu. — É dia 3.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: O Fechamento às Segundas (Teikyuubi) & A \"Golden Week\"",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Segunda-feira é dia de descanso cultural (Getsuyoubi): No Japão, a grande maioria dos museus públicos, galerias de arte e jardins imperiais fecha às segundas-feiras (Getsuyoubi). Se a segunda-feira coincidir com um feriado nacional, o local abrirá na segunda e transferirá o fechamento obrigatório para a terça-feira (Furikae kyuujitsu / 振替休日).",
+            "A Maratona da \"Golden Week\" (ゴールデンウィーク): Entre 29 de abril e 5 de maio ocorre uma sucessão de quatro feriados nacionais, quando o país inteiro viaja simultaneamente."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Associação de Elementos: Leia em voz alta e identifique os dias da semana correspondentes:",
+            "すいようび (Dia da Água) ➔ _",
+            "きんようび (Dia do Ouro) ➔ _",
+            "にちようび (Dia do Sol) ➔ _",
+            "Leituras Especiais de Datas: Como se pronuncia em japonês:",
+            "Dia 1º do mês: _",
+            "Dia 4 do mês: _",
+            "Dia 20 do mês: _",
+            "Estrutura de Frases: Como você perguntaria de forma educada: \"Hoje é que dia da semana?\" ?"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "id": 46,
+  "slug": "aula-46",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "A Forma Dicionário (辞書形) & Expressando Habilidades / Hobbies (〜ことができます)",
+  "summary": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos a Forma Dicionário (辞書形 - Jishokei), a forma raiz e neutra dos verbos japoneses. Dominá-la abre as portas para express…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "食べます (tabemasu) ➔ 食べる",
+      "romaji": "taberu",
+      "pt": "comer"
+    },
+    {
+      "jp": "見ます (mimasu) ➔ 見る",
+      "romaji": "miru",
+      "pt": "ver / assistir"
+    },
+    {
+      "jp": "起きます (okimasu) ➔ 起きる",
+      "romaji": "okiru",
+      "pt": "acordar"
+    },
+    {
+      "jp": "します (shimasu) ➔ する (suru = fazer)",
+      "romaji": "ex.: 運転します ➔ 運転する",
+      "pt": "dirigir"
+    },
+    {
+      "jp": "来ます (kimasu) ➔ 来る",
+      "romaji": "kuru",
+      "pt": "vir"
+    },
+    {
+      "jp": "書きます (kakimasu) ➔ 書く",
+      "romaji": "kaku",
+      "pt": "escrever"
+    },
+    {
+      "jp": "飲みます (nomimasu) ➔ 飲む",
+      "romaji": "nomu",
+      "pt": "beber"
+    },
+    {
+      "jp": "話します (hanashimasu) ➔ 話す",
+      "romaji": "hanasu",
+      "pt": "falar"
+    },
+    {
+      "jp": "待ちます (machimasu) ➔ 待つ",
+      "romaji": "matsu",
+      "pt": "esperar"
+    },
+    {
+      "jp": "泳ぎます (oyogimasu) ➔ 泳ぐ",
+      "romaji": "oyogu",
+      "pt": "nadar"
+    },
+    {
+      "jp": "乗ります (norimasu) ➔ 乗る",
+      "romaji": "noru",
+      "pt": "embarcar"
+    },
+    {
+      "jp": "書きます",
+      "romaji": "kakimasu",
+      "pt": "escrever"
+    },
+    {
+      "jp": "飲みます",
+      "romaji": "nomimasu",
+      "pt": "beber"
+    },
+    {
+      "jp": "話します",
+      "romaji": "hanashimasu",
+      "pt": "falar"
+    },
+    {
+      "jp": "待ちます",
+      "romaji": "machimasu",
+      "pt": "esperar"
+    },
+    {
+      "jp": "泳ぎます",
+      "romaji": "oyogimasu",
+      "pt": "nadar"
+    },
+    {
+      "jp": "乗ります",
+      "romaji": "norimasu",
+      "pt": "embarcar"
+    },
+    {
+      "jp": "買います",
+      "romaji": "kaimasu",
+      "pt": "comprar"
+    },
+    {
+      "jp": "運転 が できます。",
+      "romaji": "Unten ga dekimasu.",
+      "pt": "Sei dirigir."
+    },
+    {
+      "jp": "少し 日本語 が できます。",
+      "romaji": "Sukoshi nihongo ga dekimasu.",
+      "pt": "Sei falar um pouco de japonês."
+    },
+    {
+      "jp": "趣味",
+      "romaji": "shumi",
+      "pt": "hobby / passatempo"
+    },
+    {
+      "jp": "運転する",
+      "romaji": "unten suru",
+      "pt": "dirigir"
+    },
+    {
+      "jp": "弾く",
+      "romaji": "hiku",
+      "pt": "tocar instrumento de cordas ou teclas (ピアノを弾く = tocar piano)"
+    },
+    {
+      "jp": "作る",
+      "romaji": "tsukuru",
+      "pt": "fazer / preparar / cozinhar"
+    },
+    {
+      "jp": "歌う",
+      "romaji": "utau",
+      "pt": "cantar"
+    },
+    {
+      "jp": "映画",
+      "romaji": "eiga",
+      "pt": "filme"
+    },
+    {
+      "jp": "料理",
+      "romaji": "ryouri",
+      "pt": "culinária / prato"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-46-s0",
+      "kind": "abertura",
+      "title": "A Forma Dicionário (辞書形) & Expressando Habilidades / Hobbies (〜ことができます)",
+      "lead": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos a Forma Dicionário (辞書形 - Jishokei), a forma raiz e neutra dos verbos japoneses. Dominá-la abre as portas para expressar habilidades, possibilidades, hobbies e diversas estrutura…",
+      "previewItems": [
+        {
+          "jp": "食べます (tabemasu) ➔ 食べる",
+          "romaji": "taberu",
+          "pt": "comer"
+        },
+        {
+          "jp": "見ます (mimasu) ➔ 見る",
+          "romaji": "miru",
+          "pt": "ver / assistir"
+        },
+        {
+          "jp": "起きます (okimasu) ➔ 起きる",
+          "romaji": "okiru",
+          "pt": "acordar"
+        },
+        {
+          "jp": "します (shimasu) ➔ する (suru = fazer)",
+          "romaji": "ex.: 運転します ➔ 運転する",
+          "pt": "dirigir"
+        },
+        {
+          "jp": "来ます (kimasu) ➔ 来る",
+          "romaji": "kuru",
+          "pt": "vir"
+        },
+        {
+          "jp": "書きます (kakimasu) ➔ 書く",
+          "romaji": "kaku",
+          "pt": "escrever"
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-0",
+      "kind": "conceito",
+      "title": "O que é a Forma Dicionário (辞書形 - Jishokei)?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "É a forma básica do verbo no presente/futuro neutro (exatamente como os verbos aparecem listados nos dicionários). Todos os verbos na Forma Dicionário terminam com o som da vogal U (-u, -ku, -gu, -su, -tsu, -nu, -bu, -mu, -ru)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Além de ser usada na conversação informal entre amigos, ela é a base obrigatória para:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Expressar habilidades e possibilidades (〜ことができます).",
+            "Falar sobre hobbies (趣味は〜ことです).",
+            "Dizer \"antes de fazer algo\" (〜前に)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-1",
+      "kind": "tabela",
+      "title": "Como Converter da Forma 〜ます para a Forma Dicionário",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Troque diretamente o 〜ます por 〜る (-ru):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べます (tabemasu) ➔ 食べる (taberu = comer)",
+            "見ます (mimasu) ➔ 見る (miru = ver / assistir)",
+            "起きます (okimasu) ➔ 起きる (okiru = acordar)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "します (shimasu) ➔ する (suru = fazer) (ex.: 運転します ➔ 運転する = dirigir)",
+            "来ます (kimasu) ➔ 来る (kuru = vir)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Troque a sílaba da coluna I (imediatamente antes do masu) pela sílaba correspondente da coluna U:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "書きます (kakimasu) ➔ 書く (kaku = escrever)",
+            "飲みます (nomimasu) ➔ 飲む (nomu = beber)",
+            "話します (hanashimasu) ➔ 話す (hanasu = falar)",
+            "待ちます (machimasu) ➔ 待つ (matsu = esperar)",
+            "泳ぎます (oyogimasu) ➔ 泳ぐ (oyogu = nadar)",
+            "乗ります (norimasu) ➔ 乗る (noru = embarcar)",
+            "買います (kaimasu) ➔ 買う (kau = comprar) (⚠️ O som \"i\" volta para \"u\" puro!)"
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma Polite (〜ます)",
+            "Alteração de Som",
+            "Forma Dicionário (辞書形)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "書きます (kakimasu)",
+              "ki ➔ ku",
+              "書く (kaku)",
+              "escrever"
+            ],
+            [
+              "飲みます (nomimasu)",
+              "mi ➔ mu",
+              "飲む (nomu)",
+              "beber"
+            ],
+            [
+              "話します (hanashimasu)",
+              "shi ➔ su",
+              "話す (hanasu)",
+              "falar"
+            ],
+            [
+              "待ちます (machimasu)",
+              "chi ➔ tsu",
+              "待つ (matsu)",
+              "esperar"
+            ],
+            [
+              "泳ぎます (oyogimasu)",
+              "gi ➔ gu",
+              "泳ぐ (oyogu)",
+              "nadar"
+            ],
+            [
+              "乗ります (norimasu)",
+              "ri ➔ ru",
+              "乗る (noru)",
+              "embarcar"
+            ],
+            [
+              "買います (kaimasu)",
+              "i ➔ u",
+              "買う (kau)",
+              "comprar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-2",
+      "kind": "conceito",
+      "title": "Expressando Habilidades e Possibilidades: Forma Dicionário + ことができます",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, adicionar こと (koto = coisa/ato) depois de um verbo na Forma Dicionário transforma a ação em um substantivo (\"o ato de...\"). Unindo isso a が できます (ga dekimasu = é possível / consegue-se), expressamos capacidade ou permissão prática:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Dicionário] + こと が できます。 (Consigo / Sei / Posso [fazer a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は 日本語 を 話す こと が できます。 Watashi wa nihongo o hanasu koto ga dekimasu. ➔ Eu consigo falar japonês.",
+            "漢字 を 読む こと が できます か。 Kanji o yomu koto ga dekimasu ka. ➔ Você sabe/consegue ler Kanji?",
+            "ここ で クレジットカード を 使う こと が できます。 Koko de kurejitto kaado o tsukau koto ga dekimasu. ➔ Aqui é possível usar cartão de crédito.",
+            "Forma Negativa: 〜こと が できません (-koto ga dekimasen = não consigo / não sei)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Com substantivos de ação (sem precisar de verbo): Quando já há um substantivo que expressa habilidade (como idioma ou ação nominal), pode-se usar direto [Substantivo] が できます:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "運転 が できます。 (Unten ga dekimasu. = Sei dirigir.)",
+            "少し 日本語 が できます。 (Sukoshi nihongo ga dekimasu. = Sei falar um pouco de japonês.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-3",
+      "kind": "conceito",
+      "title": "Falando sobre Hobbies: 趣味 は [Verbo Dicionário] こと です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Usando o mesmo truque de nominalização com こと (koto), descrevemos nossos passatempos:"
+        },
+        {
+          "type": "paragraph",
+          "text": "わたしの 趣味（しゅみ） は [Verbo na Forma Dicionário] こと です。 (Meu hobby é [fazer a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたしの 趣味 は 映画 を 見る こと です。 Watashi no shumi wa eiga o miru koto desu. ➔ Meu hobby é assistir a filmes.",
+            "わたしの 趣味 は 日本料理 を 作る こと です。 Watashi no shumi wa nihonryouri o tsukuru koto desu. ➔ Meu hobby é fazer culinária japonesa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "趣味 (shumi) = hobby / passatempo",
+            "運転する (unten suru) = dirigir",
+            "弾く (hiku) = tocar instrumento de cordas ou teclas (ピアノを弾く = tocar piano)",
+            "作る (tsukuru) = fazer / preparar / cozinhar",
+            "歌う (utau) = cantar",
+            "映画 (eiga) = filme",
+            "料理 (ryouri) = culinária / prato"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Apresentação e Convivência:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん の 趣味 は 何 です か。 (Rafaeru-san no shumi wa nan desu ka. — Qual é o seu hobby, Rafael?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— わたしの 趣味 は 写真 を 撮る こと です。あと、ゲーム を する こと も 好き です。 (Watashi no shumi wa shashin o toru koto desu. Ato, geemu o suru koto mo suki desu. — Meu hobby é tirar fotos. Além disso, também gosto de jogar videogame.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいですね！漢字 を 書く こと が できます か。 (Ii desu ne! Kanji o kaku koto ga dekimasu ka. — Que legal! Você consegue escrever Kanji?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、少し 書く こと が できます。 (Hai, sukoshi kaku koto ga dekimasu. — Sim, consigo escrever um pouco.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "趣味",
+          "romaji": "shumi",
+          "pt": "hobby / passatempo"
+        },
+        {
+          "jp": "運転する",
+          "romaji": "unten suru",
+          "pt": "dirigir"
+        },
+        {
+          "jp": "弾く",
+          "romaji": "hiku",
+          "pt": "tocar instrumento de cordas ou teclas (ピアノを弾く = tocar piano)"
+        },
+        {
+          "jp": "作る",
+          "romaji": "tsukuru",
+          "pt": "fazer / preparar / cozinhar"
+        },
+        {
+          "jp": "歌う",
+          "romaji": "utau",
+          "pt": "cantar"
+        },
+        {
+          "jp": "映画",
+          "romaji": "eiga",
+          "pt": "filme"
+        },
+        {
+          "jp": "料理",
+          "romaji": "ryouri",
+          "pt": "culinária / prato"
+        }
+      ]
+    },
+    {
+      "id": "aula-46-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Cultura dos Hobbies (Shumi 趣味) como Quebra-Gelo Social",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Pergunta Segura de Primeiro Encontro: No Japão, perguntar sobre estado civil, salário ou política em conversas iniciais é evitado. Por isso, 「趣味 は 何 です か」 (Shumi wa nan desu ka? = Qual é o seu hobby?) é uma das perguntas mais populares para criar conexão imediata em apresentações, encontros sociais e viagens.",
+            "A Profundidade dos Hobbies (Kodawari こだわり): Os japoneses costumam se dedicar intensamente aos seus hobbies — desde fotografia, escalada (yamanobori) e viagens ferroviárias (tetsudou) até gastronomia e colecionismo. Além disso, ao responder sobre o que você sabe fazer (como falar japonês ou cozinhar), usar 「少し できます」 (Sukoshi dekimasu = Consigo um pouco) mantém a modéstia apreciada localmente sem subestimar sua capacidade."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l46-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "趣味",
+        "promptRomaji": "shumi",
+        "options": [
+          "dirigir",
+          "hobby / passatempo",
+          "fazer / preparar / cozinhar",
+          "comprar"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 趣味 (shumi) corresponde a \"hobby / passatempo\".",
+        "feedbackWrong": "Quase! 趣味 (shumi) significa \"hobby / passatempo\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-46-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l46-q2",
+        "question": "Como se escreve em japonês: \"comprar\"?",
+        "options": [
+          "起きます (okimasu) ➔ 起きる",
+          "映画",
+          "買います",
+          "泳ぎます"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"comprar\" se escreve 買います (kaimasu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"comprar\" é 買います (kaimasu)."
+      }
+    },
+    {
+      "id": "aula-46-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l46-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "来ます (kimasu) ➔ 来る",
+        "options": [
+          "tsukuru",
+          "Unten ga dekimasu.",
+          "machimasu",
+          "kuru"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 来ます (kimasu) ➔ 来る se lê \"kuru\" (vir).",
+        "feedbackWrong": "Atenção à leitura: 来ます (kimasu) ➔ 来る se pronuncia \"kuru\" (vir)."
+      }
+    },
+    {
+      "id": "aula-46-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l46-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "歌う",
+        "promptRomaji": "utau",
+        "options": [
+          "cantar",
+          "filme",
+          "vir",
+          "comer"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 歌う (utau) corresponde a \"cantar\".",
+        "feedbackWrong": "Quase! 歌う (utau) significa \"cantar\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-46-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 46 e adicionou 27 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "食べます (tabemasu) ➔ 食べる",
+          "romaji": "taberu",
+          "pt": "comer"
+        },
+        {
+          "jp": "見ます (mimasu) ➔ 見る",
+          "romaji": "miru",
+          "pt": "ver / assistir"
+        },
+        {
+          "jp": "起きます (okimasu) ➔ 起きる",
+          "romaji": "okiru",
+          "pt": "acordar"
+        },
+        {
+          "jp": "します (shimasu) ➔ する (suru = fazer)",
+          "romaji": "ex.: 運転します ➔ 運転する",
+          "pt": "dirigir"
+        },
+        {
+          "jp": "来ます (kimasu) ➔ 来る",
+          "romaji": "kuru",
+          "pt": "vir"
+        },
+        {
+          "jp": "書きます (kakimasu) ➔ 書く",
+          "romaji": "kaku",
+          "pt": "escrever"
+        },
+        {
+          "jp": "飲みます (nomimasu) ➔ 飲む",
+          "romaji": "nomu",
+          "pt": "beber"
+        },
+        {
+          "jp": "話します (hanashimasu) ➔ 話す",
+          "romaji": "hanasu",
+          "pt": "falar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O que é a Forma Dicionário (辞書形 - Jishokei)?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "É a forma básica do verbo no presente/futuro neutro (exatamente como os verbos aparecem listados nos dicionários). Todos os verbos na Forma Dicionário terminam com o som da vogal U (-u, -ku, -gu, -su, -tsu, -nu, -bu, -mu, -ru)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Além de ser usada na conversação informal entre amigos, ela é a base obrigatória para:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Expressar habilidades e possibilidades (〜ことができます).",
+            "Falar sobre hobbies (趣味は〜ことです).",
+            "Dizer \"antes de fazer algo\" (〜前に)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Converter da Forma 〜ます para a Forma Dicionário",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Troque diretamente o 〜ます por 〜る (-ru):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べます (tabemasu) ➔ 食べる (taberu = comer)",
+            "見ます (mimasu) ➔ 見る (miru = ver / assistir)",
+            "起きます (okimasu) ➔ 起きる (okiru = acordar)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "します (shimasu) ➔ する (suru = fazer) (ex.: 運転します ➔ 運転する = dirigir)",
+            "来ます (kimasu) ➔ 来る (kuru = vir)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Troque a sílaba da coluna I (imediatamente antes do masu) pela sílaba correspondente da coluna U:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "書きます (kakimasu) ➔ 書く (kaku = escrever)",
+            "飲みます (nomimasu) ➔ 飲む (nomu = beber)",
+            "話します (hanashimasu) ➔ 話す (hanasu = falar)",
+            "待ちます (machimasu) ➔ 待つ (matsu = esperar)",
+            "泳ぎます (oyogimasu) ➔ 泳ぐ (oyogu = nadar)",
+            "乗ります (norimasu) ➔ 乗る (noru = embarcar)",
+            "買います (kaimasu) ➔ 買う (kau = comprar) (⚠️ O som \"i\" volta para \"u\" puro!)"
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma Polite (〜ます)",
+            "Alteração de Som",
+            "Forma Dicionário (辞書形)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "書きます (kakimasu)",
+              "ki ➔ ku",
+              "書く (kaku)",
+              "escrever"
+            ],
+            [
+              "飲みます (nomimasu)",
+              "mi ➔ mu",
+              "飲む (nomu)",
+              "beber"
+            ],
+            [
+              "話します (hanashimasu)",
+              "shi ➔ su",
+              "話す (hanasu)",
+              "falar"
+            ],
+            [
+              "待ちます (machimasu)",
+              "chi ➔ tsu",
+              "待つ (matsu)",
+              "esperar"
+            ],
+            [
+              "泳ぎます (oyogimasu)",
+              "gi ➔ gu",
+              "泳ぐ (oyogu)",
+              "nadar"
+            ],
+            [
+              "乗ります (norimasu)",
+              "ri ➔ ru",
+              "乗る (noru)",
+              "embarcar"
+            ],
+            [
+              "買います (kaimasu)",
+              "i ➔ u",
+              "買う (kau)",
+              "comprar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Habilidades e Possibilidades: Forma Dicionário + ことができます",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, adicionar こと (koto = coisa/ato) depois de um verbo na Forma Dicionário transforma a ação em um substantivo (\"o ato de...\"). Unindo isso a が できます (ga dekimasu = é possível / consegue-se), expressamos capacidade ou permissão prática:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Dicionário] + こと が できます。 (Consigo / Sei / Posso [fazer a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は 日本語 を 話す こと が できます。 Watashi wa nihongo o hanasu koto ga dekimasu. ➔ Eu consigo falar japonês.",
+            "漢字 を 読む こと が できます か。 Kanji o yomu koto ga dekimasu ka. ➔ Você sabe/consegue ler Kanji?",
+            "ここ で クレジットカード を 使う こと が できます。 Koko de kurejitto kaado o tsukau koto ga dekimasu. ➔ Aqui é possível usar cartão de crédito.",
+            "Forma Negativa: 〜こと が できません (-koto ga dekimasen = não consigo / não sei)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Com substantivos de ação (sem precisar de verbo): Quando já há um substantivo que expressa habilidade (como idioma ou ação nominal), pode-se usar direto [Substantivo] が できます:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "運転 が できます。 (Unten ga dekimasu. = Sei dirigir.)",
+            "少し 日本語 が できます。 (Sukoshi nihongo ga dekimasu. = Sei falar um pouco de japonês.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Falando sobre Hobbies: 趣味 は [Verbo Dicionário] こと です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Usando o mesmo truque de nominalização com こと (koto), descrevemos nossos passatempos:"
+        },
+        {
+          "type": "paragraph",
+          "text": "わたしの 趣味（しゅみ） は [Verbo na Forma Dicionário] こと です。 (Meu hobby é [fazer a ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたしの 趣味 は 映画 を 見る こと です。 Watashi no shumi wa eiga o miru koto desu. ➔ Meu hobby é assistir a filmes.",
+            "わたしの 趣味 は 日本料理 を 作る こと です。 Watashi no shumi wa nihonryouri o tsukuru koto desu. ➔ Meu hobby é fazer culinária japonesa."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "趣味 (shumi) = hobby / passatempo",
+            "運転する (unten suru) = dirigir",
+            "弾く (hiku) = tocar instrumento de cordas ou teclas (ピアノを弾く = tocar piano)",
+            "作る (tsukuru) = fazer / preparar / cozinhar",
+            "歌う (utau) = cantar",
+            "映画 (eiga) = filme",
+            "料理 (ryouri) = culinária / prato"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Apresentação e Convivência:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん の 趣味 は 何 です か。 (Rafaeru-san no shumi wa nan desu ka. — Qual é o seu hobby, Rafael?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— わたしの 趣味 は 写真 を 撮る こと です。あと、ゲーム を する こと も 好き です。 (Watashi no shumi wa shashin o toru koto desu. Ato, geemu o suru koto mo suki desu. — Meu hobby é tirar fotos. Além disso, também gosto de jogar videogame.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいですね！漢字 を 書く こと が できます か。 (Ii desu ne! Kanji o kaku koto ga dekimasu ka. — Que legal! Você consegue escrever Kanji?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、少し 書く こと が できます。 (Hai, sukoshi kaku koto ga dekimasu. — Sim, consigo escrever um pouco.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Cultura dos Hobbies (Shumi 趣味) como Quebra-Gelo Social",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Pergunta Segura de Primeiro Encontro: No Japão, perguntar sobre estado civil, salário ou política em conversas iniciais é evitado. Por isso, 「趣味 は 何 です か」 (Shumi wa nan desu ka? = Qual é o seu hobby?) é uma das perguntas mais populares para criar conexão imediata em apresentações, encontros sociais e viagens.",
+            "A Profundidade dos Hobbies (Kodawari こだわり): Os japoneses costumam se dedicar intensamente aos seus hobbies — desde fotografia, escalada (yamanobori) e viagens ferroviárias (tetsudou) até gastronomia e colecionismo. Além disso, ao responder sobre o que você sabe fazer (como falar japonês ou cozinhar), usar 「少し できます」 (Sukoshi dekimasu = Consigo um pouco) mantém a modéstia apreciada localmente sem subestimar sua capacidade."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conversão para a Forma Dicionário: Passe os seguintes verbos da forma masu para a Forma Dicionário:",
+            "作ります (tsukurimasu = fazer/preparar): _",
+            "飲みます (nomimasu = beber): _",
+            "買います (kaimasu = comprar): _",
+            "見ます (mimasu = ver): _",
+            "来ます (kimasu = vir): _",
+            "Expressando Habilidades (〜することができます): Traduza para o japonês:",
+            "\"Consigo falar um pouco de japonês.\" ➔",
+            "\"Não sei nadar.\" (泳ぐ oyogu = nadar) ➔",
+            "Seu Hobby em Japonês: Complete a frase descrevendo um hobby real seu usando [Verbo Dicionário] + こと です: わたしの 趣味 は 。"
+          ]
+        }
+      ]
+    }
+  ]
+}

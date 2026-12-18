@@ -1,0 +1,577 @@
+{
+  "id": 41,
+  "slug": "aula-41",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "A Poderosa Forma Te (〜て形) — Regras de Conjugação dos 3 Grupos Verbais",
+  "summary": "Bem-vindo à Fase 2 (Nível N4 — Intermediário Inicial) e ao Módulo 8: Formas Verbais Avançadas! Hoje você dominará a conjugação mais importante e versátil de toda a língua japonesa…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "食べる (taberu",
+      "pt": "comer) ➔ 食べて (tabete)"
+    },
+    {
+      "jp": "見る (miru",
+      "pt": "ver) ➔ 見て (mite)"
+    },
+    {
+      "jp": "起きる (okiru",
+      "pt": "acordar) ➔ 起きて (okite)"
+    },
+    {
+      "jp": "寝る (neru",
+      "pt": "dormir) ➔ 寝て (nete)"
+    },
+    {
+      "jp": "する (suru",
+      "pt": "fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)"
+    },
+    {
+      "jp": "来る (kuru",
+      "pt": "vir) ➔ 来て (kite)"
+    },
+    {
+      "jp": "待つ",
+      "romaji": "matsu ➔ 待って matte",
+      "pt": "esperar"
+    },
+    {
+      "jp": "買う",
+      "romaji": "kau ➔ 買って katte",
+      "pt": "comprar"
+    },
+    {
+      "jp": "乗る",
+      "romaji": "noru ➔ 乗って notte",
+      "pt": "embarcar / subir em transporte"
+    },
+    {
+      "jp": "遊ぶ",
+      "romaji": "asobu ➔ 遊んで asonde",
+      "pt": "divertir-se / passear"
+    },
+    {
+      "jp": "泳ぐ",
+      "romaji": "oyogu ➔ 泳いで oyoide",
+      "pt": "nadar"
+    },
+    {
+      "jp": "話す",
+      "romaji": "hanasu ➔ 話して hanashite",
+      "pt": "falar / conversar"
+    }
+  ],
+  "quizCount": 3,
+  "steps": [
+    {
+      "id": "aula-41-s0",
+      "kind": "abertura",
+      "title": "A Poderosa Forma Te (〜て形) — Regras de Conjugação dos 3 Grupos Verbais",
+      "lead": "Bem-vindo à Fase 2 (Nível N4 — Intermediário Inicial) e ao Módulo 8: Formas Verbais Avançadas! Hoje você dominará a conjugação mais importante e versátil de toda a língua japonesa: a Forma Te (〜て形 - Te-kei).",
+      "previewItems": [
+        {
+          "jp": "食べる (taberu",
+          "pt": "comer) ➔ 食べて (tabete)"
+        },
+        {
+          "jp": "見る (miru",
+          "pt": "ver) ➔ 見て (mite)"
+        },
+        {
+          "jp": "起きる (okiru",
+          "pt": "acordar) ➔ 起きて (okite)"
+        },
+        {
+          "jp": "寝る (neru",
+          "pt": "dormir) ➔ 寝て (nete)"
+        },
+        {
+          "jp": "する (suru",
+          "pt": "fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)"
+        },
+        {
+          "jp": "来る (kuru",
+          "pt": "vir) ➔ 来て (kite)"
+        }
+      ]
+    },
+    {
+      "id": "aula-41-sec-0",
+      "kind": "conceito",
+      "title": "Por que a Forma Te é o Coração do Nível N4?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Te não possui tempo verbal próprio (não indica passado nem futuro sozinha). Ela funciona como um conector multifuncional. Dominando essa única conjugação, você desbloqueia dezenas de estruturas essenciais do idioma:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Encadear ações em sequência: \"Acordei, tomei café e saí de casa.\"",
+            "Fazer pedidos educados (〜てください): \"Espere um momento, por favor.\"",
+            "Descrever ações em andamento (〜ている): \"Estou estudando japonês.\"",
+            "Pedir permissão (〜てもいいですか): \"Posso tirar uma foto?\"",
+            "Expressar proibições (〜てはいけません): \"Não pode entrar aqui.\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-41-sec-1",
+      "kind": "tabela",
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Te",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan — Terminados em -eru / -iru)"
+        },
+        {
+          "type": "paragraph",
+          "text": "É a regra mais direta: basta remover o る (ru) do final do verbo no dicionário e adicionar て (te):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べる (taberu = comer) ➔ 食べて (tabete)",
+            "見る (miru = ver) ➔ 見て (mite)",
+            "起きる (okiru = acordar) ➔ 起きて (okite)",
+            "寝る (neru = dormir) ➔ 寝て (nete)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares — Apenas 2 verbos)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "する (suru = fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)",
+            "来る (kuru = vir) ➔ 来て (kite)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan — As 4 Regras Eufônicas)"
+        },
+        {
+          "type": "paragraph",
+          "text": "No Grupo 1, a última sílaba do verbo no dicionário define a terminação da Forma Te:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Terminação no Dicionário",
+            "Troca para Forma Te",
+            "Exemplos Práticos"
+          ],
+          "rows": [
+            [
+              "う, つ, る",
+              "〜って (-tte)",
+              "会う (au = encontrar) ➔ 会って (atte)待つ (matsu = esperar) ➔ 待って (matte)帰る (kaeru = voltar) ➔ 帰って (kaette)"
+            ],
+            [
+              "む, ぶ, ぬ",
+              "〜んで (-nde)",
+              "飲む (nomu = beber) ➔ 飲んで (nonde)読む (yomu = ler) ➔ 読んで (yonde)遊ぶ (asobu = passear/divertir) ➔ 遊んで (asonde)死ぬ (shinu = morrer) ➔ 死んで (shinde)"
+            ],
+            [
+              "く",
+              "〜いて (-ite)",
+              "書く (kaku = escrever) ➔ 書いて (kaite)聞く (kiku = ouvir) ➔ 聞いて (kiite)"
+            ],
+            [
+              "ぐ",
+              "〜いで (-ide)",
+              "泳ぐ (oyogu = nadar) ➔ 泳いで (oyoide)"
+            ],
+            [
+              "す",
+              "〜して (-shite)",
+              "話す (hanasu = falar) ➔ 話して (hanashite)出す (dasu = tirar/enviar) ➔ 出して (dashite)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 A ÚNICA EXCEÇÃO DO GRUPO 1: O verbo 行く (iku = ir) termina em ku, mas não vira \"iite\". Ele é irregular apenas na Forma Te e transforma-se em: 行く (iku) ➔ 行って (itte)!"
+        }
+      ]
+    },
+    {
+      "id": "aula-41-sec-2",
+      "kind": "conceito",
+      "title": "Primeira Aplicação Prática: Conectando Ações em Sequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para descrever várias ações realizadas em ordem cronológica, colocamos todos os verbos intermediários na Forma Te e conjugamos apenas o último verbo no tempo desejado (presente, futuro ou passado):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Ação 1 (Forma Te)]、[Ação 2 (Forma Te)]、[Ação 3 (Tempo principal)]。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 Asa okite, koohii o nonde, kaisha e ikimasu. ➔ De manhã acordo, tomo café e vou para a empresa.",
+            "(No passado, basta mudar o último verbo): 昨日、友達 と 会って、レストラン で ご飯 を 食べました。 Kinou, tomodachi to atte, resutoran de gohan o tabemashita. ➔ Ontem encontrei com um amigo e comi no restaurante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-41-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "待つ (matsu ➔ 待って matte) = esperar",
+            "買う (kau ➔ 買って katte) = comprar",
+            "乗る (noru ➔ 乗って notte) = embarcar / subir em transporte",
+            "遊ぶ (asobu ➔ 遊んで asonde) = divertir-se / passear",
+            "泳ぐ (oyogu ➔ 泳いで oyoide) = nadar",
+            "話す (hanasu ➔ 話して hanashite) = falar / conversar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frases Reais de Viagem"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちょっと 待って ください。 Chotto matte kudasai. ➔ Espere um momento, por favor.",
+            "駅 で 切符 を 買って、電車 に 乗ります。 Eki de kippu o katte, densha ni norimasu. ➔ Compro a passagem na estação e embarco no trem."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "待つ",
+          "romaji": "matsu ➔ 待って matte",
+          "pt": "esperar"
+        },
+        {
+          "jp": "買う",
+          "romaji": "kau ➔ 買って katte",
+          "pt": "comprar"
+        },
+        {
+          "jp": "乗る",
+          "romaji": "noru ➔ 乗って notte",
+          "pt": "embarcar / subir em transporte"
+        },
+        {
+          "jp": "遊ぶ",
+          "romaji": "asobu ➔ 遊んで asonde",
+          "pt": "divertir-se / passear"
+        },
+        {
+          "jp": "泳ぐ",
+          "romaji": "oyogu ➔ 泳いで oyoide",
+          "pt": "nadar"
+        },
+        {
+          "jp": "話す",
+          "romaji": "hanasu ➔ 話して hanashite",
+          "pt": "falar / conversar"
+        }
+      ]
+    },
+    {
+      "id": "aula-41-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A \"Música da Forma Te\" & Os Comandos em Sequência no Japão",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Canção Mnemônica das Escolas Japonesas (Te-form Song): Para memorizar as 4 regras do Grupo 1 sem travar na hora de falar, as escolas de japonês ensinam a sequência cantada no ritmo da cantiga \"Frère Jacques\" (\"u-tsu-ru, tte; mu-bu-nu, nde; ku, ite; gu, ide; su, shite...\"). Em poucos dias de prática, o som sai no piloto automático.",
+            "Acompanhando Instruções Passo a Passo em Viagens: No Japão, atendentes de Konbinis, recepções de hotéis e caixas eletrônicos raramente dão instruções em frases soltas; eles encadeiam os passos usando a Forma Te seguida de kudasai:\"Encoste o cartão aqui (タッチして), aperte o botão verde (おして), e pegue o recibo (とって ください).\" Treinar o ouvido para identificar o ritmo \"-te / -de\" permite seguir qualquer instrução prática no balcão sem pânico."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-41-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 3",
+      "quiz": {
+        "id": "l41-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "見る (miru",
+        "options": [
+          "dormir) ➔ 寝て (nete)",
+          "acordar) ➔ 起きて (okite)",
+          "ver) ➔ 見て (mite)",
+          "divertir-se / passear"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 見る (miru corresponde a \"ver) ➔ 見て (mite)\".",
+        "feedbackWrong": "Quase! 見る (miru significa \"ver) ➔ 見て (mite)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-41-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 3",
+      "quiz": {
+        "id": "l41-q2",
+        "question": "Como se escreve em japonês: \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\"?",
+        "options": [
+          "来る (kuru",
+          "する (suru",
+          "食べる (taberu",
+          "起きる (okiru"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\" se escreve する (suru.",
+        "feedbackWrong": "Não exatamente. A forma correta para \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\" é する (suru."
+      }
+    },
+    {
+      "id": "aula-41-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 3",
+      "quiz": {
+        "id": "l41-q3",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "する (suru",
+        "options": [
+          "comprar",
+          "vir) ➔ 来て (kite)",
+          "fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)",
+          "ver) ➔ 見て (mite)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! する (suru corresponde a \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\".",
+        "feedbackWrong": "Quase! する (suru significa \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-41-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 41 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "食べる (taberu",
+          "pt": "comer) ➔ 食べて (tabete)"
+        },
+        {
+          "jp": "見る (miru",
+          "pt": "ver) ➔ 見て (mite)"
+        },
+        {
+          "jp": "起きる (okiru",
+          "pt": "acordar) ➔ 起きて (okite)"
+        },
+        {
+          "jp": "寝る (neru",
+          "pt": "dormir) ➔ 寝て (nete)"
+        },
+        {
+          "jp": "する (suru",
+          "pt": "fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)"
+        },
+        {
+          "jp": "来る (kuru",
+          "pt": "vir) ➔ 来て (kite)"
+        },
+        {
+          "jp": "待つ",
+          "romaji": "matsu ➔ 待って matte",
+          "pt": "esperar"
+        },
+        {
+          "jp": "買う",
+          "romaji": "kau ➔ 買って katte",
+          "pt": "comprar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Por que a Forma Te é o Coração do Nível N4?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Te não possui tempo verbal próprio (não indica passado nem futuro sozinha). Ela funciona como um conector multifuncional. Dominando essa única conjugação, você desbloqueia dezenas de estruturas essenciais do idioma:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Encadear ações em sequência: \"Acordei, tomei café e saí de casa.\"",
+            "Fazer pedidos educados (〜てください): \"Espere um momento, por favor.\"",
+            "Descrever ações em andamento (〜ている): \"Estou estudando japonês.\"",
+            "Pedir permissão (〜てもいいですか): \"Posso tirar uma foto?\"",
+            "Expressar proibições (〜てはいけません): \"Não pode entrar aqui.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Conjugar os 3 Grupos Verbais para a Forma Te",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Grupo 2 (Ichidan — Terminados em -eru / -iru)"
+        },
+        {
+          "type": "paragraph",
+          "text": "É a regra mais direta: basta remover o る (ru) do final do verbo no dicionário e adicionar て (te):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べる (taberu = comer) ➔ 食べて (tabete)",
+            "見る (miru = ver) ➔ 見て (mite)",
+            "起きる (okiru = acordar) ➔ 起きて (okite)",
+            "寝る (neru = dormir) ➔ 寝て (nete)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 3 (Irregulares — Apenas 2 verbos)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "する (suru = fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)",
+            "来る (kuru = vir) ➔ 来て (kite)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Grupo 1 (Godan — As 4 Regras Eufônicas)"
+        },
+        {
+          "type": "paragraph",
+          "text": "No Grupo 1, a última sílaba do verbo no dicionário define a terminação da Forma Te:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Terminação no Dicionário",
+            "Troca para Forma Te",
+            "Exemplos Práticos"
+          ],
+          "rows": [
+            [
+              "う, つ, る",
+              "〜って (-tte)",
+              "会う (au = encontrar) ➔ 会って (atte)待つ (matsu = esperar) ➔ 待って (matte)帰る (kaeru = voltar) ➔ 帰って (kaette)"
+            ],
+            [
+              "む, ぶ, ぬ",
+              "〜んで (-nde)",
+              "飲む (nomu = beber) ➔ 飲んで (nonde)読む (yomu = ler) ➔ 読んで (yonde)遊ぶ (asobu = passear/divertir) ➔ 遊んで (asonde)死ぬ (shinu = morrer) ➔ 死んで (shinde)"
+            ],
+            [
+              "く",
+              "〜いて (-ite)",
+              "書く (kaku = escrever) ➔ 書いて (kaite)聞く (kiku = ouvir) ➔ 聞いて (kiite)"
+            ],
+            [
+              "ぐ",
+              "〜いで (-ide)",
+              "泳ぐ (oyogu = nadar) ➔ 泳いで (oyoide)"
+            ],
+            [
+              "す",
+              "〜して (-shite)",
+              "話す (hanasu = falar) ➔ 話して (hanashite)出す (dasu = tirar/enviar) ➔ 出して (dashite)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 A ÚNICA EXCEÇÃO DO GRUPO 1: O verbo 行く (iku = ir) termina em ku, mas não vira \"iite\". Ele é irregular apenas na Forma Te e transforma-se em: 行く (iku) ➔ 行って (itte)!"
+        }
+      ]
+    },
+    {
+      "title": "Primeira Aplicação Prática: Conectando Ações em Sequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para descrever várias ações realizadas em ordem cronológica, colocamos todos os verbos intermediários na Forma Te e conjugamos apenas o último verbo no tempo desejado (presente, futuro ou passado):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Ação 1 (Forma Te)]、[Ação 2 (Forma Te)]、[Ação 3 (Tempo principal)]。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 Asa okite, koohii o nonde, kaisha e ikimasu. ➔ De manhã acordo, tomo café e vou para a empresa.",
+            "(No passado, basta mudar o último verbo): 昨日、友達 と 会って、レストラン で ご飯 を 食べました。 Kinou, tomodachi to atte, resutoran de gohan o tabemashita. ➔ Ontem encontrei com um amigo e comi no restaurante."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "待つ (matsu ➔ 待って matte) = esperar",
+            "買う (kau ➔ 買って katte) = comprar",
+            "乗る (noru ➔ 乗って notte) = embarcar / subir em transporte",
+            "遊ぶ (asobu ➔ 遊んで asonde) = divertir-se / passear",
+            "泳ぐ (oyogu ➔ 泳いで oyoide) = nadar",
+            "話す (hanasu ➔ 話して hanashite) = falar / conversar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frases Reais de Viagem"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちょっと 待って ください。 Chotto matte kudasai. ➔ Espere um momento, por favor.",
+            "駅 で 切符 を 買って、電車 に 乗ります。 Eki de kippu o katte, densha ni norimasu. ➔ Compro a passagem na estação e embarco no trem."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A \"Música da Forma Te\" & Os Comandos em Sequência no Japão",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Canção Mnemônica das Escolas Japonesas (Te-form Song): Para memorizar as 4 regras do Grupo 1 sem travar na hora de falar, as escolas de japonês ensinam a sequência cantada no ritmo da cantiga \"Frère Jacques\" (\"u-tsu-ru, tte; mu-bu-nu, nde; ku, ite; gu, ide; su, shite...\"). Em poucos dias de prática, o som sai no piloto automático.",
+            "Acompanhando Instruções Passo a Passo em Viagens: No Japão, atendentes de Konbinis, recepções de hotéis e caixas eletrônicos raramente dão instruções em frases soltas; eles encadeiam os passos usando a Forma Te seguida de kudasai:\"Encoste o cartão aqui (タッチして), aperte o botão verde (おして), e pegue o recibo (とって ください).\" Treinar o ouvido para identificar o ritmo \"-te / -de\" permite seguir qualquer instrução prática no balcão sem pânico."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conjugação para a Forma Te: Passe os seguintes verbos do dicionário para a Forma Te:",
+            "飲む (nomu = beber): _",
+            "見る (miru = ver): _",
+            "行く (iku = ir): _",
+            "話す (hanasu = falar): _",
+            "買う (kau = comprar): _",
+            "Encadeamento de Ações: Complete a frase conectando as duas ações na ordem cronológica: \"Leio o jornal e tomo café.\" 新聞 を _、コーヒー を 飲みます。",
+            "Tradução para o Japonês: Como você diria em japonês: \"Voltei para casa e dormi\"? (Dica: 帰る kaeru = voltar; 寝る neru = dormir): ."
+          ]
+        }
+      ]
+    }
+  ]
+}

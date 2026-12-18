@@ -1,0 +1,611 @@
+{
+  "id": 54,
+  "slug": "aula-54",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Aula 54 — Opiniões, Citações e Modificadores Nominais (〜と思います, 〜と言いました e Orações Relativas)",
+  "summary": "Um dos maiores saltos do nível N4 é aprender a encaixar uma frase dentro de outra usando a Forma Simples (futsuukei — dicionário, nai, ta, nakatta). A partícula と atua como aspas…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "昨日 買った 本",
+      "romaji": "kinou katta hon",
+      "pt": "O livro que comprei ontem."
+    },
+    {
+      "jp": "私が 住んでいる 町",
+      "romaji": "watashi ga sunde iru machi",
+      "pt": "A cidade onde eu moro."
+    },
+    {
+      "jp": "母が 作った 料理",
+      "romaji": "haha ga tsukutta ryouri",
+      "pt": "A comida que minha mãe fez."
+    },
+    {
+      "jp": "思う",
+      "romaji": "おもう / omou",
+      "pt": "[o-mô-u] — Achar / Pensar (Forma polida: 思います)."
+    },
+    {
+      "jp": "言う",
+      "romaji": "いう / iu",
+      "pt": "[i-u / yû na fala rápida] — Dizer / Falar (Passado polido: 言いました)."
+    },
+    {
+      "jp": "意見",
+      "romaji": "いけん / iken",
+      "pt": "[i-ken] — Opinião."
+    },
+    {
+      "jp": "天気予報",
+      "romaji": "てんきよほう / tenki yohou",
+      "pt": "[ten-ki yo-hô-u] — Previsão do tempo."
+    },
+    {
+      "jp": "ニュース",
+      "romaji": "nyuusu",
+      "pt": "[nyû-su] — Notícia / Noticiário."
+    },
+    {
+      "jp": "作る",
+      "romaji": "つくる / tsukuru",
+      "pt": "[tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った)."
+    },
+    {
+      "jp": "撮る",
+      "romaji": "とる / toru",
+      "pt": "[to-ru] — Tirar (foto) (Forma Ta: 撮った)."
+    },
+    {
+      "jp": "忘れる",
+      "romaji": "わすれる / wasureru",
+      "pt": "[wa-su-re-ru] — Esquecer (Forma Ta: 忘れた)."
+    },
+    {
+      "jp": "会議",
+      "romaji": "かいぎ / kaigi",
+      "pt": "[kai-gui] — Reunião."
+    },
+    {
+      "jp": "たぶん",
+      "romaji": "tabun",
+      "pt": "[ta-bun] — Provavelmente / Talvez (muito usado com 〜と思います)."
+    },
+    {
+      "jp": "たぶん 明日 は 寒（さむ）くなる と 思います。",
+      "romaji": "Tabun ashita wa samuku naru to omoimasu.",
+      "pt": "Acho que amanhã provavelmente vai ficar frio."
+    },
+    {
+      "jp": "日本の 電車は とても 便利（べんり）だ と 思います。",
+      "romaji": "Nihon no densha wa totemo benri da to omoimasu.",
+      "pt": "Acho que os trens do Japão são muito convenientes."
+    },
+    {
+      "jp": "先生は 来週 テストが ある と 言いました。",
+      "romaji": "Sensei wa raishuu tesuto ga aru to iimashita.",
+      "pt": "O professor disse que vai haver prova na semana que vem."
+    },
+    {
+      "jp": "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。",
+      "romaji": "Kore wa kinou Shibuya de totta shashin desu.",
+      "pt": "Esta é a foto que tirei ontem em Shibuya."
+    },
+    {
+      "jp": "Yuki: わあ、とても きれいだと 思います！天気も よかったですね。",
+      "romaji": "Waa, totemo kirei da to omoimasu! Tenki mo yokatta desu ne.",
+      "pt": "Uau, acho que ficou muito bonita! O tempo também estava ótimo, né."
+    },
+    {
+      "jp": "Rafael: ええ。でも、ニュースで 明日は 雨だと 言っていました。",
+      "romaji": "Ee. Demo, nyuusu de ashita wa ame da to itte imashita.",
+      "pt": "Sim. Mas no noticiário estavam dizendo que amanhã vai chover."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-54-s0",
+      "kind": "abertura",
+      "title": "Aula 54 — Opiniões, Citações e Modificadores Nominais (〜と思います, 〜と言いました e Orações Relativas)",
+      "lead": "Um dos maiores saltos do nível N4 é aprender a encaixar uma frase dentro de outra usando a Forma Simples (futsuukei — dicionário, nai, ta, nakatta). A partícula と atua como aspas que conectam o conteúdo pensado ou falado ao verbo principal.",
+      "previewItems": [
+        {
+          "jp": "昨日 買った 本",
+          "romaji": "kinou katta hon",
+          "pt": "O livro que comprei ontem."
+        },
+        {
+          "jp": "私が 住んでいる 町",
+          "romaji": "watashi ga sunde iru machi",
+          "pt": "A cidade onde eu moro."
+        },
+        {
+          "jp": "母が 作った 料理",
+          "romaji": "haha ga tsukutta ryouri",
+          "pt": "A comida que minha mãe fez."
+        },
+        {
+          "jp": "思う",
+          "romaji": "おもう / omou",
+          "pt": "[o-mô-u] — Achar / Pensar (Forma polida: 思います)."
+        },
+        {
+          "jp": "言う",
+          "romaji": "いう / iu",
+          "pt": "[i-u / yû na fala rápida] — Dizer / Falar (Passado polido: 言いました)."
+        },
+        {
+          "jp": "意見",
+          "romaji": "いけん / iken",
+          "pt": "[i-ken] — Opinião."
+        }
+      ]
+    },
+    {
+      "id": "aula-54-sec-0",
+      "kind": "conceito",
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um dos maiores saltos do nível N4 é aprender a encaixar uma frase dentro de outra usando a Forma Simples (futsuukei — dicionário, nai, ta, nakatta). A partícula と atua como aspas que conectam o conteúdo pensado ou falado ao verbo principal."
+        },
+        {
+          "type": "subheading",
+          "text": "A. Expressando Opiniões: 〜と 思います (\"Eu acho que...\")"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Frase na Forma Simples] + と 思います",
+            "Atenção obrigatória para Substantivos e Adjetivos-Na: no presente afirmativo, é obrigatório manter o だ antes de と!",
+            "Verbos: 明日 雨が 降る と 思います。 (Acho que vai chover amanhã.)",
+            "Adjetivos-I: この ラーメンは おいしい と 思います。 (Acho que este lámen é gostoso.)",
+            "Adjetivos-Na: 京都は 静か だ と 思います。 (Acho que Kyoto é silenciosa.)",
+            "Substantivos: あしたは 休み だ と 思います。 (Acho que amanhã é folga.)",
+            "Negação natural: Em japonês, é muito mais comum negar o conteúdo do pensamento do que o verbo 思います:",
+            "明日 雨が 降らない と 思います。 (Acho que não vai chover amanhã.)",
+            "Pergunta: どう 思いますか。 (O que você acha?)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Citando Falas: 〜と 言いました (\"Disse que...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Funciona exatamente com a mesma lógica de と, mas usa o verbo 言う (いう — dizer / falar):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Citação Direta (com aspas 「 」): reproduz a frase exatamente como foi dita (pode manter a forma polida).",
+            "田中さんは 「明日 来ます」 と 言いました。 (O Sr. Tanaka disse: \"Virei amanhã\".)",
+            "Citação Indireta (Forma Simples + と): resume a ideia com suas próprias palavras.",
+            "田中さんは 明日 来る と 言いました。 (O Sr. Tanaka disse que virá amanhã.)",
+            "Nota de uso: Para dizer \"alguém diz habitualmente / está dizendo\", usa-se 〜と 言っています (ex: 天気予報で 雨だと 言っています — \"Na previsão do tempo estão dizendo que vai chover\")."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "C. Modificadores Nominais (Orações Relativas)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em português, colocamos a descrição depois do substantivo (\"o livro que comprei ontem\"). Em japonês, a frase descritiva vem inteira antes do substantivo, na Forma Simples, sem nenhuma palavra equivalente a \"que\"!"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Frase na Forma Simples] + [Substantivo]",
+            "Regra de ouro: Dentro da frase modificadora, o sujeito usa a partícula が (ou の), e nunca は!",
+            "昨日 買った 本 (kinou katta hon) — O livro que comprei ontem.",
+            "私が 住んでいる 町 (watashi ga sunde iru machi) — A cidade onde eu moro.",
+            "母が 作った 料理 (haha ga tsukutta ryouri) — A comida que minha mãe fez.",
+            "Dica para Substantivos e Adjetivos-Na:",
+            "Adjetivo-Na + な + Substantivo (有名な 店)",
+            "Substantivo + の + Substantivo (日本の 映画)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-54-sec-1",
+      "kind": "conceito",
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "思う (おもう / omou) — [o-mô-u] — Achar / Pensar (Forma polida: 思います).",
+            "言う (いう / iu) — [i-u / yû na fala rápida] — Dizer / Falar (Passado polido: 言いました).",
+            "意見 (いけん / iken) — [i-ken] — Opinião.",
+            "天気予報 (てんきよほう / tenki yohou) — [ten-ki yo-hô-u] — Previsão do tempo.",
+            "ニュース (nyuusu) — [nyû-su] — Notícia / Noticiário.",
+            "作る (つくる / tsukuru) — [tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).",
+            "撮る (とる / toru) — [to-ru] — Tirar (foto) (Forma Ta: 撮った).",
+            "忘れる (わすれる / wasureru) — [wa-su-re-ru] — Esquecer (Forma Ta: 忘れた).",
+            "会議 (かいぎ / kaigi) — [kai-gui] — Reunião.",
+            "たぶん (tabun) — [ta-bun] — Provavelmente / Talvez (muito usado com 〜と思います)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-54-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たぶん 明日 は 寒（さむ）くなる と 思います。 (Tabun ashita wa samuku naru to omoimasu.) — Acho que amanhã provavelmente vai ficar frio.",
+            "日本の 電車は とても 便利（べんり）だ と 思います。 (Nihon no densha wa totemo benri da to omoimasu.) — Acho que os trens do Japão são muito convenientes.",
+            "先生は 来週 テストが ある と 言いました。 (Sensei wa raishuu tesuto ga aru to iimashita.) — O professor disse que vai haver prova na semana que vem.",
+            "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。 (Kore wa kinou Shibuya de totta shashin desu.) — Esta é a foto que tirei ontem em Shibuya."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo: Comentando Planos e Fotos de Viagem"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: これ、昨日 浅草（あさくさ）で 撮った 写真なんです。どう 思いますか。 (Kore, kinou Asakusa de totta shashin nan desu. Dou omoimasu ka?) — Esta é a foto que tirei ontem em Asakusa. O que você acha?",
+            "Yuki: わあ、とても きれいだと 思います！天気も よかったですね。 (Waa, totemo kirei da to omoimasu! Tenki mo yokatta desu ne.) — Uau, acho que ficou muito bonita! O tempo também estava ótimo, né.",
+            "Rafael: ええ。でも、ニュースで 明日は 雨だと 言っていました。 (Ee. Demo, nyuusu de ashita wa ame da to itte imashita.) — Sim. Mas no noticiário estavam dizendo que amanhã vai chover."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "たぶん 明日 は 寒（さむ）くなる と 思います。",
+          "romaji": "Tabun ashita wa samuku naru to omoimasu.",
+          "pt": "Acho que amanhã provavelmente vai ficar frio."
+        },
+        {
+          "jp": "日本の 電車は とても 便利（べんり）だ と 思います。",
+          "romaji": "Nihon no densha wa totemo benri da to omoimasu.",
+          "pt": "Acho que os trens do Japão são muito convenientes."
+        },
+        {
+          "jp": "先生は 来週 テストが ある と 言いました。",
+          "romaji": "Sensei wa raishuu tesuto ga aru to iimashita.",
+          "pt": "O professor disse que vai haver prova na semana que vem."
+        },
+        {
+          "jp": "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。",
+          "romaji": "Kore wa kinou Shibuya de totta shashin desu.",
+          "pt": "Esta é a foto que tirei ontem em Shibuya."
+        },
+        {
+          "jp": "Yuki: わあ、とても きれいだと 思います！天気も よかったですね。",
+          "romaji": "Waa, totemo kirei da to omoimasu! Tenki mo yokatta desu ne.",
+          "pt": "Uau, acho que ficou muito bonita! O tempo também estava ótimo, né."
+        },
+        {
+          "jp": "Rafael: ええ。でも、ニュースで 明日は 雨だと 言っていました。",
+          "romaji": "Ee. Demo, nyuusu de ashita wa ame da to itte imashita.",
+          "pt": "Sim. Mas no noticiário estavam dizendo que amanhã vai chover."
+        }
+      ]
+    },
+    {
+      "id": "aula-54-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural & Hábitos Locais: Suavizando Opiniões no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na comunicação japonesa, raramente se afirma uma opinião ou discordância de forma seca e absoluta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O papel de と思います e 〜かな: Mesmo quando você tem quase certeza de algo, finalizar com だと思います (ou na fala casual 〜と思う) deixa o tom mais respeitoso e aberto ao ponto de vista do outro.",
+            "Como concordar e discordar com elegância: Para concordar com uma opinião, usa-se muito そうですね (Sou desu ne — \"É verdade / Concordo\"). Para discordar sem criar atrito, os japoneses costumam começar com うーん、ちょっと… ou 私は こう 思います (Watashi wa kou omoimasu — \"Eu penso assim...\").",
+            "Cuidado com a tradução literal de \"Eu acho\": Assim como vimos com 〜たい, para perguntar o que alguém pensa use どう思いますか, mas ao relatar a opinião de uma terceira pessoa, prefira 〜と言っていました (\"Ele/ela disse que...\") em vez de 〜と思っています (que em geral indica um plano contínuo de quem fala)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-54-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l54-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。",
+        "promptRomaji": "Kore wa kinou Shibuya de totta shashin desu.",
+        "options": [
+          "Acho que os trens do Japão são muito convenientes.",
+          "[i-ken] — Opinião.",
+          "Esta é a foto que tirei ontem em Shibuya.",
+          "[wa-su-re-ru] — Esquecer (Forma Ta: 忘れた)."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。 (Kore wa kinou Shibuya de totta shashin desu.) corresponde a \"Esta é a foto que tirei ontem em Shibuya.\".",
+        "feedbackWrong": "Quase! これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。 (Kore wa kinou Shibuya de totta shashin desu.) significa \"Esta é a foto que tirei ontem em Shibuya.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-54-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l54-q2",
+        "question": "Como se escreve em japonês: \"[to-ru] — Tirar (foto) (Forma Ta: 撮った).\"?",
+        "options": [
+          "撮る",
+          "思う",
+          "先生は 来週 テストが ある と 言いました。",
+          "天気予報"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"[to-ru] — Tirar (foto) (Forma Ta: 撮った).\" se escreve 撮る (とる / toru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"[to-ru] — Tirar (foto) (Forma Ta: 撮った).\" é 撮る (とる / toru)."
+      }
+    },
+    {
+      "id": "aula-54-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l54-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "作る",
+        "options": [
+          "いう / iu",
+          "おもう / omou",
+          "わすれる / wasureru",
+          "つくる / tsukuru"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 作る se lê \"つくる / tsukuru\" ([tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).).",
+        "feedbackWrong": "Atenção à leitura: 作る se pronuncia \"つくる / tsukuru\" ([tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).)."
+      }
+    },
+    {
+      "id": "aula-54-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l54-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ニュース",
+        "promptRomaji": "nyuusu",
+        "options": [
+          "[nyû-su] — Notícia / Noticiário.",
+          "O professor disse que vai haver prova na semana que vem.",
+          "A cidade onde eu moro.",
+          "O livro que comprei ontem."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ニュース (nyuusu) corresponde a \"[nyû-su] — Notícia / Noticiário.\".",
+        "feedbackWrong": "Quase! ニュース (nyuusu) significa \"[nyû-su] — Notícia / Noticiário.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-54-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 54 e adicionou 19 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "昨日 買った 本",
+          "romaji": "kinou katta hon",
+          "pt": "O livro que comprei ontem."
+        },
+        {
+          "jp": "私が 住んでいる 町",
+          "romaji": "watashi ga sunde iru machi",
+          "pt": "A cidade onde eu moro."
+        },
+        {
+          "jp": "母が 作った 料理",
+          "romaji": "haha ga tsukutta ryouri",
+          "pt": "A comida que minha mãe fez."
+        },
+        {
+          "jp": "思う",
+          "romaji": "おもう / omou",
+          "pt": "[o-mô-u] — Achar / Pensar (Forma polida: 思います)."
+        },
+        {
+          "jp": "言う",
+          "romaji": "いう / iu",
+          "pt": "[i-u / yû na fala rápida] — Dizer / Falar (Passado polido: 言いました)."
+        },
+        {
+          "jp": "意見",
+          "romaji": "いけん / iken",
+          "pt": "[i-ken] — Opinião."
+        },
+        {
+          "jp": "天気予報",
+          "romaji": "てんきよほう / tenki yohou",
+          "pt": "[ten-ki yo-hô-u] — Previsão do tempo."
+        },
+        {
+          "jp": "ニュース",
+          "romaji": "nyuusu",
+          "pt": "[nyû-su] — Notícia / Noticiário."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um dos maiores saltos do nível N4 é aprender a encaixar uma frase dentro de outra usando a Forma Simples (futsuukei — dicionário, nai, ta, nakatta). A partícula と atua como aspas que conectam o conteúdo pensado ou falado ao verbo principal."
+        },
+        {
+          "type": "subheading",
+          "text": "A. Expressando Opiniões: 〜と 思います (\"Eu acho que...\")"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Frase na Forma Simples] + と 思います",
+            "Atenção obrigatória para Substantivos e Adjetivos-Na: no presente afirmativo, é obrigatório manter o だ antes de と!",
+            "Verbos: 明日 雨が 降る と 思います。 (Acho que vai chover amanhã.)",
+            "Adjetivos-I: この ラーメンは おいしい と 思います。 (Acho que este lámen é gostoso.)",
+            "Adjetivos-Na: 京都は 静か だ と 思います。 (Acho que Kyoto é silenciosa.)",
+            "Substantivos: あしたは 休み だ と 思います。 (Acho que amanhã é folga.)",
+            "Negação natural: Em japonês, é muito mais comum negar o conteúdo do pensamento do que o verbo 思います:",
+            "明日 雨が 降らない と 思います。 (Acho que não vai chover amanhã.)",
+            "Pergunta: どう 思いますか。 (O que você acha?)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Citando Falas: 〜と 言いました (\"Disse que...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Funciona exatamente com a mesma lógica de と, mas usa o verbo 言う (いう — dizer / falar):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Citação Direta (com aspas 「 」): reproduz a frase exatamente como foi dita (pode manter a forma polida).",
+            "田中さんは 「明日 来ます」 と 言いました。 (O Sr. Tanaka disse: \"Virei amanhã\".)",
+            "Citação Indireta (Forma Simples + と): resume a ideia com suas próprias palavras.",
+            "田中さんは 明日 来る と 言いました。 (O Sr. Tanaka disse que virá amanhã.)",
+            "Nota de uso: Para dizer \"alguém diz habitualmente / está dizendo\", usa-se 〜と 言っています (ex: 天気予報で 雨だと 言っています — \"Na previsão do tempo estão dizendo que vai chover\")."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "C. Modificadores Nominais (Orações Relativas)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em português, colocamos a descrição depois do substantivo (\"o livro que comprei ontem\"). Em japonês, a frase descritiva vem inteira antes do substantivo, na Forma Simples, sem nenhuma palavra equivalente a \"que\"!"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Estrutura: [Frase na Forma Simples] + [Substantivo]",
+            "Regra de ouro: Dentro da frase modificadora, o sujeito usa a partícula が (ou の), e nunca は!",
+            "昨日 買った 本 (kinou katta hon) — O livro que comprei ontem.",
+            "私が 住んでいる 町 (watashi ga sunde iru machi) — A cidade onde eu moro.",
+            "母が 作った 料理 (haha ga tsukutta ryouri) — A comida que minha mãe fez.",
+            "Dica para Substantivos e Adjetivos-Na:",
+            "Adjetivo-Na + な + Substantivo (有名な 店)",
+            "Substantivo + の + Substantivo (日本の 映画)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "思う (おもう / omou) — [o-mô-u] — Achar / Pensar (Forma polida: 思います).",
+            "言う (いう / iu) — [i-u / yû na fala rápida] — Dizer / Falar (Passado polido: 言いました).",
+            "意見 (いけん / iken) — [i-ken] — Opinião.",
+            "天気予報 (てんきよほう / tenki yohou) — [ten-ki yo-hô-u] — Previsão do tempo.",
+            "ニュース (nyuusu) — [nyû-su] — Notícia / Noticiário.",
+            "作る (つくる / tsukuru) — [tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).",
+            "撮る (とる / toru) — [to-ru] — Tirar (foto) (Forma Ta: 撮った).",
+            "忘れる (わすれる / wasureru) — [wa-su-re-ru] — Esquecer (Forma Ta: 忘れた).",
+            "会議 (かいぎ / kaigi) — [kai-gui] — Reunião.",
+            "たぶん (tabun) — [ta-bun] — Provavelmente / Talvez (muito usado com 〜と思います)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たぶん 明日 は 寒（さむ）くなる と 思います。 (Tabun ashita wa samuku naru to omoimasu.) — Acho que amanhã provavelmente vai ficar frio.",
+            "日本の 電車は とても 便利（べんり）だ と 思います。 (Nihon no densha wa totemo benri da to omoimasu.) — Acho que os trens do Japão são muito convenientes.",
+            "先生は 来週 テストが ある と 言いました。 (Sensei wa raishuu tesuto ga aru to iimashita.) — O professor disse que vai haver prova na semana que vem.",
+            "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。 (Kore wa kinou Shibuya de totta shashin desu.) — Esta é a foto que tirei ontem em Shibuya."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo: Comentando Planos e Fotos de Viagem"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: これ、昨日 浅草（あさくさ）で 撮った 写真なんです。どう 思いますか。 (Kore, kinou Asakusa de totta shashin nan desu. Dou omoimasu ka?) — Esta é a foto que tirei ontem em Asakusa. O que você acha?",
+            "Yuki: わあ、とても きれいだと 思います！天気も よかったですね。 (Waa, totemo kirei da to omoimasu! Tenki mo yokatta desu ne.) — Uau, acho que ficou muito bonita! O tempo também estava ótimo, né.",
+            "Rafael: ええ。でも、ニュースで 明日は 雨だと 言っていました。 (Ee. Demo, nyuusu de ashita wa ame da to itte imashita.) — Sim. Mas no noticiário estavam dizendo que amanhã vai chover."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural & Hábitos Locais: Suavizando Opiniões no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na comunicação japonesa, raramente se afirma uma opinião ou discordância de forma seca e absoluta:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O papel de と思います e 〜かな: Mesmo quando você tem quase certeza de algo, finalizar com だと思います (ou na fala casual 〜と思う) deixa o tom mais respeitoso e aberto ao ponto de vista do outro.",
+            "Como concordar e discordar com elegância: Para concordar com uma opinião, usa-se muito そうですね (Sou desu ne — \"É verdade / Concordo\"). Para discordar sem criar atrito, os japoneses costumam começar com うーん、ちょっと… ou 私は こう 思います (Watashi wa kou omoimasu — \"Eu penso assim...\").",
+            "Cuidado com a tradução literal de \"Eu acho\": Assim como vimos com 〜たい, para perguntar o que alguém pensa use どう思いますか, mas ao relatar a opinião de uma terceira pessoa, prefira 〜と言っていました (\"Ele/ela disse que...\") em vez de 〜と思っています (que em geral indica um plano contínuo de quem fala)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Complete as frases com と思います (atenção ao だ obrigatório para Adj-Na e substantivos!):",
+            "a) この 町は 便利（べんり）＿＿＿＿ 思います。 (Acho que esta cidade é conveniente.)",
+            "b) 彼は 来ない ＿＿＿＿ 思います。 (Acho que ele não vem.)",
+            "Reescreva como uma citação indireta usando 〜と言いました:",
+            "O amigo disse: 「美味しいです」 ➔ 友達は ＿＿＿＿＿＿＿＿＿＿＿＿＿＿。",
+            "Junte as duas ideias em uma oração relativa (modificador nominal):",
+            "昨日 買った (comprei ontem) + カメラ (câmera) ➔ ＿＿＿＿＿＿＿＿＿＿",
+            "私が 読んでいる (eu estou lendo) + 本 (livro) ➔ ＿＿＿＿＿＿＿＿＿＿"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Gabarito Comentado"
+        },
+        {
+          "type": "list",
+          "items": [
+            "a) 便利だと 思います (benri da to omoimasu) — 便利 é Adj-Na, então precisa de だ! | b) 来ないと 思います (konai to omoimasu) — verbos ligam direto com と.",
+            "友達は おいしいと 言いました。 (Tomodachi wa oishii to iimashita.) — Passa para a Forma Simples (おいしい, sem です) + と言いました.",
+            "昨日 買った カメラ (kinou katta kamera — a câmera que comprei ontem) | 私が 読んでいる 本 (watashi ga yonde iru hon — o livro que estou lendo; lembre-se da partícula が dentro da oração relativa!)."
+          ]
+        }
+      ]
+    }
+  ]
+}

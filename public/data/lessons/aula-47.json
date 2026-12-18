@@ -1,0 +1,745 @@
+{
+  "id": 47,
+  "slug": "aula-47",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "A Forma Ta (〜た形 - Passado Informal) & Experiências de Vida (〜たことがあります)",
+  "summary": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos a Forma Ta (〜た形 - Ta-kei), o passado informal dos verbos japoneses, e sua aplicação mais clássica na conversação: cont…",
+  "estimatedMinutes": 18,
+  "vocab": [
+    {
+      "jp": "食べる (taberu)見る",
+      "romaji": "miru",
+      "pt": "ComiVi / Assisti"
+    },
+    {
+      "jp": "する (suru)来る",
+      "romaji": "kuru",
+      "pt": "FizVim"
+    },
+    {
+      "jp": "買う (kau)待つ",
+      "romaji": "matsu",
+      "pt": "CompreiEsperei"
+    },
+    {
+      "jp": "飲む (nomu)遊ぶ",
+      "romaji": "asobu",
+      "pt": "BebiPassei / Brinquei"
+    },
+    {
+      "jp": "書く (kaku)泳ぐ",
+      "romaji": "oyogu",
+      "pt": "EscreviNadei"
+    },
+    {
+      "jp": "話す",
+      "romaji": "hanasu",
+      "pt": "Falei"
+    },
+    {
+      "jp": "行く",
+      "romaji": "iku",
+      "pt": "Fui"
+    },
+    {
+      "jp": "登る",
+      "romaji": "noboru ➔ 登った nobotta",
+      "pt": "escalar / subir (montanha)"
+    },
+    {
+      "jp": "泊まる",
+      "romaji": "tomaru ➔ 泊まった tomatta",
+      "pt": "hospedar-se / pernoitar"
+    },
+    {
+      "jp": "乗る",
+      "romaji": "noru ➔ 乗った notta",
+      "pt": "embarcar / andar de (transporte)"
+    },
+    {
+      "jp": "一度",
+      "romaji": "ichido",
+      "pt": "uma vez (一度も + negativo = nunca / nem uma vez)"
+    },
+    {
+      "jp": "何回も",
+      "romaji": "nankai mo",
+      "pt": "várias vezes / muitas vezes"
+    },
+    {
+      "jp": "まだ",
+      "romaji": "mada",
+      "pt": "ainda (com negativo: ainda não)"
+    },
+    {
+      "jp": "納豆",
+      "romaji": "nattou",
+      "pt": "soja fermentada tradicional japonesa"
+    },
+    {
+      "jp": "温泉",
+      "romaji": "onsen",
+      "pt": "águas termais / banho termal"
+    },
+    {
+      "jp": "飲む",
+      "romaji": "nomu = beber",
+      "pt": "飲んだ (nonda)"
+    },
+    {
+      "jp": "見る",
+      "romaji": "miru = ver",
+      "pt": "見た (mita)"
+    },
+    {
+      "jp": "する",
+      "romaji": "suru = fazer",
+      "pt": "した (shita)"
+    },
+    {
+      "jp": "買う",
+      "romaji": "kau = comprar",
+      "pt": "買った (katta)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-47-s0",
+      "kind": "abertura",
+      "title": "A Forma Ta (〜た形 - Passado Informal) & Experiências de Vida (〜たことがあります)",
+      "lead": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos a Forma Ta (〜た形 - Ta-kei), o passado informal dos verbos japoneses, e sua aplicação mais clássica na conversação: contar e perguntar sobre experiências de vida (\"Você já fez isso…",
+      "previewItems": [
+        {
+          "jp": "食べる (taberu)見る",
+          "romaji": "miru",
+          "pt": "ComiVi / Assisti"
+        },
+        {
+          "jp": "する (suru)来る",
+          "romaji": "kuru",
+          "pt": "FizVim"
+        },
+        {
+          "jp": "買う (kau)待つ",
+          "romaji": "matsu",
+          "pt": "CompreiEsperei"
+        },
+        {
+          "jp": "飲む (nomu)遊ぶ",
+          "romaji": "asobu",
+          "pt": "BebiPassei / Brinquei"
+        },
+        {
+          "jp": "書く (kaku)泳ぐ",
+          "romaji": "oyogu",
+          "pt": "EscreviNadei"
+        },
+        {
+          "jp": "話す",
+          "romaji": "hanasu",
+          "pt": "Falei"
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-0",
+      "kind": "tabela",
+      "title": "A Melhor Notícia do N4: Como Formar a Forma Ta (〜た形)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Ta equivale ao passado simples neutro/informal (correspondente a 〜ました na fala cotidiana entre amigos e familiares)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se você já domina a Forma Te (〜て形) da Aula 41, já sabe 100% da Forma Ta! A regra de transformação é idêntica: basta trocar て (te) por た (ta) e で (de) por だ (da)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Exemplo no Dicionário",
+            "Forma Te (Aula 41)",
+            "Forma Ta (Passado Informal)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Grupo 2 (Ichidan)",
+              "食べる (taberu)見る (miru)",
+              "食べて (tabete)見て (mite)",
+              "食べた (tabeta)見た (mita)",
+              "ComiVi / Assisti"
+            ],
+            [
+              "Grupo 3 (Irregulares)",
+              "する (suru)来る (kuru)",
+              "して (shite)来て (kite)",
+              "した (shita)来た (kita)",
+              "FizVim"
+            ],
+            [
+              "Grupo 1: う, つ, る",
+              "買う (kau)待つ (matsu)",
+              "買って (katte)待って (matte)",
+              "買った (katta)待った (matta)",
+              "CompreiEsperei"
+            ],
+            [
+              "Grupo 1: む, ぶ, ぬ",
+              "飲む (nomu)遊ぶ (asobu)",
+              "飲んで (nonde)遊んで (asonde)",
+              "飲んだ (nonda)遊んだ (asonda)",
+              "BebiPassei / Brinquei"
+            ],
+            [
+              "Grupo 1: く / ぐ",
+              "書く (kaku)泳ぐ (oyogu)",
+              "書いて (kaite)泳いで (oyoide)",
+              "書いた (kaita)泳いだ (oyoida)",
+              "EscreviNadei"
+            ],
+            [
+              "Grupo 1: す",
+              "話す (hanasu)",
+              "話して (hanashite)",
+              "話した (hanashita)",
+              "Falei"
+            ],
+            [
+              "Exceção: 行く",
+              "行く (iku)",
+              "行って (itte)",
+              "行った (itta)",
+              "Fui"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-1",
+      "kind": "conceito",
+      "title": "Expressando Experiências de Vida: Forma Ta + ことがあります",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer que você já fez algo alguma vez na vida (ou perguntar se alguém já teve determinada experiência), combinamos o verbo na Forma Ta com こと が あります (koto ga arimasu):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Ta] + こと が あります。 (Já [fiz a ação] / Tenho a experiência de já ter [feito].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本 へ 行った こと が あります。 Nihon e itta koto ga arimasu. ➔ Já fui ao Japão.",
+            "富士山 に 登った こと が あります か。 Fuji-san ni nobotta koto ga arimasu ka. ➔ Você já escalou o Monte Fuji?",
+            "新幹線 に 乗った こと が あります。 Shinkansen ni notta koto ga arimasu. ➔ Já andei de trem-bala."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como Dizer \"Nunca Fiz Isso na Vida\":"
+        },
+        {
+          "type": "paragraph",
+          "text": "Substitua arimasu por ありません (arimasen). Para dar ênfase (\"nem uma única vez\"), use 一度も (ichido mo) antes do verbo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "いいえ、一度 も 食べた こと が ありません。 Iie, ichido mo tabeta koto ga arimasen. ➔ Não, nunca comi (nem uma única vez)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção ao Uso Temporal: 〜たことがあります refere-se exclusivamente a experiências acumuladas ao longo da vida, e não a eventos recentes específicos como \"ontem\". Para falar \"Comi sushi ontem\", use o passado simples: 昨日、すし を 食べました (Kinou, sushi o tabemashita)."
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "登る (noboru ➔ 登った nobotta) = escalar / subir (montanha)",
+            "泊まる (tomaru ➔ 泊まった tomatta) = hospedar-se / pernoitar",
+            "乗る (noru ➔ 乗った notta) = embarcar / andar de (transporte)",
+            "一度 (ichido) = uma vez (一度も + negativo = nunca / nem uma vez)",
+            "何回も (nankai mo) = várias vezes / muitas vezes",
+            "まだ (mada) = ainda (com negativo: ainda não)",
+            "納豆 (nattou) = soja fermentada tradicional japonesa",
+            "温泉 (onsen) = águas termais / banho termal"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Experiências:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん は 納豆（なっとう） を 食べた こと が あります か。 (Rafaeru-san wa nattou o tabeta koto ga arimasu ka. — Rafael, você já comeu nattou?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいえ、一度 も 食べた こと が ありません。でも、食べてみたい です！ (Iie, ichido mo tabeta koto ga arimasen. Demo, tabete mitai desu! — Não, nunca comi. Mas quero experimentar!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 温泉 に 入った こと が あります か。 (Onsen ni haitta koto ga arimasu ka. — Você já entrou em um onsen?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、何回も 入った こと が あります よ。とても 気持ち が いい です。 (Hai, nankai mo haitta koto ga arimasu yo. Totemo kimochi ga ii desu. — Sim, já entrei várias vezes! É muito relaxante/agradável.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "登る",
+          "romaji": "noboru ➔ 登った nobotta",
+          "pt": "escalar / subir (montanha)"
+        },
+        {
+          "jp": "泊まる",
+          "romaji": "tomaru ➔ 泊まった tomatta",
+          "pt": "hospedar-se / pernoitar"
+        },
+        {
+          "jp": "乗る",
+          "romaji": "noru ➔ 乗った notta",
+          "pt": "embarcar / andar de (transporte)"
+        },
+        {
+          "jp": "一度",
+          "romaji": "ichido",
+          "pt": "uma vez (一度も + negativo = nunca / nem uma vez)"
+        },
+        {
+          "jp": "何回も",
+          "romaji": "nankai mo",
+          "pt": "várias vezes / muitas vezes"
+        },
+        {
+          "jp": "まだ",
+          "romaji": "mada",
+          "pt": "ainda (com negativo: ainda não)"
+        },
+        {
+          "jp": "納豆",
+          "romaji": "nattou",
+          "pt": "soja fermentada tradicional japonesa"
+        },
+        {
+          "jp": "温泉",
+          "romaji": "onsen",
+          "pt": "águas termais / banho termal"
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: O Nattou (納豆) & As Perguntas Clássicas de Experiência aos Visitantes",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A \"Prova de Fogo\" da Culinária Japonesa: Em conversas informais no Japão, uma das perguntas mais frequentes feitas a estrangeiros é: 「納豆 を 食べた こと が あります か」 (Você já comeu nattou?). Trata-se de grãos de soja fermentados de textura viscosa e aroma marcante, muito consumidos no café da manhã tradicional sobre arroz quente com shoyu e mostarda karashi.",
+            "Como Puxar Assunto com Locais: Dominar 〜たことがありますか permite iniciar conversas interessantes sobre viagens e cultura com qualquer japonês, perguntando sobre experiências no exterior (外国 へ 行った こと が あります か) ou sobre pratos, trens-bala e pousadas tradicionais (ryokan)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-4",
+      "kind": "conceito",
+      "title": "Conjugação para a Forma Ta",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Passe os seguintes verbos para a Forma Ta (passado informal):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む (nomu = beber): 飲んだ (nonda)",
+            "見る (miru = ver): 見た (mita)",
+            "行く (iku = ir): 行った (itta)",
+            "する (suru = fazer): した (shita)",
+            "買う (kau = comprar): 買った (katta)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-5",
+      "kind": "conceito",
+      "title": "Expressando Experiências (〜たことがあります)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases em japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Já fui a Tóquio.\" ➔ 東京 へ 行った こと が あります。",
+            "\"Você já comeu sushi?\" ➔ すし を 食べた こと が あります か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-47-sec-6",
+      "kind": "conceito",
+      "title": "Negação de Experiência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como você responderia \"Não, nunca andei de trem-bala (新幹線 shinkansen)\" usando 一度も? ➔ いいえ、一度も 新幹線 に 乗った こと が ありません。"
+        }
+      ]
+    },
+    {
+      "id": "aula-47-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l47-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "食べる (taberu)見る",
+        "promptRomaji": "miru",
+        "options": [
+          "BebiPassei / Brinquei",
+          "embarcar / andar de (transporte)",
+          "ComiVi / Assisti",
+          "FizVim"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 食べる (taberu)見る (miru) corresponde a \"ComiVi / Assisti\".",
+        "feedbackWrong": "Quase! 食べる (taberu)見る (miru) significa \"ComiVi / Assisti\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-47-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l47-q2",
+        "question": "Como se escreve em japonês: \"FizVim\"?",
+        "options": [
+          "食べる (taberu)見る",
+          "買う (kau)待つ",
+          "書く (kaku)泳ぐ",
+          "する (suru)来る"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"FizVim\" se escreve する (suru)来る (kuru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"FizVim\" é する (suru)来る (kuru)."
+      }
+    },
+    {
+      "id": "aula-47-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l47-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "買う (kau)待つ",
+        "options": [
+          "matsu",
+          "asobu",
+          "mada",
+          "miru"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 買う (kau)待つ se lê \"matsu\" (CompreiEsperei).",
+        "feedbackWrong": "Atenção à leitura: 買う (kau)待つ se pronuncia \"matsu\" (CompreiEsperei)."
+      }
+    },
+    {
+      "id": "aula-47-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l47-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "書く (kaku)泳ぐ",
+        "promptRomaji": "oyogu",
+        "options": [
+          "FizVim",
+          "買った (katta)",
+          "soja fermentada tradicional japonesa",
+          "EscreviNadei"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 書く (kaku)泳ぐ (oyogu) corresponde a \"EscreviNadei\".",
+        "feedbackWrong": "Quase! 書く (kaku)泳ぐ (oyogu) significa \"EscreviNadei\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-47-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 47 e adicionou 19 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "食べる (taberu)見る",
+          "romaji": "miru",
+          "pt": "ComiVi / Assisti"
+        },
+        {
+          "jp": "する (suru)来る",
+          "romaji": "kuru",
+          "pt": "FizVim"
+        },
+        {
+          "jp": "買う (kau)待つ",
+          "romaji": "matsu",
+          "pt": "CompreiEsperei"
+        },
+        {
+          "jp": "飲む (nomu)遊ぶ",
+          "romaji": "asobu",
+          "pt": "BebiPassei / Brinquei"
+        },
+        {
+          "jp": "書く (kaku)泳ぐ",
+          "romaji": "oyogu",
+          "pt": "EscreviNadei"
+        },
+        {
+          "jp": "話す",
+          "romaji": "hanasu",
+          "pt": "Falei"
+        },
+        {
+          "jp": "行く",
+          "romaji": "iku",
+          "pt": "Fui"
+        },
+        {
+          "jp": "登る",
+          "romaji": "noboru ➔ 登った nobotta",
+          "pt": "escalar / subir (montanha)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Melhor Notícia do N4: Como Formar a Forma Ta (〜た形)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Forma Ta equivale ao passado simples neutro/informal (correspondente a 〜ました na fala cotidiana entre amigos e familiares)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se você já domina a Forma Te (〜て形) da Aula 41, já sabe 100% da Forma Ta! A regra de transformação é idêntica: basta trocar て (te) por た (ta) e で (de) por だ (da)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Exemplo no Dicionário",
+            "Forma Te (Aula 41)",
+            "Forma Ta (Passado Informal)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Grupo 2 (Ichidan)",
+              "食べる (taberu)見る (miru)",
+              "食べて (tabete)見て (mite)",
+              "食べた (tabeta)見た (mita)",
+              "ComiVi / Assisti"
+            ],
+            [
+              "Grupo 3 (Irregulares)",
+              "する (suru)来る (kuru)",
+              "して (shite)来て (kite)",
+              "した (shita)来た (kita)",
+              "FizVim"
+            ],
+            [
+              "Grupo 1: う, つ, る",
+              "買う (kau)待つ (matsu)",
+              "買って (katte)待って (matte)",
+              "買った (katta)待った (matta)",
+              "CompreiEsperei"
+            ],
+            [
+              "Grupo 1: む, ぶ, ぬ",
+              "飲む (nomu)遊ぶ (asobu)",
+              "飲んで (nonde)遊んで (asonde)",
+              "飲んだ (nonda)遊んだ (asonda)",
+              "BebiPassei / Brinquei"
+            ],
+            [
+              "Grupo 1: く / ぐ",
+              "書く (kaku)泳ぐ (oyogu)",
+              "書いて (kaite)泳いで (oyoide)",
+              "書いた (kaita)泳いだ (oyoida)",
+              "EscreviNadei"
+            ],
+            [
+              "Grupo 1: す",
+              "話す (hanasu)",
+              "話して (hanashite)",
+              "話した (hanashita)",
+              "Falei"
+            ],
+            [
+              "Exceção: 行く",
+              "行く (iku)",
+              "行って (itte)",
+              "行った (itta)",
+              "Fui"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Experiências de Vida: Forma Ta + ことがあります",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer que você já fez algo alguma vez na vida (ou perguntar se alguém já teve determinada experiência), combinamos o verbo na Forma Ta com こと が あります (koto ga arimasu):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Ta] + こと が あります。 (Já [fiz a ação] / Tenho a experiência de já ter [feito].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本 へ 行った こと が あります。 Nihon e itta koto ga arimasu. ➔ Já fui ao Japão.",
+            "富士山 に 登った こと が あります か。 Fuji-san ni nobotta koto ga arimasu ka. ➔ Você já escalou o Monte Fuji?",
+            "新幹線 に 乗った こと が あります。 Shinkansen ni notta koto ga arimasu. ➔ Já andei de trem-bala."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como Dizer \"Nunca Fiz Isso na Vida\":"
+        },
+        {
+          "type": "paragraph",
+          "text": "Substitua arimasu por ありません (arimasen). Para dar ênfase (\"nem uma única vez\"), use 一度も (ichido mo) antes do verbo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "いいえ、一度 も 食べた こと が ありません。 Iie, ichido mo tabeta koto ga arimasen. ➔ Não, nunca comi (nem uma única vez)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 Atenção ao Uso Temporal: 〜たことがあります refere-se exclusivamente a experiências acumuladas ao longo da vida, e não a eventos recentes específicos como \"ontem\". Para falar \"Comi sushi ontem\", use o passado simples: 昨日、すし を 食べました (Kinou, sushi o tabemashita)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "登る (noboru ➔ 登った nobotta) = escalar / subir (montanha)",
+            "泊まる (tomaru ➔ 泊まった tomatta) = hospedar-se / pernoitar",
+            "乗る (noru ➔ 乗った notta) = embarcar / andar de (transporte)",
+            "一度 (ichido) = uma vez (一度も + negativo = nunca / nem uma vez)",
+            "何回も (nankai mo) = várias vezes / muitas vezes",
+            "まだ (mada) = ainda (com negativo: ainda não)",
+            "納豆 (nattou) = soja fermentada tradicional japonesa",
+            "温泉 (onsen) = águas termais / banho termal"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Experiências:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— ラファエルさん は 納豆（なっとう） を 食べた こと が あります か。 (Rafaeru-san wa nattou o tabeta koto ga arimasu ka. — Rafael, você já comeu nattou?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— いいえ、一度 も 食べた こと が ありません。でも、食べてみたい です！ (Iie, ichido mo tabeta koto ga arimasen. Demo, tabete mitai desu! — Não, nunca comi. Mas quero experimentar!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 温泉 に 入った こと が あります か。 (Onsen ni haitta koto ga arimasu ka. — Você já entrou em um onsen?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— はい、何回も 入った こと が あります よ。とても 気持ち が いい です。 (Hai, nankai mo haitta koto ga arimasu yo. Totemo kimochi ga ii desu. — Sim, já entrei várias vezes! É muito relaxante/agradável.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: O Nattou (納豆) & As Perguntas Clássicas de Experiência aos Visitantes",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A \"Prova de Fogo\" da Culinária Japonesa: Em conversas informais no Japão, uma das perguntas mais frequentes feitas a estrangeiros é: 「納豆 を 食べた こと が あります か」 (Você já comeu nattou?). Trata-se de grãos de soja fermentados de textura viscosa e aroma marcante, muito consumidos no café da manhã tradicional sobre arroz quente com shoyu e mostarda karashi.",
+            "Como Puxar Assunto com Locais: Dominar 〜たことがありますか permite iniciar conversas interessantes sobre viagens e cultura com qualquer japonês, perguntando sobre experiências no exterior (外国 へ 行った こと が あります か) ou sobre pratos, trens-bala e pousadas tradicionais (ryokan)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conjugação para a Forma Ta",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Passe os seguintes verbos para a Forma Ta (passado informal):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む (nomu = beber): 飲んだ (nonda)",
+            "見る (miru = ver): 見た (mita)",
+            "行く (iku = ir): 行った (itta)",
+            "する (suru = fazer): した (shita)",
+            "買う (kau = comprar): 買った (katta)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Expressando Experiências (〜たことがあります)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases em japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Já fui a Tóquio.\" ➔ 東京 へ 行った こと が あります。",
+            "\"Você já comeu sushi?\" ➔ すし を 食べた こと が あります か。"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Negação de Experiência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como você responderia \"Não, nunca andei de trem-bala (新幹線 shinkansen)\" usando 一度も? ➔ いいえ、一度も 新幹線 に 乗った こと が ありません。"
+        }
+      ]
+    }
+  ]
+}

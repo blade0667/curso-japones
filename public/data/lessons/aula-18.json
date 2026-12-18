@@ -1,0 +1,626 @@
+{
+  "id": 18,
+  "slug": "aula-18",
+  "moduleId": 3,
+  "moduleTitle": "Estrutura Gramatical Básica",
+  "jlpt": "N5",
+  "title": "Demonstrativos de Lugar (ここ, そこ, あそこ, どこ), Formas Polidas Direcionais & A Partícula de Localização に (Ni)",
+  "summary": "Na aula anterior aprendemos a apontar objetos (kore, sore, are). Hoje expandiremos a lógica do sistema espacial Ko-So-A-Do para lugares, direções e localização física, indispensáv…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "ここ",
+      "romaji": "koko",
+      "pt": "Aqui"
+    },
+    {
+      "jp": "そこ",
+      "romaji": "soko",
+      "pt": "Aí"
+    },
+    {
+      "jp": "あそこ",
+      "romaji": "asoko",
+      "pt": "Lá / Ali"
+    },
+    {
+      "jp": "どこ",
+      "romaji": "doko",
+      "pt": "Onde?"
+    },
+    {
+      "jp": "こちら",
+      "romaji": "kochira",
+      "pt": "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"esta pessoa ao meu lado\")."
+    },
+    {
+      "jp": "そちら",
+      "romaji": "sochira",
+      "pt": "Por aí / Essa direção / Esse local."
+    },
+    {
+      "jp": "あちら",
+      "romaji": "achira",
+      "pt": "Por lá / Aquela direção / Aquele local."
+    },
+    {
+      "jp": "どちら",
+      "romaji": "dochira",
+      "pt": "Onde? / Para qual direção? (versão extremamente polida de どこ)."
+    },
+    {
+      "jp": "ここ / そこ / あそこ / どこ",
+      "romaji": "koko / soko / asoko / doko",
+      "pt": "aqui / aí / lá / onde?"
+    },
+    {
+      "jp": "こちら / そちら / あちら / どちら",
+      "romaji": "kochira / sochira / achira / dochira",
+      "pt": "por aqui / por aí / por lá / onde? (polido)"
+    },
+    {
+      "jp": "えき",
+      "romaji": "eki",
+      "pt": "estação de trem / metrô"
+    },
+    {
+      "jp": "コンビニ",
+      "romaji": "konbini",
+      "pt": "loja de conveniência"
+    },
+    {
+      "jp": "ぎんこう",
+      "romaji": "ginkou",
+      "pt": "banco (instituição financeira)"
+    },
+    {
+      "jp": "ゆうびんきょく",
+      "romaji": "yuubinkyoku",
+      "pt": "agência dos correios"
+    },
+    {
+      "jp": "うけつけ",
+      "romaji": "uketsuke",
+      "pt": "recepção / balcão de informações"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-18-s0",
+      "kind": "abertura",
+      "title": "Demonstrativos de Lugar (ここ, そこ, あそこ, どこ), Formas Polidas Direcionais & A Partícula de Localização に (Ni)",
+      "lead": "Na aula anterior aprendemos a apontar objetos (kore, sore, are). Hoje expandiremos a lógica do sistema espacial Ko-So-A-Do para lugares, direções e localização física, indispensável para navegar por cidades e estações japonesas.",
+      "previewItems": [
+        {
+          "jp": "ここ",
+          "romaji": "koko",
+          "pt": "Aqui"
+        },
+        {
+          "jp": "そこ",
+          "romaji": "soko",
+          "pt": "Aí"
+        },
+        {
+          "jp": "あそこ",
+          "romaji": "asoko",
+          "pt": "Lá / Ali"
+        },
+        {
+          "jp": "どこ",
+          "romaji": "doko",
+          "pt": "Onde?"
+        },
+        {
+          "jp": "こちら",
+          "romaji": "kochira",
+          "pt": "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"esta pessoa ao meu lado\")."
+        },
+        {
+          "jp": "そちら",
+          "romaji": "sochira",
+          "pt": "Por aí / Essa direção / Esse local."
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-0",
+      "kind": "tabela",
+      "title": "O Sistema Ko-So-A-Do Aplicado a Lugares",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como nos objetos, a escolha do demonstrativo de lugar depende da posição física em relação ao falante e ao ouvinte:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Demonstrativo",
+            "Romaji",
+            "Significado",
+            "Aplicação no Espaço"
+          ],
+          "rows": [
+            [
+              "ここ",
+              "koko",
+              "Aqui",
+              "O lugar onde o falante se encontra."
+            ],
+            [
+              "そこ",
+              "soko",
+              "Aí",
+              "O lugar onde o ouvinte se encontra (ou logo adiante dele)."
+            ],
+            [
+              "あそこ",
+              "asoko",
+              "Lá / Ali",
+              "Um lugar visível ou distante de ambos os interlocutores."
+            ],
+            [
+              "どこ",
+              "doko",
+              "Onde?",
+              "Pronome interrogativo de lugar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-1",
+      "kind": "conceito",
+      "title": "A Série Polida e Direcional: Kochira, Sochira, Achira, Dochira",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em lojas de departamentos, restaurantes, hotéis e no atendimento ao cliente, os japoneses utilizam a série terminada em 〜ちら (-chira), que indica direção e soa muito mais refinada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "こちら (kochira) = Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"esta pessoa ao meu lado\").",
+            "そちら (sochira) = Por aí / Essa direção / Esse local.",
+            "あちら (achira) = Por lá / Aquela direção / Aquele local.",
+            "どちら (dochira) = Onde? / Para qual direção? (versão extremamente polida de どこ)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-2",
+      "kind": "conceito",
+      "title": "Perguntando e Informando Localizações com です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A estrutura para perguntar a localização de qualquer estabelecimento, banheiro ou ponto turístico é:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Instalação / Edifício] は どこ です か。 (Onde fica o/a [Instalação]?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "E para responder:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Instalação] は あそこ です。 (Fica ali adiante / lá)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "えき は どこ です か。 Eki wa doko desu ka. ➔ Onde fica a estação de trem?",
+            "コンビニ は あそこ です。 Konbini wa asoko desu. ➔ A loja de conveniência fica ali adiante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-3",
+      "kind": "conceito",
+      "title": "Introdução à Partícula de Localização Estática: に (ni)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula に (ni) funciona como um \"marcador de alvo/ponto fixo\". Quando associada à localização de pessoas, seres vivos e objetos, ela indica o local exato onde algo se encontra ou existe:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar] に [Sujeito] が います / あります"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ラファエルさん は えき に います。 Rafaeru-san wa eki ni imasu. ➔ O Rafael está na estação."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Pontos de Referência",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ここ / そこ / あそこ / どこ (koko / soko / asoko / doko) = aqui / aí / lá / onde?",
+            "こちら / そちら / あちら / どちら (kochira / sochira / achira / dochira) = por aqui / por aí / por lá / onde? (polido)",
+            "えき (eki) = estação de trem / metrô",
+            "コンビニ (konbini) = loja de conveniência",
+            "ぎんこう (ginkou) = banco (instituição financeira)",
+            "ゆうびんきょく (yuubinkyoku) = agência dos correios",
+            "うけつけ (uketsuke) = recepção / balcão de informações"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、えき は どこ です か。 (Sumimasen, eki wa doko desu ka. — Com licença, onde fica a estação?) — あ、えき は あそこ です よ。 (A, eki wa asoko desu yo. — Ah, a estação fica ali adiante!) — どうも ありがとう ございます！ (Doumo arigatou gozaimasu! — Muito obrigado!)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "ここ / そこ / あそこ / どこ",
+          "romaji": "koko / soko / asoko / doko",
+          "pt": "aqui / aí / lá / onde?"
+        },
+        {
+          "jp": "こちら / そちら / あちら / どちら",
+          "romaji": "kochira / sochira / achira / dochira",
+          "pt": "por aqui / por aí / por lá / onde? (polido)"
+        },
+        {
+          "jp": "えき",
+          "romaji": "eki",
+          "pt": "estação de trem / metrô"
+        },
+        {
+          "jp": "コンビニ",
+          "romaji": "konbini",
+          "pt": "loja de conveniência"
+        },
+        {
+          "jp": "ぎんこう",
+          "romaji": "ginkou",
+          "pt": "banco (instituição financeira)"
+        },
+        {
+          "jp": "ゆうびんきょく",
+          "romaji": "yuubinkyoku",
+          "pt": "agência dos correios"
+        },
+        {
+          "jp": "うけつけ",
+          "romaji": "uketsuke",
+          "pt": "recepção / balcão de informações"
+        }
+      ]
+    },
+    {
+      "id": "aula-18-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Orientação no Japão & O Mistério das Ruas Sem Nome",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao caminhar pelas cidades japonesas, você perceberá um contraste marcante com o Ocidente:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Quase nenhuma rua tem nome: Com exceção de algumas grandes avenidas históricas, as ruas no Japão não recebem nomes. O sistema de endereçamento japonês é baseado em áreas concêntricas e blocos numéricos: Província ➔ Cidade/Bairro ➔ Distrito (Choume) ➔ Quarteirão (Ban) ➔ Número do Edifício (Gou).",
+            "A Regra de Ouro nas Megatremestações (Tóquio, Shinjuku, Shibuya):",
+            "Dica de ouro: A chave para não se perder não é o nome da rua lá fora, mas o nome ou número da Saída (Deguchi - 出口).",
+            "Antes de passar o bilhete na catraca, localize os mapas suspensos e identifique a saída exata do seu destino (ex.: Higashi-guchi / Saída Leste, Hachiko-guchi ou Saída A3)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l18-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "そこ",
+        "promptRomaji": "soko",
+        "options": [
+          "Lá / Ali",
+          "Aí",
+          "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"est…",
+          "Por lá / Aquela direção / Aquele local."
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! そこ (soko) corresponde a \"Aí\".",
+        "feedbackWrong": "Quase! そこ (soko) significa \"Aí\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-18-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l18-q2",
+        "question": "Como se escreve em japonês: \"Por aí / Essa direção / Esse local.\"?",
+        "options": [
+          "そちら",
+          "ゆうびんきょく",
+          "こちら",
+          "どちら"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Por aí / Essa direção / Esse local.\" se escreve そちら (sochira).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Por aí / Essa direção / Esse local.\" é そちら (sochira)."
+      }
+    },
+    {
+      "id": "aula-18-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l18-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "どこ",
+        "options": [
+          "sochira",
+          "kochira",
+          "uketsuke",
+          "doko"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! どこ se lê \"doko\" (Onde?).",
+        "feedbackWrong": "Atenção à leitura: どこ se pronuncia \"doko\" (Onde?)."
+      }
+    },
+    {
+      "id": "aula-18-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l18-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "あちら",
+        "promptRomaji": "achira",
+        "options": [
+          "Lá / Ali",
+          "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"est…",
+          "Por lá / Aquela direção / Aquele local.",
+          "Onde? / Para qual direção? (versão extremamente polida de どこ)."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! あちら (achira) corresponde a \"Por lá / Aquela direção / Aquele local.\".",
+        "feedbackWrong": "Quase! あちら (achira) significa \"Por lá / Aquela direção / Aquele local.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-18-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 18 e adicionou 15 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ここ",
+          "romaji": "koko",
+          "pt": "Aqui"
+        },
+        {
+          "jp": "そこ",
+          "romaji": "soko",
+          "pt": "Aí"
+        },
+        {
+          "jp": "あそこ",
+          "romaji": "asoko",
+          "pt": "Lá / Ali"
+        },
+        {
+          "jp": "どこ",
+          "romaji": "doko",
+          "pt": "Onde?"
+        },
+        {
+          "jp": "こちら",
+          "romaji": "kochira",
+          "pt": "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"esta pessoa ao meu lado\")."
+        },
+        {
+          "jp": "そちら",
+          "romaji": "sochira",
+          "pt": "Por aí / Essa direção / Esse local."
+        },
+        {
+          "jp": "あちら",
+          "romaji": "achira",
+          "pt": "Por lá / Aquela direção / Aquele local."
+        },
+        {
+          "jp": "どちら",
+          "romaji": "dochira",
+          "pt": "Onde? / Para qual direção? (versão extremamente polida de どこ)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O Sistema Ko-So-A-Do Aplicado a Lugares",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como nos objetos, a escolha do demonstrativo de lugar depende da posição física em relação ao falante e ao ouvinte:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Demonstrativo",
+            "Romaji",
+            "Significado",
+            "Aplicação no Espaço"
+          ],
+          "rows": [
+            [
+              "ここ",
+              "koko",
+              "Aqui",
+              "O lugar onde o falante se encontra."
+            ],
+            [
+              "そこ",
+              "soko",
+              "Aí",
+              "O lugar onde o ouvinte se encontra (ou logo adiante dele)."
+            ],
+            [
+              "あそこ",
+              "asoko",
+              "Lá / Ali",
+              "Um lugar visível ou distante de ambos os interlocutores."
+            ],
+            [
+              "どこ",
+              "doko",
+              "Onde?",
+              "Pronome interrogativo de lugar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Série Polida e Direcional: Kochira, Sochira, Achira, Dochira",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em lojas de departamentos, restaurantes, hotéis e no atendimento ao cliente, os japoneses utilizam a série terminada em 〜ちら (-chira), que indica direção e soa muito mais refinada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "こちら (kochira) = Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"esta pessoa ao meu lado\").",
+            "そちら (sochira) = Por aí / Essa direção / Esse local.",
+            "あちら (achira) = Por lá / Aquela direção / Aquele local.",
+            "どちら (dochira) = Onde? / Para qual direção? (versão extremamente polida de どこ)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Perguntando e Informando Localizações com です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A estrutura para perguntar a localização de qualquer estabelecimento, banheiro ou ponto turístico é:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Instalação / Edifício] は どこ です か。 (Onde fica o/a [Instalação]?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "E para responder:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Instalação] は あそこ です。 (Fica ali adiante / lá)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "えき は どこ です か。 Eki wa doko desu ka. ➔ Onde fica a estação de trem?",
+            "コンビニ は あそこ です。 Konbini wa asoko desu. ➔ A loja de conveniência fica ali adiante."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introdução à Partícula de Localização Estática: に (ni)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula に (ni) funciona como um \"marcador de alvo/ponto fixo\". Quando associada à localização de pessoas, seres vivos e objetos, ela indica o local exato onde algo se encontra ou existe:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar] に [Sujeito] が います / あります"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ラファエルさん は えき に います。 Rafaeru-san wa eki ni imasu. ➔ O Rafael está na estação."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Pontos de Referência",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ここ / そこ / あそこ / どこ (koko / soko / asoko / doko) = aqui / aí / lá / onde?",
+            "こちら / そちら / あちら / どちら (kochira / sochira / achira / dochira) = por aqui / por aí / por lá / onde? (polido)",
+            "えき (eki) = estação de trem / metrô",
+            "コンビニ (konbini) = loja de conveniência",
+            "ぎんこう (ginkou) = banco (instituição financeira)",
+            "ゆうびんきょく (yuubinkyoku) = agência dos correios",
+            "うけつけ (uketsuke) = recepção / balcão de informações"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、えき は どこ です か。 (Sumimasen, eki wa doko desu ka. — Com licença, onde fica a estação?) — あ、えき は あそこ です よ。 (A, eki wa asoko desu yo. — Ah, a estação fica ali adiante!) — どうも ありがとう ございます！ (Doumo arigatou gozaimasu! — Muito obrigado!)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Orientação no Japão & O Mistério das Ruas Sem Nome",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao caminhar pelas cidades japonesas, você perceberá um contraste marcante com o Ocidente:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Quase nenhuma rua tem nome: Com exceção de algumas grandes avenidas históricas, as ruas no Japão não recebem nomes. O sistema de endereçamento japonês é baseado em áreas concêntricas e blocos numéricos: Província ➔ Cidade/Bairro ➔ Distrito (Choume) ➔ Quarteirão (Ban) ➔ Número do Edifício (Gou).",
+            "A Regra de Ouro nas Megatremestações (Tóquio, Shinjuku, Shibuya):",
+            "Dica de ouro: A chave para não se perder não é o nome da rua lá fora, mas o nome ou número da Saída (Deguchi - 出口).",
+            "Antes de passar o bilhete na catraca, localize os mapas suspensos e identifique a saída exata do seu destino (ex.: Higashi-guchi / Saída Leste, Hachiko-guchi ou Saída A3)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Tradução: Leia em voz alta e interprete:",
+            "すみません、コンビニ は どこ です か。",
+            "ぎんこう は あそこ です。",
+            "うけつけ は こちら です。",
+            "Construção de Frases:",
+            "Como você perguntaria de forma educada: \"Onde fica o banheiro?\" ?",
+            "Como você responderia: \"O banheiro é ali adiante\"? .",
+            "Nuance de Polidez: Em um hotel ou loja de luxo, se o recepcionista quiser perguntar onde você deseja ir ou qual é a direção, qual palavra ele provavelmente usará no lugar de どこ (doko)?"
+          ]
+        }
+      ]
+    }
+  ]
+}

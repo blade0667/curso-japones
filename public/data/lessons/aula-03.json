@@ -1,0 +1,556 @@
+{
+  "id": 3,
+  "slug": "aula-03",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Sa (さ, し, す, せ, そ) & Modificador Dakuten (ざ, じ, ず, ぜ, ぞ)",
+  "summary": "A linha do S combina a consoante com as 5 vogais básicas (A - I - U - E - O), trazendo uma exceção fonética fundamental que você deve memorizar.",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "さ",
+      "romaji": "sa",
+      "pt": "sa de sapo",
+      "note": "3 traços: linha horizontal inclinada, corte diagonal e arco na base. (Na escrita manual, o arco inferior fica separado do traço diagonal)."
+    },
+    {
+      "jp": "し",
+      "romaji": "shi",
+      "pt": "⚠️ Exceção: Som de xi em xícara (ou she em inglês)",
+      "note": "1 traço contínuo: linha vertical que desce e curva para cima à direita (formato de anzol). Não existe som de \"si\" puro no japonês nativo."
+    },
+    {
+      "jp": "す",
+      "romaji": "su",
+      "pt": "su de suco",
+      "note": "2 traços: linha horizontal superior e um traço vertical que desce, faz um laço fechado no meio e termina curvando levemente."
+    },
+    {
+      "jp": "せ",
+      "romaji": "se",
+      "pt": "se de selo",
+      "note": "3 traços: linha horizontal, traço vertical direito com gancho e traço vertical esquerdo que desce e dobra para a direita na base."
+    },
+    {
+      "jp": "そ",
+      "romaji": "so",
+      "pt": "so de sopa",
+      "note": "1 traço contínuo: um \"Z\" pequeno no topo conectado diretamente a um semicírculo aberto na parte inferior."
+    },
+    {
+      "jp": "すし",
+      "romaji": "sushi",
+      "pt": "Sushi"
+    },
+    {
+      "jp": "さけ",
+      "romaji": "sake",
+      "pt": "Salmão / Bebida tradicional alcoólica (saquê)"
+    },
+    {
+      "jp": "かさ",
+      "romaji": "kasa",
+      "pt": "Guarda-chuva"
+    },
+    {
+      "jp": "あさ",
+      "romaji": "asa",
+      "pt": "Manhã"
+    },
+    {
+      "jp": "すき",
+      "romaji": "suki",
+      "pt": "Gostar / Agradável (palavra-chave para expressar gostos e preferências)"
+    },
+    {
+      "jp": "おかし",
+      "romaji": "okashi",
+      "pt": "Doces / Guloseimas / Snacks"
+    },
+    {
+      "jp": "あし",
+      "romaji": "ashi",
+      "pt": "Pé / Perna"
+    },
+    {
+      "jp": "いす",
+      "romaji": "isu",
+      "pt": "Cadeira"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-03-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Sa (さ, し, す, せ, そ) & Modificador Dakuten (ざ, じ, ず, ぜ, ぞ)",
+      "lead": "A linha do S combina a consoante com as 5 vogais básicas (A - I - U - E - O), trazendo uma exceção fonética fundamental que você deve memorizar.",
+      "previewItems": [
+        {
+          "jp": "さ",
+          "romaji": "sa",
+          "pt": "sa de sapo",
+          "note": "3 traços: linha horizontal inclinada, corte diagonal e arco na base. (Na escrita manual, o arco inferior fica separado do traço diagonal)."
+        },
+        {
+          "jp": "し",
+          "romaji": "shi",
+          "pt": "⚠️ Exceção: Som de xi em xícara (ou she em inglês)",
+          "note": "1 traço contínuo: linha vertical que desce e curva para cima à direita (formato de anzol). Não existe som de \"si\" puro no japonês nativo."
+        },
+        {
+          "jp": "す",
+          "romaji": "su",
+          "pt": "su de suco",
+          "note": "2 traços: linha horizontal superior e um traço vertical que desce, faz um laço fechado no meio e termina curvando levemente."
+        },
+        {
+          "jp": "せ",
+          "romaji": "se",
+          "pt": "se de selo",
+          "note": "3 traços: linha horizontal, traço vertical direito com gancho e traço vertical esquerdo que desce e dobra para a direita na base."
+        },
+        {
+          "jp": "そ",
+          "romaji": "so",
+          "pt": "so de sopa",
+          "note": "1 traço contínuo: um \"Z\" pequeno no topo conectado diretamente a um semicírculo aberto na parte inferior."
+        },
+        {
+          "jp": "すし",
+          "romaji": "sushi",
+          "pt": "Sushi"
+        }
+      ]
+    },
+    {
+      "id": "aula-03-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Sa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do S combina a consoante com as 5 vogais básicas (A - I - U - E - O), trazendo uma exceção fonética fundamental que você deve memorizar."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "さ",
+              "sa",
+              "Como o sa de sapo",
+              "3 traços: linha horizontal inclinada, corte diagonal e arco na base. (Na escrita manual, o arco inferior fica separado do traço diagonal)."
+            ],
+            [
+              "し",
+              "shi",
+              "⚠️ Exceção: Som de xi em xícara (ou she em inglês)",
+              "1 traço contínuo: linha vertical que desce e curva para cima à direita (formato de anzol). Não existe som de \"si\" puro no japonês nativo."
+            ],
+            [
+              "す",
+              "su",
+              "Como o su de suco",
+              "2 traços: linha horizontal superior e um traço vertical que desce, faz um laço fechado no meio e termina curvando levemente."
+            ],
+            [
+              "せ",
+              "se",
+              "Como o se de selo",
+              "3 traços: linha horizontal, traço vertical direito com gancho e traço vertical esquerdo que desce e dobra para a direita na base."
+            ],
+            [
+              "そ",
+              "so",
+              "Como o so de sopa",
+              "1 traço contínuo: um \"Z\" pequeno no topo conectado diretamente a um semicírculo aberto na parte inferior."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-03-sec-1",
+      "kind": "conceito",
+      "title": "O Modificador Dakuten na Linha Sa (S ➔ Z / J)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao adicionar o Dakuten (゛) à linha Sa, o som surdo de S transforma-se no som sonoro de Z (zumbido), com exceção do caractere com I:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "さ (sa) ➔ ざ (za) (como em zebra / azar)",
+            "し (shi) ➔ じ (ji) ⚠️ Atenção: O som passa a ser JI (como em jiboia ou jipe)",
+            "す (su) ➔ ず (zu) (como em zumbido)",
+            "せ (se) ➔ ぜ (ze) (como em zero)",
+            "そ (so) ➔ ぞ (zo) (como em zona)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-03-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as vogais, a linha Ka/Ga e a linha Sa/Za:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "すし (sushi) = Sushi",
+            "さけ (sake) = Salmão / Bebida tradicional alcoólica (saquê)",
+            "かさ (kasa) = Guarda-chuva",
+            "あさ (asa) = Manhã",
+            "すき (suki) = Gostar / Agradável (palavra-chave para expressar gostos e preferências)",
+            "おかし (okashi) = Doces / Guloseimas / Snacks",
+            "あし (ashi) = Pé / Perna",
+            "いす (isu) = Cadeira"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "すし",
+          "romaji": "sushi",
+          "pt": "Sushi"
+        },
+        {
+          "jp": "さけ",
+          "romaji": "sake",
+          "pt": "Salmão / Bebida tradicional alcoólica (saquê)"
+        },
+        {
+          "jp": "かさ",
+          "romaji": "kasa",
+          "pt": "Guarda-chuva"
+        },
+        {
+          "jp": "あさ",
+          "romaji": "asa",
+          "pt": "Manhã"
+        },
+        {
+          "jp": "すき",
+          "romaji": "suki",
+          "pt": "Gostar / Agradável (palavra-chave para expressar gostos e preferências)"
+        },
+        {
+          "jp": "おかし",
+          "romaji": "okashi",
+          "pt": "Doces / Guloseimas / Snacks"
+        },
+        {
+          "jp": "あし",
+          "romaji": "ashi",
+          "pt": "Pé / Perna"
+        },
+        {
+          "jp": "いす",
+          "romaji": "isu",
+          "pt": "Cadeira"
+        }
+      ]
+    },
+    {
+      "id": "aula-03-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta do Genkan (玄関) e a Remoção de Sapatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a separação entre o espaço externo (rua) e o espaço interno (residência, templos, ryokans e escolas) é rigorosa. Toda entrada possui o Genkan (玄関) — uma área rebaixada destinada à troca de calçados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regras essenciais de convivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nunca pise descalço no piso rebaixado da entrada: Tire os sapatos e pise diretamente no chão elevado da casa.",
+            "Posição dos sapatos: Ao retirar os sapatos, vire-os de modo que a ponta fique voltada para a porta de saída. Isso demonstra consideração e facilita o momento de calçá-los novamente.",
+            "Uso de chinelos (Surippa / スリッパ): O anfitrião fornecerá chinelos para circular pelas áreas comuns de madeira/piso frio.",
+            "Tatame (畳): Regra absoluta: Nunca entre com chinelos sobre pisos de tatame de palha de arroz. No tatame, pisa-se apenas de meias limpas ou descalço."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-03-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l3-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "さけ",
+        "promptRomaji": "sake",
+        "options": [
+          "Guarda-chuva",
+          "sa de sapo",
+          "Salmão / Bebida tradicional alcoólica (saquê)",
+          "su de suco"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! さけ (sake) corresponde a \"Salmão / Bebida tradicional alcoólica (saquê)\".",
+        "feedbackWrong": "Quase! さけ (sake) significa \"Salmão / Bebida tradicional alcoólica (saquê)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-03-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l3-q2",
+        "question": "Como se escreve em japonês: \"Doces / Guloseimas / Snacks\"?",
+        "options": [
+          "せ",
+          "すし",
+          "そ",
+          "おかし"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Doces / Guloseimas / Snacks\" se escreve おかし (okashi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Doces / Guloseimas / Snacks\" é おかし (okashi)."
+      }
+    },
+    {
+      "id": "aula-03-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l3-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "あさ",
+        "options": [
+          "asa",
+          "shi",
+          "ashi",
+          "sake"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! あさ se lê \"asa\" (Manhã).",
+        "feedbackWrong": "Atenção à leitura: あさ se pronuncia \"asa\" (Manhã)."
+      }
+    },
+    {
+      "id": "aula-03-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l3-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いす",
+        "promptRomaji": "isu",
+        "options": [
+          "Doces / Guloseimas / Snacks",
+          "Guarda-chuva",
+          "Sushi",
+          "Cadeira"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! いす (isu) corresponde a \"Cadeira\".",
+        "feedbackWrong": "Quase! いす (isu) significa \"Cadeira\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-03-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 03 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "さ",
+          "romaji": "sa",
+          "pt": "sa de sapo",
+          "note": "3 traços: linha horizontal inclinada, corte diagonal e arco na base. (Na escrita manual, o arco inferior fica separado do traço diagonal)."
+        },
+        {
+          "jp": "し",
+          "romaji": "shi",
+          "pt": "⚠️ Exceção: Som de xi em xícara (ou she em inglês)",
+          "note": "1 traço contínuo: linha vertical que desce e curva para cima à direita (formato de anzol). Não existe som de \"si\" puro no japonês nativo."
+        },
+        {
+          "jp": "す",
+          "romaji": "su",
+          "pt": "su de suco",
+          "note": "2 traços: linha horizontal superior e um traço vertical que desce, faz um laço fechado no meio e termina curvando levemente."
+        },
+        {
+          "jp": "せ",
+          "romaji": "se",
+          "pt": "se de selo",
+          "note": "3 traços: linha horizontal, traço vertical direito com gancho e traço vertical esquerdo que desce e dobra para a direita na base."
+        },
+        {
+          "jp": "そ",
+          "romaji": "so",
+          "pt": "so de sopa",
+          "note": "1 traço contínuo: um \"Z\" pequeno no topo conectado diretamente a um semicírculo aberto na parte inferior."
+        },
+        {
+          "jp": "すし",
+          "romaji": "sushi",
+          "pt": "Sushi"
+        },
+        {
+          "jp": "さけ",
+          "romaji": "sake",
+          "pt": "Salmão / Bebida tradicional alcoólica (saquê)"
+        },
+        {
+          "jp": "かさ",
+          "romaji": "kasa",
+          "pt": "Guarda-chuva"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Sa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do S combina a consoante com as 5 vogais básicas (A - I - U - E - O), trazendo uma exceção fonética fundamental que você deve memorizar."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "さ",
+              "sa",
+              "Como o sa de sapo",
+              "3 traços: linha horizontal inclinada, corte diagonal e arco na base. (Na escrita manual, o arco inferior fica separado do traço diagonal)."
+            ],
+            [
+              "し",
+              "shi",
+              "⚠️ Exceção: Som de xi em xícara (ou she em inglês)",
+              "1 traço contínuo: linha vertical que desce e curva para cima à direita (formato de anzol). Não existe som de \"si\" puro no japonês nativo."
+            ],
+            [
+              "す",
+              "su",
+              "Como o su de suco",
+              "2 traços: linha horizontal superior e um traço vertical que desce, faz um laço fechado no meio e termina curvando levemente."
+            ],
+            [
+              "せ",
+              "se",
+              "Como o se de selo",
+              "3 traços: linha horizontal, traço vertical direito com gancho e traço vertical esquerdo que desce e dobra para a direita na base."
+            ],
+            [
+              "そ",
+              "so",
+              "Como o so de sopa",
+              "1 traço contínuo: um \"Z\" pequeno no topo conectado diretamente a um semicírculo aberto na parte inferior."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Modificador Dakuten na Linha Sa (S ➔ Z / J)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao adicionar o Dakuten (゛) à linha Sa, o som surdo de S transforma-se no som sonoro de Z (zumbido), com exceção do caractere com I:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "さ (sa) ➔ ざ (za) (como em zebra / azar)",
+            "し (shi) ➔ じ (ji) ⚠️ Atenção: O som passa a ser JI (como em jiboia ou jipe)",
+            "す (su) ➔ ず (zu) (como em zumbido)",
+            "せ (se) ➔ ぜ (ze) (como em zero)",
+            "そ (so) ➔ ぞ (zo) (como em zona)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando as vogais, a linha Ka/Ga e a linha Sa/Za:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "すし (sushi) = Sushi",
+            "さけ (sake) = Salmão / Bebida tradicional alcoólica (saquê)",
+            "かさ (kasa) = Guarda-chuva",
+            "あさ (asa) = Manhã",
+            "すき (suki) = Gostar / Agradável (palavra-chave para expressar gostos e preferências)",
+            "おかし (okashi) = Doces / Guloseimas / Snacks",
+            "あし (ashi) = Pé / Perna",
+            "いす (isu) = Cadeira"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta do Genkan (玄関) e a Remoção de Sapatos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a separação entre o espaço externo (rua) e o espaço interno (residência, templos, ryokans e escolas) é rigorosa. Toda entrada possui o Genkan (玄関) — uma área rebaixada destinada à troca de calçados."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regras essenciais de convivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nunca pise descalço no piso rebaixado da entrada: Tire os sapatos e pise diretamente no chão elevado da casa.",
+            "Posição dos sapatos: Ao retirar os sapatos, vire-os de modo que a ponta fique voltada para a porta de saída. Isso demonstra consideração e facilita o momento de calçá-los novamente.",
+            "Uso de chinelos (Surippa / スリッパ): O anfitrião fornecerá chinelos para circular pelas áreas comuns de madeira/piso frio.",
+            "Tatame (畳): Regra absoluta: Nunca entre com chinelos sobre pisos de tatame de palha de arroz. No tatame, pisa-se apenas de meias limpas ou descalço."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "すし",
+            "かさ",
+            "すき",
+            "おかし",
+            "あさ",
+            "Identificação e Escrita:",
+            "Como se escreve \"Gostar\" em Hiragana? _",
+            "Como se escreve \"Guarda-chuva\" em Hiragana? _",
+            "Atenção fonética: Como se pronuncia o caractere し e qual é o som que ele adquire ao receber o Dakuten (じ)?"
+          ]
+        }
+      ]
+    }
+  ]
+}

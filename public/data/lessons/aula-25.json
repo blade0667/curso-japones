@@ -1,0 +1,525 @@
+{
+  "id": 25,
+  "slug": "aula-25",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "A Partícula de Ação no Espaço で (De) vs. Local de Existência に (Ni) & Rotina Diária",
+  "summary": "Em português usamos a mesma preposição \"em / no / na\" para dizer \"Estou no hotel\" e \"Almoço no hotel\". No japonês, essa diferença gramatical entre existir em um lugar e agir em um…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "かいます",
+      "romaji": "kaimasu / かう",
+      "pt": "comprar"
+    },
+    {
+      "jp": "よみます",
+      "romaji": "yomimasu / よむ",
+      "pt": "ler"
+    },
+    {
+      "jp": "ききます",
+      "romaji": "kikimasu / きく",
+      "pt": "ouvir / escutar"
+    },
+    {
+      "jp": "はたらきます",
+      "romaji": "hatarakimasu / はたらく",
+      "pt": "trabalhar"
+    },
+    {
+      "jp": "べんきょう します",
+      "romaji": "benkyou shimasu",
+      "pt": "estudar"
+    },
+    {
+      "jp": "おにぎり",
+      "romaji": "onigiri",
+      "pt": "bolinho de arroz recheado triangular"
+    },
+    {
+      "jp": "しんぶん",
+      "romaji": "shinbun",
+      "pt": "jornal impresso"
+    },
+    {
+      "jp": "おんがく",
+      "romaji": "ongaku",
+      "pt": "música"
+    },
+    {
+      "jp": "としょかん",
+      "romaji": "toshokan",
+      "pt": "biblioteca"
+    },
+    {
+      "jp": "まいにち",
+      "romaji": "mainichi",
+      "pt": "todos os dias / diariamente"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-25-s0",
+      "kind": "abertura",
+      "title": "A Partícula de Ação no Espaço で (De) vs. Local de Existência に (Ni) & Rotina Diária",
+      "lead": "Em português usamos a mesma preposição \"em / no / na\" para dizer \"Estou no hotel\" e \"Almoço no hotel\". No japonês, essa diferença gramatical entre existir em um lugar e agir em um lugar é rigorosa.",
+      "previewItems": [
+        {
+          "jp": "かいます",
+          "romaji": "kaimasu / かう",
+          "pt": "comprar"
+        },
+        {
+          "jp": "よみます",
+          "romaji": "yomimasu / よむ",
+          "pt": "ler"
+        },
+        {
+          "jp": "ききます",
+          "romaji": "kikimasu / きく",
+          "pt": "ouvir / escutar"
+        },
+        {
+          "jp": "はたらきます",
+          "romaji": "hatarakimasu / はたらく",
+          "pt": "trabalhar"
+        },
+        {
+          "jp": "べんきょう します",
+          "romaji": "benkyou shimasu",
+          "pt": "estudar"
+        },
+        {
+          "jp": "おにぎり",
+          "romaji": "onigiri",
+          "pt": "bolinho de arroz recheado triangular"
+        }
+      ]
+    },
+    {
+      "id": "aula-25-sec-0",
+      "kind": "conceito",
+      "title": "A Partícula に (ni) — Ponto Estático de Existência ou Destino",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indica o local onde algo simplesmente está/existe (sem uma ação dinâmica acontecendo) ou o ponto de chegada de um movimento:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Usada com verbos de existência: あります (arimasu), います (imasu), すみます (sumimasu = morar).",
+            "Usada com verbos de deslocamento: いきます (ikimasu), きます (kimasu), かえります (kaerimasu)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "うち に います。 (Uchi ni imasu.) ➔ Estou em casa. (existência estática)"
+        }
+      ]
+    },
+    {
+      "id": "aula-25-sec-1",
+      "kind": "conceito",
+      "title": "A Partícula で (de) — Cenário Ativo de uma Ação",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indica o local onde uma ação dinâmica acontece (onde alguém come, bebe, lê, estuda, trabalha ou compra):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Usada com qualquer verbo de ação prática (たべます, のみます, かいます, はたらきます, べんきょう します)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "うち で べんきょう します。 (Uchi de benkyou shimasu.) ➔ Estudo em casa. (ação ativa)"
+        }
+      ]
+    },
+    {
+      "id": "aula-25-sec-3",
+      "kind": "conceito",
+      "title": "Verbos Essenciais de Rotina & A Pergunta de Lugar de Ação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "かいます (kaimasu / かう) = comprar",
+            "よみます (yomimasu / よむ) = ler",
+            "ききます (kikimasu / きく) = ouvir / escutar",
+            "はたらきます (hatarakimasu / はたらく) = trabalhar",
+            "べんきょう します (benkyou shimasu) = estudar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como perguntar onde uma ação acontece:"
+        },
+        {
+          "type": "paragraph",
+          "text": "どこ で [Objeto を] [Verbo de Ação] か。 (Onde você [faz a ação]?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "どこ で ひるごはん を たべます か。 Doko de hirugohan o tabemasu ka. ➔ Onde você almoça?",
+            "カフェ で たべます。 Kafe de tabemasu. ➔ Almoço no café."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-25-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おにぎり (onigiri) = bolinho de arroz recheado triangular",
+            "しんぶん (shinbun) = jornal impresso",
+            "おんがく (ongaku) = música",
+            "としょかん (toshokan) = biblioteca",
+            "まいにち (mainichi) = todos os dias / diariamente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Rotina e Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— まいにち どこ で べんきょう します か。 (Mainichi doko de benkyou shimasu ka. — Onde você estuda todos os dias?) — としょかん で べんきょう します。 (Toshokan de benkyou shimasu. — Estudo na biblioteca.) — その おにぎり は どこ で かいました か。 (Sono onigiri wa doko de kaimashita ka. — Onde você comprou esse onigiri?) — えき の コンビニ で かいました。 (Eki no konbini de kaimashita. — Comprei na loja de conveniência da estação.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "おにぎり",
+          "romaji": "onigiri",
+          "pt": "bolinho de arroz recheado triangular"
+        },
+        {
+          "jp": "しんぶん",
+          "romaji": "shinbun",
+          "pt": "jornal impresso"
+        },
+        {
+          "jp": "おんがく",
+          "romaji": "ongaku",
+          "pt": "música"
+        },
+        {
+          "jp": "としょかん",
+          "romaji": "toshokan",
+          "pt": "biblioteca"
+        },
+        {
+          "jp": "まいにち",
+          "romaji": "mainichi",
+          "pt": "todos os dias / diariamente"
+        }
+      ]
+    },
+    {
+      "id": "aula-25-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Engenharia do Onigiri (おにぎり) nos Konbinis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Onigiri é o lanche rápido mais tradicional e consumido do Japão (arroz moldado com recheios como salmão grelhado shake, atum com maionese tsunamayo ou ameixa em conserva umeboshi):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O Dilema da Alga Nori: A folha de alga marinha (Nori) precisa estar extremamente seca e crocante ao ser mordida, mas em contato com a umidade do arroz cozido ela amolece em poucos minutos.",
+            "A Embalagem de Três Passos (1, 2, 3):",
+            "Passo 1: Puxe a fita vermelha central (marcada com o número 1) para baixo até dar a volta completa na parte de trás.",
+            "Passo 2: Puxe suavemente o invólucro do canto direito (número 2).",
+            "Passo 3: Puxe suavemente o invólucro do canto esquerdo (número 3). As abas plásticas internas deslizam para fora sem esforço e a alga crocante abraça o arroz no exato instante em que você vai comer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-25-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l25-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "よみます",
+        "promptRomaji": "yomimasu / よむ",
+        "options": [
+          "ler",
+          "bolinho de arroz recheado triangular",
+          "música",
+          "estudar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! よみます (yomimasu / よむ) corresponde a \"ler\".",
+        "feedbackWrong": "Quase! よみます (yomimasu / よむ) significa \"ler\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-25-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l25-q2",
+        "question": "Como se escreve em japonês: \"bolinho de arroz recheado triangular\"?",
+        "options": [
+          "まいにち",
+          "おにぎり",
+          "しんぶん",
+          "おんがく"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"bolinho de arroz recheado triangular\" se escreve おにぎり (onigiri).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"bolinho de arroz recheado triangular\" é おにぎり (onigiri)."
+      }
+    },
+    {
+      "id": "aula-25-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l25-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "はたらきます",
+        "options": [
+          "benkyou shimasu",
+          "shinbun",
+          "hatarakimasu / はたらく",
+          "ongaku"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! はたらきます se lê \"hatarakimasu / はたらく\" (trabalhar).",
+        "feedbackWrong": "Atenção à leitura: はたらきます se pronuncia \"hatarakimasu / はたらく\" (trabalhar)."
+      }
+    },
+    {
+      "id": "aula-25-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l25-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "まいにち",
+        "promptRomaji": "mainichi",
+        "options": [
+          "estudar",
+          "comprar",
+          "todos os dias / diariamente",
+          "bolinho de arroz recheado triangular"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! まいにち (mainichi) corresponde a \"todos os dias / diariamente\".",
+        "feedbackWrong": "Quase! まいにち (mainichi) significa \"todos os dias / diariamente\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-25-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 25 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "かいます",
+          "romaji": "kaimasu / かう",
+          "pt": "comprar"
+        },
+        {
+          "jp": "よみます",
+          "romaji": "yomimasu / よむ",
+          "pt": "ler"
+        },
+        {
+          "jp": "ききます",
+          "romaji": "kikimasu / きく",
+          "pt": "ouvir / escutar"
+        },
+        {
+          "jp": "はたらきます",
+          "romaji": "hatarakimasu / はたらく",
+          "pt": "trabalhar"
+        },
+        {
+          "jp": "べんきょう します",
+          "romaji": "benkyou shimasu",
+          "pt": "estudar"
+        },
+        {
+          "jp": "おにぎり",
+          "romaji": "onigiri",
+          "pt": "bolinho de arroz recheado triangular"
+        },
+        {
+          "jp": "しんぶん",
+          "romaji": "shinbun",
+          "pt": "jornal impresso"
+        },
+        {
+          "jp": "おんがく",
+          "romaji": "ongaku",
+          "pt": "música"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Partícula に (ni) — Ponto Estático de Existência ou Destino",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indica o local onde algo simplesmente está/existe (sem uma ação dinâmica acontecendo) ou o ponto de chegada de um movimento:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Usada com verbos de existência: あります (arimasu), います (imasu), すみます (sumimasu = morar).",
+            "Usada com verbos de deslocamento: いきます (ikimasu), きます (kimasu), かえります (kaerimasu)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "うち に います。 (Uchi ni imasu.) ➔ Estou em casa. (existência estática)"
+        }
+      ]
+    },
+    {
+      "title": "A Partícula で (de) — Cenário Ativo de uma Ação",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indica o local onde uma ação dinâmica acontece (onde alguém come, bebe, lê, estuda, trabalha ou compra):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Usada com qualquer verbo de ação prática (たべます, のみます, かいます, はたらきます, べんきょう します)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "うち で べんきょう します。 (Uchi de benkyou shimasu.) ➔ Estudo em casa. (ação ativa)"
+        }
+      ]
+    },
+    {
+      "title": "Contraste Direto para Fixação Imediata",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Analise a diferença de partículas para o mesmo local (コンビニ - Konbini):"
+        },
+        {
+          "type": "paragraph",
+          "text": "えき に コンビニ が あります。 Eki ni konbini ga arimasu. ➔ Na estação há uma loja de conveniência. (Verbo de existência ➔ partícula に)"
+        },
+        {
+          "type": "paragraph",
+          "text": "コンビニ で おにぎり を かいます。 Konbini de onigiri o kaimasu. ➔ Compro um onigiri na loja de conveniência. (Verbo de ação ➔ partícula で)"
+        }
+      ]
+    },
+    {
+      "title": "Verbos Essenciais de Rotina & A Pergunta de Lugar de Ação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "かいます (kaimasu / かう) = comprar",
+            "よみます (yomimasu / よむ) = ler",
+            "ききます (kikimasu / きく) = ouvir / escutar",
+            "はたらきます (hatarakimasu / はたらく) = trabalhar",
+            "べんきょう します (benkyou shimasu) = estudar"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Como perguntar onde uma ação acontece:"
+        },
+        {
+          "type": "paragraph",
+          "text": "どこ で [Objeto を] [Verbo de Ação] か。 (Onde você [faz a ação]?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "どこ で ひるごはん を たべます か。 Doko de hirugohan o tabemasu ka. ➔ Onde você almoça?",
+            "カフェ で たべます。 Kafe de tabemasu. ➔ Almoço no café."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おにぎり (onigiri) = bolinho de arroz recheado triangular",
+            "しんぶん (shinbun) = jornal impresso",
+            "おんがく (ongaku) = música",
+            "としょかん (toshokan) = biblioteca",
+            "まいにち (mainichi) = todos os dias / diariamente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Rotina e Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— まいにち どこ で べんきょう します か。 (Mainichi doko de benkyou shimasu ka. — Onde você estuda todos os dias?) — としょかん で べんきょう します。 (Toshokan de benkyou shimasu. — Estudo na biblioteca.) — その おにぎり は どこ で かいました か。 (Sono onigiri wa doko de kaimashita ka. — Onde você comprou esse onigiri?) — えき の コンビニ で かいました。 (Eki no konbini de kaimashita. — Comprei na loja de conveniência da estação.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Engenharia do Onigiri (おにぎり) nos Konbinis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Onigiri é o lanche rápido mais tradicional e consumido do Japão (arroz moldado com recheios como salmão grelhado shake, atum com maionese tsunamayo ou ameixa em conserva umeboshi):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O Dilema da Alga Nori: A folha de alga marinha (Nori) precisa estar extremamente seca e crocante ao ser mordida, mas em contato com a umidade do arroz cozido ela amolece em poucos minutos.",
+            "A Embalagem de Três Passos (1, 2, 3):",
+            "Passo 1: Puxe a fita vermelha central (marcada com o número 1) para baixo até dar a volta completa na parte de trás.",
+            "Passo 2: Puxe suavemente o invólucro do canto direito (número 2).",
+            "Passo 3: Puxe suavemente o invólucro do canto esquerdo (número 3). As abas plásticas internas deslizam para fora sem esforço e a alga crocante abraça o arroz no exato instante em que você vai comer."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Escolha a Partícula Correta (で vs に): Preencha com で ou に:",
+            "わたし は とうきょう _ すんでいます。 (Eu moro em Tóquio.)",
+            "レストラン _ ラーメン を たべました。 (Comi lámen no restaurante.)",
+            "へや _ テレビ が あります。 (Há uma televisão no quarto.)",
+            "へや _ テレビ を みます。 (Assisto à televisão no quarto.)",
+            "Construção de Frases de Rotina: Escreva em japonês:",
+            "\"Compro jornal na estação\" .",
+            "\"Escuto música no trem\" .",
+            "Pergunta Prática: Como você perguntaria a alguém: \"Onde você comprou esse livro?\" ?"
+          ]
+        }
+      ]
+    }
+  ]
+}

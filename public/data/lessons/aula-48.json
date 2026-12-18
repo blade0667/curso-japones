@@ -1,0 +1,439 @@
+{
+  "id": 48,
+  "slug": "aula-48",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Listando Ações Não Exaustivas (〜たり、〜たりします) & Mudanças de Estado (〜なります / 〜くします)",
+  "summary": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos duas ferramentas essenciais para a fluência cotidiana: dar exemplos de atividades sem ordem rígida (usando a Forma Ta)…",
+  "estimatedMinutes": 11,
+  "vocab": [
+    {
+      "jp": "暖かい",
+      "romaji": "atatakai",
+      "pt": "morno / ameno / quentinho"
+    },
+    {
+      "jp": "涼しい",
+      "romaji": "suzushii",
+      "pt": "fresco (clima agradável)"
+    },
+    {
+      "jp": "だんだん",
+      "romaji": "dandan",
+      "pt": "gradualmente / aos poucos"
+    },
+    {
+      "jp": "掃除する",
+      "romaji": "souji suru → 掃除した",
+      "pt": "limpar / fazer faxina"
+    },
+    {
+      "jp": "洗濯する",
+      "romaji": "sentaku suru → 洗濯した",
+      "pt": "lavar roupa"
+    },
+    {
+      "jp": "音",
+      "romaji": "oto",
+      "pt": "som / volume"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-48-s0",
+      "kind": "abertura",
+      "title": "Listando Ações Não Exaustivas (〜たり、〜たりします) & Mudanças de Estado (〜なります / 〜くします)",
+      "lead": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos duas ferramentas essenciais para a fluência cotidiana: dar exemplos de atividades sem ordem rígida (usando a Forma Ta) e descrever mudanças naturais ou intencionais. 1. Listando…",
+      "previewItems": [
+        {
+          "jp": "暖かい",
+          "romaji": "atatakai",
+          "pt": "morno / ameno / quentinho"
+        },
+        {
+          "jp": "涼しい",
+          "romaji": "suzushii",
+          "pt": "fresco (clima agradável)"
+        },
+        {
+          "jp": "だんだん",
+          "romaji": "dandan",
+          "pt": "gradualmente / aos poucos"
+        },
+        {
+          "jp": "掃除する",
+          "romaji": "souji suru → 掃除した",
+          "pt": "limpar / fazer faxina"
+        },
+        {
+          "jp": "洗濯する",
+          "romaji": "sentaku suru → 洗濯した",
+          "pt": "lavar roupa"
+        },
+        {
+          "jp": "音",
+          "romaji": "oto",
+          "pt": "som / volume"
+        }
+      ]
+    },
+    {
+      "id": "aula-48-sec-0",
+      "kind": "tabela",
+      "title": "Mudanças de Estado Naturais: 〜なります (-narimasu = Tornar-se / Ficar)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O verbo なる / なります (naru / narimasu) expressa uma transformação que ocorre naturalmente ao longo do tempo (clima, horário, progresso no idioma, profissão):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Classe da Palavra",
+            "Regra de Ligação",
+            "Exemplo Prático",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Adjetivo-I",
+              "Troca い por く + なります",
+              "寒い → 寒く なります (samuku narimasu) いい → よく なります (yoku narimasu)",
+              "Vai esfriar / ficar frio Vai melhorar / ficar bom"
+            ],
+            [
+              "Adjetivo-Na",
+              "Raiz + に + なります",
+              "上手 → 上手 に なります (jouzu ni narimasu) 静か → 静か に なります (shizuka ni narimasu)",
+              "Ficar habilidoso / melhorar Ficar silencioso"
+            ],
+            [
+              "Substantivo",
+              "Substantivo + に + なります",
+              "先生 → 先生 に なります (sensei ni narimasu) 20歳 → 20歳 に なります (hatachi ni narimasu)",
+              "Tornar-se professor Fazer 20 anos"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本語 が 上手 に なりました ね！ (Nihongo ga jouzu ni narimashita ne!) → Seu japonês melhorou muito!",
+            "だんだん 涼しく なって きました。 (Dandan suzushiku natte kimashita.) → Está ficando gradualmente mais fresco."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Mudanças Intencionais (Causadas por Alguém): 〜します (-shimasu = Deixar / Fazer ficar)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Enquanto なります descreve uma mudança espontânea, します expressa uma ação deliberada sua para alterar o estado de algo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivo-I (tira い + く します): 音 を 大きく します。 (Oto o ookiku shimasu.) → Vou aumentar o volume. もう少し 安く します。 (Mou sukoshi yasuku shimasu.) → Vou deixar um pouco mais barato.",
+            "Com Adjetivo-Na / Substantivo (+ に します): 部屋 を きれい に します。 (Heya o kirei ni shimasu.) → Vou deixar o quarto limpo / arrumado."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frase de Ouro em Restaurantes (〜にします = \"Vou escolher / Vou ficar com...\"): わたし は ラーメン に します。 (Watashi wa raamen ni shimasu.) → Eu vou de lámen / escolho lámen."
+        }
+      ]
+    },
+    {
+      "id": "aula-48-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "暖かい (atatakai) = morno / ameno / quentinho",
+            "涼しい (suzushii) = fresco (clima agradável)",
+            "だんだん (dandan) = gradualmente / aos poucos",
+            "掃除する (souji suru → 掃除した) = limpar / fazer faxina",
+            "洗濯する (sentaku suru → 洗濯した) = lavar roupa",
+            "音 (oto) = som / volume"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Diálogo Real: — 週末（しゅうまつ） は 何 を しました か。 (Shuumatsu wa nani o shimashita ka. — O que você fez no fim de semana?) — 部屋 を 掃除したり、友達 と カフェ へ 行ったり しました。 (Heya o souji shitari, tomodachi to kafe e ittari shimashita. — Fiz coisas como limpar o quarto, ir ao café com amigos, etc.) — 晩ご飯 は 何 に します か。 (Bangohan wa nani ni shimasu ka. — O que vai escolher para o jantar?) — カレー に します！ (Karee ni shimasu! — Vou de curry!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. 🗾 Pílula Cultural: Escolhendo no Restaurante (〜にします) & A Temporada do Outono (Kouyou 紅葉)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como Pedir como um Nativo (〜にします): Quando o garçom perguntar o que o grupo decidiu pedir (Nani ni nasaimasu ka?), os japoneses usam naturalmente a estrutura de decisão 「[Prato] に します」 (\"Eu fico com o [Prato]\").",
+            "O Outono das Folhas Vermelhas (Kouyou 紅葉): Entre outubro e novembro, assim como o Hanami na primavera, milhões de japoneses viajam para templos e montanhas para ver a natureza mudar de cor — as folhas ficam vermelhas (赤く なります akaku narimasu) e o clima fica fresco (涼しく なります suzushiku narimasu)."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "暖かい",
+          "romaji": "atatakai",
+          "pt": "morno / ameno / quentinho"
+        },
+        {
+          "jp": "涼しい",
+          "romaji": "suzushii",
+          "pt": "fresco (clima agradável)"
+        },
+        {
+          "jp": "だんだん",
+          "romaji": "dandan",
+          "pt": "gradualmente / aos poucos"
+        },
+        {
+          "jp": "掃除する",
+          "romaji": "souji suru → 掃除した",
+          "pt": "limpar / fazer faxina"
+        },
+        {
+          "jp": "洗濯する",
+          "romaji": "sentaku suru → 洗濯した",
+          "pt": "lavar roupa"
+        },
+        {
+          "jp": "音",
+          "romaji": "oto",
+          "pt": "som / volume"
+        }
+      ]
+    },
+    {
+      "id": "aula-48-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l48-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "暖かい",
+        "promptRomaji": "atatakai",
+        "options": [
+          "limpar / fazer faxina",
+          "fresco (clima agradável)",
+          "lavar roupa",
+          "morno / ameno / quentinho"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 暖かい (atatakai) corresponde a \"morno / ameno / quentinho\".",
+        "feedbackWrong": "Quase! 暖かい (atatakai) significa \"morno / ameno / quentinho\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-48-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l48-q2",
+        "question": "Como se escreve em japonês: \"gradualmente / aos poucos\"?",
+        "options": [
+          "だんだん",
+          "洗濯する",
+          "掃除する",
+          "音"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"gradualmente / aos poucos\" se escreve だんだん (dandan).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"gradualmente / aos poucos\" é だんだん (dandan)."
+      }
+    },
+    {
+      "id": "aula-48-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l48-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "掃除する",
+        "options": [
+          "atatakai",
+          "oto",
+          "souji suru → 掃除した",
+          "dandan"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 掃除する se lê \"souji suru → 掃除した\" (limpar / fazer faxina).",
+        "feedbackWrong": "Atenção à leitura: 掃除する se pronuncia \"souji suru → 掃除した\" (limpar / fazer faxina)."
+      }
+    },
+    {
+      "id": "aula-48-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l48-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "音",
+        "promptRomaji": "oto",
+        "options": [
+          "som / volume",
+          "limpar / fazer faxina",
+          "lavar roupa",
+          "morno / ameno / quentinho"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 音 (oto) corresponde a \"som / volume\".",
+        "feedbackWrong": "Quase! 音 (oto) significa \"som / volume\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-48-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 48 e adicionou 6 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "暖かい",
+          "romaji": "atatakai",
+          "pt": "morno / ameno / quentinho"
+        },
+        {
+          "jp": "涼しい",
+          "romaji": "suzushii",
+          "pt": "fresco (clima agradável)"
+        },
+        {
+          "jp": "だんだん",
+          "romaji": "dandan",
+          "pt": "gradualmente / aos poucos"
+        },
+        {
+          "jp": "掃除する",
+          "romaji": "souji suru → 掃除した",
+          "pt": "limpar / fazer faxina"
+        },
+        {
+          "jp": "洗濯する",
+          "romaji": "sentaku suru → 洗濯した",
+          "pt": "lavar roupa"
+        },
+        {
+          "jp": "音",
+          "romaji": "oto",
+          "pt": "som / volume"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Mudanças de Estado Naturais: 〜なります (-narimasu = Tornar-se / Ficar)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O verbo なる / なります (naru / narimasu) expressa uma transformação que ocorre naturalmente ao longo do tempo (clima, horário, progresso no idioma, profissão):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Classe da Palavra",
+            "Regra de Ligação",
+            "Exemplo Prático",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Adjetivo-I",
+              "Troca い por く + なります",
+              "寒い → 寒く なります (samuku narimasu) いい → よく なります (yoku narimasu)",
+              "Vai esfriar / ficar frio Vai melhorar / ficar bom"
+            ],
+            [
+              "Adjetivo-Na",
+              "Raiz + に + なります",
+              "上手 → 上手 に なります (jouzu ni narimasu) 静か → 静か に なります (shizuka ni narimasu)",
+              "Ficar habilidoso / melhorar Ficar silencioso"
+            ],
+            [
+              "Substantivo",
+              "Substantivo + に + なります",
+              "先生 → 先生 に なります (sensei ni narimasu) 20歳 → 20歳 に なります (hatachi ni narimasu)",
+              "Tornar-se professor Fazer 20 anos"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "日本語 が 上手 に なりました ね！ (Nihongo ga jouzu ni narimashita ne!) → Seu japonês melhorou muito!",
+            "だんだん 涼しく なって きました。 (Dandan suzushiku natte kimashita.) → Está ficando gradualmente mais fresco."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "3. Mudanças Intencionais (Causadas por Alguém): 〜します (-shimasu = Deixar / Fazer ficar)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Enquanto なります descreve uma mudança espontânea, します expressa uma ação deliberada sua para alterar o estado de algo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Com Adjetivo-I (tira い + く します): 音 を 大きく します。 (Oto o ookiku shimasu.) → Vou aumentar o volume. もう少し 安く します。 (Mou sukoshi yasuku shimasu.) → Vou deixar um pouco mais barato.",
+            "Com Adjetivo-Na / Substantivo (+ に します): 部屋 を きれい に します。 (Heya o kirei ni shimasu.) → Vou deixar o quarto limpo / arrumado."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Frase de Ouro em Restaurantes (〜にします = \"Vou escolher / Vou ficar com...\"): わたし は ラーメン に します。 (Watashi wa raamen ni shimasu.) → Eu vou de lámen / escolho lámen."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "暖かい (atatakai) = morno / ameno / quentinho",
+            "涼しい (suzushii) = fresco (clima agradável)",
+            "だんだん (dandan) = gradualmente / aos poucos",
+            "掃除する (souji suru → 掃除した) = limpar / fazer faxina",
+            "洗濯する (sentaku suru → 洗濯した) = lavar roupa",
+            "音 (oto) = som / volume"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Diálogo Real: — 週末（しゅうまつ） は 何 を しました か。 (Shuumatsu wa nani o shimashita ka. — O que você fez no fim de semana?) — 部屋 を 掃除したり、友達 と カフェ へ 行ったり しました。 (Heya o souji shitari, tomodachi to kafe e ittari shimashita. — Fiz coisas como limpar o quarto, ir ao café com amigos, etc.) — 晩ご飯 は 何 に します か。 (Bangohan wa nani ni shimasu ka. — O que vai escolher para o jantar?) — カレー に します！ (Karee ni shimasu! — Vou de curry!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "5. 🗾 Pílula Cultural: Escolhendo no Restaurante (〜にします) & A Temporada do Outono (Kouyou 紅葉)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como Pedir como um Nativo (〜にします): Quando o garçom perguntar o que o grupo decidiu pedir (Nani ni nasaimasu ka?), os japoneses usam naturalmente a estrutura de decisão 「[Prato] に します」 (\"Eu fico com o [Prato]\").",
+            "O Outono das Folhas Vermelhas (Kouyou 紅葉): Entre outubro e novembro, assim como o Hanami na primavera, milhões de japoneses viajam para templos e montanhas para ver a natureza mudar de cor — as folhas ficam vermelhas (赤く なります akaku narimasu) e o clima fica fresco (涼しく なります suzushiku narimasu)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Listando Ações (〜たり、〜たりします): Complete: \"Nas férias, fiz coisas como nadar (泳ぐ) e comer sushi (食べる).\" → 休み に 、すし を しました。",
+            "Mudança Natural (〜なります): Passe para o japonês: \"Está ficando frio.\" (寒い) → 。 / \"Quero ficar bom em japonês.\" (上手) → 日本語 が たい です。",
+            "Decisão no Restaurante: Como você diria ao garçom que vai escolher sushi? → 。"
+          ]
+        }
+      ]
+    }
+  ]
+}

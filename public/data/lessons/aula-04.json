@@ -1,0 +1,591 @@
+{
+  "id": 4,
+  "slug": "aula-04",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Ta (た, ち, つ, て, と) & Modificador Dakuten (だ, ぢ, づ, で, ど)",
+  "summary": "Guia de estudo com traçado, pronúncia, vocabulário e contexto cultural.",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "た",
+      "romaji": "ta",
+      "pt": "ta de tatu",
+      "note": "4 traços: traço horizontal superior, traço diagonal curto descendo à esquerda e o caractere こ em miniatura à direita."
+    },
+    {
+      "jp": "ち",
+      "romaji": "chi",
+      "pt": "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+      "note": "2 traços: traço horizontal curto e uma linha vertical que cruza e faz uma barriga para a direita (lembra o número 5). Não existe som de \"ti\" puro no japonês nativo."
+    },
+    {
+      "jp": "つ",
+      "romaji": "tsu",
+      "pt": "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+      "note": "1 traço contínuo: começa horizontal no topo e desce fazendo uma curva ampla em arco para a esquerda. Não existe som de \"tu\" no japonês nativo."
+    },
+    {
+      "jp": "て",
+      "romaji": "te",
+      "pt": "te de telefone / terra",
+      "note": "1 traço contínuo: traço horizontal superior que desce curvando em semicírculo aberto para a direita."
+    },
+    {
+      "jp": "と",
+      "romaji": "to",
+      "pt": "to de tocar / torre",
+      "note": "2 traços: traço diagonal curto à esquerda e um semicírculo aberto para a esquerda à direita."
+    },
+    {
+      "jp": "ちかてつ",
+      "romaji": "chikatetsu",
+      "pt": "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)"
+    },
+    {
+      "jp": "どこ",
+      "romaji": "doko",
+      "pt": "Onde? (palavra interrogativa fundamental para viagens)"
+    },
+    {
+      "jp": "つき",
+      "romaji": "tsuki",
+      "pt": "Lua"
+    },
+    {
+      "jp": "ちず",
+      "romaji": "chizu",
+      "pt": "Mapa"
+    },
+    {
+      "jp": "うた",
+      "romaji": "uta",
+      "pt": "Canção / Música"
+    },
+    {
+      "jp": "そと",
+      "romaji": "soto",
+      "pt": "Fora / Exterior"
+    },
+    {
+      "jp": "いち",
+      "romaji": "ichi",
+      "pt": "Número 1 (um)"
+    },
+    {
+      "jp": "いとこ",
+      "romaji": "itoko",
+      "pt": "Primo / Prima"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-04-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Ta (た, ち, つ, て, と) & Modificador Dakuten (だ, ぢ, づ, で, ど)",
+      "lead": "Guia de estudo com traçado, pronúncia, vocabulário e contexto cultural.",
+      "previewItems": [
+        {
+          "jp": "た",
+          "romaji": "ta",
+          "pt": "ta de tatu",
+          "note": "4 traços: traço horizontal superior, traço diagonal curto descendo à esquerda e o caractere こ em miniatura à direita."
+        },
+        {
+          "jp": "ち",
+          "romaji": "chi",
+          "pt": "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+          "note": "2 traços: traço horizontal curto e uma linha vertical que cruza e faz uma barriga para a direita (lembra o número 5). Não existe som de \"ti\" puro no japonês nativo."
+        },
+        {
+          "jp": "つ",
+          "romaji": "tsu",
+          "pt": "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+          "note": "1 traço contínuo: começa horizontal no topo e desce fazendo uma curva ampla em arco para a esquerda. Não existe som de \"tu\" no japonês nativo."
+        },
+        {
+          "jp": "て",
+          "romaji": "te",
+          "pt": "te de telefone / terra",
+          "note": "1 traço contínuo: traço horizontal superior que desce curvando em semicírculo aberto para a direita."
+        },
+        {
+          "jp": "と",
+          "romaji": "to",
+          "pt": "to de tocar / torre",
+          "note": "2 traços: traço diagonal curto à esquerda e um semicírculo aberto para a esquerda à direita."
+        },
+        {
+          "jp": "ちかてつ",
+          "romaji": "chikatetsu",
+          "pt": "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)"
+        }
+      ]
+    },
+    {
+      "id": "aula-04-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Ta e Duas Exceções Importantes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do T combina a consoante com as 5 vogais (A - I - U - E - O), mas apresenta duas exceções fonéticas indispensáveis no sistema fonológico japonês:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "た",
+              "ta",
+              "Como o ta de tatu",
+              "4 traços: traço horizontal superior, traço diagonal curto descendo à esquerda e o caractere こ em miniatura à direita."
+            ],
+            [
+              "ち",
+              "chi",
+              "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+              "2 traços: traço horizontal curto e uma linha vertical que cruza e faz uma barriga para a direita (lembra o número 5). Não existe som de \"ti\" puro no japonês nativo."
+            ],
+            [
+              "つ",
+              "tsu",
+              "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+              "1 traço contínuo: começa horizontal no topo e desce fazendo uma curva ampla em arco para a esquerda. Não existe som de \"tu\" no japonês nativo."
+            ],
+            [
+              "て",
+              "te",
+              "Como o te de telefone / terra",
+              "1 traço contínuo: traço horizontal superior que desce curvando em semicírculo aberto para a direita."
+            ],
+            [
+              "と",
+              "to",
+              "Como o to de tocar / torre",
+              "2 traços: traço diagonal curto à esquerda e um semicírculo aberto para a esquerda à direita."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-04-sec-1",
+      "kind": "conceito",
+      "title": "O Modificador Dakuten na Linha Ta (T ➔ D / Z-J)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao receber o Dakuten (゛), a consoante T passa para o som sonoro de D, com regras específicas para as duas exceções:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "た (ta) ➔ だ (da) (como em dado)",
+            "ち (chi) ➔ ぢ (ji / dji) ⚠️ Atenção: No japonês moderno padrão, tem som praticamente idêntico a じ (ji). É usado principalmente em palavras compostas que se originam de ち.",
+            "つ (tsu) ➔ づ (zu / dzu) ⚠️ Atenção: No japonês moderno padrão, tem som praticamente idêntico a ず (zu). É usado quando palavras originadas de つ passam por sonorização.",
+            "て (te) ➔ で (de) (como em dedo)",
+            "と (to) ➔ ど (do) (como em doce)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-04-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando todas as linhas estudadas até aqui (Vogais, Ka/Ga, Sa/Za e Ta/Da):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちかてつ (chikatetsu) = Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)",
+            "どこ (doko) = Onde? (palavra interrogativa fundamental para viagens)",
+            "つき (tsuki) = Lua",
+            "ちず (chizu) = Mapa",
+            "うた (uta) = Canção / Música",
+            "て (te) = Mão",
+            "そと (soto) = Fora / Exterior",
+            "いち (ichi) = Número 1 (um)",
+            "いとこ (itoko) = Primo / Prima"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "ちかてつ",
+          "romaji": "chikatetsu",
+          "pt": "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)"
+        },
+        {
+          "jp": "どこ",
+          "romaji": "doko",
+          "pt": "Onde? (palavra interrogativa fundamental para viagens)"
+        },
+        {
+          "jp": "つき",
+          "romaji": "tsuki",
+          "pt": "Lua"
+        },
+        {
+          "jp": "ちず",
+          "romaji": "chizu",
+          "pt": "Mapa"
+        },
+        {
+          "jp": "うた",
+          "romaji": "uta",
+          "pt": "Canção / Música"
+        },
+        {
+          "jp": "て",
+          "romaji": "te",
+          "pt": "Mão"
+        },
+        {
+          "jp": "そと",
+          "romaji": "soto",
+          "pt": "Fora / Exterior"
+        },
+        {
+          "jp": "いち",
+          "romaji": "ichi",
+          "pt": "Número 1 (um)"
+        },
+        {
+          "jp": "いとこ",
+          "romaji": "itoko",
+          "pt": "Primo / Prima"
+        }
+      ]
+    },
+    {
+      "id": "aula-04-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Cultura dos Konbini (コンビニ - Lojas de Conveniência)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As lojas de conveniência no Japão (como 7-Eleven, Lawson e FamilyMart) operam 24/7 e funcionam como centros essenciais de suporte para o cotidiano e turismo."
+        },
+        {
+          "type": "subheading",
+          "text": "Costumes e regras de uso"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bandeja de pagamento (Tsuri-sen tore): Ao pagar em dinheiro ou cartão, nunca entregue o valor diretamente na mão do caixa. Coloque sempre na bandeja plástica sobre o balcão. O atendente devolverá o troco e o comprovante utilizando ambas as mãos com uma leve reverência.",
+            "Caixas eletrônicos (ATMs) para estrangeiros: Os caixas eletrônicos dentro do 7-Eleven (Seven Bank) são os mais confiáveis e compatíveis para saque em ienes com cartões de débito/crédito internacionais.",
+            "Descarte de resíduos: Como lixeiras públicas são raras nas ruas japonesas, os Konbinis fornecem lixeiras na entrada divididas estritamente em:",
+            "Garrafas PET (Petto botoru)",
+            "Latas de alumínio (Kan)",
+            "Lixo plástico comum / Combustível (Moyaseru gomi)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-04-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l4-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "て",
+        "promptRomaji": "te",
+        "options": [
+          "to de tocar / torre",
+          "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+          "Lua",
+          "te de telefone / terra"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! て (te) corresponde a \"te de telefone / terra\".",
+        "feedbackWrong": "Quase! て (te) significa \"te de telefone / terra\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-04-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l4-q2",
+        "question": "Como se escreve em japonês: \"ta de tatu\"?",
+        "options": [
+          "た",
+          "うた",
+          "て",
+          "ち"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"ta de tatu\" se escreve た (ta).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ta de tatu\" é た (ta)."
+      }
+    },
+    {
+      "id": "aula-04-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l4-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "いち",
+        "options": [
+          "uta",
+          "te",
+          "ichi",
+          "doko"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! いち se lê \"ichi\" (Número 1 (um)).",
+        "feedbackWrong": "Atenção à leitura: いち se pronuncia \"ichi\" (Número 1 (um))."
+      }
+    },
+    {
+      "id": "aula-04-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l4-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ちかてつ",
+        "promptRomaji": "chikatetsu",
+        "options": [
+          "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osa…",
+          "Número 1 (um)",
+          "ta de tatu",
+          "to de tocar / torre"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ちかてつ (chikatetsu) corresponde a \"Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)\".",
+        "feedbackWrong": "Quase! ちかてつ (chikatetsu) significa \"Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-04-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 04 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "た",
+          "romaji": "ta",
+          "pt": "ta de tatu",
+          "note": "4 traços: traço horizontal superior, traço diagonal curto descendo à esquerda e o caractere こ em miniatura à direita."
+        },
+        {
+          "jp": "ち",
+          "romaji": "chi",
+          "pt": "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+          "note": "2 traços: traço horizontal curto e uma linha vertical que cruza e faz uma barriga para a direita (lembra o número 5). Não existe som de \"ti\" puro no japonês nativo."
+        },
+        {
+          "jp": "つ",
+          "romaji": "tsu",
+          "pt": "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+          "note": "1 traço contínuo: começa horizontal no topo e desce fazendo uma curva ampla em arco para a esquerda. Não existe som de \"tu\" no japonês nativo."
+        },
+        {
+          "jp": "て",
+          "romaji": "te",
+          "pt": "te de telefone / terra",
+          "note": "1 traço contínuo: traço horizontal superior que desce curvando em semicírculo aberto para a direita."
+        },
+        {
+          "jp": "と",
+          "romaji": "to",
+          "pt": "to de tocar / torre",
+          "note": "2 traços: traço diagonal curto à esquerda e um semicírculo aberto para a esquerda à direita."
+        },
+        {
+          "jp": "ちかてつ",
+          "romaji": "chikatetsu",
+          "pt": "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)"
+        },
+        {
+          "jp": "どこ",
+          "romaji": "doko",
+          "pt": "Onde? (palavra interrogativa fundamental para viagens)"
+        },
+        {
+          "jp": "つき",
+          "romaji": "tsuki",
+          "pt": "Lua"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Ta e Duas Exceções Importantes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do T combina a consoante com as 5 vogais (A - I - U - E - O), mas apresenta duas exceções fonéticas indispensáveis no sistema fonológico japonês:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "た",
+              "ta",
+              "Como o ta de tatu",
+              "4 traços: traço horizontal superior, traço diagonal curto descendo à esquerda e o caractere こ em miniatura à direita."
+            ],
+            [
+              "ち",
+              "chi",
+              "⚠️ Exceção: Som de tchi em tchau / cheese em inglês",
+              "2 traços: traço horizontal curto e uma linha vertical que cruza e faz uma barriga para a direita (lembra o número 5). Não existe som de \"ti\" puro no japonês nativo."
+            ],
+            [
+              "つ",
+              "tsu",
+              "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+              "1 traço contínuo: começa horizontal no topo e desce fazendo uma curva ampla em arco para a esquerda. Não existe som de \"tu\" no japonês nativo."
+            ],
+            [
+              "て",
+              "te",
+              "Como o te de telefone / terra",
+              "1 traço contínuo: traço horizontal superior que desce curvando em semicírculo aberto para a direita."
+            ],
+            [
+              "と",
+              "to",
+              "Como o to de tocar / torre",
+              "2 traços: traço diagonal curto à esquerda e um semicírculo aberto para a esquerda à direita."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Modificador Dakuten na Linha Ta (T ➔ D / Z-J)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao receber o Dakuten (゛), a consoante T passa para o som sonoro de D, com regras específicas para as duas exceções:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "た (ta) ➔ だ (da) (como em dado)",
+            "ち (chi) ➔ ぢ (ji / dji) ⚠️ Atenção: No japonês moderno padrão, tem som praticamente idêntico a じ (ji). É usado principalmente em palavras compostas que se originam de ち.",
+            "つ (tsu) ➔ づ (zu / dzu) ⚠️ Atenção: No japonês moderno padrão, tem som praticamente idêntico a ず (zu). É usado quando palavras originadas de つ passam por sonorização.",
+            "て (te) ➔ で (de) (como em dedo)",
+            "と (to) ➔ ど (do) (como em doce)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando todas as linhas estudadas até aqui (Vogais, Ka/Ga, Sa/Za e Ta/Da):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちかてつ (chikatetsu) = Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)",
+            "どこ (doko) = Onde? (palavra interrogativa fundamental para viagens)",
+            "つき (tsuki) = Lua",
+            "ちず (chizu) = Mapa",
+            "うた (uta) = Canção / Música",
+            "て (te) = Mão",
+            "そと (soto) = Fora / Exterior",
+            "いち (ichi) = Número 1 (um)",
+            "いとこ (itoko) = Primo / Prima"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Cultura dos Konbini (コンビニ - Lojas de Conveniência)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As lojas de conveniência no Japão (como 7-Eleven, Lawson e FamilyMart) operam 24/7 e funcionam como centros essenciais de suporte para o cotidiano e turismo."
+        },
+        {
+          "type": "subheading",
+          "text": "Costumes e regras de uso"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bandeja de pagamento (Tsuri-sen tore): Ao pagar em dinheiro ou cartão, nunca entregue o valor diretamente na mão do caixa. Coloque sempre na bandeja plástica sobre o balcão. O atendente devolverá o troco e o comprovante utilizando ambas as mãos com uma leve reverência.",
+            "Caixas eletrônicos (ATMs) para estrangeiros: Os caixas eletrônicos dentro do 7-Eleven (Seven Bank) são os mais confiáveis e compatíveis para saque em ienes com cartões de débito/crédito internacionais.",
+            "Descarte de resíduos: Como lixeiras públicas são raras nas ruas japonesas, os Konbinis fornecem lixeiras na entrada divididas estritamente em:",
+            "Garrafas PET (Petto botoru)",
+            "Latas de alumínio (Kan)",
+            "Lixo plástico comum / Combustível (Moyaseru gomi)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Leitura"
+        },
+        {
+          "type": "paragraph",
+          "text": "Leia em voz alta cada uma das palavras abaixo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちかてつ",
+            "どこ",
+            "つき",
+            "ちず",
+            "うた"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Identificação e Escrita"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como se escreve a pergunta \"Onde?\" em Hiragana? _",
+            "Como se escreve \"Metrô\" em Hiragana? _"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Fixação Fonética"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Quais são as duas exceções da linha Ta que não seguem a combinação direta T+vogal, e como cada uma delas soa?"
+          ]
+        }
+      ]
+    }
+  ]
+}

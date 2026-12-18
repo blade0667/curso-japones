@@ -1,0 +1,682 @@
+{
+  "id": 35,
+  "slug": "aula-35",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Pessoas e Relações Humanas (人, 子, 女, 男, 父, 母) & A Dinâmica Cultural de Família (Uchi vs. Soto)",
+  "summary": "Hoje daremos continuidade ao estudo dos ideogramas do nível N5, aprendendo os 6 Kanjis fundamentais para se referir a seres humanos, gêneros e laços familiares, além de dominar a…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "人",
+      "romaji": "hito",
+      "pt": "Pessoa / Ser humano"
+    },
+    {
+      "jp": "日本人",
+      "romaji": "Nihon-jin",
+      "pt": "Japonês (Pessoa do Japão)"
+    },
+    {
+      "jp": "ブラジル人",
+      "romaji": "Burajiru-jin",
+      "pt": "Brasileiro"
+    },
+    {
+      "jp": "一人",
+      "romaji": "hitori",
+      "pt": "Uma pessoa / Sozinho"
+    },
+    {
+      "jp": "二人",
+      "romaji": "futari",
+      "pt": "Duas pessoas / Um casal"
+    },
+    {
+      "jp": "三人",
+      "romaji": "sannin",
+      "pt": "Três pessoas (a partir de 3, usa-se a leitura regular On'yomi \"nin\")"
+    },
+    {
+      "jp": "人口",
+      "romaji": "jinkou",
+      "pt": "População (Pessoas 人 + Bocas 口)"
+    },
+    {
+      "jp": "子ども / 子供",
+      "romaji": "kodomo",
+      "pt": "Criança / Filhos"
+    },
+    {
+      "jp": "女の子",
+      "romaji": "onnanoko",
+      "pt": "Menina / Garota"
+    },
+    {
+      "jp": "男の子",
+      "romaji": "otokonoko",
+      "pt": "Menino / Garoto"
+    },
+    {
+      "jp": "女子",
+      "romaji": "joshi",
+      "pt": "Sexo feminino / Moça / Aluna"
+    },
+    {
+      "jp": "男子",
+      "romaji": "danshi",
+      "pt": "Sexo masculino / Rapaz / Aluno"
+    },
+    {
+      "jp": "女の人",
+      "romaji": "onna no hito",
+      "pt": "Mulher / Pessoa do sexo feminino"
+    },
+    {
+      "jp": "彼女",
+      "romaji": "kanojo",
+      "pt": "Ela / Namorada"
+    },
+    {
+      "jp": "女性",
+      "romaji": "josei",
+      "pt": "Mulher / Gênero feminino (termo formal e polido)"
+    },
+    {
+      "jp": "男の人",
+      "romaji": "otoko no hito",
+      "pt": "Homem / Pessoa do sexo masculino"
+    },
+    {
+      "jp": "彼氏",
+      "romaji": "kareshi",
+      "pt": "Namorado"
+    },
+    {
+      "jp": "男性",
+      "romaji": "dansei",
+      "pt": "Homem / Gênero masculino (termo formal e polido)"
+    },
+    {
+      "jp": "父",
+      "romaji": "chichi",
+      "pt": "Meu pai (termo humilde usado para falar do seu próprio pai para outras pessoas)"
+    },
+    {
+      "jp": "お父さん",
+      "romaji": "otousan",
+      "pt": "Pai de outra pessoa / Vocativo carinhoso familiar (\"Papai\")"
+    },
+    {
+      "jp": "父母",
+      "romaji": "fubo",
+      "pt": "Pai e mãe / Progenitores"
+    },
+    {
+      "jp": "母",
+      "romaji": "haha",
+      "pt": "Minha mãe (termo humilde usado para falar da sua própria mãe para outras pessoas)"
+    },
+    {
+      "jp": "お母さん",
+      "romaji": "okaasan",
+      "pt": "Mãe de outra pessoa / Vocativo carinhoso familiar (\"Mamãe\")"
+    },
+    {
+      "jp": "母国",
+      "romaji": "bokoku",
+      "pt": "Pátria mãe / País natal (Mãe 母 + País 国)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-35-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Pessoas e Relações Humanas (人, 子, 女, 男, 父, 母) & A Dinâmica Cultural de Família (Uchi vs. Soto)",
+      "lead": "Hoje daremos continuidade ao estudo dos ideogramas do nível N5, aprendendo os 6 Kanjis fundamentais para se referir a seres humanos, gêneros e laços familiares, além de dominar a regra de ouro que diferencia como você fala da sua própria f…",
+      "previewItems": [
+        {
+          "jp": "人",
+          "romaji": "hito",
+          "pt": "Pessoa / Ser humano"
+        },
+        {
+          "jp": "日本人",
+          "romaji": "Nihon-jin",
+          "pt": "Japonês (Pessoa do Japão)"
+        },
+        {
+          "jp": "ブラジル人",
+          "romaji": "Burajiru-jin",
+          "pt": "Brasileiro"
+        },
+        {
+          "jp": "一人",
+          "romaji": "hitori",
+          "pt": "Uma pessoa / Sozinho"
+        },
+        {
+          "jp": "二人",
+          "romaji": "futari",
+          "pt": "Duas pessoas / Um casal"
+        },
+        {
+          "jp": "三人",
+          "romaji": "sannin",
+          "pt": "Três pessoas (a partir de 3, usa-se a leitura regular On'yomi \"nin\")"
+        }
+      ]
+    },
+    {
+      "id": "aula-35-sec-0",
+      "kind": "conceito",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "人 (Pessoa / Ser Humano / Contador de Pessoas / Nacionalidade)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma pessoa vista de perfil caminhando, apoiando-se sobre duas pernas com firmeza.",
+            "Número de Traços: 2 traços (traço diagonal descendo para a esquerda ➔ perna diagonal longa descendo para a direita apoiando o peso).",
+            "Leitura On'yomi: JIN, NIN",
+            "Leitura Kun'yomi: hito, -ri",
+            "Vocabulário Prático:",
+            "人 (hito) = Pessoa / Ser humano",
+            "日本人 (Nihon-jin) = Japonês (Pessoa do Japão)",
+            "ブラジル人 (Burajiru-jin) = Brasileiro",
+            "一人 (hitori) = Uma pessoa / Sozinho",
+            "二人 (futari) = Duas pessoas / Um casal",
+            "三人 (sannin) = Três pessoas (a partir de 3, usa-se a leitura regular On'yomi \"nin\")",
+            "人口 (jinkou) = População (Pessoas 人 + Bocas 口)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "子 (Criança / Filho / Filha)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um bebê pequeno de cabeça arredondada e braços abertos envolto em cueiro ou manta de proteção.",
+            "Número de Traços: 3 traços (traço horizontal com quebra e gancho ➔ traço curvo vertical central descendo ➔ traço horizontal longo cruzando ao meio).",
+            "Leitura On'yomi: SHI, SU",
+            "Leitura Kun'yomi: ko",
+            "Vocabulário Prático:",
+            "子ども / 子供 (kodomo) = Criança / Filhos",
+            "女の子 (onnanoko) = Menina / Garota",
+            "男の子 (otokonoko) = Menino / Garoto",
+            "女子 (joshi) = Sexo feminino / Moça / Aluna",
+            "男子 (danshi) = Sexo masculino / Rapaz / Aluno"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "女 (Mulher / Feminino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra a figura de uma mulher tradicional ajoelhada graciosamente com os braços cruzados sobre o peito em postura de elegância e serenidade.",
+            "Número de Traços: 3 traços (atenção à ordem de traços: primeiro o traço que cruza diagonalmente e quebra para a esquerda ➔ depois o traço diagonal descendente para a direita ➔ por último o traço horizontal central que cruza os dois).",
+            "Leitura On'yomi: JO, NYO",
+            "Leitura Kun'yomi: onna, me",
+            "Vocabulário Prático:",
+            "女の人 (onna no hito) = Mulher / Pessoa do sexo feminino",
+            "女の子 (onnanoko) = Menina",
+            "彼女 (kanojo) = Ela / Namorada",
+            "女性 (josei) = Mulher / Gênero feminino (termo formal e polido)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "男 (Homem / Masculino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: Composto por dois Kanjis já conhecidos: 田 (arrozal / campo de cultivo) no topo + 力 (força / vigor) na base.",
+            "Lógica mnemônica: \"Aquele que emprega a sua força física (力) para trabalhar e produzir nos arrozais (田)\".",
+            "Número de Traços: 7 traços (desenha-se o campo 田 com 5 traços ➔ depois o Kanji de força 力 com 2 traços abaixo).",
+            "Leitura On'yomi: DAN, NAN",
+            "Leitura Kun'yomi: otoko",
+            "Vocabulário Prático:",
+            "男の人 (otoko no hito) = Homem / Pessoa do sexo masculino",
+            "男の子 (otokonoko) = Menino",
+            "彼氏 (kareshi) = Namorado",
+            "男性 (dansei) = Homem / Gênero masculino (termo formal e polido)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "父 (Pai / Meu Pai)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma mão firme segurando um machado de pedra ou bastão de comando, simbolizando a autoridade e o trabalho protetor do pai de família na antiguidade.",
+            "Número de Traços: 4 traços (duas gotas diagonais superiores ➔ traço diagonal esquerdo ➔ perna diagonal direita cruzando).",
+            "Leitura On'yomi: FU",
+            "Leitura Kun'yomi: chichi",
+            "Vocabulário Prático:",
+            "父 (chichi) = Meu pai (termo humilde usado para falar do seu próprio pai para outras pessoas)",
+            "お父さん (otousan) = Pai de outra pessoa / Vocativo carinhoso familiar (\"Papai\")",
+            "父母 (fubo) = Pai e mãe / Progenitores"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "母 (Mãe / Minha Mãe)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Derivado da forma da mulher ajoelhada (女), com a silhueta do busto e dois pontos internos que representam os seios nutrindo o recém-nascido.",
+            "Número de Traços: 5 traços (barra esquerda ➔ topo com quebra angular ➔ traço horizontal intermediário ➔ dois pontos verticais internos ➔ traço de fechamento da base).",
+            "Leitura On'yomi: BO",
+            "Leitura Kun'yomi: haha",
+            "Vocabulário Prático:",
+            "母 (haha) = Minha mãe (termo humilde usado para falar da sua própria mãe para outras pessoas)",
+            "お母さん (okaasan) = Mãe de outra pessoa / Vocativo carinhoso familiar (\"Mamãe\")",
+            "母国 (bokoku) = Pátria mãe / País natal (Mãe 母 + País 国)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-35-sec-1",
+      "kind": "cultura",
+      "title": "A Regra de Ouro Cultural: Família Própria (Uchi) vs. Família Alheia (Soto)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No idioma japonês, existe uma fronteira psicológica rigorosa entre Uchi (内 - o seu grupo interno: você, sua família, sua empresa) e Soto (外 - o mundo exterior: clientes, conhecidos, estranhos)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa regra manifesta-se diretamente na forma de se referir aos membros da família:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Membro Familiar",
+            "Ao falar da SUA própria família com estranhos (Postura Humilde / Kenjou)",
+            "Ao falar da família de OUTRA pessoa ou chamar em casa (Postura Respeitosa / Sonkeigo)"
+          ],
+          "rows": [
+            [
+              "Pai",
+              "父 (chichi)",
+              "お父さん (otousan)"
+            ],
+            [
+              "Mãe",
+              "母 (haha)",
+              "お母さん (okaasan)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção Cultural: Nunca diga para um cliente, chefe ou conhecido na rua: \"Watashi no otousan wa...\". No Japão, colocar o honorífico お (o-) e o sufixo de respeito さん (-san) para elevar os membros do seu próprio grupo perante um terceiro soa extremamente inadequado ou arrogante. Fale sempre 父 (chichi) e 母 (haha)!"
+        }
+      ]
+    },
+    {
+      "id": "aula-35-sec-2",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "あの 男の人 は だれ です か。 Ano otoko no hito wa dare desu ka. ➔ Quem é aquele homem?",
+            "田中さん の お母さん は 日本人 です か。 Tanaka-san no okaasan wa Nihon-jin desu ka. ➔ A mãe do Sr. Tanaka é japonesa?",
+            "父 は 会社員 で、母 は 先生 です。 Chichi wa kaishain de, haha wa sensei desu. ➔ Meu pai é funcionário de empresa e minha mãe é professora.",
+            "公園 に 男の子 と 女の子 が います。 Kouen ni otokonoko to onnanoko ga imasu. ➔ No parque há um menino e uma menina."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-35-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Dinâmica do Uchi-Soto (内外) e a Modéstia Familiar",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Família como Extensão do Próprio Eu: No pensamento ocidental, elogiar ou exaltar os próprios pais ou filhos perante amigos é comum. No Japão, a família é considerada parte do Uchi (o próprio círculo íntimo). Portanto, exaltar a própria família em público equivale a se autoelogiar, o que quebra a harmonia e o princípio da modéstia (Kenjou).",
+            "Como os Japoneses Reagem a Elogios sobre a Família: Se alguém disser que o seu pai é muito inteligente ou que seu filho é bonito, o costume não é dizer \"Obrigado\", mas sim sorrir com discrição, balançar a mão negativamente e dizer: いいえ、まだまだ です (Iie, mada mada desu) ou minimizar o elogio para manter a humildade do grupo perante a sociedade."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-35-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l35-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "男の子",
+        "promptRomaji": "otokonoko",
+        "options": [
+          "Menino / Garoto",
+          "Sexo feminino / Moça / Aluna",
+          "Homem / Gênero masculino (termo formal e polido)",
+          "Japonês (Pessoa do Japão)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 男の子 (otokonoko) corresponde a \"Menino / Garoto\".",
+        "feedbackWrong": "Quase! 男の子 (otokonoko) significa \"Menino / Garoto\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-35-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l35-q2",
+        "question": "Como se escreve em japonês: \"Sexo feminino / Moça / Aluna\"?",
+        "options": [
+          "二人",
+          "ブラジル人",
+          "人",
+          "女子"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Sexo feminino / Moça / Aluna\" se escreve 女子 (joshi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Sexo feminino / Moça / Aluna\" é 女子 (joshi)."
+      }
+    },
+    {
+      "id": "aula-35-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l35-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "男性",
+        "options": [
+          "dansei",
+          "okaasan",
+          "sannin",
+          "Nihon-jin"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 男性 se lê \"dansei\" (Homem / Gênero masculino (termo formal e polido)).",
+        "feedbackWrong": "Atenção à leitura: 男性 se pronuncia \"dansei\" (Homem / Gênero masculino (termo formal e polido))."
+      }
+    },
+    {
+      "id": "aula-35-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l35-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "子ども / 子供",
+        "promptRomaji": "kodomo",
+        "options": [
+          "Sexo masculino / Rapaz / Aluno",
+          "Japonês (Pessoa do Japão)",
+          "Duas pessoas / Um casal",
+          "Criança / Filhos"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 子ども / 子供 (kodomo) corresponde a \"Criança / Filhos\".",
+        "feedbackWrong": "Quase! 子ども / 子供 (kodomo) significa \"Criança / Filhos\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-35-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 35 e adicionou 24 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "人",
+          "romaji": "hito",
+          "pt": "Pessoa / Ser humano"
+        },
+        {
+          "jp": "日本人",
+          "romaji": "Nihon-jin",
+          "pt": "Japonês (Pessoa do Japão)"
+        },
+        {
+          "jp": "ブラジル人",
+          "romaji": "Burajiru-jin",
+          "pt": "Brasileiro"
+        },
+        {
+          "jp": "一人",
+          "romaji": "hitori",
+          "pt": "Uma pessoa / Sozinho"
+        },
+        {
+          "jp": "二人",
+          "romaji": "futari",
+          "pt": "Duas pessoas / Um casal"
+        },
+        {
+          "jp": "三人",
+          "romaji": "sannin",
+          "pt": "Três pessoas (a partir de 3, usa-se a leitura regular On'yomi \"nin\")"
+        },
+        {
+          "jp": "人口",
+          "romaji": "jinkou",
+          "pt": "População (Pessoas 人 + Bocas 口)"
+        },
+        {
+          "jp": "子ども / 子供",
+          "romaji": "kodomo",
+          "pt": "Criança / Filhos"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "人 (Pessoa / Ser Humano / Contador de Pessoas / Nacionalidade)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma pessoa vista de perfil caminhando, apoiando-se sobre duas pernas com firmeza.",
+            "Número de Traços: 2 traços (traço diagonal descendo para a esquerda ➔ perna diagonal longa descendo para a direita apoiando o peso).",
+            "Leitura On'yomi: JIN, NIN",
+            "Leitura Kun'yomi: hito, -ri",
+            "Vocabulário Prático:",
+            "人 (hito) = Pessoa / Ser humano",
+            "日本人 (Nihon-jin) = Japonês (Pessoa do Japão)",
+            "ブラジル人 (Burajiru-jin) = Brasileiro",
+            "一人 (hitori) = Uma pessoa / Sozinho",
+            "二人 (futari) = Duas pessoas / Um casal",
+            "三人 (sannin) = Três pessoas (a partir de 3, usa-se a leitura regular On'yomi \"nin\")",
+            "人口 (jinkou) = População (Pessoas 人 + Bocas 口)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "子 (Criança / Filho / Filha)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um bebê pequeno de cabeça arredondada e braços abertos envolto em cueiro ou manta de proteção.",
+            "Número de Traços: 3 traços (traço horizontal com quebra e gancho ➔ traço curvo vertical central descendo ➔ traço horizontal longo cruzando ao meio).",
+            "Leitura On'yomi: SHI, SU",
+            "Leitura Kun'yomi: ko",
+            "Vocabulário Prático:",
+            "子ども / 子供 (kodomo) = Criança / Filhos",
+            "女の子 (onnanoko) = Menina / Garota",
+            "男の子 (otokonoko) = Menino / Garoto",
+            "女子 (joshi) = Sexo feminino / Moça / Aluna",
+            "男子 (danshi) = Sexo masculino / Rapaz / Aluno"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "女 (Mulher / Feminino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Mostra a figura de uma mulher tradicional ajoelhada graciosamente com os braços cruzados sobre o peito em postura de elegância e serenidade.",
+            "Número de Traços: 3 traços (atenção à ordem de traços: primeiro o traço que cruza diagonalmente e quebra para a esquerda ➔ depois o traço diagonal descendente para a direita ➔ por último o traço horizontal central que cruza os dois).",
+            "Leitura On'yomi: JO, NYO",
+            "Leitura Kun'yomi: onna, me",
+            "Vocabulário Prático:",
+            "女の人 (onna no hito) = Mulher / Pessoa do sexo feminino",
+            "女の子 (onnanoko) = Menina",
+            "彼女 (kanojo) = Ela / Namorada",
+            "女性 (josei) = Mulher / Gênero feminino (termo formal e polido)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "男 (Homem / Masculino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: Composto por dois Kanjis já conhecidos: 田 (arrozal / campo de cultivo) no topo + 力 (força / vigor) na base.",
+            "Lógica mnemônica: \"Aquele que emprega a sua força física (力) para trabalhar e produzir nos arrozais (田)\".",
+            "Número de Traços: 7 traços (desenha-se o campo 田 com 5 traços ➔ depois o Kanji de força 力 com 2 traços abaixo).",
+            "Leitura On'yomi: DAN, NAN",
+            "Leitura Kun'yomi: otoko",
+            "Vocabulário Prático:",
+            "男の人 (otoko no hito) = Homem / Pessoa do sexo masculino",
+            "男の子 (otokonoko) = Menino",
+            "彼氏 (kareshi) = Namorado",
+            "男性 (dansei) = Homem / Gênero masculino (termo formal e polido)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "父 (Pai / Meu Pai)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma mão firme segurando um machado de pedra ou bastão de comando, simbolizando a autoridade e o trabalho protetor do pai de família na antiguidade.",
+            "Número de Traços: 4 traços (duas gotas diagonais superiores ➔ traço diagonal esquerdo ➔ perna diagonal direita cruzando).",
+            "Leitura On'yomi: FU",
+            "Leitura Kun'yomi: chichi",
+            "Vocabulário Prático:",
+            "父 (chichi) = Meu pai (termo humilde usado para falar do seu próprio pai para outras pessoas)",
+            "お父さん (otousan) = Pai de outra pessoa / Vocativo carinhoso familiar (\"Papai\")",
+            "父母 (fubo) = Pai e mãe / Progenitores"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "母 (Mãe / Minha Mãe)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Derivado da forma da mulher ajoelhada (女), com a silhueta do busto e dois pontos internos que representam os seios nutrindo o recém-nascido.",
+            "Número de Traços: 5 traços (barra esquerda ➔ topo com quebra angular ➔ traço horizontal intermediário ➔ dois pontos verticais internos ➔ traço de fechamento da base).",
+            "Leitura On'yomi: BO",
+            "Leitura Kun'yomi: haha",
+            "Vocabulário Prático:",
+            "母 (haha) = Minha mãe (termo humilde usado para falar da sua própria mãe para outras pessoas)",
+            "お母さん (okaasan) = Mãe de outra pessoa / Vocativo carinhoso familiar (\"Mamãe\")",
+            "母国 (bokoku) = Pátria mãe / País natal (Mãe 母 + País 国)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Regra de Ouro Cultural: Família Própria (Uchi) vs. Família Alheia (Soto)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No idioma japonês, existe uma fronteira psicológica rigorosa entre Uchi (内 - o seu grupo interno: você, sua família, sua empresa) e Soto (外 - o mundo exterior: clientes, conhecidos, estranhos)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa regra manifesta-se diretamente na forma de se referir aos membros da família:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Membro Familiar",
+            "Ao falar da SUA própria família com estranhos (Postura Humilde / Kenjou)",
+            "Ao falar da família de OUTRA pessoa ou chamar em casa (Postura Respeitosa / Sonkeigo)"
+          ],
+          "rows": [
+            [
+              "Pai",
+              "父 (chichi)",
+              "お父さん (otousan)"
+            ],
+            [
+              "Mãe",
+              "母 (haha)",
+              "お母さん (okaasan)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção Cultural: Nunca diga para um cliente, chefe ou conhecido na rua: \"Watashi no otousan wa...\". No Japão, colocar o honorífico お (o-) e o sufixo de respeito さん (-san) para elevar os membros do seu próprio grupo perante um terceiro soa extremamente inadequado ou arrogante. Fale sempre 父 (chichi) e 母 (haha)!"
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "あの 男の人 は だれ です か。 Ano otoko no hito wa dare desu ka. ➔ Quem é aquele homem?",
+            "田中さん の お母さん は 日本人 です か。 Tanaka-san no okaasan wa Nihon-jin desu ka. ➔ A mãe do Sr. Tanaka é japonesa?",
+            "父 は 会社員 で、母 は 先生 です。 Chichi wa kaishain de, haha wa sensei desu. ➔ Meu pai é funcionário de empresa e minha mãe é professora.",
+            "公園 に 男の子 と 女の子 が います。 Kouen ni otokonoko to onnanoko ga imasu. ➔ No parque há um menino e uma menina."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Dinâmica do Uchi-Soto (内外) e a Modéstia Familiar",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Família como Extensão do Próprio Eu: No pensamento ocidental, elogiar ou exaltar os próprios pais ou filhos perante amigos é comum. No Japão, a família é considerada parte do Uchi (o próprio círculo íntimo). Portanto, exaltar a própria família em público equivale a se autoelogiar, o que quebra a harmonia e o princípio da modéstia (Kenjou).",
+            "Como os Japoneses Reagem a Elogios sobre a Família: Se alguém disser que o seu pai é muito inteligente ou que seu filho é bonito, o costume não é dizer \"Obrigado\", mas sim sorrir com discrição, balançar a mão negativamente e dizer: いいえ、まだまだ です (Iie, mada mada desu) ou minimizar o elogio para manter a humildade do grupo perante a sociedade."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Escolha Adequada do Vocabulário Familiar (Uchi vs. Soto): Ao conversar com o recepcionista de um hotel no Japão sobre a sua própria mãe, qual termo você deve utilizar: 母 (haha) ou お母さん (okaasan)? Resposta:",
+            "Decodificação de Ideogramas Compostos: Explique por que o Kanji 男 (homem) é composto pela união dos Kanjis 田 (arrozal) e 力 (força): Explicação:",
+            "Leitura e Significado: Leia em voz alta e transcreva para o português:",
+            "日本人:",
+            "女の人:",
+            "男の子:"
+          ]
+        }
+      ]
+    }
+  ]
+}

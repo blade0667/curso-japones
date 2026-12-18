@@ -1,0 +1,731 @@
+{
+  "id": 26,
+  "slug": "aula-26",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "Verbos de Rotina e Tempo Específico (A Partícula に para Horários) & Frequência (Mainichi, Itsumo, Tokidoki)",
+  "summary": "Hoje aprenderemos a estruturar frases sobre rotina diária, hábitos de sono e a responder a uma das maiores dúvidas de quem estuda o idioma: quando usar e quando não usar a partícu…",
+  "estimatedMinutes": 18,
+  "vocab": [
+    {
+      "jp": "きょう",
+      "romaji": "kyou",
+      "pt": "hoje"
+    },
+    {
+      "jp": "あした",
+      "romaji": "ashita",
+      "pt": "amanhã"
+    },
+    {
+      "jp": "きのう",
+      "romaji": "kinou",
+      "pt": "ontem"
+    },
+    {
+      "jp": "まいにち",
+      "romaji": "mainichi",
+      "pt": "todos os dias"
+    },
+    {
+      "jp": "まいあさ",
+      "romaji": "maiasa",
+      "pt": "todas as manhãs"
+    },
+    {
+      "jp": "まいばん",
+      "romaji": "maiban",
+      "pt": "todas as noites"
+    },
+    {
+      "jp": "こんしゅう",
+      "romaji": "konshuu",
+      "pt": "esta semana"
+    },
+    {
+      "jp": "いま",
+      "romaji": "ima",
+      "pt": "agora"
+    },
+    {
+      "jp": "おきます",
+      "romaji": "okimasu / おきる — Grupo 2 Ichidan",
+      "pt": "acordar / levantar-se"
+    },
+    {
+      "jp": "ねます",
+      "romaji": "nemasu / ねる — Grupo 2 Ichidan",
+      "pt": "dormir / ir para a cama"
+    },
+    {
+      "jp": "わたし は いつも 6じ に おきます。 (Sempre acordo às 6h).",
+      "romaji": "itsumo",
+      "pt": "Sempre (100%)"
+    },
+    {
+      "jp": "よく コーヒー を のみます。 (Bebo café com frequência).",
+      "romaji": "yoku",
+      "pt": "Frequentemente (~60-70%)"
+    },
+    {
+      "jp": "ときどき カフェ へ いきます。 (Às vezes vou à cafeteria).",
+      "romaji": "tokidoki",
+      "pt": "Às vezes (~30-50%)"
+    },
+    {
+      "jp": "ともだち",
+      "romaji": "tomodachi",
+      "pt": "amigo(a)"
+    },
+    {
+      "jp": "コーヒー",
+      "romaji": "koohii",
+      "pt": "café"
+    },
+    {
+      "jp": "— ラファエルさん、まいあさ なんじ に おきます か。",
+      "romaji": "Rafaeru",
+      "pt": "san, maiasa nanji ni okimasu ka. — Rafael, a que horas você acorda todas as manhãs?"
+    },
+    {
+      "jp": "— わたし は いつも 6じ はん に おきます。たなかさん は？",
+      "romaji": "Watashi wa itsumo rokuji han ni okimasu. Tanaka",
+      "pt": "san wa? — Eu sempre acordo às 6h30. E você, Sr. Tanaka?"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-26-s0",
+      "kind": "abertura",
+      "title": "Verbos de Rotina e Tempo Específico (A Partícula に para Horários) & Frequência (Mainichi, Itsumo, Tokidoki)",
+      "lead": "Hoje aprenderemos a estruturar frases sobre rotina diária, hábitos de sono e a responder a uma das maiores dúvidas de quem estuda o idioma: quando usar e quando não usar a partícula に para expressar tempo.",
+      "previewItems": [
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "hoje"
+        },
+        {
+          "jp": "あした",
+          "romaji": "ashita",
+          "pt": "amanhã"
+        },
+        {
+          "jp": "きのう",
+          "romaji": "kinou",
+          "pt": "ontem"
+        },
+        {
+          "jp": "まいにち",
+          "romaji": "mainichi",
+          "pt": "todos os dias"
+        },
+        {
+          "jp": "まいあさ",
+          "romaji": "maiasa",
+          "pt": "todas as manhãs"
+        },
+        {
+          "jp": "まいばん",
+          "romaji": "maiban",
+          "pt": "todas as noites"
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-0",
+      "kind": "conceito",
+      "title": "USA-SE に Obrigatoriamente: Tempos Numéricos Pontuais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando a expressão de tempo contém um número específico ou data fixa no calendário (horas, minutos, dias do mês, meses específicos, anos):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "7じ に おきます。 (Shichiji ni okimasu.) ➔ Acordo às 7h.",
+            "10がつ 25にち に にほん へ いきます。 (Juugatsu nijuugonichi ni Nihon e ikimasu.) ➔ Vou ao Japão no dia 25 de outubro.",
+            "Nota: Para os dias da semana (ex.: Nichiyoubi / Domingo), o uso de に é opcional/comum (Nichiyoubi ni)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-1",
+      "kind": "vocabulario",
+      "title": "NUNCA SE USA に: Palavras de Tempo Relativo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o termo temporal depende do momento presente da fala (tempo relativo), não se coloca partícula に:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou = hoje)",
+            "あした (ashita = amanhã)",
+            "きのう (kinou = ontem)",
+            "まいにち (mainichi = todos os dias)",
+            "まいあさ (maiasa = todas as manhãs)",
+            "まいばん (maiban = todas as noites)",
+            "こんしゅう (konshuu = esta semana)",
+            "いま (ima = agora)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo de correção de uso:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "❌ Kyou ni benkyou shimasu. (Incorreto!)",
+            "⭕ きょう べんきょう します。 (Kyou benkyou shimasu. ➔ Estudo hoje.)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "hoje"
+        },
+        {
+          "jp": "あした",
+          "romaji": "ashita",
+          "pt": "amanhã"
+        },
+        {
+          "jp": "きのう",
+          "romaji": "kinou",
+          "pt": "ontem"
+        },
+        {
+          "jp": "まいにち",
+          "romaji": "mainichi",
+          "pt": "todos os dias"
+        },
+        {
+          "jp": "まいあさ",
+          "romaji": "maiasa",
+          "pt": "todas as manhãs"
+        },
+        {
+          "jp": "まいばん",
+          "romaji": "maiban",
+          "pt": "todas as noites"
+        },
+        {
+          "jp": "こんしゅう",
+          "romaji": "konshuu",
+          "pt": "esta semana"
+        },
+        {
+          "jp": "いま",
+          "romaji": "ima",
+          "pt": "agora"
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-2",
+      "kind": "conceito",
+      "title": "Verbos Fundamentais de Rotina e Sono",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おきます (okimasu / おきる — Grupo 2 Ichidan) = acordar / levantar-se",
+            "ねます (nemasu / ねる — Grupo 2 Ichidan) = dormir / ir para a cama",
+            "あいます (aimasu / あう — Grupo 1 Godan) = encontrar (pessoas) (A pessoa com quem você se encontra recebe a partícula と / com: ともだち と あいます tomodachi to aimasu = encontro com um amigo)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-3",
+      "kind": "tabela",
+      "title": "A Escala dos Advérbios de Frequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os advérbios de frequência posicionam-se naturalmente antes do verbo na oração:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Advérbio",
+            "Romaji",
+            "Nível de Frequência",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "いつも",
+              "itsumo",
+              "Sempre (100%)",
+              "わたし は いつも 6じ に おきます。 (Sempre acordo às 6h)."
+            ],
+            [
+              "たいてい",
+              "taitei",
+              "Geralmente (~80%)",
+              "たいてい うち で ごはん を たべます。 (Geralmente como em casa)."
+            ],
+            [
+              "よく",
+              "yoku",
+              "Frequentemente (~60-70%)",
+              "よく コーヒー を のみます。 (Bebo café com frequência)."
+            ],
+            [
+              "ときどき",
+              "tokidoki",
+              "Às vezes (~30-50%)",
+              "ときどき カフェ へ いきます。 (Às vezes vou à cafeteria)."
+            ],
+            [
+              "あまり",
+              "amari",
+              "Raramente / Pouco (~10-20%)",
+              "おさけ は あまり のみません。 ⚠️ (Exige verbo no negativo)."
+            ],
+            [
+              "ぜんぜん",
+              "zenzen",
+              "Nunca / De modo algum (0%)",
+              "テレビ は ぜんぜん みません。 ⚠️ (Exige verbo no negativo)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-4",
+      "kind": "conceito",
+      "title": "Perguntando sobre Horários de Rotina",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "まいあさ なんじ に おきます か。 Maiasa nanji ni okimasu ka. ➔ A que horas você acorda todas as manhãs?",
+            "まいばん なんじ に ねます か。 Maiban nanji ni nemasu ka. ➔ A que horas você vai dormir todas as noites?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-5",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おきます (okimasu) = acordar",
+            "ねます (nemasu) = dormir",
+            "まいあさ (maiasa) = todas as manhãs",
+            "まいばん (maiban) = todas as noites",
+            "ともだち (tomodachi) = amigo(a)",
+            "コーヒー (koohii) = café"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Rotina"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— ラファエルさん、まいあさ なんじ に おきます か。 (Rafaeru-san, maiasa nanji ni okimasu ka. — Rafael, a que horas você acorda todas as manhãs?)",
+            "— わたし は いつも 6じ はん に おきます。たなかさん は？ (Watashi wa itsumo rokuji han ni okimasu. Tanaka-san wa? — Eu sempre acordo às 6h30. E você, Sr. Tanaka?)",
+            "— わたし は たいてい 7じ に おきます。よる は あまり テレビ を みません。 (Watashi wa taitei shichiji ni okimasu. Yoru wa amari terebi o mimasen. — Eu geralmente acordo às 7h. À noite, raramente assisto à TV.)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "おきます",
+          "romaji": "okimasu",
+          "pt": "acordar"
+        },
+        {
+          "jp": "ねます",
+          "romaji": "nemasu",
+          "pt": "dormir"
+        },
+        {
+          "jp": "まいあさ",
+          "romaji": "maiasa",
+          "pt": "todas as manhãs"
+        },
+        {
+          "jp": "まいばん",
+          "romaji": "maiban",
+          "pt": "todas as noites"
+        },
+        {
+          "jp": "ともだち",
+          "romaji": "tomodachi",
+          "pt": "amigo(a)"
+        },
+        {
+          "jp": "コーヒー",
+          "romaji": "koohii",
+          "pt": "café"
+        },
+        {
+          "jp": "— ラファエルさん、まいあさ なんじ に おきます か。",
+          "romaji": "Rafaeru",
+          "pt": "san, maiasa nanji ni okimasu ka. — Rafael, a que horas você acorda todas as manhãs?"
+        },
+        {
+          "jp": "— わたし は いつも 6じ はん に おきます。たなかさん は？",
+          "romaji": "Watashi wa itsumo rokuji han ni okimasu. Tanaka",
+          "pt": "san wa? — Eu sempre acordo às 6h30. E você, Sr. Tanaka?"
+        }
+      ]
+    },
+    {
+      "id": "aula-26-sec-6",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Fenômeno do Inemuri (居眠り - Cochilar com Dignidade)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao entrar nos vagões de trem ou metrô no Japão, você notará uma cena onipresente: grande parte dos passageiros dorme sentada ou até em pé segurando os apoios suspensos."
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. A Filosofia do Inemuri: O termo é composto por I (居 - estar presente fisicamente) e Nemuri (眠り - dormir). No Japão o Inemuri é socialmente compreendido como um atestado de dedicação e empenho: a pessoa trabalhou ou estudou tanto até o esgotamento que adormeceu momentaneamente sem abandonar seu posto.",
+            "2. A Confiança no Espaço Público: Passageiros adormecem profundamente com smartphones nas mãos ou bolsas abertas sobre o colo sem receio de furto, acordando no segundo em que o trem se aproxima da sua estação de destino."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-26-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l26-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "きのう",
+        "promptRomaji": "kinou",
+        "options": [
+          "todos os dias",
+          "ontem",
+          "amanhã",
+          "todas as manhãs"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! きのう (kinou) corresponde a \"ontem\".",
+        "feedbackWrong": "Quase! きのう (kinou) significa \"ontem\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-26-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l26-q2",
+        "question": "Como se escreve em japonês: \"todos os dias\"?",
+        "options": [
+          "まいばん",
+          "ねます",
+          "まいにち",
+          "きのう"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"todos os dias\" se escreve まいにち (mainichi).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"todos os dias\" é まいにち (mainichi)."
+      }
+    },
+    {
+      "id": "aula-26-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l26-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "あした",
+        "options": [
+          "maiban",
+          "nemasu / ねる — Grupo 2 Ichidan",
+          "tokidoki",
+          "ashita"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! あした se lê \"ashita\" (amanhã).",
+        "feedbackWrong": "Atenção à leitura: あした se pronuncia \"ashita\" (amanhã)."
+      }
+    },
+    {
+      "id": "aula-26-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l26-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いま",
+        "promptRomaji": "ima",
+        "options": [
+          "agora",
+          "esta semana",
+          "todos os dias",
+          "san, maiasa nanji ni okimasu ka. — Rafael, a que horas você acorda todas as man…"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! いま (ima) corresponde a \"agora\".",
+        "feedbackWrong": "Quase! いま (ima) significa \"agora\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-26-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 26 e adicionou 17 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "きょう",
+          "romaji": "kyou",
+          "pt": "hoje"
+        },
+        {
+          "jp": "あした",
+          "romaji": "ashita",
+          "pt": "amanhã"
+        },
+        {
+          "jp": "きのう",
+          "romaji": "kinou",
+          "pt": "ontem"
+        },
+        {
+          "jp": "まいにち",
+          "romaji": "mainichi",
+          "pt": "todos os dias"
+        },
+        {
+          "jp": "まいあさ",
+          "romaji": "maiasa",
+          "pt": "todas as manhãs"
+        },
+        {
+          "jp": "まいばん",
+          "romaji": "maiban",
+          "pt": "todas as noites"
+        },
+        {
+          "jp": "こんしゅう",
+          "romaji": "konshuu",
+          "pt": "esta semana"
+        },
+        {
+          "jp": "いま",
+          "romaji": "ima",
+          "pt": "agora"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "USA-SE に Obrigatoriamente: Tempos Numéricos Pontuais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando a expressão de tempo contém um número específico ou data fixa no calendário (horas, minutos, dias do mês, meses específicos, anos):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "7じ に おきます。 (Shichiji ni okimasu.) ➔ Acordo às 7h.",
+            "10がつ 25にち に にほん へ いきます。 (Juugatsu nijuugonichi ni Nihon e ikimasu.) ➔ Vou ao Japão no dia 25 de outubro.",
+            "Nota: Para os dias da semana (ex.: Nichiyoubi / Domingo), o uso de に é opcional/comum (Nichiyoubi ni)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NUNCA SE USA に: Palavras de Tempo Relativo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o termo temporal depende do momento presente da fala (tempo relativo), não se coloca partícula に:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "きょう (kyou = hoje)",
+            "あした (ashita = amanhã)",
+            "きのう (kinou = ontem)",
+            "まいにち (mainichi = todos os dias)",
+            "まいあさ (maiasa = todas as manhãs)",
+            "まいばん (maiban = todas as noites)",
+            "こんしゅう (konshuu = esta semana)",
+            "いま (ima = agora)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo de correção de uso:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "❌ Kyou ni benkyou shimasu. (Incorreto!)",
+            "⭕ きょう べんきょう します。 (Kyou benkyou shimasu. ➔ Estudo hoje.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbos Fundamentais de Rotina e Sono",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おきます (okimasu / おきる — Grupo 2 Ichidan) = acordar / levantar-se",
+            "ねます (nemasu / ねる — Grupo 2 Ichidan) = dormir / ir para a cama",
+            "あいます (aimasu / あう — Grupo 1 Godan) = encontrar (pessoas) (A pessoa com quem você se encontra recebe a partícula と / com: ともだち と あいます tomodachi to aimasu = encontro com um amigo)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Escala dos Advérbios de Frequência",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os advérbios de frequência posicionam-se naturalmente antes do verbo na oração:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Advérbio",
+            "Romaji",
+            "Nível de Frequência",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "いつも",
+              "itsumo",
+              "Sempre (100%)",
+              "わたし は いつも 6じ に おきます。 (Sempre acordo às 6h)."
+            ],
+            [
+              "たいてい",
+              "taitei",
+              "Geralmente (~80%)",
+              "たいてい うち で ごはん を たべます。 (Geralmente como em casa)."
+            ],
+            [
+              "よく",
+              "yoku",
+              "Frequentemente (~60-70%)",
+              "よく コーヒー を のみます。 (Bebo café com frequência)."
+            ],
+            [
+              "ときどき",
+              "tokidoki",
+              "Às vezes (~30-50%)",
+              "ときどき カフェ へ いきます。 (Às vezes vou à cafeteria)."
+            ],
+            [
+              "あまり",
+              "amari",
+              "Raramente / Pouco (~10-20%)",
+              "おさけ は あまり のみません。 ⚠️ (Exige verbo no negativo)."
+            ],
+            [
+              "ぜんぜん",
+              "zenzen",
+              "Nunca / De modo algum (0%)",
+              "テレビ は ぜんぜん みません。 ⚠️ (Exige verbo no negativo)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Perguntando sobre Horários de Rotina",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "まいあさ なんじ に おきます か。 Maiasa nanji ni okimasu ka. ➔ A que horas você acorda todas as manhãs?",
+            "まいばん なんじ に ねます か。 Maiban nanji ni nemasu ka. ➔ A que horas você vai dormir todas as noites?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "おきます (okimasu) = acordar",
+            "ねます (nemasu) = dormir",
+            "まいあさ (maiasa) = todas as manhãs",
+            "まいばん (maiban) = todas as noites",
+            "ともだち (tomodachi) = amigo(a)",
+            "コーヒー (koohii) = café"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Rotina"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— ラファエルさん、まいあさ なんじ に おきます か。 (Rafaeru-san, maiasa nanji ni okimasu ka. — Rafael, a que horas você acorda todas as manhãs?)",
+            "— わたし は いつも 6じ はん に おきます。たなかさん は？ (Watashi wa itsumo rokuji han ni okimasu. Tanaka-san wa? — Eu sempre acordo às 6h30. E você, Sr. Tanaka?)",
+            "— わたし は たいてい 7じ に おきます。よる は あまり テレビ を みません。 (Watashi wa taitei shichiji ni okimasu. Yoru wa amari terebi o mimasen. — Eu geralmente acordo às 7h. À noite, raramente assisto à TV.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Fenômeno do Inemuri (居眠り - Cochilar com Dignidade)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao entrar nos vagões de trem ou metrô no Japão, você notará uma cena onipresente: grande parte dos passageiros dorme sentada ou até em pé segurando os apoios suspensos."
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. A Filosofia do Inemuri: O termo é composto por I (居 - estar presente fisicamente) e Nemuri (眠り - dormir). No Japão o Inemuri é socialmente compreendido como um atestado de dedicação e empenho: a pessoa trabalhou ou estudou tanto até o esgotamento que adormeceu momentaneamente sem abandonar seu posto.",
+            "2. A Confiança no Espaço Público: Passageiros adormecem profundamente com smartphones nas mãos ou bolsas abertas sobre o colo sem receio de furto, acordando no segundo em que o trem se aproxima da sua estação de destino."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "1. Partícula に (Sim ou Não?): Identifique se a frase deve levar に ou nenhuma partícula (∅) no espaço sublinhado:",
+            "あした _ ともだち と あいます。 (Amanhã encontro um amigo.)",
+            "まいばん 11じ _ ねます。 (Durmo às 23h todas as noites.)",
+            "まいにち _ 日本語 を べんきょう します。 (Estudo japonês todos os dias.)",
+            "2. Construção com Advérbios de Frequência: Escreva em japonês:",
+            "\"Eu sempre bebo água\" .",
+            "\"Raramente bebo cerveja / bebida alcoólica\" .",
+            "3. Pergunta e Resposta Pessoal: Como você responde à pergunta \"Maiasa nanji ni okimasu ka\" informando o horário em que você costuma acordar? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

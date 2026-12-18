@@ -1,0 +1,830 @@
+{
+  "id": 39,
+  "slug": "aula-39",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Espaço Urbano e Lugares (国, 社, 校, 店, 駅, 道) & O Mapa da Cidade em Kanjis",
+  "summary": "Ao caminhar pelas ruas do Japão, você se deparará constantemente com placas de trânsito, fachadas de comércios, mapas de estações e santuários. Hoje aprenderemos os 6 Kanjis urban…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "国",
+      "romaji": "kuni",
+      "pt": "País / Terra natal"
+    },
+    {
+      "jp": "外国",
+      "romaji": "gaikoku",
+      "pt": "País estrangeiro / Exterior (Fora 外 + País 国)"
+    },
+    {
+      "jp": "外国人",
+      "romaji": "gaikokujin",
+      "pt": "Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)"
+    },
+    {
+      "jp": "中国",
+      "romaji": "Chuugoku",
+      "pt": "China (Meio 中 + País 国)"
+    },
+    {
+      "jp": "国際",
+      "romaji": "kokusai",
+      "pt": "Internacional (ex.: 国際空港 kokusai kuukou = aeroporto internacional)"
+    },
+    {
+      "jp": "会社",
+      "romaji": "kaisha",
+      "pt": "Empresa / Companhia"
+    },
+    {
+      "jp": "会社員",
+      "romaji": "kaishain",
+      "pt": "Funcionário de empresa"
+    },
+    {
+      "jp": "社長",
+      "romaji": "shachou",
+      "pt": "Presidente da empresa (Empresa 社 + Líder 長)"
+    },
+    {
+      "jp": "神社",
+      "romaji": "jinja",
+      "pt": "Santuário Xintoísta (Deus 神 + Altar/Santuário 社)"
+    },
+    {
+      "jp": "社会",
+      "romaji": "shakai",
+      "pt": "Sociedade"
+    },
+    {
+      "jp": "学校",
+      "romaji": "gakkou",
+      "pt": "Escola"
+    },
+    {
+      "jp": "小学校",
+      "romaji": "shougakkou",
+      "pt": "Escola primária / Ensino fundamental I"
+    },
+    {
+      "jp": "中学校",
+      "romaji": "chuugakkou",
+      "pt": "Escola de ensino fundamental II"
+    },
+    {
+      "jp": "高校",
+      "romaji": "koukou",
+      "pt": "Ensino médio (Alto 高 + Escola 校)"
+    },
+    {
+      "jp": "校長",
+      "romaji": "kouchou",
+      "pt": "Diretor(a) da escola"
+    },
+    {
+      "jp": "店 / お店",
+      "romaji": "mise / omise",
+      "pt": "Loja / Comércio"
+    },
+    {
+      "jp": "店員",
+      "romaji": "ten'in",
+      "pt": "Atendente / Funcionário de loja (Loja 店 + Membro 員)"
+    },
+    {
+      "jp": "書店",
+      "romaji": "shoten",
+      "pt": "Livraria (Escrita/Livro 書 + Loja 店)"
+    },
+    {
+      "jp": "喫茶店",
+      "romaji": "kissaten",
+      "pt": "Cafeteria tradicional japonesa"
+    },
+    {
+      "jp": "飲食店",
+      "romaji": "inshokuten",
+      "pt": "Restaurante / Estabelecimento de comidas e bebidas"
+    },
+    {
+      "jp": "駅",
+      "romaji": "eki",
+      "pt": "Estação de trem / metrô"
+    },
+    {
+      "jp": "駅前",
+      "romaji": "ekimae",
+      "pt": "Área em frente à estação (Estação 駅 + Frente 前)"
+    },
+    {
+      "jp": "東京駅",
+      "romaji": "Toukyou-eki",
+      "pt": "Estação de Tóquio"
+    },
+    {
+      "jp": "駅長",
+      "romaji": "ekichou",
+      "pt": "Chefe da estação"
+    },
+    {
+      "jp": "駅員",
+      "romaji": "ekiin",
+      "pt": "Funcionário da estação"
+    },
+    {
+      "jp": "道",
+      "romaji": "michi",
+      "pt": "Rua / Caminho / Estrada"
+    },
+    {
+      "jp": "水道",
+      "romaji": "suidou",
+      "pt": "Água encanada / Abastecimento de água"
+    },
+    {
+      "jp": "柔道",
+      "romaji": "juudou",
+      "pt": "Judô (literalmente \"O Caminho da Suavidade\")"
+    },
+    {
+      "jp": "剣道",
+      "romaji": "kendou",
+      "pt": "Kendô (literalmente \"O Caminho da Espada\")"
+    },
+    {
+      "jp": "茶道",
+      "romaji": "sadou / chadou",
+      "pt": "Cerimônia do Chá (literalmente \"O Caminho do Chá\")"
+    },
+    {
+      "jp": "北海道",
+      "romaji": "Hokkaidou",
+      "pt": "Hokkaido (Circuito do Mar do Norte)"
+    },
+    {
+      "jp": "出口",
+      "romaji": "Deguchi",
+      "pt": "Saída principal ou secundária de estações, metrôs e edifícios."
+    },
+    {
+      "jp": "入口",
+      "romaji": "Iriguchi",
+      "pt": "Entrada de estabelecimentos, parques e instalações."
+    },
+    {
+      "jp": "会社 / 銀行",
+      "romaji": "Kaisha / Ginkou",
+      "pt": "Indicação de edifícios corporativos e agências bancárias."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-39-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Espaço Urbano e Lugares (国, 社, 校, 店, 駅, 道) & O Mapa da Cidade em Kanjis",
+      "lead": "Ao caminhar pelas ruas do Japão, você se deparará constantemente com placas de trânsito, fachadas de comércios, mapas de estações e santuários. Hoje aprenderemos os 6 Kanjis urbanos fundamentais do nível N5 que permitem ler e compreender o…",
+      "previewItems": [
+        {
+          "jp": "国",
+          "romaji": "kuni",
+          "pt": "País / Terra natal"
+        },
+        {
+          "jp": "外国",
+          "romaji": "gaikoku",
+          "pt": "País estrangeiro / Exterior (Fora 外 + País 国)"
+        },
+        {
+          "jp": "外国人",
+          "romaji": "gaikokujin",
+          "pt": "Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)"
+        },
+        {
+          "jp": "中国",
+          "romaji": "Chuugoku",
+          "pt": "China (Meio 中 + País 国)"
+        },
+        {
+          "jp": "国際",
+          "romaji": "kokusai",
+          "pt": "Internacional (ex.: 国際空港 kokusai kuukou = aeroporto internacional)"
+        },
+        {
+          "jp": "会社",
+          "romaji": "kaisha",
+          "pt": "Empresa / Companhia"
+        }
+      ]
+    },
+    {
+      "id": "aula-39-sec-0",
+      "kind": "conceito",
+      "title": "Os 6 Kanjis Urbanos Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "国 (País / Nação)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um território cercado por fronteiras (口) protegendo uma joia ou tesouro real (玉) em seu interior.",
+            "Número de Traços: 8 traços (⚠️ Regra da moldura: desenha-se a borda esquerda e superior ➔ preenche-se o interior 玉 ➔ fecha-se o traço inferior da base por último).",
+            "Leitura On'yomi: KOKU",
+            "Leitura Kun'yomi: kuni",
+            "Vocabulário Prático:",
+            "国 (kuni) = País / Terra natal",
+            "外国 (gaikoku) = País estrangeiro / Exterior (Fora 外 + País 国)",
+            "外国人 (gaikokujin) = Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)",
+            "中国 (Chuugoku) = China (Meio 中 + País 国)",
+            "国際 (kokusai) = Internacional (ex.: 国際空港 kokusai kuukou = aeroporto internacional)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "社 (Empresa / Sociedade / Santuário Xintoísta)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Combina o radical de altar sagrado (示 / 礻) à esquerda com o Kanji de terra (土) à direita. Originalmente designava o altar comunitário da vila; no Japão moderno, evoluiu para designar também a comunidade empresarial e a sociedade.",
+            "Número de Traços: 7 traços (4 traços do radical esquerdo 礻 ➔ 3 traços de 土 à direita).",
+            "Leitura On'yomi: SHA",
+            "Leitura Kun'yomi: yashiro",
+            "Vocabulário Prático:",
+            "会社 (kaisha) = Empresa / Companhia",
+            "会社員 (kaishain) = Funcionário de empresa",
+            "社長 (shachou) = Presidente da empresa (Empresa 社 + Líder 長)",
+            "神社 (jinja) = Santuário Xintoísta (Deus 神 + Altar/Santuário 社)",
+            "社会 (shakai) = Sociedade"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "校 (Escola / Instituição de Ensino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Radical de árvore/madeira (木) à esquerda combinado com o elemento de cruzamento/encontro (交) à direita, remetendo às antigas edificações de madeira onde mestres e alunos se cruzavam para estudar.",
+            "Número de Traços: 10 traços (4 traços de 木 ➔ 6 traços de 交).",
+            "Leitura On'yomi: KOU",
+            "Leitura Kun'yomi: (sem leitura Kun comum no N5)",
+            "Vocabulário Prático:",
+            "学校 (gakkou) = Escola",
+            "小学校 (shougakkou) = Escola primária / Ensino fundamental I",
+            "中学校 (chuugakkou) = Escola de ensino fundamental II",
+            "高校 (koukou) = Ensino médio (Alto 高 + Escola 校)",
+            "校長 (kouchou) = Diretor(a) da escola"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "店 (Loja / Estabelecimento Comercial)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Um telhado/abrigo aberto (广) sob o qual se expõem e vendem mercadorias (占).",
+            "Número de Traços: 8 traços (ponto superior, traço horizontal e descida curva esquerda ➔ elementos internos abaixo).",
+            "Leitura On'yomi: TEN",
+            "Leitura Kun'yomi: mise",
+            "Vocabulário Prático:",
+            "店 / お店 (mise / omise) = Loja / Comércio",
+            "店員 (ten'in) = Atendente / Funcionário de loja (Loja 店 + Membro 員)",
+            "書店 (shoten) = Livraria (Escrita/Livro 書 + Loja 店)",
+            "喫茶店 (kissaten) = Cafeteria tradicional japonesa",
+            "飲食店 (inshokuten) = Restaurante / Estabelecimento de comidas e bebidas"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "駅 (Estação de Trem / Metrô)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Composto pelo radical de cavalo (馬) à esquerda e o elemento de posta/parada (尺) à direita. Na antiguidade, as estações eram postos de parada para troca de cavalos dos mensageiros imperiais; na era moderna, o termo passou a designar estações ferroviárias.",
+            "Número de Traços: 14 traços (10 traços do cavalo 馬 à esquerda ➔ 4 traços de 尺 à direita).",
+            "Leitura On'yomi: EKI",
+            "Leitura Kun'yomi: (sem leitura Kun)",
+            "Vocabulário Prático:",
+            "駅 (eki) = Estação de trem / metrô",
+            "駅前 (ekimae) = Área em frente à estação (Estação 駅 + Frente 前)",
+            "東京駅 (Toukyou-eki) = Estação de Tóquio",
+            "駅長 (ekichou) = Chefe da estação",
+            "駅員 (ekiin) = Funcionário da estação"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "道 (Caminho / Rua / Estrada / \"O Caminho\" Filosófico)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Cabeça humana (首) combinada com o radical de movimento/caminhar (辶), expressando a direção que alguém segue ao caminhar por uma via. Além de ruas físicas, designa disciplinas tradicionais de aperfeiçoamento (\"o Caminho / Do\").",
+            "Número de Traços: 12 traços (9 traços de 首 primeiro ➔ 3 traços do radical de caminhada 辶 por último, envolvendo a base).",
+            "Leitura On'yomi: DOU, TOU",
+            "Leitura Kun'yomi: michi",
+            "Vocabulário Prático:",
+            "道 (michi) = Rua / Caminho / Estrada",
+            "水道 (suidou) = Água encanada / Abastecimento de água",
+            "柔道 (juudou) = Judô (literalmente \"O Caminho da Suavidade\")",
+            "剣道 (kendou) = Kendô (literalmente \"O Caminho da Espada\")",
+            "茶道 (sadou / chadou) = Cerimônia do Chá (literalmente \"O Caminho do Chá\")",
+            "北海道 (Hokkaidou) = Hokkaido (Circuito do Mar do Norte)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-39-sec-1",
+      "kind": "tabela",
+      "title": "O Mapa da Cidade em Kanjis: Leitura Rápida de Placas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao caminhar por bairros japoneses, esses ideogramas combinam-se em placas de orientação essenciais:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Termo em Kanji",
+            "Leitura (Romaji)",
+            "Significado e Aplicação Urbana"
+          ],
+          "rows": [
+            [
+              "駅前",
+              "Ekimae",
+              "Zona comercial/praça localizada imediatamente em frente à estação."
+            ],
+            [
+              "出口",
+              "Deguchi",
+              "Saída principal ou secundária de estações, metrôs e edifícios."
+            ],
+            [
+              "入口",
+              "Iriguchi",
+              "Entrada de estabelecimentos, parques e instalações."
+            ],
+            [
+              "会社 / 銀行",
+              "Kaisha / Ginkou",
+              "Indicação de edifícios corporativos e agências bancárias."
+            ],
+            [
+              "神社",
+              "Jinja",
+              "Localização de santuários xintoístas no mapa do bairro."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-39-sec-2",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo Urbano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "東京駅 の 駅前 に 大きな 店 が あります。 Toukyou-eki no ekimae ni ookina mise ga arimasu. ➔ Em frente à Estação de Tóquio há uma loja grande.",
+            "父 は 会社員 で、毎日 電車 で 会社 へ 行きます。 Chichi wa kaishain de, mainichi densha de kaisha e ikimasu. ➔ Meu pai é funcionário de empresa e vai trabalhar todos os dias de trem.",
+            "あの 神社 へ 行く 道 は どれ です か。 Ano jinja e iku michi wa dore desu ka. ➔ Qual é o caminho que vai para aquele santuário?",
+            "店員さん、これ を ください。 Ten'in-san, kore o kudasai. ➔ Com licença (atendente), vou querer isto, por favor.",
+            "外国 から 来ました。 Gaikoku kara kimashita. ➔ Vim do exterior (de outro país)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-39-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: Santuários (Jinja 神社) vs. Templos (Otera お寺) & A Etiqueta do Torii (鳥居)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, o Xintoísmo e o Budismo coexistem harmoniosamente, mas cada espaço sagrado possui arquitetura e etiquetas próprias que todo viajante deve conhecer:"
+        },
+        {
+          "type": "subheading",
+          "text": "Santuários Xintoístas (Jinja - 神社)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como identificar: Possuem na entrada o icônico portal Torii (鳥居) (geralmente vermelho-alaranjado ou de madeira/pedra).",
+            "Etiqueta de entrada: Ao cruzar o Torii, faça uma leve reverência antes de passar e caminhe pelas laterais da trilha (nunca pelo centro exato, chamado Seichuu, que é reservado à passagem das divindades Kami).",
+            "Ritual no altar (Nirei Nihakushu Ichirei): Jogue uma moeda na caixa de oferendas (a moeda de 5 ienes, Go-en, é tradicional por soar igual a \"bom destino/vínculo\"), toque o sino se houver, faça 2 reverências profundas, bata 2 palmas firmes, faça seu pedido ou agradecimento em silêncio e finalize com 1 reverência."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Templos Budistas (Otera - お寺)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como identificar: Possuem grandes portões de madeira (Sanmon), estátuas guardiãs, pagodes e um grande queimador de incenso (Jokoro) no pátio.",
+            "Diferença crucial no altar: Em templos budistas, NUNCA se batem palmas! Basta jogar a moeda, unir as mãos em silêncio diante do peito, fazer sua prece mental e encerrar com uma reverência tranquila."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-39-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l39-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "東京駅",
+        "promptRomaji": "Toukyou-eki",
+        "options": [
+          "Estação de Tóquio",
+          "Kendô (literalmente \"O Caminho da Espada\")",
+          "País estrangeiro / Exterior (Fora 外 + País 国)",
+          "Área em frente à estação (Estação 駅 + Frente 前)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 東京駅 (Toukyou-eki) corresponde a \"Estação de Tóquio\".",
+        "feedbackWrong": "Quase! 東京駅 (Toukyou-eki) significa \"Estação de Tóquio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-39-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l39-q2",
+        "question": "Como se escreve em japonês: \"Indicação de edifícios corporativos e agências bancárias.\"?",
+        "options": [
+          "国際",
+          "会社",
+          "外国人",
+          "会社 / 銀行"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Indicação de edifícios corporativos e agências bancárias.\" se escreve 会社 / 銀行 (Kaisha / Ginkou).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Indicação de edifícios corporativos e agências bancárias.\" é 会社 / 銀行 (Kaisha / Ginkou)."
+      }
+    },
+    {
+      "id": "aula-39-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l39-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "入口",
+        "options": [
+          "michi",
+          "kokusai",
+          "Iriguchi",
+          "jinja"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 入口 se lê \"Iriguchi\" (Entrada de estabelecimentos, parques e instalações.).",
+        "feedbackWrong": "Atenção à leitura: 入口 se pronuncia \"Iriguchi\" (Entrada de estabelecimentos, parques e instalações.)."
+      }
+    },
+    {
+      "id": "aula-39-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l39-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "会社",
+        "promptRomaji": "kaisha",
+        "options": [
+          "Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)",
+          "China (Meio 中 + País 国)",
+          "Área em frente à estação (Estação 駅 + Frente 前)",
+          "Empresa / Companhia"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 会社 (kaisha) corresponde a \"Empresa / Companhia\".",
+        "feedbackWrong": "Quase! 会社 (kaisha) significa \"Empresa / Companhia\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-39-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 39 e adicionou 34 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "国",
+          "romaji": "kuni",
+          "pt": "País / Terra natal"
+        },
+        {
+          "jp": "外国",
+          "romaji": "gaikoku",
+          "pt": "País estrangeiro / Exterior (Fora 外 + País 国)"
+        },
+        {
+          "jp": "外国人",
+          "romaji": "gaikokujin",
+          "pt": "Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)"
+        },
+        {
+          "jp": "中国",
+          "romaji": "Chuugoku",
+          "pt": "China (Meio 中 + País 国)"
+        },
+        {
+          "jp": "国際",
+          "romaji": "kokusai",
+          "pt": "Internacional (ex.: 国際空港 kokusai kuukou = aeroporto internacional)"
+        },
+        {
+          "jp": "会社",
+          "romaji": "kaisha",
+          "pt": "Empresa / Companhia"
+        },
+        {
+          "jp": "会社員",
+          "romaji": "kaishain",
+          "pt": "Funcionário de empresa"
+        },
+        {
+          "jp": "社長",
+          "romaji": "shachou",
+          "pt": "Presidente da empresa (Empresa 社 + Líder 長)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 6 Kanjis Urbanos Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "国 (País / Nação)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um território cercado por fronteiras (口) protegendo uma joia ou tesouro real (玉) em seu interior.",
+            "Número de Traços: 8 traços (⚠️ Regra da moldura: desenha-se a borda esquerda e superior ➔ preenche-se o interior 玉 ➔ fecha-se o traço inferior da base por último).",
+            "Leitura On'yomi: KOKU",
+            "Leitura Kun'yomi: kuni",
+            "Vocabulário Prático:",
+            "国 (kuni) = País / Terra natal",
+            "外国 (gaikoku) = País estrangeiro / Exterior (Fora 外 + País 国)",
+            "外国人 (gaikokujin) = Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)",
+            "中国 (Chuugoku) = China (Meio 中 + País 国)",
+            "国際 (kokusai) = Internacional (ex.: 国際空港 kokusai kuukou = aeroporto internacional)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "社 (Empresa / Sociedade / Santuário Xintoísta)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Combina o radical de altar sagrado (示 / 礻) à esquerda com o Kanji de terra (土) à direita. Originalmente designava o altar comunitário da vila; no Japão moderno, evoluiu para designar também a comunidade empresarial e a sociedade.",
+            "Número de Traços: 7 traços (4 traços do radical esquerdo 礻 ➔ 3 traços de 土 à direita).",
+            "Leitura On'yomi: SHA",
+            "Leitura Kun'yomi: yashiro",
+            "Vocabulário Prático:",
+            "会社 (kaisha) = Empresa / Companhia",
+            "会社員 (kaishain) = Funcionário de empresa",
+            "社長 (shachou) = Presidente da empresa (Empresa 社 + Líder 長)",
+            "神社 (jinja) = Santuário Xintoísta (Deus 神 + Altar/Santuário 社)",
+            "社会 (shakai) = Sociedade"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "校 (Escola / Instituição de Ensino)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Radical de árvore/madeira (木) à esquerda combinado com o elemento de cruzamento/encontro (交) à direita, remetendo às antigas edificações de madeira onde mestres e alunos se cruzavam para estudar.",
+            "Número de Traços: 10 traços (4 traços de 木 ➔ 6 traços de 交).",
+            "Leitura On'yomi: KOU",
+            "Leitura Kun'yomi: (sem leitura Kun comum no N5)",
+            "Vocabulário Prático:",
+            "学校 (gakkou) = Escola",
+            "小学校 (shougakkou) = Escola primária / Ensino fundamental I",
+            "中学校 (chuugakkou) = Escola de ensino fundamental II",
+            "高校 (koukou) = Ensino médio (Alto 高 + Escola 校)",
+            "校長 (kouchou) = Diretor(a) da escola"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "店 (Loja / Estabelecimento Comercial)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Um telhado/abrigo aberto (广) sob o qual se expõem e vendem mercadorias (占).",
+            "Número de Traços: 8 traços (ponto superior, traço horizontal e descida curva esquerda ➔ elementos internos abaixo).",
+            "Leitura On'yomi: TEN",
+            "Leitura Kun'yomi: mise",
+            "Vocabulário Prático:",
+            "店 / お店 (mise / omise) = Loja / Comércio",
+            "店員 (ten'in) = Atendente / Funcionário de loja (Loja 店 + Membro 員)",
+            "書店 (shoten) = Livraria (Escrita/Livro 書 + Loja 店)",
+            "喫茶店 (kissaten) = Cafeteria tradicional japonesa",
+            "飲食店 (inshokuten) = Restaurante / Estabelecimento de comidas e bebidas"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "駅 (Estação de Trem / Metrô)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Composto pelo radical de cavalo (馬) à esquerda e o elemento de posta/parada (尺) à direita. Na antiguidade, as estações eram postos de parada para troca de cavalos dos mensageiros imperiais; na era moderna, o termo passou a designar estações ferroviárias.",
+            "Número de Traços: 14 traços (10 traços do cavalo 馬 à esquerda ➔ 4 traços de 尺 à direita).",
+            "Leitura On'yomi: EKI",
+            "Leitura Kun'yomi: (sem leitura Kun)",
+            "Vocabulário Prático:",
+            "駅 (eki) = Estação de trem / metrô",
+            "駅前 (ekimae) = Área em frente à estação (Estação 駅 + Frente 前)",
+            "東京駅 (Toukyou-eki) = Estação de Tóquio",
+            "駅長 (ekichou) = Chefe da estação",
+            "駅員 (ekiin) = Funcionário da estação"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "道 (Caminho / Rua / Estrada / \"O Caminho\" Filosófico)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica: Cabeça humana (首) combinada com o radical de movimento/caminhar (辶), expressando a direção que alguém segue ao caminhar por uma via. Além de ruas físicas, designa disciplinas tradicionais de aperfeiçoamento (\"o Caminho / Do\").",
+            "Número de Traços: 12 traços (9 traços de 首 primeiro ➔ 3 traços do radical de caminhada 辶 por último, envolvendo a base).",
+            "Leitura On'yomi: DOU, TOU",
+            "Leitura Kun'yomi: michi",
+            "Vocabulário Prático:",
+            "道 (michi) = Rua / Caminho / Estrada",
+            "水道 (suidou) = Água encanada / Abastecimento de água",
+            "柔道 (juudou) = Judô (literalmente \"O Caminho da Suavidade\")",
+            "剣道 (kendou) = Kendô (literalmente \"O Caminho da Espada\")",
+            "茶道 (sadou / chadou) = Cerimônia do Chá (literalmente \"O Caminho do Chá\")",
+            "北海道 (Hokkaidou) = Hokkaido (Circuito do Mar do Norte)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Mapa da Cidade em Kanjis: Leitura Rápida de Placas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao caminhar por bairros japoneses, esses ideogramas combinam-se em placas de orientação essenciais:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Termo em Kanji",
+            "Leitura (Romaji)",
+            "Significado e Aplicação Urbana"
+          ],
+          "rows": [
+            [
+              "駅前",
+              "Ekimae",
+              "Zona comercial/praça localizada imediatamente em frente à estação."
+            ],
+            [
+              "出口",
+              "Deguchi",
+              "Saída principal ou secundária de estações, metrôs e edifícios."
+            ],
+            [
+              "入口",
+              "Iriguchi",
+              "Entrada de estabelecimentos, parques e instalações."
+            ],
+            [
+              "会社 / 銀行",
+              "Kaisha / Ginkou",
+              "Indicação de edifícios corporativos e agências bancárias."
+            ],
+            [
+              "神社",
+              "Jinja",
+              "Localização de santuários xintoístas no mapa do bairro."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo Urbano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "東京駅 の 駅前 に 大きな 店 が あります。 Toukyou-eki no ekimae ni ookina mise ga arimasu. ➔ Em frente à Estação de Tóquio há uma loja grande.",
+            "父 は 会社員 で、毎日 電車 で 会社 へ 行きます。 Chichi wa kaishain de, mainichi densha de kaisha e ikimasu. ➔ Meu pai é funcionário de empresa e vai trabalhar todos os dias de trem.",
+            "あの 神社 へ 行く 道 は どれ です か。 Ano jinja e iku michi wa dore desu ka. ➔ Qual é o caminho que vai para aquele santuário?",
+            "店員さん、これ を ください。 Ten'in-san, kore o kudasai. ➔ Com licença (atendente), vou querer isto, por favor.",
+            "外国 から 来ました。 Gaikoku kara kimashita. ➔ Vim do exterior (de outro país)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: Santuários (Jinja 神社) vs. Templos (Otera お寺) & A Etiqueta do Torii (鳥居)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, o Xintoísmo e o Budismo coexistem harmoniosamente, mas cada espaço sagrado possui arquitetura e etiquetas próprias que todo viajante deve conhecer:"
+        },
+        {
+          "type": "subheading",
+          "text": "Santuários Xintoístas (Jinja - 神社)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como identificar: Possuem na entrada o icônico portal Torii (鳥居) (geralmente vermelho-alaranjado ou de madeira/pedra).",
+            "Etiqueta de entrada: Ao cruzar o Torii, faça uma leve reverência antes de passar e caminhe pelas laterais da trilha (nunca pelo centro exato, chamado Seichuu, que é reservado à passagem das divindades Kami).",
+            "Ritual no altar (Nirei Nihakushu Ichirei): Jogue uma moeda na caixa de oferendas (a moeda de 5 ienes, Go-en, é tradicional por soar igual a \"bom destino/vínculo\"), toque o sino se houver, faça 2 reverências profundas, bata 2 palmas firmes, faça seu pedido ou agradecimento em silêncio e finalize com 1 reverência."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Templos Budistas (Otera - お寺)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Como identificar: Possuem grandes portões de madeira (Sanmon), estátuas guardiãs, pagodes e um grande queimador de incenso (Jokoro) no pátio.",
+            "Diferença crucial no altar: Em templos budistas, NUNCA se batem palmas! Basta jogar a moeda, unir as mãos em silêncio diante do peito, fazer sua prece mental e encerrar com uma reverência tranquila."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Decodificação de Placas e Compostos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva a leitura em Romaji e o significado em português:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "外国人:",
+            "会社員:",
+            "駅前:",
+            "店員:"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Leitura e Tradução de Frases"
+        },
+        {
+          "type": "paragraph",
+          "text": "Transcreva para o Romaji e traduza a sentença abaixo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "学校 へ 行く 道 は 長い です。",
+            "Romaji:",
+            "Tradução:"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Etiqueta Cultural em Viagens"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao visitar um 神社 (Jinja) e um お寺 (Otera), qual é a diferença fundamental no momento da oração diante do altar principal?"
+        },
+        {
+          "type": "paragraph",
+          "text": "_"
+        }
+      ]
+    }
+  ]
+}

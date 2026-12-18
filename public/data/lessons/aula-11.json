@@ -1,0 +1,848 @@
+{
+  "id": 11,
+  "slug": "aula-11",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Katakana — Linhas Ta, Na e Ha (タ, チ, ツ, テ, ト / ナ, ニ, ヌ, ネ, ノ / ハ, ヒ, フ, ヘ, ホ), Modificadores & O Duelo Visual: シ (Shi) vs ツ (Tsu)",
+  "summary": "Domine os conceitos essenciais da Aula 11 (Sistemas de Escrita e Fonética).",
+  "estimatedMinutes": 21,
+  "vocab": [
+    {
+      "jp": "タ",
+      "romaji": "ta",
+      "pt": "ダ (da)",
+      "note": "3 traços: traço diagonal descendo à esquerda, linha horizontal com quebra e traço interno curto. (Lembra o kanji 夕 de entardecer)."
+    },
+    {
+      "jp": "チ",
+      "romaji": "chi",
+      "pt": "ヂ (ji)",
+      "note": "3 traços: traço diagonal superior inclinado, traço horizontal mais longo e linha vertical descendo curvada à esquerda."
+    },
+    {
+      "jp": "ツ",
+      "romaji": "tsu",
+      "pt": "ヅ (zu)",
+      "note": "3 traços: dois traços curtos quase verticais no topo e um traço longo que desce de cima para baixo."
+    },
+    {
+      "jp": "テ",
+      "romaji": "te",
+      "pt": "デ (de)",
+      "note": "3 traços: duas linhas horizontais paralelas cortadas por uma perna diagonal descendente à esquerda (lembra uma antena)."
+    },
+    {
+      "jp": "ト",
+      "romaji": "to",
+      "pt": "ド (do)",
+      "note": "2 traços: barra vertical longa e um traço curto diagonal para a direita (lembra a letra romana \"T\" com o braço inclinado ou um totem)."
+    },
+    {
+      "jp": "ナ",
+      "romaji": "na",
+      "pt": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十).",
+      "note": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十)."
+    },
+    {
+      "jp": "ニ",
+      "romaji": "ni",
+      "pt": "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二).",
+      "note": "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二)."
+    },
+    {
+      "jp": "ヌ",
+      "romaji": "nu",
+      "pt": "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito.",
+      "note": "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito."
+    },
+    {
+      "jp": "ネ",
+      "romaji": "ne",
+      "pt": "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à direita.",
+      "note": "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à direita."
+    },
+    {
+      "jp": "ノ",
+      "romaji": "no",
+      "pt": "1 traço contínuo: um traço diagonal curvo único descendo da direita para a esquerda.",
+      "note": "1 traço contínuo: um traço diagonal curvo único descendo da direita para a esquerda."
+    },
+    {
+      "jp": "ハ",
+      "romaji": "ha",
+      "pt": "バ (ba)",
+      "note": "2 traços: dois traços diagonais abrindo para fora (lembra o kanji do número 8: 八)."
+    },
+    {
+      "jp": "ヒ",
+      "romaji": "hi",
+      "pt": "ビ (bi)",
+      "note": "2 traços: traço horizontal que dobra subindo para a direita, cortado por uma linha vertical reta."
+    },
+    {
+      "jp": "フ",
+      "romaji": "fu",
+      "pt": "ブ (bu)",
+      "note": "1 traço contínuo: traço horizontal com gancho diagonal aberto descendo à esquerda."
+    },
+    {
+      "jp": "ヘ",
+      "romaji": "he",
+      "pt": "ベ (be)",
+      "note": "1 traço contínuo: idêntico ao Hiragana へ (formato de telhado)."
+    },
+    {
+      "jp": "ホ",
+      "romaji": "ho",
+      "pt": "ボ (bo)",
+      "note": "4 traços: traço horizontal superior, linha vertical central com gancho e dois pequenos traços diagonais laterais."
+    },
+    {
+      "jp": "ホテル",
+      "romaji": "hoteru",
+      "pt": "Hotel"
+    },
+    {
+      "jp": "トイレ",
+      "romaji": "toire",
+      "pt": "Banheiro / Sanitário (do inglês toilet)"
+    },
+    {
+      "jp": "タクシー",
+      "romaji": "takushii",
+      "pt": "Táxi"
+    },
+    {
+      "jp": "バス",
+      "romaji": "basu",
+      "pt": "Ônibus"
+    },
+    {
+      "jp": "パン",
+      "romaji": "pan",
+      "pt": "Pão (palavra incorporada do português há séculos!)"
+    },
+    {
+      "jp": "パスポート",
+      "romaji": "pasupooto",
+      "pt": "Passaporte"
+    },
+    {
+      "jp": "ノート",
+      "romaji": "nooto",
+      "pt": "Caderno / Bloco de anotações"
+    },
+    {
+      "jp": "テスト",
+      "romaji": "tesuto",
+      "pt": "Teste / Prova"
+    },
+    {
+      "jp": "トイレ は どこ です か",
+      "romaji": "toire wa doko desu ka",
+      "pt": "\"Onde fica o banheiro?\""
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-11-s0",
+      "kind": "abertura",
+      "title": "Katakana — Linhas Ta, Na e Ha (タ, チ, ツ, テ, ト / ナ, ニ, ヌ, ネ, ノ / ハ, ヒ, フ, ヘ, ホ), Modificadores & O Duelo Visual: シ (Shi) vs ツ (Tsu)",
+      "lead": "Domine os conceitos essenciais da Aula 11 (Sistemas de Escrita e Fonética).",
+      "previewItems": [
+        {
+          "jp": "タ",
+          "romaji": "ta",
+          "pt": "ダ (da)",
+          "note": "3 traços: traço diagonal descendo à esquerda, linha horizontal com quebra e traço interno curto. (Lembra o kanji 夕 de entardecer)."
+        },
+        {
+          "jp": "チ",
+          "romaji": "chi",
+          "pt": "ヂ (ji)",
+          "note": "3 traços: traço diagonal superior inclinado, traço horizontal mais longo e linha vertical descendo curvada à esquerda."
+        },
+        {
+          "jp": "ツ",
+          "romaji": "tsu",
+          "pt": "ヅ (zu)",
+          "note": "3 traços: dois traços curtos quase verticais no topo e um traço longo que desce de cima para baixo."
+        },
+        {
+          "jp": "テ",
+          "romaji": "te",
+          "pt": "デ (de)",
+          "note": "3 traços: duas linhas horizontais paralelas cortadas por uma perna diagonal descendente à esquerda (lembra uma antena)."
+        },
+        {
+          "jp": "ト",
+          "romaji": "to",
+          "pt": "ド (do)",
+          "note": "2 traços: barra vertical longa e um traço curto diagonal para a direita (lembra a letra romana \"T\" com o braço inclinado ou um totem)."
+        },
+        {
+          "jp": "ナ",
+          "romaji": "na",
+          "pt": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十).",
+          "note": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十)."
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p1",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ta (T ➔ D com Dakuten)"
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p2",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha (parte 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "タ",
+              "ta",
+              "ダ (da)",
+              "3 traços: traço diagonal descendo à esquerda, linha horizontal com quebra e traço interno curto. (Lembra o kanji 夕 de entardecer)."
+            ],
+            [
+              "チ",
+              "chi",
+              "ヂ (ji)",
+              "3 traços: traço diagonal superior inclinado, traço horizontal mais longo e linha vertical descendo curvada à esquerda."
+            ],
+            [
+              "ツ",
+              "tsu",
+              "ヅ (zu)",
+              "3 traços: dois traços curtos quase verticais no topo e um traço longo que desce de cima para baixo."
+            ],
+            [
+              "テ",
+              "te",
+              "デ (de)",
+              "3 traços: duas linhas horizontais paralelas cortadas por uma perna diagonal descendente à esquerda (lembra uma antena)."
+            ],
+            [
+              "ト",
+              "to",
+              "ド (do)",
+              "2 traços: barra vertical longa e um traço curto diagonal para a direita (lembra a letra romana \"T\" com o braço inclinado ou um totem)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p3",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha (parte 3)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Na (N — Sem modificadores)"
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p4",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha (parte 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "ナ",
+              "na",
+              "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十)."
+            ],
+            [
+              "ニ",
+              "ni",
+              "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二)."
+            ],
+            [
+              "ヌ",
+              "nu",
+              "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito."
+            ],
+            [
+              "ネ",
+              "ne",
+              "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à direita."
+            ],
+            [
+              "ノ",
+              "no",
+              "1 traço contínuo: um traço diagonal curvo único descendo da direita para a esquerda."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p5",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha (parte 5)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ha (H ➔ B com Dakuten / P com Handakuten)"
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-0-p6",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha (parte 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Dakuten (゛)",
+            "Handakuten (゜)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ハ",
+              "ha",
+              "バ (ba)",
+              "パ (pa)",
+              "2 traços: dois traços diagonais abrindo para fora (lembra o kanji do número 8: 八)."
+            ],
+            [
+              "ヒ",
+              "hi",
+              "ビ (bi)",
+              "ピ (pi)",
+              "2 traços: traço horizontal que dobra subindo para a direita, cortado por uma linha vertical reta."
+            ],
+            [
+              "フ",
+              "fu",
+              "ブ (bu)",
+              "プ (pu)",
+              "1 traço contínuo: traço horizontal com gancho diagonal aberto descendo à esquerda."
+            ],
+            [
+              "ヘ",
+              "he",
+              "ベ (be)",
+              "ペ (pe)",
+              "1 traço contínuo: idêntico ao Hiragana へ (formato de telhado)."
+            ],
+            [
+              "ホ",
+              "ho",
+              "ボ (bo)",
+              "ポ (po)",
+              "4 traços: traço horizontal superior, linha vertical central com gancho e dois pequenos traços diagonais laterais."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-1",
+      "kind": "conceito",
+      "title": "⚔️ O Grande Duelo Visual: シ (Shi) vs ツ (Tsu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esta é a diferenciação mais crítica do Katakana para estudantes estrangeiros:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "シ (Shi): Vem do Hiragana し. Os dois pequenos traços estão alinhados na vertical (um sobre o outro). O traço longo começa na base (embaixo) e sobe suavemente em direção ao canto superior direito.",
+            "ツ (Tsu): Vem do Hiragana つ. Os dois pequenos traços estão alinhados na horizontal (lado a lado no topo). O traço longo começa no topo (em cima) e desce em direção à base esquerda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ホテル (hoteru) = Hotel",
+            "トイレ (toire) = Banheiro / Sanitário (do inglês toilet)",
+            "タクシー (takushii) = Táxi",
+            "バス (basu) = Ônibus",
+            "パン (pan) = Pão (palavra incorporada do português há séculos!)",
+            "パスポート (pasupooto) = Passaporte",
+            "ノート (nooto) = Caderno / Bloco de anotações",
+            "テスト (tesuto) = Teste / Prova"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase Prática de Sobrevivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "トイレ は どこ です か (toire wa doko desu ka) = \"Onde fica o banheiro?\""
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "ホテル",
+          "romaji": "hoteru",
+          "pt": "Hotel"
+        },
+        {
+          "jp": "トイレ",
+          "romaji": "toire",
+          "pt": "Banheiro / Sanitário (do inglês toilet)"
+        },
+        {
+          "jp": "タクシー",
+          "romaji": "takushii",
+          "pt": "Táxi"
+        },
+        {
+          "jp": "バス",
+          "romaji": "basu",
+          "pt": "Ônibus"
+        },
+        {
+          "jp": "パン",
+          "romaji": "pan",
+          "pt": "Pão (palavra incorporada do português há séculos!)"
+        },
+        {
+          "jp": "パスポート",
+          "romaji": "pasupooto",
+          "pt": "Passaporte"
+        },
+        {
+          "jp": "ノート",
+          "romaji": "nooto",
+          "pt": "Caderno / Bloco de anotações"
+        },
+        {
+          "jp": "テスト",
+          "romaji": "tesuto",
+          "pt": "Teste / Prova"
+        },
+        {
+          "jp": "トイレ は どこ です か",
+          "romaji": "toire wa doko desu ka",
+          "pt": "\"Onde fica o banheiro?\""
+        }
+      ]
+    },
+    {
+      "id": "aula-11-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: Comer Enquanto Caminha (Aruki-gui - 歩き食い) & O Mistério das Lixeiras Públicas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao viajar pelo Japão, você notará rapidamente dois hábitos rigorosos sobre consumo e espaço público:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O tabu de comer caminhando (Aruki-gui): Comer ou beber enquanto caminha pelas calçadas é tradicionalmente considerado falta de etiqueta. O costume correto é:",
+            "Consumir o lanche ou bebida ao lado do local onde comprou (na frente do Konbini ou da máquina de bebidas Jidouhanbaiki).",
+            "Sentar-se em um banco de praça para comer.",
+            "Exceção: Festivais de rua (Matsuri) e ruas gastronômicas específicas (como a rua Nakamise em Asakusa).",
+            "Por que quase não existem lixeiras nas ruas? Desde o atentado no metrô de Tóquio em 1995, a grande maioria das lixeiras públicas foi removida das ruas por segurança e para incentivar a responsabilidade individual sobre resíduos.",
+            "Dica de ouro do viajante: Leve sempre uma pequena sacola plástica na mochila para guardar seu próprio lixo durante o dia e descartá-lo ao retornar ao hotel ou nos coletores seletivos de Konbinis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l11-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ネ",
+        "promptRomaji": "ne",
+        "options": [
+          "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que qu…",
+          "ボ (bo)",
+          "\"Onde fica o banheiro?\"",
+          "デ (de)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ネ (ne) corresponde a \"4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à di…\".",
+        "feedbackWrong": "Quase! ネ (ne) significa \"4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à di…\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-11-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l11-q2",
+        "question": "Como se escreve em japonês: \"Táxi\"?",
+        "options": [
+          "ハ",
+          "タ",
+          "ネ",
+          "タクシー"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Táxi\" se escreve タクシー (takushii).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Táxi\" é タクシー (takushii)."
+      }
+    },
+    {
+      "id": "aula-11-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l11-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "テ",
+        "options": [
+          "to",
+          "nooto",
+          "te",
+          "tsu"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! テ se lê \"te\" (デ (de)).",
+        "feedbackWrong": "Atenção à leitura: テ se pronuncia \"te\" (デ (de))."
+      }
+    },
+    {
+      "id": "aula-11-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l11-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ノート",
+        "promptRomaji": "nooto",
+        "options": [
+          "Banheiro / Sanitário (do inglês toilet)",
+          "Passaporte",
+          "バ (ba)",
+          "Caderno / Bloco de anotações"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! ノート (nooto) corresponde a \"Caderno / Bloco de anotações\".",
+        "feedbackWrong": "Quase! ノート (nooto) significa \"Caderno / Bloco de anotações\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-11-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 11 e adicionou 24 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "タ",
+          "romaji": "ta",
+          "pt": "ダ (da)",
+          "note": "3 traços: traço diagonal descendo à esquerda, linha horizontal com quebra e traço interno curto. (Lembra o kanji 夕 de entardecer)."
+        },
+        {
+          "jp": "チ",
+          "romaji": "chi",
+          "pt": "ヂ (ji)",
+          "note": "3 traços: traço diagonal superior inclinado, traço horizontal mais longo e linha vertical descendo curvada à esquerda."
+        },
+        {
+          "jp": "ツ",
+          "romaji": "tsu",
+          "pt": "ヅ (zu)",
+          "note": "3 traços: dois traços curtos quase verticais no topo e um traço longo que desce de cima para baixo."
+        },
+        {
+          "jp": "テ",
+          "romaji": "te",
+          "pt": "デ (de)",
+          "note": "3 traços: duas linhas horizontais paralelas cortadas por uma perna diagonal descendente à esquerda (lembra uma antena)."
+        },
+        {
+          "jp": "ト",
+          "romaji": "to",
+          "pt": "ド (do)",
+          "note": "2 traços: barra vertical longa e um traço curto diagonal para a direita (lembra a letra romana \"T\" com o braço inclinado ou um totem)."
+        },
+        {
+          "jp": "ナ",
+          "romaji": "na",
+          "pt": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十).",
+          "note": "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十)."
+        },
+        {
+          "jp": "ニ",
+          "romaji": "ni",
+          "pt": "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二).",
+          "note": "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二)."
+        },
+        {
+          "jp": "ヌ",
+          "romaji": "nu",
+          "pt": "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito.",
+          "note": "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: As Linhas Ta, Na e Ha",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Linha Ta (T ➔ D com Dakuten)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Com Dakuten (゛)",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "タ",
+              "ta",
+              "ダ (da)",
+              "3 traços: traço diagonal descendo à esquerda, linha horizontal com quebra e traço interno curto. (Lembra o kanji 夕 de entardecer)."
+            ],
+            [
+              "チ",
+              "chi",
+              "ヂ (ji)",
+              "3 traços: traço diagonal superior inclinado, traço horizontal mais longo e linha vertical descendo curvada à esquerda."
+            ],
+            [
+              "ツ",
+              "tsu",
+              "ヅ (zu)",
+              "3 traços: dois traços curtos quase verticais no topo e um traço longo que desce de cima para baixo."
+            ],
+            [
+              "テ",
+              "te",
+              "デ (de)",
+              "3 traços: duas linhas horizontais paralelas cortadas por uma perna diagonal descendente à esquerda (lembra uma antena)."
+            ],
+            [
+              "ト",
+              "to",
+              "ド (do)",
+              "2 traços: barra vertical longa e um traço curto diagonal para a direita (lembra a letra romana \"T\" com o braço inclinado ou um totem)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Na (N — Sem modificadores)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Dicas de Traçado e Escrita"
+          ],
+          "rows": [
+            [
+              "ナ",
+              "na",
+              "2 traços: linha horizontal e uma perna diagonal longa que cruza e desce para a esquerda (lembra uma cruz ou o kanji 十)."
+            ],
+            [
+              "ニ",
+              "ni",
+              "2 traços: dois traços horizontais paralelos, sendo o inferior ligeiramente mais longo (é idêntico ao kanji do número 2: 二)."
+            ],
+            [
+              "ヌ",
+              "nu",
+              "2 traços: traço horizontal dobrando em diagonal acentuada, cortado por um traço curto no canto inferior direito."
+            ],
+            [
+              "ネ",
+              "ne",
+              "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que quebra e um pingo à direita."
+            ],
+            [
+              "ノ",
+              "no",
+              "1 traço contínuo: um traço diagonal curvo único descendo da direita para a esquerda."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Linha Ha (H ➔ B com Dakuten / P com Handakuten)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Dakuten (゛)",
+            "Handakuten (゜)",
+            "Dicas de Traçado"
+          ],
+          "rows": [
+            [
+              "ハ",
+              "ha",
+              "バ (ba)",
+              "パ (pa)",
+              "2 traços: dois traços diagonais abrindo para fora (lembra o kanji do número 8: 八)."
+            ],
+            [
+              "ヒ",
+              "hi",
+              "ビ (bi)",
+              "ピ (pi)",
+              "2 traços: traço horizontal que dobra subindo para a direita, cortado por uma linha vertical reta."
+            ],
+            [
+              "フ",
+              "fu",
+              "ブ (bu)",
+              "プ (pu)",
+              "1 traço contínuo: traço horizontal com gancho diagonal aberto descendo à esquerda."
+            ],
+            [
+              "ヘ",
+              "he",
+              "ベ (be)",
+              "ペ (pe)",
+              "1 traço contínuo: idêntico ao Hiragana へ (formato de telhado)."
+            ],
+            [
+              "ホ",
+              "ho",
+              "ボ (bo)",
+              "ポ (po)",
+              "4 traços: traço horizontal superior, linha vertical central com gancho e dois pequenos traços diagonais laterais."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚔️ O Grande Duelo Visual: シ (Shi) vs ツ (Tsu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esta é a diferenciação mais crítica do Katakana para estudantes estrangeiros:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "シ (Shi): Vem do Hiragana し. Os dois pequenos traços estão alinhados na vertical (um sobre o outro). O traço longo começa na base (embaixo) e sobe suavemente em direção ao canto superior direito.",
+            "ツ (Tsu): Vem do Hiragana つ. Os dois pequenos traços estão alinhados na horizontal (lado a lado no topo). O traço longo começa no topo (em cima) e desce em direção à base esquerda."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "ホテル (hoteru) = Hotel",
+            "トイレ (toire) = Banheiro / Sanitário (do inglês toilet)",
+            "タクシー (takushii) = Táxi",
+            "バス (basu) = Ônibus",
+            "パン (pan) = Pão (palavra incorporada do português há séculos!)",
+            "パスポート (pasupooto) = Passaporte",
+            "ノート (nooto) = Caderno / Bloco de anotações",
+            "テスト (tesuto) = Teste / Prova"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Frase Prática de Sobrevivência:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "トイレ は どこ です か (toire wa doko desu ka) = \"Onde fica o banheiro?\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: Comer Enquanto Caminha (Aruki-gui - 歩き食い) & O Mistério das Lixeiras Públicas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao viajar pelo Japão, você notará rapidamente dois hábitos rigorosos sobre consumo e espaço público:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "O tabu de comer caminhando (Aruki-gui): Comer ou beber enquanto caminha pelas calçadas é tradicionalmente considerado falta de etiqueta. O costume correto é:",
+            "Consumir o lanche ou bebida ao lado do local onde comprou (na frente do Konbini ou da máquina de bebidas Jidouhanbaiki).",
+            "Sentar-se em um banco de praça para comer.",
+            "Exceção: Festivais de rua (Matsuri) e ruas gastronômicas específicas (como a rua Nakamise em Asakusa).",
+            "Por que quase não existem lixeiras nas ruas? Desde o atentado no metrô de Tóquio em 1995, a grande maioria das lixeiras públicas foi removida das ruas por segurança e para incentivar a responsabilidade individual sobre resíduos.",
+            "Dica de ouro do viajante: Leve sempre uma pequena sacola plástica na mochila para guardar seu próprio lixo durante o dia e descartá-lo ao retornar ao hotel ou nos coletores seletivos de Konbinis."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "ホテル",
+            "トイレ",
+            "パスポート",
+            "バス",
+            "トイレ は どこ です か",
+            "Diferenciação Visual: Entre os caracteres シ e ツ, qual deles representa o som Shi e qual representa Tsu? Como a direção do traço longo ajuda você a diferenciá-los?",
+            "Escrita em Katakana:",
+            "\"Hotel\": _",
+            "\"Banheiro\": _",
+            "\"Ônibus\": _"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "id": 1,
+  "slug": "aula-01",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Introdução aos Sistemas de Escrita & As 5 Vogais do Hiragana",
+  "summary": "O japonês utiliza três escritas de forma integrada:",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "あ",
+      "romaji": "a",
+      "pt": "a de casa / pato",
+      "note": "3 traços: traço horizontal, corte vertical curvo e laço à direita."
+    },
+    {
+      "jp": "い",
+      "romaji": "i",
+      "pt": "i de ilha",
+      "note": "2 traços verticais: o da esquerda tem um pequeno gancho na ponta inferior."
+    },
+    {
+      "jp": "う",
+      "romaji": "u",
+      "pt": "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+      "note": "2 traços: um pequeno traço superior e um arco curvo abaixo."
+    },
+    {
+      "jp": "え",
+      "romaji": "e",
+      "pt": "e fechado de mesa",
+      "note": "2 traços: traço superior curto e um traço em zigue-zague contínuo."
+    },
+    {
+      "jp": "お",
+      "romaji": "o",
+      "pt": "o de olho / sol",
+      "note": "3 traços: traço horizontal, linha vertical com volta fechada e um ponto no canto superior direito."
+    },
+    {
+      "jp": "あい",
+      "romaji": "ai",
+      "pt": "Amor"
+    },
+    {
+      "jp": "いえ",
+      "romaji": "ie",
+      "pt": "Casa"
+    },
+    {
+      "jp": "いいえ",
+      "romaji": "iie",
+      "pt": "Não (resposta negativa educada)"
+    },
+    {
+      "jp": "うえ",
+      "romaji": "ue",
+      "pt": "Em cima / Acima"
+    },
+    {
+      "jp": "あう",
+      "romaji": "au",
+      "pt": "Encontrar / Reunir-se (verbo)"
+    },
+    {
+      "jp": "あおい",
+      "romaji": "aoi",
+      "pt": "Azul"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-01-s0",
+      "kind": "abertura",
+      "title": "Introdução aos Sistemas de Escrita & As 5 Vogais do Hiragana",
+      "lead": "O japonês utiliza três escritas de forma integrada:",
+      "previewItems": [
+        {
+          "jp": "あ",
+          "romaji": "a",
+          "pt": "a de casa / pato",
+          "note": "3 traços: traço horizontal, corte vertical curvo e laço à direita."
+        },
+        {
+          "jp": "い",
+          "romaji": "i",
+          "pt": "i de ilha",
+          "note": "2 traços verticais: o da esquerda tem um pequeno gancho na ponta inferior."
+        },
+        {
+          "jp": "う",
+          "romaji": "u",
+          "pt": "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+          "note": "2 traços: um pequeno traço superior e um arco curvo abaixo."
+        },
+        {
+          "jp": "え",
+          "romaji": "e",
+          "pt": "e fechado de mesa",
+          "note": "2 traços: traço superior curto e um traço em zigue-zague contínuo."
+        },
+        {
+          "jp": "お",
+          "romaji": "o",
+          "pt": "o de olho / sol",
+          "note": "3 traços: traço horizontal, linha vertical com volta fechada e um ponto no canto superior direito."
+        },
+        {
+          "jp": "あい",
+          "romaji": "ai",
+          "pt": "Amor"
+        }
+      ]
+    },
+    {
+      "id": "aula-01-sec-0",
+      "kind": "conceito",
+      "title": "Visão Geral: Os 3 Sistemas de Escrita Japoneses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O japonês utiliza três escritas de forma integrada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hiragana (ひらがな): 46 caracteres fonéticos com traços arredondados. É o alfabeto nativo fundamental, usado para palavras de origem japonesa, partículas gramaticais e conjugações verbais.",
+            "Katakana (カタカナ): 46 caracteres fonéticos correspondentes aos mesmos sons do Hiragana, mas com traços retos e angulares. Usado principalmente para palavras de origem estrangeira (ex.: konpyuuta, restoran), nomes ocidentais e ênfase.",
+            "Kanji (漢字): Ideogramas de origem chinesa que representam conceitos, ideias e raízes de palavras (ex.: 日本 = Japão)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-01-sec-1",
+      "kind": "tabela",
+      "title": "Fonética e Escrita: As 5 Vogais (Linha A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ordem padrão das vogais em japonês é A - I - U - E - O (diferente da ordem alfabética ocidental). A pronúncia é sempre limpa, curta e direta, sem arrastar o som."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere (Hiragana)",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dica visual de traçado"
+          ],
+          "rows": [
+            [
+              "あ",
+              "a",
+              "Como o a de casa / pato",
+              "3 traços: traço horizontal, corte vertical curvo e laço à direita."
+            ],
+            [
+              "い",
+              "i",
+              "Como o i de ilha",
+              "2 traços verticais: o da esquerda tem um pequeno gancho na ponta inferior."
+            ],
+            [
+              "う",
+              "u",
+              "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+              "2 traços: um pequeno traço superior e um arco curvo abaixo."
+            ],
+            [
+              "え",
+              "e",
+              "Como o e fechado de mesa",
+              "2 traços: traço superior curto e um traço em zigue-zague contínuo."
+            ],
+            [
+              "お",
+              "o",
+              "Como o o de olho / sol",
+              "3 traços: traço horizontal, linha vertical com volta fechada e um ponto no canto superior direito."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-01-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático com as Vogais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando apenas essas 5 letras, você já pode ler e escrever palavras reais do cotidiano:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あい (ai) = Amor",
+            "いえ (ie) = Casa",
+            "いいえ (iie) = Não (resposta negativa educada)",
+            "うえ (ue) = Em cima / Acima",
+            "あう (au) = Encontrar / Reunir-se (verbo)",
+            "あおい (aoi) = Azul"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "あい",
+          "romaji": "ai",
+          "pt": "Amor"
+        },
+        {
+          "jp": "いえ",
+          "romaji": "ie",
+          "pt": "Casa"
+        },
+        {
+          "jp": "いいえ",
+          "romaji": "iie",
+          "pt": "Não (resposta negativa educada)"
+        },
+        {
+          "jp": "うえ",
+          "romaji": "ue",
+          "pt": "Em cima / Acima"
+        },
+        {
+          "jp": "あう",
+          "romaji": "au",
+          "pt": "Encontrar / Reunir-se (verbo)"
+        },
+        {
+          "jp": "あおい",
+          "romaji": "aoi",
+          "pt": "Azul"
+        }
+      ]
+    },
+    {
+      "id": "aula-01-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta do Cumprimento (Ojigi - お辞儀)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, cumprimentos com contato físico (como apertos de mão fortes ou beijos no rosto) não são habituais. O cumprimento padrão é a reverência (Ojigi), que expressa respeito, gratidão ou pedido de desculpas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existem três inclinações principais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Eshaku (会釈 - ~15°): Cumprimento casual para conhecidos, vizinhos ou ao passar por alguém no dia a dia.",
+            "Keirei (敬礼 - ~30°): Reverência padrão e respeitosa, utilizada em lojas, restaurantes, com clientes e superiores.",
+            "Saikeirei (最敬礼 - ~45°): Reverência profunda de respeito solene ou para pedir desculpas formais."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra prática: Curve-se a partir da cintura mantendo a coluna reta, sem manter contato visual direto enquanto se inclina."
+        }
+      ]
+    },
+    {
+      "id": "aula-01-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l1-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "う",
+        "promptRomaji": "u",
+        "options": [
+          "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+          "a de casa / pato",
+          "Azul",
+          "e fechado de mesa"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! う (u) corresponde a \"Semelhante ao u, mas com os lábios relaxados (não biqueados)\".",
+        "feedbackWrong": "Quase! う (u) significa \"Semelhante ao u, mas com os lábios relaxados (não biqueados)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-01-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l1-q2",
+        "question": "Como se escreve em japonês: \"o de olho / sol\"?",
+        "options": [
+          "い",
+          "うえ",
+          "お",
+          "あおい"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"o de olho / sol\" se escreve お (o).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"o de olho / sol\" é お (o)."
+      }
+    },
+    {
+      "id": "aula-01-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l1-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "あ",
+        "options": [
+          "a",
+          "e",
+          "ie",
+          "ai"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! あ se lê \"a\" (a de casa / pato).",
+        "feedbackWrong": "Atenção à leitura: あ se pronuncia \"a\" (a de casa / pato)."
+      }
+    },
+    {
+      "id": "aula-01-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l1-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いえ",
+        "promptRomaji": "ie",
+        "options": [
+          "i de ilha",
+          "Amor",
+          "Casa",
+          "o de olho / sol"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! いえ (ie) corresponde a \"Casa\".",
+        "feedbackWrong": "Quase! いえ (ie) significa \"Casa\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-01-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 01 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "あ",
+          "romaji": "a",
+          "pt": "a de casa / pato",
+          "note": "3 traços: traço horizontal, corte vertical curvo e laço à direita."
+        },
+        {
+          "jp": "い",
+          "romaji": "i",
+          "pt": "i de ilha",
+          "note": "2 traços verticais: o da esquerda tem um pequeno gancho na ponta inferior."
+        },
+        {
+          "jp": "う",
+          "romaji": "u",
+          "pt": "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+          "note": "2 traços: um pequeno traço superior e um arco curvo abaixo."
+        },
+        {
+          "jp": "え",
+          "romaji": "e",
+          "pt": "e fechado de mesa",
+          "note": "2 traços: traço superior curto e um traço em zigue-zague contínuo."
+        },
+        {
+          "jp": "お",
+          "romaji": "o",
+          "pt": "o de olho / sol",
+          "note": "3 traços: traço horizontal, linha vertical com volta fechada e um ponto no canto superior direito."
+        },
+        {
+          "jp": "あい",
+          "romaji": "ai",
+          "pt": "Amor"
+        },
+        {
+          "jp": "いえ",
+          "romaji": "ie",
+          "pt": "Casa"
+        },
+        {
+          "jp": "いいえ",
+          "romaji": "iie",
+          "pt": "Não (resposta negativa educada)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Visão Geral: Os 3 Sistemas de Escrita Japoneses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O japonês utiliza três escritas de forma integrada:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Hiragana (ひらがな): 46 caracteres fonéticos com traços arredondados. É o alfabeto nativo fundamental, usado para palavras de origem japonesa, partículas gramaticais e conjugações verbais.",
+            "Katakana (カタカナ): 46 caracteres fonéticos correspondentes aos mesmos sons do Hiragana, mas com traços retos e angulares. Usado principalmente para palavras de origem estrangeira (ex.: konpyuuta, restoran), nomes ocidentais e ênfase.",
+            "Kanji (漢字): Ideogramas de origem chinesa que representam conceitos, ideias e raízes de palavras (ex.: 日本 = Japão)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fonética e Escrita: As 5 Vogais (Linha A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ordem padrão das vogais em japonês é A - I - U - E - O (diferente da ordem alfabética ocidental). A pronúncia é sempre limpa, curta e direta, sem arrastar o som."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere (Hiragana)",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dica visual de traçado"
+          ],
+          "rows": [
+            [
+              "あ",
+              "a",
+              "Como o a de casa / pato",
+              "3 traços: traço horizontal, corte vertical curvo e laço à direita."
+            ],
+            [
+              "い",
+              "i",
+              "Como o i de ilha",
+              "2 traços verticais: o da esquerda tem um pequeno gancho na ponta inferior."
+            ],
+            [
+              "う",
+              "u",
+              "Semelhante ao u, mas com os lábios relaxados (não biqueados)",
+              "2 traços: um pequeno traço superior e um arco curvo abaixo."
+            ],
+            [
+              "え",
+              "e",
+              "Como o e fechado de mesa",
+              "2 traços: traço superior curto e um traço em zigue-zague contínuo."
+            ],
+            [
+              "お",
+              "o",
+              "Como o o de olho / sol",
+              "3 traços: traço horizontal, linha vertical com volta fechada e um ponto no canto superior direito."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático com as Vogais",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Combinando apenas essas 5 letras, você já pode ler e escrever palavras reais do cotidiano:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "あい (ai) = Amor",
+            "いえ (ie) = Casa",
+            "いいえ (iie) = Não (resposta negativa educada)",
+            "うえ (ue) = Em cima / Acima",
+            "あう (au) = Encontrar / Reunir-se (verbo)",
+            "あおい (aoi) = Azul"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta do Cumprimento (Ojigi - お辞儀)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, cumprimentos com contato físico (como apertos de mão fortes ou beijos no rosto) não são habituais. O cumprimento padrão é a reverência (Ojigi), que expressa respeito, gratidão ou pedido de desculpas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Existem três inclinações principais:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Eshaku (会釈 - ~15°): Cumprimento casual para conhecidos, vizinhos ou ao passar por alguém no dia a dia.",
+            "Keirei (敬礼 - ~30°): Reverência padrão e respeitosa, utilizada em lojas, restaurantes, com clientes e superiores.",
+            "Saikeirei (最敬礼 - ~45°): Reverência profunda de respeito solene ou para pedir desculpas formais."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regra prática: Curve-se a partir da cintura mantendo a coluna reta, sem manter contato visual direto enquanto se inclina."
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Tente ler em voz alta as palavras: あい, いえ, いいえ, うえ, あおい.",
+            "Identificação: Qual é a palavra em Hiragana correspondente a:",
+            "\"Casa\": _",
+            "\"Amor\": _",
+            "\"Em cima\": _",
+            "Treino motor: Pratique traçar cada um dos 5 caracteres (あ, い, う, え, お) no papel algumas vezes prestando atenção na curvatura dos traços."
+          ]
+        }
+      ]
+    }
+  ]
+}

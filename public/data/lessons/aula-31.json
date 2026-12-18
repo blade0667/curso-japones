@@ -1,0 +1,613 @@
+{
+  "id": 31,
+  "slug": "aula-31",
+  "moduleId": 6,
+  "moduleTitle": "Adjetivos, Desejos e Expressões",
+  "jlpt": "N5",
+  "title": "Expressando Desejos Pessoais (A Forma Desiderativa 〜たい / 〜たくない) & Desejo de Objetos (ほしい) [Conclusão do Módulo 6]",
+  "summary": "Hoje você aprenderá como expressar vontades, planos e desejos em japonês, diferenciando a vontade de realizar uma ação da vontade de possuir um objeto material.",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "します (shimasu) ➔ し + たい です = したい です",
+      "romaji": "shitai desu",
+      "pt": "quero fazer"
+    },
+    {
+      "jp": "たべたい です",
+      "romaji": "tabetai desu",
+      "pt": "Quero comer"
+    },
+    {
+      "jp": "たべたくない です",
+      "romaji": "tabetakunai desu",
+      "pt": "Não quero comer"
+    },
+    {
+      "jp": "たべたかった です",
+      "romaji": "tabetakatta desu",
+      "pt": "Queria / Quis comer"
+    },
+    {
+      "jp": "たべたくなかった です",
+      "romaji": "tabetakunakatta desu",
+      "pt": "Não queria comer"
+    },
+    {
+      "jp": "たべたい",
+      "romaji": "tabetai",
+      "pt": "querer comer"
+    },
+    {
+      "jp": "のみたい",
+      "romaji": "nomitai",
+      "pt": "querer beber"
+    },
+    {
+      "jp": "いきたい",
+      "romaji": "ikitai",
+      "pt": "querer ir"
+    },
+    {
+      "jp": "かいたい",
+      "romaji": "kaitai",
+      "pt": "querer comprar"
+    },
+    {
+      "jp": "ほしい",
+      "romaji": "hoshii",
+      "pt": "querer (objeto)"
+    },
+    {
+      "jp": "あたらしい",
+      "romaji": "atarashii",
+      "pt": "novo"
+    },
+    {
+      "jp": "ふじさん",
+      "romaji": "fujisan",
+      "pt": "Monte Fuji"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-31-s0",
+      "kind": "abertura",
+      "title": "Expressando Desejos Pessoais (A Forma Desiderativa 〜たい / 〜たくない) & Desejo de Objetos (ほしい) [Conclusão do Módulo 6]",
+      "lead": "Hoje você aprenderá como expressar vontades, planos e desejos em japonês, diferenciando a vontade de realizar uma ação da vontade de possuir um objeto material.",
+      "previewItems": [
+        {
+          "jp": "します (shimasu) ➔ し + たい です = したい です",
+          "romaji": "shitai desu",
+          "pt": "quero fazer"
+        },
+        {
+          "jp": "たべたい です",
+          "romaji": "tabetai desu",
+          "pt": "Quero comer"
+        },
+        {
+          "jp": "たべたくない です",
+          "romaji": "tabetakunai desu",
+          "pt": "Não quero comer"
+        },
+        {
+          "jp": "たべたかった です",
+          "romaji": "tabetakatta desu",
+          "pt": "Queria / Quis comer"
+        },
+        {
+          "jp": "たべたくなかった です",
+          "romaji": "tabetakunakatta desu",
+          "pt": "Não queria comer"
+        },
+        {
+          "jp": "たべたい",
+          "romaji": "tabetai",
+          "pt": "querer comer"
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-0",
+      "kind": "conceito",
+      "title": "A Divisão Fundamental: Ação (〜たい) vs. Objeto Físico (ほしい)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para desejar fazer uma AÇÃO / VERBO ➔ Forma verbal 〜たい (-tai).",
+            "Para desejar possuir um OBJETO / SUBSTANTIVO ➔ Adjetivo ほしい (hoshii)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-1",
+      "kind": "tabela",
+      "title": "A Forma Desiderativa de Ação: Verbo (raiz) + 〜たい (-tai)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Como conjugar:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pega-se a raiz do verbo (a base que resta ao remover o masu) e adiciona-se 〜たい です (-tai desu):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たべます (tabemasu) ➔ たべ + たい です = たべたい です (tabetai desu = quero comer)",
+            "のみます (nomimasu) ➔ のみ + たい です = のみたい です (nomitai desu = quero beber)",
+            "いきます (ikimasu) ➔ いき + たい です = いきたい です (ikitai desu = quero ir)",
+            "かいます (kaimasu) ➔ かい + たい です = かいたい です (kaitai desu = quero comprar)",
+            "します (shimasu) ➔ し + たい です = したい です (shitai desu = quero fazer)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Flexão Gramatical (Comporta-se como um Adjetivo-I):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com たべる (Comer)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + たい です",
+              "たべたい です (tabetai desu)",
+              "Quero comer"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + たくない です",
+              "たべたくない です (tabetakunai desu)",
+              "Não quero comer"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + たかった です",
+              "たべたかった です (tabetakatta desu)",
+              "Queria / Quis comer"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + たくなかった です",
+              "たべたくなかった です (tabetakunakatta desu)",
+              "Não queria comer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Partícula com 〜たい: O objeto do desejo pode ser marcado tanto pela partícula を (o) quanto pela partícula が (ga):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ラーメン を たべたい です / ラーメン が たべたい です (Raamen o/ga tabetai desu = Quero comer lámen)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-2",
+      "kind": "conceito",
+      "title": "Desejando Coisas Materiais: [Substantivo] が ほしい です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o seu desejo é ter ou comprar um item físico, utiliza-se o adjetivo ほしい (hoshii):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Substantivo] が ほしい です。 (Quero [Substantivo])."
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は あたらしい くるま が ほしい です。 Watashi wa atarashii kuruma ga hoshii desu. ➔ Quero um carro novo.",
+            "なに が ほしい です か。 Nani ga hoshii desu ka. ➔ O que você quer?",
+            "Forma Negativa: ほしくない です (hoshikunai desu = não quero)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-3",
+      "kind": "cultura",
+      "title": "Regras Psicológicas e Etiqueta em Lojas/Restaurantes",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Restrição à 1ª Pessoa: 〜たい e ほしい são usados estritamente para falar de si mesmo (Eu / Nós) ou para perguntar diretamente ao interlocutor (Você).",
+            "Ao fazer pedidos no comércio: Em restaurantes ou balcões, não diga \"Kore ga hoshii desu\". Use as fórmulas de solicitação educada: これ を ください (Kore o kudasai) ou これ を おねがい します (Kore o onegai shimasu)!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たべたい (tabetai) = querer comer",
+            "のみたい (nomitai) = querer beber",
+            "いきたい (ikitai) = querer ir",
+            "かいたい (kaitai) = querer comprar",
+            "ほしい (hoshii) = querer (objeto)",
+            "あたらしい (atarashii) = novo",
+            "ふじさん (fujisan) = Monte Fuji"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Planejamento de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 で どこ へ いきたい です か。 (Nihon de doko e ikitai desu ka. — Para onde você quer ir no Japão?) — きょうと と ふじさん へ いきたい です！ (Kyouto to Fuji-san e ikitai desu! — Quero ir a Kyoto e ao Monte Fuji!) — なに を たべたい です か。 (Nani o tabetai desu ka. — O que você quer comer?) — 本場 の ラーメン が たべたい です。 (Honba no raamen ga tabetai desu. — Quero comer o autêntico lámen local.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "たべたい",
+          "romaji": "tabetai",
+          "pt": "querer comer"
+        },
+        {
+          "jp": "のみたい",
+          "romaji": "nomitai",
+          "pt": "querer beber"
+        },
+        {
+          "jp": "いきたい",
+          "romaji": "ikitai",
+          "pt": "querer ir"
+        },
+        {
+          "jp": "かいたい",
+          "romaji": "kaitai",
+          "pt": "querer comprar"
+        },
+        {
+          "jp": "ほしい",
+          "romaji": "hoshii",
+          "pt": "querer (objeto)"
+        },
+        {
+          "jp": "あたらしい",
+          "romaji": "atarashii",
+          "pt": "novo"
+        },
+        {
+          "jp": "ふじさん",
+          "romaji": "fujisan",
+          "pt": "Monte Fuji"
+        }
+      ]
+    },
+    {
+      "id": "aula-31-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Mística do Monte Fuji (Fuji-san 富士山) & A Temporada de Escalada",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Janela Oficial de Escalada (Tozan Shizun): As trilhas para subir ao topo do Monte Fuji (3.776 metros) só abrem oficialmente durante os meses mais quentes do verão: do início de julho ao início de setembro, permitindo contemplar o nascer do sol sagrado no cume (Goraikou - 御来光).",
+            "O Provérbio Clássico do Fuji:一度も登らぬ馬鹿、二度登る馬鹿 (Ichido mo noboranu baka, nido noboru baka) \"Aquele que nunca escala o Monte Fuji uma vez na vida é um tolo; aquele que o escala duas vezes é outro tolo!\""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l31-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ほしい",
+        "promptRomaji": "hoshii",
+        "options": [
+          "querer (objeto)",
+          "querer comer",
+          "Queria / Quis comer",
+          "querer beber"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ほしい (hoshii) corresponde a \"querer (objeto)\".",
+        "feedbackWrong": "Quase! ほしい (hoshii) significa \"querer (objeto)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-31-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l31-q2",
+        "question": "Como se escreve em japonês: \"Queria / Quis comer\"?",
+        "options": [
+          "します (shimasu) ➔ し + たい です = したい です",
+          "のみたい",
+          "たべたくない です",
+          "たべたかった です"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Queria / Quis comer\" se escreve たべたかった です (tabetakatta desu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Queria / Quis comer\" é たべたかった です (tabetakatta desu)."
+      }
+    },
+    {
+      "id": "aula-31-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l31-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "あたらしい",
+        "options": [
+          "atarashii",
+          "tabetakunai desu",
+          "kaitai",
+          "tabetai desu"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! あたらしい se lê \"atarashii\" (novo).",
+        "feedbackWrong": "Atenção à leitura: あたらしい se pronuncia \"atarashii\" (novo)."
+      }
+    },
+    {
+      "id": "aula-31-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l31-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いきたい",
+        "promptRomaji": "ikitai",
+        "options": [
+          "Quero comer",
+          "querer (objeto)",
+          "Não queria comer",
+          "querer ir"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! いきたい (ikitai) corresponde a \"querer ir\".",
+        "feedbackWrong": "Quase! いきたい (ikitai) significa \"querer ir\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-31-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 31 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "します (shimasu) ➔ し + たい です = したい です",
+          "romaji": "shitai desu",
+          "pt": "quero fazer"
+        },
+        {
+          "jp": "たべたい です",
+          "romaji": "tabetai desu",
+          "pt": "Quero comer"
+        },
+        {
+          "jp": "たべたくない です",
+          "romaji": "tabetakunai desu",
+          "pt": "Não quero comer"
+        },
+        {
+          "jp": "たべたかった です",
+          "romaji": "tabetakatta desu",
+          "pt": "Queria / Quis comer"
+        },
+        {
+          "jp": "たべたくなかった です",
+          "romaji": "tabetakunakatta desu",
+          "pt": "Não queria comer"
+        },
+        {
+          "jp": "たべたい",
+          "romaji": "tabetai",
+          "pt": "querer comer"
+        },
+        {
+          "jp": "のみたい",
+          "romaji": "nomitai",
+          "pt": "querer beber"
+        },
+        {
+          "jp": "いきたい",
+          "romaji": "ikitai",
+          "pt": "querer ir"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Divisão Fundamental: Ação (〜たい) vs. Objeto Físico (ほしい)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Para desejar fazer uma AÇÃO / VERBO ➔ Forma verbal 〜たい (-tai).",
+            "Para desejar possuir um OBJETO / SUBSTANTIVO ➔ Adjetivo ほしい (hoshii)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Forma Desiderativa de Ação: Verbo (raiz) + 〜たい (-tai)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Como conjugar:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pega-se a raiz do verbo (a base que resta ao remover o masu) e adiciona-se 〜たい です (-tai desu):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たべます (tabemasu) ➔ たべ + たい です = たべたい です (tabetai desu = quero comer)",
+            "のみます (nomimasu) ➔ のみ + たい です = のみたい です (nomitai desu = quero beber)",
+            "いきます (ikimasu) ➔ いき + たい です = いきたい です (ikitai desu = quero ir)",
+            "かいます (kaimasu) ➔ かい + たい です = かいたい です (kaitai desu = quero comprar)",
+            "します (shimasu) ➔ し + たい です = したい です (shitai desu = quero fazer)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Flexão Gramatical (Comporta-se como um Adjetivo-I):"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Tempo / Polaridade",
+            "Fórmula",
+            "Exemplo com たべる (Comer)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Presente Afirmativo",
+              "Raiz + たい です",
+              "たべたい です (tabetai desu)",
+              "Quero comer"
+            ],
+            [
+              "Presente Negativo",
+              "Raiz + たくない です",
+              "たべたくない です (tabetakunai desu)",
+              "Não quero comer"
+            ],
+            [
+              "Passado Afirmativo",
+              "Raiz + たかった です",
+              "たべたかった です (tabetakatta desu)",
+              "Queria / Quis comer"
+            ],
+            [
+              "Passado Negativo",
+              "Raiz + たくなかった です",
+              "たべたくなかった です (tabetakunakatta desu)",
+              "Não queria comer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Partícula com 〜たい: O objeto do desejo pode ser marcado tanto pela partícula を (o) quanto pela partícula が (ga):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ラーメン を たべたい です / ラーメン が たべたい です (Raamen o/ga tabetai desu = Quero comer lámen)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desejando Coisas Materiais: [Substantivo] が ほしい です",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando o seu desejo é ter ou comprar um item físico, utiliza-se o adjetivo ほしい (hoshii):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Substantivo] が ほしい です。 (Quero [Substantivo])."
+        },
+        {
+          "type": "list",
+          "items": [
+            "わたし は あたらしい くるま が ほしい です。 Watashi wa atarashii kuruma ga hoshii desu. ➔ Quero um carro novo.",
+            "なに が ほしい です か。 Nani ga hoshii desu ka. ➔ O que você quer?",
+            "Forma Negativa: ほしくない です (hoshikunai desu = não quero)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regras Psicológicas e Etiqueta em Lojas/Restaurantes",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Restrição à 1ª Pessoa: 〜たい e ほしい são usados estritamente para falar de si mesmo (Eu / Nós) ou para perguntar diretamente ao interlocutor (Você).",
+            "Ao fazer pedidos no comércio: Em restaurantes ou balcões, não diga \"Kore ga hoshii desu\". Use as fórmulas de solicitação educada: これ を ください (Kore o kudasai) ou これ を おねがい します (Kore o onegai shimasu)!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たべたい (tabetai) = querer comer",
+            "のみたい (nomitai) = querer beber",
+            "いきたい (ikitai) = querer ir",
+            "かいたい (kaitai) = querer comprar",
+            "ほしい (hoshii) = querer (objeto)",
+            "あたらしい (atarashii) = novo",
+            "ふじさん (fujisan) = Monte Fuji"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Planejamento de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— 日本 で どこ へ いきたい です か。 (Nihon de doko e ikitai desu ka. — Para onde você quer ir no Japão?) — きょうと と ふじさん へ いきたい です！ (Kyouto to Fuji-san e ikitai desu! — Quero ir a Kyoto e ao Monte Fuji!) — なに を たべたい です か。 (Nani o tabetai desu ka. — O que você quer comer?) — 本場 の ラーメン が たべたい です。 (Honba no raamen ga tabetai desu. — Quero comer o autêntico lámen local.)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Mística do Monte Fuji (Fuji-san 富士山) & A Temporada de Escalada",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Janela Oficial de Escalada (Tozan Shizun): As trilhas para subir ao topo do Monte Fuji (3.776 metros) só abrem oficialmente durante os meses mais quentes do verão: do início de julho ao início de setembro, permitindo contemplar o nascer do sol sagrado no cume (Goraikou - 御来光).",
+            "O Provérbio Clássico do Fuji:一度も登らぬ馬鹿、二度登る馬鹿 (Ichido mo noboranu baka, nido noboru baka) \"Aquele que nunca escala o Monte Fuji uma vez na vida é um tolo; aquele que o escala duas vezes é outro tolo!\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Conjugação para a Forma 〜たい: Transforme os verbos para a forma de desejo:",
+            "みる (miru = ver / assistir) ➔ (Quero ver)",
+            "かう (kau = comprar) ➔ (Quero comprar)",
+            "いく (iku = ir) ➔ (Quero ir)",
+            "Flexão Negativa: Como se diz em japonês: \"Hoje não quero comer\"? .",
+            "Desejo de Objeto (ほしい): Como você diria em japonês: \"Quero um relógio novo\"? (Dica: relógio = tokei): ."
+          ]
+        }
+      ]
+    }
+  ]
+}

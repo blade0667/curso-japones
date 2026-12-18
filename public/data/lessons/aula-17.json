@@ -1,0 +1,675 @@
+{
+  "id": 17,
+  "slug": "aula-17",
+  "moduleId": 3,
+  "moduleTitle": "Estrutura Gramatical Básica",
+  "jlpt": "N5",
+  "title": "Pronomes Demonstrativos de Objetos (これ, それ, あれ, どれ - Ko-So-A-Do) & A Partícula Possessiva の (No)",
+  "summary": "Hoje você aprenderá o sistema espacial de referência japonês (Ko-So-A-Do), indispensável para apontar objetos em vitrines, fazer compras e entender de quem são as coisas ao seu re…",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "これ",
+      "romaji": "kore",
+      "pt": "Isto"
+    },
+    {
+      "jp": "それ",
+      "romaji": "sore",
+      "pt": "Isso"
+    },
+    {
+      "jp": "あれ",
+      "romaji": "are",
+      "pt": "Aquilo"
+    },
+    {
+      "jp": "どれ",
+      "romaji": "dore",
+      "pt": "Qual?"
+    },
+    {
+      "jp": "これ は ほん です。",
+      "romaji": "Kore wa hon desu.",
+      "pt": "Isto é um livro."
+    },
+    {
+      "jp": "あれ は わたし の くるま です。",
+      "romaji": "Are wa watashi no kuruma desu.",
+      "pt": "Aquilo é o meu carro."
+    },
+    {
+      "jp": "わたし の かばん",
+      "romaji": "watashi no kaban",
+      "pt": "minha mochila / minha bolsa"
+    },
+    {
+      "jp": "たなかさん の とけい",
+      "romaji": "Tanaka",
+      "pt": "san no tokei = o relógio do Sr. Tanaka"
+    },
+    {
+      "jp": "にほん の くるま",
+      "romaji": "Nihon no kuruma",
+      "pt": "carro do Japão / carro japonês"
+    },
+    {
+      "jp": "えいご の ほん",
+      "romaji": "eigo no hon",
+      "pt": "livro de inglês"
+    },
+    {
+      "jp": "だれ の [objeto] です か。",
+      "romaji": "Dare no [objeto] desu ka.",
+      "pt": "De quem é este [objeto]?"
+    },
+    {
+      "jp": "これ / それ / あれ / どれ",
+      "romaji": "kore / sore / are / dore",
+      "pt": "isto / isso / aquilo / qual?"
+    },
+    {
+      "jp": "なん / なに",
+      "romaji": "nan / nani",
+      "pt": "o quê?"
+    },
+    {
+      "jp": "だれ",
+      "romaji": "dare",
+      "pt": "quem?"
+    },
+    {
+      "jp": "かばん",
+      "romaji": "kaban",
+      "pt": "bolsa / mochila"
+    },
+    {
+      "jp": "さいふ",
+      "romaji": "saifu",
+      "pt": "carteira"
+    },
+    {
+      "jp": "とけい",
+      "romaji": "tokei",
+      "pt": "relógio"
+    },
+    {
+      "jp": "ほん",
+      "romaji": "hon",
+      "pt": "livro"
+    },
+    {
+      "jp": "くるま",
+      "romaji": "kuruma",
+      "pt": "carro"
+    },
+    {
+      "jp": "かぎ",
+      "romaji": "kagi",
+      "pt": "chave"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-17-s0",
+      "kind": "abertura",
+      "title": "Pronomes Demonstrativos de Objetos (これ, それ, あれ, どれ - Ko-So-A-Do) & A Partícula Possessiva の (No)",
+      "lead": "Hoje você aprenderá o sistema espacial de referência japonês (Ko-So-A-Do), indispensável para apontar objetos em vitrines, fazer compras e entender de quem são as coisas ao seu redor.",
+      "previewItems": [
+        {
+          "jp": "これ",
+          "romaji": "kore",
+          "pt": "Isto"
+        },
+        {
+          "jp": "それ",
+          "romaji": "sore",
+          "pt": "Isso"
+        },
+        {
+          "jp": "あれ",
+          "romaji": "are",
+          "pt": "Aquilo"
+        },
+        {
+          "jp": "どれ",
+          "romaji": "dore",
+          "pt": "Qual?"
+        },
+        {
+          "jp": "これ は ほん です。",
+          "romaji": "Kore wa hon desu.",
+          "pt": "Isto é um livro."
+        },
+        {
+          "jp": "あれ は わたし の くるま です。",
+          "romaji": "Are wa watashi no kuruma desu.",
+          "pt": "Aquilo é o meu carro."
+        }
+      ]
+    },
+    {
+      "id": "aula-17-sec-0",
+      "kind": "tabela",
+      "title": "O Sistema Espacial Ko-So-A-Do (Demonstrativos de Objetos)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, os pronomes demonstrativos para objetos funcionam como substantivos independentes e são determinados pela distância física entre o falante e o ouvinte:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pronome",
+            "Romaji",
+            "Significado",
+            "Distância / Contexto"
+          ],
+          "rows": [
+            [
+              "これ",
+              "kore",
+              "Isto",
+              "O objeto está perto de quem fala (em suas mãos ou ao seu alcance)."
+            ],
+            [
+              "それ",
+              "sore",
+              "Isso",
+              "O objeto está perto de quem ouve (ao alcance do interlocutor)."
+            ],
+            [
+              "あれ",
+              "are",
+              "Aquilo",
+              "O objeto está longe de ambos (visível a uma certa distância)."
+            ],
+            [
+              "どれ",
+              "dore",
+              "Qual?",
+              "Pronome interrogativo para escolher entre 3 ou mais objetos."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Estrutura da Frase"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como funcionam como substantivos autônomos, recebem a partícula de tópico は (wa) diretamente:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[これ / それ / あれ] は [Objeto] です。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "これ は ほん です。 (Kore wa hon desu. = Isto é um livro.)",
+            "あれ は わたし の くるま です。 (Are wa watashi no kuruma desu. = Aquilo é o meu carro.)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-17-sec-1",
+      "kind": "conceito",
+      "title": "A Pergunta Essencial de Viagens e Compras",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para perguntar o que é qualquer coisa que você vê em uma loja ou cardápio:"
+        },
+        {
+          "type": "paragraph",
+          "text": "これ は なん です か。 (Kore wa nan desu ka. — O que é isto?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nota: A palavra para \"o quê\" (なに / nani) transforma-se foneticamente em なん (nan) antes dos sons da linha T, D e N (portanto, diz-se nan desu ka e não nani desu ka)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-17-sec-2",
+      "kind": "conceito",
+      "title": "A Partícula Possessiva e Modificadora: の (no)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula の conecta dois substantivos, estabelecendo uma relação em que o primeiro substantivo qualifica, limita ou possui o segundo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Substantivo 1] の [Substantivo 2] (Substantivo 2 de Substantivo 1)Inversão da Lógica Ocidental: No português dizemos \"A carteira [2] do Rafael [1]\".No japonês, quem possui vem primeiro: ラファエル の さいふ (Rafaeru no saifu = literalmente \"a carteira do Rafael\")."
+        },
+        {
+          "type": "subheading",
+          "text": "Principais Usos de の"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Posse pessoal:",
+            "わたし の かばん (watashi no kaban = minha mochila / minha bolsa)",
+            "たなかさん の とけい (Tanaka-san no tokei = o relógio do Sr. Tanaka)",
+            "Origem, Fabricação ou Categoria:",
+            "にほん の くるま (Nihon no kuruma = carro do Japão / carro japonês)",
+            "えいご の ほん (eigo no hon = livro de inglês)",
+            "Pergunta de Posse:",
+            "だれ の [objeto] です か。 (Dare no [objeto] desu ka. = De quem é este [objeto]?)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-17-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Objetos Pessoais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "これ / それ / あれ / どれ (kore / sore / are / dore) = isto / isso / aquilo / qual?",
+            "なん / なに (nan / nani) = o quê?",
+            "だれ (dare) = quem?",
+            "かばん (kaban) = bolsa / mochila",
+            "さいふ (saifu) = carteira",
+            "とけい (tokei) = relógio",
+            "ほん (hon) = livro",
+            "くるま (kuruma) = carro",
+            "かぎ (kagi) = chave"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、これ は だれ の さいふ です か。 (Sumimasen, kore wa dare no saifu desu ka. — Com licença, de quem é esta carteira?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あ、それ は わたし の さいふ です！ありがとう ございます！ (A, sore wa watashi no saifu desu! Arigatou gozaimasu! — Ah, isso é a minha carteira! Muito obrigado!)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "これ / それ / あれ / どれ",
+          "romaji": "kore / sore / are / dore",
+          "pt": "isto / isso / aquilo / qual?"
+        },
+        {
+          "jp": "なん / なに",
+          "romaji": "nan / nani",
+          "pt": "o quê?"
+        },
+        {
+          "jp": "だれ",
+          "romaji": "dare",
+          "pt": "quem?"
+        },
+        {
+          "jp": "かばん",
+          "romaji": "kaban",
+          "pt": "bolsa / mochila"
+        },
+        {
+          "jp": "さいふ",
+          "romaji": "saifu",
+          "pt": "carteira"
+        },
+        {
+          "jp": "とけい",
+          "romaji": "tokei",
+          "pt": "relógio"
+        },
+        {
+          "jp": "ほん",
+          "romaji": "hon",
+          "pt": "livro"
+        },
+        {
+          "jp": "くるま",
+          "romaji": "kuruma",
+          "pt": "carro"
+        },
+        {
+          "jp": "かぎ",
+          "romaji": "kagi",
+          "pt": "chave"
+        }
+      ]
+    },
+    {
+      "id": "aula-17-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Sistema de Achados e Perdidos (Otoshimono 落とし物) & O Koban (交番)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a taxa de devolução de itens perdidos impressiona viajantes do mundo todo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Honestidade Cívica e o Meiwaku: Encontrar um objeto na rua e ficar com ele é algo impensável na moral pública japonesa. Se alguém encontra uma carteira recheada de ienes, um smartphone ou até um guarda-chuva esquecido, o procedimento padrão é entregá-lo imediatamente ao funcionário da estação, à loja mais próxima ou ao Koban (交番) — os pequenos postos policiais de bairro presentes em quase todas as esquinas e saídas de trem.",
+            "Estatísticas Reais: Na região metropolitana de Tóquio, mais de 80% a 85% dos celulares e carteiras perdidos são devolvidos intactos aos seus legítimos donos todos os anos pela Polícia Metropolitana.",
+            "Dica do Viajante: Se você esquecer um pertence no vagão do trem, dirija-se à sala de achados e perdidos da ferrovia (Otoshimono-gakari). Se perder na rua ou em pontos turísticos, procure o Koban mais próximo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-17-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l17-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "とけい",
+        "promptRomaji": "tokei",
+        "options": [
+          "bolsa / mochila",
+          "minha mochila / minha bolsa",
+          "relógio",
+          "Qual?"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! とけい (tokei) corresponde a \"relógio\".",
+        "feedbackWrong": "Quase! とけい (tokei) significa \"relógio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-17-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l17-q2",
+        "question": "Como se escreve em japonês: \"livro de inglês\"?",
+        "options": [
+          "だれ",
+          "えいご の ほん",
+          "これ",
+          "これ は ほん です。"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"livro de inglês\" se escreve えいご の ほん (eigo no hon).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"livro de inglês\" é えいご の ほん (eigo no hon)."
+      }
+    },
+    {
+      "id": "aula-17-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l17-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "だれ の [objeto] です か。",
+        "options": [
+          "Dare no [objeto] desu ka.",
+          "sore",
+          "hon",
+          "Kore wa hon desu."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! だれ の [objeto] です か。 se lê \"Dare no [objeto] desu ka.\" (De quem é este [objeto]?).",
+        "feedbackWrong": "Atenção à leitura: だれ の [objeto] です か。 se pronuncia \"Dare no [objeto] desu ka.\" (De quem é este [objeto]?)."
+      }
+    },
+    {
+      "id": "aula-17-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l17-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "たなかさん の とけい",
+        "promptRomaji": "Tanaka",
+        "options": [
+          "chave",
+          "san no tokei = o relógio do Sr. Tanaka",
+          "Isto",
+          "Aquilo"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! たなかさん の とけい (Tanaka) corresponde a \"san no tokei = o relógio do Sr. Tanaka\".",
+        "feedbackWrong": "Quase! たなかさん の とけい (Tanaka) significa \"san no tokei = o relógio do Sr. Tanaka\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-17-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 17 e adicionou 20 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "これ",
+          "romaji": "kore",
+          "pt": "Isto"
+        },
+        {
+          "jp": "それ",
+          "romaji": "sore",
+          "pt": "Isso"
+        },
+        {
+          "jp": "あれ",
+          "romaji": "are",
+          "pt": "Aquilo"
+        },
+        {
+          "jp": "どれ",
+          "romaji": "dore",
+          "pt": "Qual?"
+        },
+        {
+          "jp": "これ は ほん です。",
+          "romaji": "Kore wa hon desu.",
+          "pt": "Isto é um livro."
+        },
+        {
+          "jp": "あれ は わたし の くるま です。",
+          "romaji": "Are wa watashi no kuruma desu.",
+          "pt": "Aquilo é o meu carro."
+        },
+        {
+          "jp": "わたし の かばん",
+          "romaji": "watashi no kaban",
+          "pt": "minha mochila / minha bolsa"
+        },
+        {
+          "jp": "たなかさん の とけい",
+          "romaji": "Tanaka",
+          "pt": "san no tokei = o relógio do Sr. Tanaka"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O Sistema Espacial Ko-So-A-Do (Demonstrativos de Objetos)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, os pronomes demonstrativos para objetos funcionam como substantivos independentes e são determinados pela distância física entre o falante e o ouvinte:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pronome",
+            "Romaji",
+            "Significado",
+            "Distância / Contexto"
+          ],
+          "rows": [
+            [
+              "これ",
+              "kore",
+              "Isto",
+              "O objeto está perto de quem fala (em suas mãos ou ao seu alcance)."
+            ],
+            [
+              "それ",
+              "sore",
+              "Isso",
+              "O objeto está perto de quem ouve (ao alcance do interlocutor)."
+            ],
+            [
+              "あれ",
+              "are",
+              "Aquilo",
+              "O objeto está longe de ambos (visível a uma certa distância)."
+            ],
+            [
+              "どれ",
+              "dore",
+              "Qual?",
+              "Pronome interrogativo para escolher entre 3 ou mais objetos."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Estrutura da Frase"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como funcionam como substantivos autônomos, recebem a partícula de tópico は (wa) diretamente:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[これ / それ / あれ] は [Objeto] です。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "これ は ほん です。 (Kore wa hon desu. = Isto é um livro.)",
+            "あれ は わたし の くるま です。 (Are wa watashi no kuruma desu. = Aquilo é o meu carro.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Pergunta Essencial de Viagens e Compras",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para perguntar o que é qualquer coisa que você vê em uma loja ou cardápio:"
+        },
+        {
+          "type": "paragraph",
+          "text": "これ は なん です か。 (Kore wa nan desu ka. — O que é isto?)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nota: A palavra para \"o quê\" (なに / nani) transforma-se foneticamente em なん (nan) antes dos sons da linha T, D e N (portanto, diz-se nan desu ka e não nani desu ka)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Partícula Possessiva e Modificadora: の (no)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A partícula の conecta dois substantivos, estabelecendo uma relação em que o primeiro substantivo qualifica, limita ou possui o segundo:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Substantivo 1] の [Substantivo 2] (Substantivo 2 de Substantivo 1)Inversão da Lógica Ocidental: No português dizemos \"A carteira [2] do Rafael [1]\".No japonês, quem possui vem primeiro: ラファエル の さいふ (Rafaeru no saifu = literalmente \"a carteira do Rafael\")."
+        },
+        {
+          "type": "subheading",
+          "text": "Principais Usos de の"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Posse pessoal:",
+            "わたし の かばん (watashi no kaban = minha mochila / minha bolsa)",
+            "たなかさん の とけい (Tanaka-san no tokei = o relógio do Sr. Tanaka)",
+            "Origem, Fabricação ou Categoria:",
+            "にほん の くるま (Nihon no kuruma = carro do Japão / carro japonês)",
+            "えいご の ほん (eigo no hon = livro de inglês)",
+            "Pergunta de Posse:",
+            "だれ の [objeto] です か。 (Dare no [objeto] desu ka. = De quem é este [objeto]?)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Objetos Pessoais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "これ / それ / あれ / どれ (kore / sore / are / dore) = isto / isso / aquilo / qual?",
+            "なん / なに (nan / nani) = o quê?",
+            "だれ (dare) = quem?",
+            "かばん (kaban) = bolsa / mochila",
+            "さいふ (saifu) = carteira",
+            "とけい (tokei) = relógio",
+            "ほん (hon) = livro",
+            "くるま (kuruma) = carro",
+            "かぎ (kagi) = chave"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、これ は だれ の さいふ です か。 (Sumimasen, kore wa dare no saifu desu ka. — Com licença, de quem é esta carteira?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あ、それ は わたし の さいふ です！ありがとう ございます！ (A, sore wa watashi no saifu desu! Arigatou gozaimasu! — Ah, isso é a minha carteira! Muito obrigado!)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Sistema de Achados e Perdidos (Otoshimono 落とし物) & O Koban (交番)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a taxa de devolução de itens perdidos impressiona viajantes do mundo todo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Honestidade Cívica e o Meiwaku: Encontrar um objeto na rua e ficar com ele é algo impensável na moral pública japonesa. Se alguém encontra uma carteira recheada de ienes, um smartphone ou até um guarda-chuva esquecido, o procedimento padrão é entregá-lo imediatamente ao funcionário da estação, à loja mais próxima ou ao Koban (交番) — os pequenos postos policiais de bairro presentes em quase todas as esquinas e saídas de trem.",
+            "Estatísticas Reais: Na região metropolitana de Tóquio, mais de 80% a 85% dos celulares e carteiras perdidos são devolvidos intactos aos seus legítimos donos todos os anos pela Polícia Metropolitana.",
+            "Dica do Viajante: Se você esquecer um pertence no vagão do trem, dirija-se à sala de achados e perdidos da ferrovia (Otoshimono-gakari). Se perder na rua ou em pontos turísticos, procure o Koban mais próximo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Compreensão: Leia em voz alta e traduza mentalmente:",
+            "これ は なん です か。",
+            "それ は にほん の とけい です。",
+            "あれ は だれ の かばん です か。",
+            "Construção de Frases com の:",
+            "Como você diria em japonês: \"Este é o meu livro\"? .",
+            "Como você diria: \"A chave do Sr. Tanaka\"? .",
+            "Aplicação Espacial (Ko-So-A): Se você estiver segurando um relógio em sua própria mão e quiser dizer \"Isto é um relógio\", qual demonstrativo deve usar: これ, それ ou あれ?"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "id": 24,
+  "slug": "aula-24",
+  "moduleId": 5,
+  "moduleTitle": "Verbos e Ações Cotidianas",
+  "jlpt": "N5",
+  "title": "Verbos de Existência (ある vs いる), A Partícula de Sujeito が & Localização no Espaço",
+  "summary": "No japonês, os verbos que equivalem a \"haver / existir / estar\" dividem-se de acordo com uma regra ontológica fundamental: a distinção entre seres inanimados e seres animados.",
+  "estimatedMinutes": 15,
+  "vocab": [
+    {
+      "jp": "あります",
+      "romaji": "arimasu",
+      "pt": "Inanimado"
+    },
+    {
+      "jp": "います",
+      "romaji": "imasu",
+      "pt": "Animado"
+    },
+    {
+      "jp": "Presente Afirmativo: あります",
+      "romaji": "arimasu",
+      "pt": "há / tem / está"
+    },
+    {
+      "jp": "Presente Negativo: ありません",
+      "romaji": "arimasen",
+      "pt": "não há / não tem / não está"
+    },
+    {
+      "jp": "Passado Afirmativo: ありました",
+      "romaji": "arimashita",
+      "pt": "havia / tinha / estava"
+    },
+    {
+      "jp": "Passado Negativo: ありませんでした",
+      "romaji": "arimasen deshita",
+      "pt": "não havia / não tinha"
+    },
+    {
+      "jp": "Presente Afirmativo: います",
+      "romaji": "imasu",
+      "pt": "há / tem / está"
+    },
+    {
+      "jp": "Presente Negativo: いません",
+      "romaji": "imasen",
+      "pt": "não há / não tem / não está"
+    },
+    {
+      "jp": "Passado Afirmativo: いました",
+      "romaji": "imashita",
+      "pt": "havia / estava"
+    },
+    {
+      "jp": "Passado Negativo: いませんでした",
+      "romaji": "imasen deshita",
+      "pt": "não havia / não estava"
+    },
+    {
+      "jp": "うえ",
+      "romaji": "ue",
+      "pt": "em cima / sobre (ex.: つくえ の うえ = em cima da mesa)"
+    },
+    {
+      "jp": "した",
+      "romaji": "shita",
+      "pt": "embaixo / sob (ex.: いす の した = debaixo da cadeira)"
+    },
+    {
+      "jp": "まえ",
+      "romaji": "mae",
+      "pt": "na frente / diante de (ex.: えき の まえ = em frente à estação)"
+    },
+    {
+      "jp": "うしろ",
+      "romaji": "ushiro",
+      "pt": "atrás (ex.: ドア の うしろ = atrás da porta)"
+    },
+    {
+      "jp": "なか",
+      "romaji": "naka",
+      "pt": "dentro (ex.: はこ の なか = dentro da caixa)"
+    },
+    {
+      "jp": "となり",
+      "romaji": "tonari",
+      "pt": "ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)"
+    },
+    {
+      "jp": "ちかく",
+      "romaji": "chikaku",
+      "pt": "perto / nas proximidades (ex.: ホテル の ちかく = perto do hotel)"
+    },
+    {
+      "jp": "つくえ",
+      "romaji": "tsukue",
+      "pt": "mesa / escrivaninha"
+    },
+    {
+      "jp": "いす",
+      "romaji": "isu",
+      "pt": "cadeira"
+    },
+    {
+      "jp": "はこ",
+      "romaji": "hako",
+      "pt": "caixa"
+    },
+    {
+      "jp": "ねこ",
+      "romaji": "neko",
+      "pt": "gato"
+    },
+    {
+      "jp": "いぬ",
+      "romaji": "inu",
+      "pt": "cachorro"
+    },
+    {
+      "jp": "ほん",
+      "romaji": "hon",
+      "pt": "livro"
+    },
+    {
+      "jp": "テレビ",
+      "romaji": "terebi",
+      "pt": "televisão"
+    },
+    {
+      "jp": "駅徒歩3分",
+      "romaji": "Eki toho san-pun",
+      "pt": "3 minutos de caminhada da estação."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-24-s0",
+      "kind": "abertura",
+      "title": "Verbos de Existência (ある vs いる), A Partícula de Sujeito が & Localização no Espaço",
+      "lead": "No japonês, os verbos que equivalem a \"haver / existir / estar\" dividem-se de acordo com uma regra ontológica fundamental: a distinção entre seres inanimados e seres animados.",
+      "previewItems": [
+        {
+          "jp": "あります",
+          "romaji": "arimasu",
+          "pt": "Inanimado"
+        },
+        {
+          "jp": "います",
+          "romaji": "imasu",
+          "pt": "Animado"
+        },
+        {
+          "jp": "Presente Afirmativo: あります",
+          "romaji": "arimasu",
+          "pt": "há / tem / está"
+        },
+        {
+          "jp": "Presente Negativo: ありません",
+          "romaji": "arimasen",
+          "pt": "não há / não tem / não está"
+        },
+        {
+          "jp": "Passado Afirmativo: ありました",
+          "romaji": "arimashita",
+          "pt": "havia / tinha / estava"
+        },
+        {
+          "jp": "Passado Negativo: ありませんでした",
+          "romaji": "arimasen deshita",
+          "pt": "não havia / não tinha"
+        }
+      ]
+    },
+    {
+      "id": "aula-24-sec-0",
+      "kind": "tabela",
+      "title": "A Divisão Ontológica: ある (aru) vs いる (iru)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo no Dicionário",
+            "Forma Polida (〜ます)",
+            "Categoria",
+            "O que abrange"
+          ],
+          "rows": [
+            [
+              "ある (aru)",
+              "あります (arimasu)",
+              "Inanimado",
+              "Objetos, móveis, veículos, prédios, plantas, eventos (festivais, reuniões) e conceitos abstratos."
+            ],
+            [
+              "いる (iru)",
+              "います (imasu)",
+              "Animado",
+              "Seres humanos, animais, aves, peixes e insetos (tudo o que se locomove por vontade própria)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Tabela de Flexões Temporais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Inanimado (ある):",
+            "Presente Afirmativo: あります (arimasu = há / tem / está)",
+            "Presente Negativo: ありません (arimasen = não há / não tem / não está)",
+            "Passado Afirmativo: ありました (arimashita = havia / tinha / estava)",
+            "Passado Negativo: ありませんでした (arimasen deshita = não havia / não tinha)",
+            "Animado (いる):",
+            "Presente Afirmativo: います (imasu = há / tem / está)",
+            "Presente Negativo: いません (imasen = não há / não tem / não está)",
+            "Passado Afirmativo: いました (imashita = havia / estava)",
+            "Passado Negativo: いませんでした (imasen deshita = não havia / não estava)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-24-sec-1",
+      "kind": "conceito",
+      "title": "As Duas Estruturas Espaciais com as Partículas に e が",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Estrutura 1: Informando o que existe em determinado local"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando o foco da frase é o lugar e você quer descrever o que há nele, o lugar recebe に e a coisa/pessoa recebe a partícula de sujeito が (ga):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar] に [Coisa/Pessoa] が あります / います。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "つくえ の うえ に ほん が あります。 Tsukue no ue ni hon ga arimasu. ➔ Em cima da mesa há um livro.",
+            "あそこ に ねこ が います。 Asoko ni neko ga imasu. ➔ Ali adiante há um gato."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Estrutura 2: Localizando onde um sujeito específico se encontra"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando o foco da conversa é um sujeito já conhecido (tópico com は) e você quer informar onde ele está:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Coisa/Pessoa] は [Lugar] に あります / います。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "トイレ は どこ に あります か。 Toire wa doko ni arimasu ka. ➔ Onde fica o banheiro?",
+            "たなかさん は ロビー に います。 Tanaka-san wa robii ni imasu. ➔ O Sr. Tanaka está no saguão/lobby."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-24-sec-2",
+      "kind": "vocabulario",
+      "title": "O Vocabulário de Posição Relativa no Espaço",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, as palavras de posição funcionam como substantivos e ligam-se ao ponto de referência através da partícula の (no):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Ponto de Referência] の [Posição]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "うえ (ue) = em cima / sobre (ex.: つくえ の うえ = em cima da mesa)",
+            "した (shita) = embaixo / sob (ex.: いす の した = debaixo da cadeira)",
+            "まえ (mae) = na frente / diante de (ex.: えき の まえ = em frente à estação)",
+            "うしろ (ushiro) = atrás (ex.: ドア の うしろ = atrás da porta)",
+            "なか (naka) = dentro (ex.: はこ の なか = dentro da caixa)",
+            "となり (tonari) = ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)",
+            "ちかく (chikaku) = perto / nas proximidades (ex.: ホテル の ちかく = perto do hotel)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "うえ",
+          "romaji": "ue",
+          "pt": "em cima / sobre (ex.: つくえ の うえ = em cima da mesa)"
+        },
+        {
+          "jp": "した",
+          "romaji": "shita",
+          "pt": "embaixo / sob (ex.: いす の した = debaixo da cadeira)"
+        },
+        {
+          "jp": "まえ",
+          "romaji": "mae",
+          "pt": "na frente / diante de (ex.: えき の まえ = em frente à estação)"
+        },
+        {
+          "jp": "うしろ",
+          "romaji": "ushiro",
+          "pt": "atrás (ex.: ドア の うしろ = atrás da porta)"
+        },
+        {
+          "jp": "なか",
+          "romaji": "naka",
+          "pt": "dentro (ex.: はこ の なか = dentro da caixa)"
+        },
+        {
+          "jp": "となり",
+          "romaji": "tonari",
+          "pt": "ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)"
+        },
+        {
+          "jp": "ちかく",
+          "romaji": "chikaku",
+          "pt": "perto / nas proximidades (ex.: ホテル の ちかく = perto do hotel)"
+        }
+      ]
+    },
+    {
+      "id": "aula-24-sec-3",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "つくえ (tsukue) = mesa / escrivaninha",
+            "いす (isu) = cadeira",
+            "はこ (hako) = caixa",
+            "ねこ (neko) = gato",
+            "いぬ (inu) = cachorro",
+            "ほん (hon) = livro",
+            "テレビ (terebi) = televisão"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Procura de Pertences"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、わたし の かばん は どこ に あります か。 (Sumimasen, watashi no kaban wa doko ni arimasu ka. — Com licença, onde está a minha bolsa?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— つくえ の した に あります よ。 (Tsukue no shita ni arimasu yo. — Está debaixo da mesa!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あ、ありました！ありがとう ございます！ (A, arimashita! Arigatou gozaimasu! — Ah, estava lá / encontrei! Muito obrigado!)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "つくえ",
+          "romaji": "tsukue",
+          "pt": "mesa / escrivaninha"
+        },
+        {
+          "jp": "いす",
+          "romaji": "isu",
+          "pt": "cadeira"
+        },
+        {
+          "jp": "はこ",
+          "romaji": "hako",
+          "pt": "caixa"
+        },
+        {
+          "jp": "ねこ",
+          "romaji": "neko",
+          "pt": "gato"
+        },
+        {
+          "jp": "いぬ",
+          "romaji": "inu",
+          "pt": "cachorro"
+        },
+        {
+          "jp": "ほん",
+          "romaji": "hon",
+          "pt": "livro"
+        },
+        {
+          "jp": "テレビ",
+          "romaji": "terebi",
+          "pt": "televisão"
+        }
+      ]
+    },
+    {
+      "id": "aula-24-sec-4",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Como se Localizar sem Nomes de Ruas (Mejirushi 目印 & Eki Toho 駅徒歩)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Navegação por Pontos de Referência (Mejirushi): Como praticamente não existem nomes de ruas no Japão, a indicação de endereços é transmitida por marcos visuais a partir das estações de trem.",
+            "A Métrica Universal dos \"Minutos a Pé\" (駅徒歩〇分 - Eki Toho X-fun):",
+            "駅徒歩3分 (Eki toho san-pun) = 3 minutos de caminhada da estação.",
+            "Padrão oficial japonês: Essa métrica é regulamentada por lei no Japão considerando uma velocidade média de 80 metros por minuto de caminhada contínua."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-24-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l24-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "Passado Afirmativo: ありました",
+        "promptRomaji": "arimashita",
+        "options": [
+          "Animado",
+          "Inanimado",
+          "em cima / sobre (ex.: つくえ の うえ = em cima da mesa)",
+          "havia / tinha / estava"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! Passado Afirmativo: ありました (arimashita) corresponde a \"havia / tinha / estava\".",
+        "feedbackWrong": "Quase! Passado Afirmativo: ありました (arimashita) significa \"havia / tinha / estava\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-24-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l24-q2",
+        "question": "Como se escreve em japonês: \"há / tem / está\"?",
+        "options": [
+          "Presente Afirmativo: います",
+          "うしろ",
+          "Passado Afirmativo: ありました",
+          "Passado Negativo: いませんでした"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"há / tem / está\" se escreve Presente Afirmativo: います (imasu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"há / tem / está\" é Presente Afirmativo: います (imasu)."
+      }
+    },
+    {
+      "id": "aula-24-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l24-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "います",
+        "options": [
+          "arimasu",
+          "imasu",
+          "arimasen",
+          "mae"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! います se lê \"imasu\" (Animado).",
+        "feedbackWrong": "Atenção à leitura: います se pronuncia \"imasu\" (Animado)."
+      }
+    },
+    {
+      "id": "aula-24-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l24-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "Passado Negativo: ありませんでした",
+        "promptRomaji": "arimasen deshita",
+        "options": [
+          "não havia / não tinha",
+          "há / tem / está",
+          "não havia / não estava",
+          "ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! Passado Negativo: ありませんでした (arimasen deshita) corresponde a \"não havia / não tinha\".",
+        "feedbackWrong": "Quase! Passado Negativo: ありませんでした (arimasen deshita) significa \"não havia / não tinha\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-24-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 24 e adicionou 25 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "あります",
+          "romaji": "arimasu",
+          "pt": "Inanimado"
+        },
+        {
+          "jp": "います",
+          "romaji": "imasu",
+          "pt": "Animado"
+        },
+        {
+          "jp": "Presente Afirmativo: あります",
+          "romaji": "arimasu",
+          "pt": "há / tem / está"
+        },
+        {
+          "jp": "Presente Negativo: ありません",
+          "romaji": "arimasen",
+          "pt": "não há / não tem / não está"
+        },
+        {
+          "jp": "Passado Afirmativo: ありました",
+          "romaji": "arimashita",
+          "pt": "havia / tinha / estava"
+        },
+        {
+          "jp": "Passado Negativo: ありませんでした",
+          "romaji": "arimasen deshita",
+          "pt": "não havia / não tinha"
+        },
+        {
+          "jp": "Presente Afirmativo: います",
+          "romaji": "imasu",
+          "pt": "há / tem / está"
+        },
+        {
+          "jp": "Presente Negativo: いません",
+          "romaji": "imasen",
+          "pt": "não há / não tem / não está"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Divisão Ontológica: ある (aru) vs いる (iru)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo no Dicionário",
+            "Forma Polida (〜ます)",
+            "Categoria",
+            "O que abrange"
+          ],
+          "rows": [
+            [
+              "ある (aru)",
+              "あります (arimasu)",
+              "Inanimado",
+              "Objetos, móveis, veículos, prédios, plantas, eventos (festivais, reuniões) e conceitos abstratos."
+            ],
+            [
+              "いる (iru)",
+              "います (imasu)",
+              "Animado",
+              "Seres humanos, animais, aves, peixes e insetos (tudo o que se locomove por vontade própria)."
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Tabela de Flexões Temporais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Inanimado (ある):",
+            "Presente Afirmativo: あります (arimasu = há / tem / está)",
+            "Presente Negativo: ありません (arimasen = não há / não tem / não está)",
+            "Passado Afirmativo: ありました (arimashita = havia / tinha / estava)",
+            "Passado Negativo: ありませんでした (arimasen deshita = não havia / não tinha)",
+            "Animado (いる):",
+            "Presente Afirmativo: います (imasu = há / tem / está)",
+            "Presente Negativo: いません (imasen = não há / não tem / não está)",
+            "Passado Afirmativo: いました (imashita = havia / estava)",
+            "Passado Negativo: いませんでした (imasen deshita = não havia / não estava)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "As Duas Estruturas Espaciais com as Partículas に e が",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Estrutura 1: Informando o que existe em determinado local"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando o foco da frase é o lugar e você quer descrever o que há nele, o lugar recebe に e a coisa/pessoa recebe a partícula de sujeito が (ga):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Lugar] に [Coisa/Pessoa] が あります / います。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "つくえ の うえ に ほん が あります。 Tsukue no ue ni hon ga arimasu. ➔ Em cima da mesa há um livro.",
+            "あそこ に ねこ が います。 Asoko ni neko ga imasu. ➔ Ali adiante há um gato."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Estrutura 2: Localizando onde um sujeito específico se encontra"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando o foco da conversa é um sujeito já conhecido (tópico com は) e você quer informar onde ele está:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Coisa/Pessoa] は [Lugar] に あります / います。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "トイレ は どこ に あります か。 Toire wa doko ni arimasu ka. ➔ Onde fica o banheiro?",
+            "たなかさん は ロビー に います。 Tanaka-san wa robii ni imasu. ➔ O Sr. Tanaka está no saguão/lobby."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O Vocabulário de Posição Relativa no Espaço",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês, as palavras de posição funcionam como substantivos e ligam-se ao ponto de referência através da partícula の (no):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Ponto de Referência] の [Posição]"
+        },
+        {
+          "type": "list",
+          "items": [
+            "うえ (ue) = em cima / sobre (ex.: つくえ の うえ = em cima da mesa)",
+            "した (shita) = embaixo / sob (ex.: いす の した = debaixo da cadeira)",
+            "まえ (mae) = na frente / diante de (ex.: えき の まえ = em frente à estação)",
+            "うしろ (ushiro) = atrás (ex.: ドア の うしろ = atrás da porta)",
+            "なか (naka) = dentro (ex.: はこ の なか = dentro da caixa)",
+            "となり (tonari) = ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)",
+            "ちかく (chikaku) = perto / nas proximidades (ex.: ホテル の ちかく = perto do hotel)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "つくえ (tsukue) = mesa / escrivaninha",
+            "いす (isu) = cadeira",
+            "はこ (hako) = caixa",
+            "ねこ (neko) = gato",
+            "いぬ (inu) = cachorro",
+            "ほん (hon) = livro",
+            "テレビ (terebi) = televisão"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Procura de Pertences"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、わたし の かばん は どこ に あります か。 (Sumimasen, watashi no kaban wa doko ni arimasu ka. — Com licença, onde está a minha bolsa?)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— つくえ の した に あります よ。 (Tsukue no shita ni arimasu yo. — Está debaixo da mesa!)"
+        },
+        {
+          "type": "paragraph",
+          "text": "— あ、ありました！ありがとう ございます！ (A, arimashita! Arigatou gozaimasu! — Ah, estava lá / encontrei! Muito obrigado!)"
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Como se Localizar sem Nomes de Ruas (Mejirushi 目印 & Eki Toho 駅徒歩)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A Navegação por Pontos de Referência (Mejirushi): Como praticamente não existem nomes de ruas no Japão, a indicação de endereços é transmitida por marcos visuais a partir das estações de trem.",
+            "A Métrica Universal dos \"Minutos a Pé\" (駅徒歩〇分 - Eki Toho X-fun):",
+            "駅徒歩3分 (Eki toho san-pun) = 3 minutos de caminhada da estação.",
+            "Padrão oficial japonês: Essa métrica é regulamentada por lei no Japão considerando uma velocidade média de 80 metros por minuto de caminhada contínua."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Escolha do Verbo Adequado (あります vs います): Complete as frases:",
+            "あそこ に くるま が _。 (Ali há um carro.)",
+            "こうえん に いぬ が _。 (No parque há um cachorro.)",
+            "Construção Espacial: Como você diria em japonês:",
+            "\"Em cima da mesa há um livro\" .",
+            "\"O gato está dentro da caixa\" .",
+            "Compreensão de Posição: Se um hotel estiver localizado exatamente ao lado da estação de trem, como expressar essa localização em japonês usando a palavra となり (tonari)? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+[
+  {
+    "char": "一",
+    "meaning": "Um (1)",
+    "readings": "1",
+    "examples": "ICHI",
+    "lessonId": 32
+  },
+  {
+    "char": "二",
+    "meaning": "Dois (2)",
+    "readings": "2",
+    "examples": "NI",
+    "lessonId": 32
+  },
+  {
+    "char": "三",
+    "meaning": "Três (3)",
+    "readings": "3",
+    "examples": "SAN",
+    "lessonId": 32
+  },
+  {
+    "char": "四",
+    "meaning": "Quatro (4)",
+    "readings": "5",
+    "examples": "SHI",
+    "lessonId": 32
+  },
+  {
+    "char": "五",
+    "meaning": "Cinco (5)",
+    "readings": "4",
+    "examples": "GO",
+    "lessonId": 32
+  },
+  {
+    "char": "日",
+    "meaning": "Sol / Dia / Contador de Dias",
+    "readings": "On: NICHI, JITSU · Kun: hi, -bi, -ka",
+    "examples": "日本 (Nihon / Nippon) = Japão (Sol + Origem)",
+    "lessonId": 33
+  },
+  {
+    "char": "月",
+    "meaning": "Lua / Mês",
+    "readings": "On: GETSU, GATSU · Kun: tsuki",
+    "examples": "月 (tsuki) = A Lua",
+    "lessonId": 33
+  },
+  {
+    "char": "木",
+    "meaning": "Árvore / Madeira",
+    "readings": "On: MOKU, BOKU · Kun: ki, ko-",
+    "examples": "木 (ki) = Árvore / Madeira",
+    "lessonId": 33
+  },
+  {
+    "char": "山",
+    "meaning": "Montanha",
+    "readings": "On: SAN, ZAN · Kun: yama",
+    "examples": "山 (yama) = Montanha",
+    "lessonId": 33
+  },
+  {
+    "char": "川",
+    "meaning": "Rio",
+    "readings": "On: SEN · Kun: kawa, -gawa",
+    "examples": "川 (kawa) = Rio",
+    "lessonId": 33
+  },
+  {
+    "char": "田",
+    "meaning": "Arrozal / Campo de Cultivo",
+    "readings": "On: DEN · Kun: ta, -da",
+    "examples": "田んぼ (tanbo) = Campo de cultivo de arroz",
+    "lessonId": 33
+  },
+  {
+    "char": "火",
+    "meaning": "Fogo",
+    "readings": "On: KA · Kun: hi, -bi, ho-",
+    "examples": "火曜日 (Kayoubi) = Terça-feira (Dia do Fogo)",
+    "lessonId": 34
+  },
+  {
+    "char": "水",
+    "meaning": "Água",
+    "readings": "On: SUI · Kun: mizu",
+    "examples": "水 (mizu) = Água",
+    "lessonId": 34
+  },
+  {
+    "char": "金",
+    "meaning": "Ouro / Metal / Dinheiro",
+    "readings": "On: KIN, KON · Kun: kane, -gane",
+    "examples": "お金 (okane) = Dinheiro (com o prefixo honorífico polido お)",
+    "lessonId": 34
+  },
+  {
+    "char": "土",
+    "meaning": "Terra / Solo",
+    "readings": "On: DO, TO · Kun: tsuchi",
+    "examples": "土 (tsuchi) = Terra / Solo",
+    "lessonId": 34
+  },
+  {
+    "char": "上",
+    "meaning": "Cima / Acima / Superior",
+    "readings": "On: JOU · Kun: ue, uwa-, a(garu), nobo(ru)",
+    "examples": "上 (ue) = Em cima / Acima",
+    "lessonId": 34
+  },
+  {
+    "char": "下",
+    "meaning": "Baixo / Abaixo / Inferior",
+    "readings": "On: KA, GE · Kun: shita, shimo, sa(garu), kuda(ru)",
+    "examples": "下 (shita) = Embaixo / Abaixo",
+    "lessonId": 34
+  },
+  {
+    "char": "中",
+    "meaning": "Meio / Centro / Dentro",
+    "readings": "On: CHUU, JUU · Kun: naka",
+    "examples": "中 (naka) = Dentro / No meio",
+    "lessonId": 34
+  },
+  {
+    "char": "人",
+    "meaning": "Pessoa / Ser Humano / Contador de Pessoas / Nacionalidade",
+    "readings": "On: JIN, NIN · Kun: hito, -ri",
+    "examples": "人 (hito) = Pessoa / Ser humano",
+    "lessonId": 35
+  },
+  {
+    "char": "子",
+    "meaning": "Criança / Filho / Filha",
+    "readings": "On: SHI, SU · Kun: ko",
+    "examples": "子ども / 子供 (kodomo) = Criança / Filhos",
+    "lessonId": 35
+  },
+  {
+    "char": "女",
+    "meaning": "Mulher / Feminino",
+    "readings": "On: JO, NYO · Kun: onna, me",
+    "examples": "女の人 (onna no hito) = Mulher / Pessoa do sexo feminino",
+    "lessonId": 35
+  },
+  {
+    "char": "男",
+    "meaning": "Homem / Masculino",
+    "readings": "On: DAN, NAN · Kun: otoko",
+    "examples": "男の人 (otoko no hito) = Homem / Pessoa do sexo masculino",
+    "lessonId": 35
+  },
+  {
+    "char": "父",
+    "meaning": "Pai / Meu Pai",
+    "readings": "On: FU · Kun: chichi",
+    "examples": "父 (chichi) = Meu pai (termo humilde usado para falar do seu próprio pai para outras pessoas)",
+    "lessonId": 35
+  },
+  {
+    "char": "母",
+    "meaning": "Mãe / Minha Mãe",
+    "readings": "On: BO · Kun: haha",
+    "examples": "母 (haha) = Minha mãe (termo humilde usado para falar da sua própria mãe para outras pessoas)",
+    "lessonId": 35
+  },
+  {
+    "char": "行",
+    "meaning": "Ir / Realizar / Conduta",
+    "readings": "On: KOU (コウ), GYOU (ギョウ) · Kun: i(ku) (い・く), y(uku) (ゆ・く), okona(u) (おこな・う)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "来",
+    "meaning": "Vir / Chegar / Futuro",
+    "readings": "On: RAI (ライ) · Kun: ku(ru) (く・る), ki(masu) (き・ます), ko(nai) (こ・ない)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "食",
+    "meaning": "Comer / Alimento / Refeição",
+    "readings": "On: SHOKU (ショク), JIKI (ジキ) · Kun: ta(beru) (た・べる), ku(u) (く・う)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "飲",
+    "meaning": "Beber / Ingerir",
+    "readings": "On: IN (イン) · Kun: no(mu) (の・む)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "見",
+    "meaning": "Ver / Olhar / Assistir / Opinião",
+    "readings": "On: KEN (ケン) · Kun: mi(ru) (み・る), mi(seru) (み・せる), mi(eru) (み・える)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "聞",
+    "meaning": "Ouvir / Escutar / Notícia",
+    "readings": "On: BUN (ブン), MON (モン) · Kun: ki(ku) (き・く), ki(koeru) (き・こえる)",
+    "examples": "",
+    "lessonId": 36
+  },
+  {
+    "char": "年",
+    "meaning": "Ano / Idade",
+    "readings": "On: NEN · Kun: toshi",
+    "examples": "今年 (kotoshi) = Este ano (leitura especial irregular!)",
+    "lessonId": 37
+  },
+  {
+    "char": "今",
+    "meaning": "Agora / Presente",
+    "readings": "On: KON, KIN · Kun: ima",
+    "examples": "今 (ima) = Agora",
+    "lessonId": 37
+  },
+  {
+    "char": "先",
+    "meaning": "Anterior / Passado / À Frente / Liderança",
+    "readings": "On: SEN · Kun: saki, ma(zu)",
+    "examples": "先生 (sensei) = Professor / Mestre (literalmente \"aquele que nasceu antes\" 先 + 生!)",
+    "lessonId": 37
+  },
+  {
+    "char": "毎",
+    "meaning": "Cada / Todos os... / Frequência",
+    "readings": "On: MAI · Kun: goto, goto(ni)",
+    "examples": "毎日 (mainichi) = Todos os dias / Diariamente",
+    "lessonId": 37
+  },
+  {
+    "char": "何",
+    "meaning": "O quê? / Qual? / Quantos?",
+    "readings": "On: KA · Kun: nani, nan",
+    "examples": "何時 (nanji = que horas?)",
+    "lessonId": 37
+  },
+  {
+    "char": "大",
+    "meaning": "Grande / Muito / Importante",
+    "readings": "On: DAI, TAI · Kun: oo(kii), oo(ini)",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "小",
+    "meaning": "Pequeno / Menor",
+    "readings": "On: SHOU · Kun: chii(sai), ko-, o-",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "多",
+    "meaning": "Muitos / Abundante / Frequente",
+    "readings": "On: TA · Kun: oo(i)",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "少",
+    "meaning": "Pouco / Escasso / Jovem",
+    "readings": "On: SHOU · Kun: suku(nai), suko(shi)",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "長",
+    "meaning": "Longo / Comprido / Líder / Chefe",
+    "readings": "On: CHOU · Kun: naga(i), osa",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "社",
+    "meaning": "shachou",
+    "readings": "Presidente de empresa · On: SHA · Kun: yashiro",
+    "examples": "Empresa 社 + Chefe 長",
+    "lessonId": 38
+  },
+  {
+    "char": "駅",
+    "meaning": "ekichou",
+    "readings": "Chefe da estação de trem · On: EKI · Kun: (sem leitura Kun)",
+    "examples": "Estação 駅 + Chefe 長",
+    "lessonId": 38
+  },
+  {
+    "char": "部",
+    "meaning": "buchou",
+    "readings": "Diretor / Gerente de departamento",
+    "examples": "Departamento 部 + Chefe 長",
+    "lessonId": 38
+  },
+  {
+    "char": "白",
+    "meaning": "Branco / Puro / Claro",
+    "readings": "On: HAKU, BYAKU · Kun: shiro(i), shiro",
+    "examples": "",
+    "lessonId": 38
+  },
+  {
+    "char": "面",
+    "meaning": "omoshiroi",
+    "readings": "Interessante / Divertido",
+    "examples": "Rosto/Face 面 + Branco/Iluminado 白",
+    "lessonId": 38
+  },
+  {
+    "char": "国",
+    "meaning": "País / Nação",
+    "readings": "On: KOKU · Kun: kuni",
+    "examples": "国 (kuni) = País / Terra natal",
+    "lessonId": 39
+  },
+  {
+    "char": "校",
+    "meaning": "Escola / Instituição de Ensino",
+    "readings": "On: KOU · Kun: (sem leitura Kun comum no N5)",
+    "examples": "学校 (gakkou) = Escola",
+    "lessonId": 39
+  },
+  {
+    "char": "店",
+    "meaning": "Loja / Estabelecimento Comercial",
+    "readings": "On: TEN · Kun: mise",
+    "examples": "店 / お店 (mise / omise) = Loja / Comércio",
+    "lessonId": 39
+  },
+  {
+    "char": "道",
+    "meaning": "Caminho / Rua / Estrada / \"O Caminho\" Filosófico",
+    "readings": "On: DOU, TOU · Kun: michi",
+    "examples": "道 (michi) = Rua / Caminho / Estrada",
+    "lessonId": 39
+  },
+  {
+    "char": "出",
+    "meaning": "Deguchi",
+    "readings": "Saída principal ou secundária de estações, metrôs e edifícios. · On: SHUTSU · Kun: de(ru), da(su)",
+    "examples": "Saída principal ou secundária de estações, metrôs e edifícios.",
+    "lessonId": 39
+  },
+  {
+    "char": "入",
+    "meaning": "Iriguchi",
+    "readings": "Entrada de estabelecimentos, parques e instalações. · On: NYUU · Kun: hai(ru), i(reru)",
+    "examples": "Entrada de estabelecimentos, parques e instalações.",
+    "lessonId": 39
+  },
+  {
+    "char": "神",
+    "meaning": "Jinja",
+    "readings": "Localização de santuários xintoístas no mapa do bairro.",
+    "examples": "Localização de santuários xintoístas no mapa do bairro.",
+    "lessonId": 39
+  },
+  {
+    "char": "東",
+    "meaning": "Leste / Oriente",
+    "readings": "On: TOU · Kun: higashi",
+    "examples": "東 (higashi) = Leste",
+    "lessonId": 40
+  },
+  {
+    "char": "西",
+    "meaning": "Oeste / Ocidente",
+    "readings": "On: SEI, SAI · Kun: nishi",
+    "examples": "西 (nishi) = Oeste",
+    "lessonId": 40
+  },
+  {
+    "char": "南",
+    "meaning": "Sul",
+    "readings": "On: NAN · Kun: minami",
+    "examples": "南 (minami) = Sul",
+    "lessonId": 40
+  },
+  {
+    "char": "北",
+    "meaning": "Norte",
+    "readings": "On: HOKU · Kun: kita",
+    "examples": "北 (kita) = Norte",
+    "lessonId": 40
+  }
+]

@@ -1,0 +1,675 @@
+{
+  "id": 30,
+  "slug": "aula-30",
+  "moduleId": 6,
+  "moduleTitle": "Adjetivos, Desejos e Expressões",
+  "jlpt": "N5",
+  "title": "Expressando Preferências e Habilidades (好き suki / 嫌い kirai / 上手 jouzu / 下手 heta) & A Partícula が",
+  "summary": "Hoje aprenderemos a falar sobre as coisas que você gosta, o que não gosta e aquilo em que você tem ou não habilidade. A estrutura dessa frase guarda uma das maiores diferenças con…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "すき です",
+      "romaji": "suki desu",
+      "pt": "Gosto de..."
+    },
+    {
+      "jp": "だいすき です",
+      "romaji": "daisuki desu",
+      "pt": "Adoro / Amo..."
+    },
+    {
+      "jp": "きらい です",
+      "romaji": "kirai desu",
+      "pt": "Não gosto / Detesto..."
+    },
+    {
+      "jp": "だいきらい です",
+      "romaji": "daikirai desu",
+      "pt": "Odeio intensamente"
+    },
+    {
+      "jp": "じょうず です",
+      "romaji": "jouzu desu / Kanji: 上手",
+      "pt": "Ser bom em / Habilidoso"
+    },
+    {
+      "jp": "へた です",
+      "romaji": "heta desu / Kanji: 下手",
+      "pt": "Ser ruim em / Não ter talento para"
+    },
+    {
+      "jp": "すき",
+      "romaji": "suki",
+      "pt": "gostar [Adj-Na]"
+    },
+    {
+      "jp": "だいすき",
+      "romaji": "daisuki",
+      "pt": "adorar / amar [Adj-Na]"
+    },
+    {
+      "jp": "きらい",
+      "romaji": "kirai",
+      "pt": "não gostar [Adj-Na]"
+    },
+    {
+      "jp": "じょうず",
+      "romaji": "jouzu",
+      "pt": "bom em / habilidoso [Adj-Na]"
+    },
+    {
+      "jp": "へた",
+      "romaji": "heta",
+      "pt": "ruim em [Adj-Na]"
+    },
+    {
+      "jp": "りょうり",
+      "romaji": "ryouri",
+      "pt": "culinária / pratos"
+    },
+    {
+      "jp": "うた",
+      "romaji": "uta",
+      "pt": "música cantada / canto"
+    },
+    {
+      "jp": "スポーツ",
+      "romaji": "supootsu",
+      "pt": "esportes"
+    },
+    {
+      "jp": "まだまだ です",
+      "romaji": "mada mada desu",
+      "pt": "ainda falta muito / ainda estou aprendendo"
+    },
+    {
+      "jp": "— 日本 の 食べ物 は なに が すき です か。",
+      "romaji": "Nihon no tabemono wa nani ga suki desu ka.",
+      "pt": "De que comida japonesa você gosta?"
+    },
+    {
+      "jp": "— ラーメン と すし が だいすき です！",
+      "romaji": "Raamen to sushi ga daisuki desu!",
+      "pt": "Adoro lámen e sushi!"
+    },
+    {
+      "jp": "— ラファエルさん、日本語 が おじょうず です ね！",
+      "romaji": "Rafaeru",
+      "pt": "san, nihongo ga ojouzu desu ne! — Rafael, seu japonês é muito bom!"
+    },
+    {
+      "jp": "— いいえ、まだまだ です。べんきょうちゅう です。",
+      "romaji": "Iie, mada mada desu. Benkyouchuu desu.",
+      "pt": "Não, ainda tenho muito a aprender. Estou estudando."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-30-s0",
+      "kind": "abertura",
+      "title": "Expressando Preferências e Habilidades (好き suki / 嫌い kirai / 上手 jouzu / 下手 heta) & A Partícula が",
+      "lead": "Hoje aprenderemos a falar sobre as coisas que você gosta, o que não gosta e aquilo em que você tem ou não habilidade. A estrutura dessa frase guarda uma das maiores diferenças conceituais entre o japonês e o português.",
+      "previewItems": [
+        {
+          "jp": "すき です",
+          "romaji": "suki desu",
+          "pt": "Gosto de..."
+        },
+        {
+          "jp": "だいすき です",
+          "romaji": "daisuki desu",
+          "pt": "Adoro / Amo..."
+        },
+        {
+          "jp": "きらい です",
+          "romaji": "kirai desu",
+          "pt": "Não gosto / Detesto..."
+        },
+        {
+          "jp": "だいきらい です",
+          "romaji": "daikirai desu",
+          "pt": "Odeio intensamente"
+        },
+        {
+          "jp": "じょうず です",
+          "romaji": "jouzu desu / Kanji: 上手",
+          "pt": "Ser bom em / Habilidoso"
+        },
+        {
+          "jp": "へた です",
+          "romaji": "heta desu / Kanji: 下手",
+          "pt": "Ser ruim em / Não ter talento para"
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-0",
+      "kind": "conceito",
+      "title": "A Natureza Gramatical: Por que NÃO se usa a partícula を?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No português, \"gostar\" e \"odiar\" são verbos transitivos diretos (\"Eu gosto de sushi\" / \"Eu amo o Japão\")."
+        },
+        {
+          "type": "paragraph",
+          "text": "No japonês, palavras como すき (suki), きらい (kirai), じょうず (jouzu) e へた (heta) são gramaticalmente Adjetivos-Na (な形容詞):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Elas descrevem uma qualidade que o objeto possui perante você (\"O sushi é gostável para mim\").",
+            "Portanto, NUNCA usamos a partícula de objeto を (o). O alvo do seu sentimento ou habilidade é marcado obrigatoriamente pela partícula が (ga):"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Pessoa] は [Alvo] が [Adjetivo] です。"
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-1",
+      "kind": "tabela",
+      "title": "Expressando Gostos e Preferências",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Sentido",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "すき です",
+              "suki desu",
+              "Gosto de...",
+              "わたし は すし が すき です。 (Gosto de sushi)."
+            ],
+            [
+              "だいすき です",
+              "daisuki desu",
+              "Adoro / Amo...",
+              "日本 が だいすき です。 (Amo o Japão)."
+            ],
+            [
+              "きらい です",
+              "kirai desu",
+              "Não gosto / Detesto...",
+              "Palavra forte e cortante; ver nota de etiqueta abaixo."
+            ],
+            [
+              "だいきらい です",
+              "daikirai desu",
+              "Odeio intensamente",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica de Etiqueta Social: Dizer diretamente que \"detesta\" algo com kirai desu é considerado rude em situações sociais. Os japoneses costumam suavizar a frase dizendo: あまり すき じゃ ありません。 (Amari suki ja arimasen. ➔ Não gosto muito / Não é muito da minha preferência)."
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-2",
+      "kind": "conceito",
+      "title": "Expressando Habilidades e Talentos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "じょうず です (jouzu desu / Kanji: 上手) = Ser bom em / Habilidoso",
+            "へた です (heta desu / Kanji: 下手) = Ser ruim em / Não ter talento para"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Pessoa] は [Atividade/Idioma] が じょうず / へた です。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たなかさん は 日本語 が じょうず です。 Tanaka-san wa nihongo ga jouzu desu. ➔ O Sr. Tanaka é muito bom em japonês.",
+            "わたし は うた が へた です。 Watashi wa uta ga heta desu. ➔ Sou ruim em cantar / Cantar não é meu forte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-3",
+      "kind": "conceito",
+      "title": "A Regra de Ouro da Modéstia com 上手 (Jouzu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NUNCA use じょうず (jouzu) para se elogiar! Dizer \"Watashi wa nihongo ga jouzu desu\" soa arrogante no Japão. A palavra jouzu foi concebida exclusivamente para elogiar os outros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando um japonês elogiar você dizendo \"Nihongo ga jouzu desu ne!\" (Seu japonês é ótimo!), a reação culturalmente perfeita e respeitosa é abanar suavemente a mão na frente do rosto e responder:"
+        },
+        {
+          "type": "paragraph",
+          "text": "いいえ、まだまだ です。 (Iie, mada mada desu. — \"Não, ainda tenho muito a aprender / ainda não cheguei lá\")."
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "すき (suki) = gostar [Adj-Na]",
+            "だいすき (daisuki) = adorar / amar [Adj-Na]",
+            "きらい (kirai) = não gostar [Adj-Na]",
+            "じょうず (jouzu) = bom em / habilidoso [Adj-Na]",
+            "へた (heta) = ruim em [Adj-Na]",
+            "りょうり (ryouri) = culinária / pratos",
+            "うた (uta) = música cantada / canto",
+            "スポーツ (supootsu) = esportes",
+            "まだまだ です (mada mada desu) = ainda falta muito / ainda estou aprendendo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Convivência"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— 日本 の 食べ物 は なに が すき です か。 (Nihon no tabemono wa nani ga suki desu ka. — De que comida japonesa você gosta?)",
+            "— ラーメン と すし が だいすき です！ (Raamen to sushi ga daisuki desu! — Adoro lámen e sushi!)",
+            "— ラファエルさん、日本語 が おじょうず です ね！ (Rafaeru-san, nihongo ga ojouzu desu ne! — Rafael, seu japonês é muito bom!)",
+            "— いいえ、まだまだ です。べんきょうちゅう です。 (Iie, mada mada desu. Benkyouchuu desu. — Não, ainda tenho muito a aprender. Estou estudando.)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "すき",
+          "romaji": "suki",
+          "pt": "gostar [Adj-Na]"
+        },
+        {
+          "jp": "だいすき",
+          "romaji": "daisuki",
+          "pt": "adorar / amar [Adj-Na]"
+        },
+        {
+          "jp": "きらい",
+          "romaji": "kirai",
+          "pt": "não gostar [Adj-Na]"
+        },
+        {
+          "jp": "じょうず",
+          "romaji": "jouzu",
+          "pt": "bom em / habilidoso [Adj-Na]"
+        },
+        {
+          "jp": "へた",
+          "romaji": "heta",
+          "pt": "ruim em [Adj-Na]"
+        },
+        {
+          "jp": "りょうり",
+          "romaji": "ryouri",
+          "pt": "culinária / pratos"
+        },
+        {
+          "jp": "うた",
+          "romaji": "uta",
+          "pt": "música cantada / canto"
+        },
+        {
+          "jp": "スポーツ",
+          "romaji": "supootsu",
+          "pt": "esportes"
+        },
+        {
+          "jp": "まだまだ です",
+          "romaji": "mada mada desu",
+          "pt": "ainda falta muito / ainda estou aprendendo"
+        },
+        {
+          "jp": "— 日本 の 食べ物 は なに が すき です か。",
+          "romaji": "Nihon no tabemono wa nani ga suki desu ka.",
+          "pt": "De que comida japonesa você gosta?"
+        },
+        {
+          "jp": "— ラーメン と すし が だいすき です！",
+          "romaji": "Raamen to sushi ga daisuki desu!",
+          "pt": "Adoro lámen e sushi!"
+        },
+        {
+          "jp": "— ラファエルさん、日本語 が おじょうず です ね！",
+          "romaji": "Rafaeru",
+          "pt": "san, nihongo ga ojouzu desu ne! — Rafael, seu japonês é muito bom!"
+        },
+        {
+          "jp": "— いいえ、まだまだ です。べんきょうちゅう です。",
+          "romaji": "Iie, mada mada desu. Benkyouchuu desu.",
+          "pt": "Não, ainda tenho muito a aprender. Estou estudando."
+        }
+      ]
+    },
+    {
+      "id": "aula-30-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Cultura do Oseji (お世辞) & A Mágica do \"Mada Mada\"",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Elogio de Incentivo (Oseji): Ao pronunciar qualquer palavra simples em japonês (como Konnichiwa, Arigatou ou ao pedir um café), você invariavelmente ouvirá um sorriso e a frase: \"Nihongo jouzu desu ne!\". Esse elogio faz parte do Oseji — a gentileza social japonesa que visa encorajar e acolher estrangeiros.",
+            "Como Responder Corretamente: Ao responder com humildade いいえ、まだまだ です (Iie, mada mada desu), você causa uma impressão imediata de respeito às normas de polidez (Kenjou)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-30-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l30-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "だいすき です",
+        "promptRomaji": "daisuki desu",
+        "options": [
+          "Ser bom em / Habilidoso",
+          "gostar [Adj-Na]",
+          "Adoro / Amo...",
+          "san, nihongo ga ojouzu desu ne! — Rafael, seu japonês é muito bom!"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! だいすき です (daisuki desu) corresponde a \"Adoro / Amo...\".",
+        "feedbackWrong": "Quase! だいすき です (daisuki desu) significa \"Adoro / Amo...\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-30-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l30-q2",
+        "question": "Como se escreve em japonês: \"gostar [Adj-Na]\"?",
+        "options": [
+          "すき",
+          "すき です",
+          "スポーツ",
+          "きらい です"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"gostar [Adj-Na]\" se escreve すき (suki).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"gostar [Adj-Na]\" é すき (suki)."
+      }
+    },
+    {
+      "id": "aula-30-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l30-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "— いいえ、まだまだ です。べんきょうちゅう です。",
+        "options": [
+          "daikirai desu",
+          "supootsu",
+          "daisuki desu",
+          "Iie, mada mada desu. Benkyouchuu desu."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! — いいえ、まだまだ です。べんきょうちゅう です。 se lê \"Iie, mada mada desu. Benkyouchuu desu.\" (Não, ainda tenho muito a aprender. Estou estudando.).",
+        "feedbackWrong": "Atenção à leitura: — いいえ、まだまだ です。べんきょうちゅう です。 se pronuncia \"Iie, mada mada desu. Benkyouchuu desu.\" (Não, ainda tenho muito a aprender. Estou estudando.)."
+      }
+    },
+    {
+      "id": "aula-30-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l30-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "だいすき",
+        "promptRomaji": "daisuki",
+        "options": [
+          "adorar / amar [Adj-Na]",
+          "culinária / pratos",
+          "bom em / habilidoso [Adj-Na]",
+          "Não gosto / Detesto..."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! だいすき (daisuki) corresponde a \"adorar / amar [Adj-Na]\".",
+        "feedbackWrong": "Quase! だいすき (daisuki) significa \"adorar / amar [Adj-Na]\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-30-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 30 e adicionou 19 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "すき です",
+          "romaji": "suki desu",
+          "pt": "Gosto de..."
+        },
+        {
+          "jp": "だいすき です",
+          "romaji": "daisuki desu",
+          "pt": "Adoro / Amo..."
+        },
+        {
+          "jp": "きらい です",
+          "romaji": "kirai desu",
+          "pt": "Não gosto / Detesto..."
+        },
+        {
+          "jp": "だいきらい です",
+          "romaji": "daikirai desu",
+          "pt": "Odeio intensamente"
+        },
+        {
+          "jp": "じょうず です",
+          "romaji": "jouzu desu / Kanji: 上手",
+          "pt": "Ser bom em / Habilidoso"
+        },
+        {
+          "jp": "へた です",
+          "romaji": "heta desu / Kanji: 下手",
+          "pt": "Ser ruim em / Não ter talento para"
+        },
+        {
+          "jp": "すき",
+          "romaji": "suki",
+          "pt": "gostar [Adj-Na]"
+        },
+        {
+          "jp": "だいすき",
+          "romaji": "daisuki",
+          "pt": "adorar / amar [Adj-Na]"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "A Natureza Gramatical: Por que NÃO se usa a partícula を?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No português, \"gostar\" e \"odiar\" são verbos transitivos diretos (\"Eu gosto de sushi\" / \"Eu amo o Japão\")."
+        },
+        {
+          "type": "paragraph",
+          "text": "No japonês, palavras como すき (suki), きらい (kirai), じょうず (jouzu) e へた (heta) são gramaticalmente Adjetivos-Na (な形容詞):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Elas descrevem uma qualidade que o objeto possui perante você (\"O sushi é gostável para mim\").",
+            "Portanto, NUNCA usamos a partícula de objeto を (o). O alvo do seu sentimento ou habilidade é marcado obrigatoriamente pela partícula が (ga):"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Pessoa] は [Alvo] が [Adjetivo] です。"
+        }
+      ]
+    },
+    {
+      "title": "Expressando Gostos e Preferências",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Sentido",
+            "Exemplo Prático"
+          ],
+          "rows": [
+            [
+              "すき です",
+              "suki desu",
+              "Gosto de...",
+              "わたし は すし が すき です。 (Gosto de sushi)."
+            ],
+            [
+              "だいすき です",
+              "daisuki desu",
+              "Adoro / Amo...",
+              "日本 が だいすき です。 (Amo o Japão)."
+            ],
+            [
+              "きらい です",
+              "kirai desu",
+              "Não gosto / Detesto...",
+              "Palavra forte e cortante; ver nota de etiqueta abaixo."
+            ],
+            [
+              "だいきらい です",
+              "daikirai desu",
+              "Odeio intensamente",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica de Etiqueta Social: Dizer diretamente que \"detesta\" algo com kirai desu é considerado rude em situações sociais. Os japoneses costumam suavizar a frase dizendo: あまり すき じゃ ありません。 (Amari suki ja arimasen. ➔ Não gosto muito / Não é muito da minha preferência)."
+        }
+      ]
+    },
+    {
+      "title": "Expressando Habilidades e Talentos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "じょうず です (jouzu desu / Kanji: 上手) = Ser bom em / Habilidoso",
+            "へた です (heta desu / Kanji: 下手) = Ser ruim em / Não ter talento para"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Pessoa] は [Atividade/Idioma] が じょうず / へた です。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "たなかさん は 日本語 が じょうず です。 Tanaka-san wa nihongo ga jouzu desu. ➔ O Sr. Tanaka é muito bom em japonês.",
+            "わたし は うた が へた です。 Watashi wa uta ga heta desu. ➔ Sou ruim em cantar / Cantar não é meu forte."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Regra de Ouro da Modéstia com 上手 (Jouzu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NUNCA use じょうず (jouzu) para se elogiar! Dizer \"Watashi wa nihongo ga jouzu desu\" soa arrogante no Japão. A palavra jouzu foi concebida exclusivamente para elogiar os outros."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando um japonês elogiar você dizendo \"Nihongo ga jouzu desu ne!\" (Seu japonês é ótimo!), a reação culturalmente perfeita e respeitosa é abanar suavemente a mão na frente do rosto e responder:"
+        },
+        {
+          "type": "paragraph",
+          "text": "いいえ、まだまだ です。 (Iie, mada mada desu. — \"Não, ainda tenho muito a aprender / ainda não cheguei lá\")."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "すき (suki) = gostar [Adj-Na]",
+            "だいすき (daisuki) = adorar / amar [Adj-Na]",
+            "きらい (kirai) = não gostar [Adj-Na]",
+            "じょうず (jouzu) = bom em / habilidoso [Adj-Na]",
+            "へた (heta) = ruim em [Adj-Na]",
+            "りょうり (ryouri) = culinária / pratos",
+            "うた (uta) = música cantada / canto",
+            "スポーツ (supootsu) = esportes",
+            "まだまだ です (mada mada desu) = ainda falta muito / ainda estou aprendendo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Convivência"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— 日本 の 食べ物 は なに が すき です か。 (Nihon no tabemono wa nani ga suki desu ka. — De que comida japonesa você gosta?)",
+            "— ラーメン と すし が だいすき です！ (Raamen to sushi ga daisuki desu! — Adoro lámen e sushi!)",
+            "— ラファエルさん、日本語 が おじょうず です ね！ (Rafaeru-san, nihongo ga ojouzu desu ne! — Rafael, seu japonês é muito bom!)",
+            "— いいえ、まだまだ です。べんきょうちゅう です。 (Iie, mada mada desu. Benkyouchuu desu. — Não, ainda tenho muito a aprender. Estou estudando.)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Cultura do Oseji (お世辞) & A Mágica do \"Mada Mada\"",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "O Elogio de Incentivo (Oseji): Ao pronunciar qualquer palavra simples em japonês (como Konnichiwa, Arigatou ou ao pedir um café), você invariavelmente ouvirá um sorriso e a frase: \"Nihongo jouzu desu ne!\". Esse elogio faz parte do Oseji — a gentileza social japonesa que visa encorajar e acolher estrangeiros.",
+            "Como Responder Corretamente: Ao responder com humildade いいえ、まだまだ です (Iie, mada mada desu), você causa uma impressão imediata de respeito às normas de polidez (Kenjou)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Escolha da Partícula Adequada (を vs が): Preencha com a partícula correta:",
+            "わたし は ラーメン _ たべます。 (Eu como lámen.)",
+            "わたし は ラーメン _ すき です。 (Eu gosto de lámen.)",
+            "Construção de Frases de Preferência: Escreva em japonês:",
+            "\"Eu adoro o Japão\" .",
+            "\"Não gosto muito de peixe\" (usando a forma suave com amari): .",
+            "Reação Cultural a Elogios: Se um atendente no hotel disser para você \"Nihongo ga jouzu desu ne!\", qual é a frase perfeita que você deve responder para demonstrar modéstia? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

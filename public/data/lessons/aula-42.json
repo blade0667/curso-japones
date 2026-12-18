@@ -1,0 +1,651 @@
+{
+  "id": 42,
+  "slug": "aula-42",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Pedidos Educados (〜てください) & Ações em Andamento / Estado Resultante (〜ている)",
+  "summary": "Na Aula 41 você aprendeu a construir a Forma Te (〜て形). Hoje veremos as duas aplicações mais frequentes dessa forma no dia a dia e em viagens: fazer pedidos educados e expressar o…",
+  "estimatedMinutes": 18,
+  "vocab": [
+    {
+      "jp": "ゆっくり",
+      "romaji": "yukkuri",
+      "pt": "Devagar / com calma"
+    },
+    {
+      "jp": "もう 一度",
+      "romaji": "mou ichido",
+      "pt": "Mais uma vez / de novo"
+    },
+    {
+      "jp": "住む",
+      "romaji": "sumu",
+      "pt": "Morar / residir"
+    },
+    {
+      "jp": "知る",
+      "romaji": "shiru",
+      "pt": "Saber / conhecer"
+    },
+    {
+      "jp": "雨が降る",
+      "romaji": "ame ga furu",
+      "pt": "Chover"
+    },
+    {
+      "jp": "写真を撮る",
+      "romaji": "shashin o toru",
+      "pt": "Tirar foto"
+    },
+    {
+      "jp": "めがねをかける",
+      "romaji": "megane o kakeru",
+      "pt": "Usar óculos"
+    },
+    {
+      "jp": "— すみません、ゆっくり 話して ください。",
+      "romaji": "Sumimasen, yukkuri hanashite kudasai.",
+      "pt": "Com licença, fale devagar, por favor."
+    },
+    {
+      "jp": "— あ、すみません！今、どこ に 住んで います か。",
+      "romaji": "A, sumimasen! Ima, doko ni sunde imasu ka.",
+      "pt": "Ah, desculpe! Onde você mora atualmente?"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-42-s0",
+      "kind": "abertura",
+      "title": "Pedidos Educados (〜てください) & Ações em Andamento / Estado Resultante (〜ている)",
+      "lead": "Na Aula 41 você aprendeu a construir a Forma Te (〜て形). Hoje veremos as duas aplicações mais frequentes dessa forma no dia a dia e em viagens: fazer pedidos educados e expressar o que está acontecendo agora ou estados contínuos.",
+      "previewItems": [
+        {
+          "jp": "ゆっくり",
+          "romaji": "yukkuri",
+          "pt": "Devagar / com calma"
+        },
+        {
+          "jp": "もう 一度",
+          "romaji": "mou ichido",
+          "pt": "Mais uma vez / de novo"
+        },
+        {
+          "jp": "住む",
+          "romaji": "sumu",
+          "pt": "Morar / residir"
+        },
+        {
+          "jp": "知る",
+          "romaji": "shiru",
+          "pt": "Saber / conhecer"
+        },
+        {
+          "jp": "雨が降る",
+          "romaji": "ame ga furu",
+          "pt": "Chover"
+        },
+        {
+          "jp": "写真を撮る",
+          "romaji": "shashin o toru",
+          "pt": "Tirar foto"
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-0",
+      "kind": "conceito",
+      "title": "Pedidos e Instruções Educadas: Forma Te + ください (-te kudasai)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando você deseja pedir a alguém que faça algo de forma polida, basta colocar o verbo na Forma Te e adicionar ください (kudasai):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Te] + ください。 (Por favor, faça [ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちょっと 待って ください。 (Chotto matte kudasai.) ➔ Espere um momento, por favor.",
+            "ここ に 名前 を 書いて ください。 (Koko ni namae o kaite kudasai.) ➔ Escreva o seu nome aqui, por favor.",
+            "もう 一度 言って ください。 (Mou ichido itte kudasai.) ➔ Diga mais uma vez, por favor.",
+            "ゆっくり 話して ください。 (Yukkuri hanashite kudasai.) ➔ Fale devagar, por favor. (Frase de ouro para viajantes!)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Dica de Polidez: Em situações casuais entre amigos íntimos, omite-se o kudasai (ex.: 待って！ Matte! = Espera!). Já para solicitações cotidianas em lojas, hotéis, táxis e restaurantes, 〜てください é o padrão educado e seguro."
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-1",
+      "kind": "conceito",
+      "title": "Ações em Andamento & Estado Resultante: Forma Te + います (-te imasu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao unir a Forma Te ao verbo auxiliar います (imasu) (ou いる no informal), você cria a estrutura equivalente ao nosso gerúndio — mas com dois sentidos principais no japonês:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Te] + います (afirmativo) / いません (negativo) / いました (passado)"
+        },
+        {
+          "type": "subheading",
+          "text": "Sentido A: Ação Acontecendo Neste Exato Momento (Gerúndio)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Descreve uma atividade em progresso no instante da fala:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "今、日本語 を 勉強して います。 Ima, nihongo o benkyou shite imasu. ➔ Agora estou estudando japonês.",
+            "外 は 雨 が 降って います。 Soto wa ame ga futte imasu. ➔ Lá fora está chovendo.",
+            "今、ご飯 を 食べて います。 Ima, gohan o tabete imasu. ➔ Estou comendo agora."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sentido B: Estado Resultante & Hábito Contínuo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muitos verbos japoneses expressam uma mudança de estado que já aconteceu e cujo resultado permanece ativo no presente (morar, conhecer, casar-se, vestir algo, trabalhar em um lugar):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "東京 に 住んで います。 Toukyou ni sunde imasu. ➔ Moro em Tóquio (mudei-me e continuo morando lá).",
+            "結婚して います。 Kekkon shite imasu. ➔ Sou casado(a).",
+            "めがね を かけて います。 Megane o kakete imasu. ➔ Estou usando óculos.",
+            "田中さん を 知って います か。 Tanaka-san o shitte imasu ka. ➔ Você conhece o Sr. Tanaka?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 EXCEÇÃO OBRIGATÓRIA COM 知る (Shiru = Saber / Conhecer): Na forma afirmativa, dizemos 知って います (shitte imasu = eu sei / eu conheço).Porém, NUNCA se diz \"shitte imasen\" na negativa! A forma negativa correta é sempre:いいえ、知りません (Iie, shirimasen = Não, não sei / não conheço)."
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-2",
+      "kind": "tabela",
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Verbo",
+            "Romaji",
+            "Forma Te",
+            "Tradução / Uso"
+          ],
+          "rows": [
+            [
+              "ゆっくり",
+              "yukkuri",
+              "—",
+              "Devagar / com calma"
+            ],
+            [
+              "もう 一度",
+              "mou ichido",
+              "—",
+              "Mais uma vez / de novo"
+            ],
+            [
+              "住む",
+              "sumu",
+              "住んで (sunde)",
+              "Morar / residir"
+            ],
+            [
+              "知る",
+              "shiru",
+              "知って (shitte)",
+              "Saber / conhecer"
+            ],
+            [
+              "雨が降る",
+              "ame ga furu",
+              "降って (futte)",
+              "Chover"
+            ],
+            [
+              "写真を撮る",
+              "shashin o toru",
+              "撮って (totte)",
+              "Tirar foto"
+            ],
+            [
+              "めがねをかける",
+              "megane o kakeru",
+              "かけて (kakete)",
+              "Usar óculos"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Conversação"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— すみません、ゆっくり 話して ください。 (Sumimasen, yukkuri hanashite kudasai. — Com licença, fale devagar, por favor.)",
+            "— あ、すみません！今、どこ に 住んで います か。 (A, sumimasen! Ima, doko ni sunde imasu ka. — Ah, desculpe! Onde você mora atualmente?)",
+            "— ブラジル に 住んで います。東京駅 の 近く で 写真を撮って ください！ (Burajiru ni sunde imasu. Toukyou-eki no chikaku de shashin o totte kudasai! — Moro no Brasil. Tire uma foto perto da Estação de Tóquio, por favor!)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Etiqueta de Fotos no Japão & O Som Obrigatório do Obturador",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Pedindo Fotos em Pontos Turísticos: Ao abordar alguém na rua para pedir que tire uma foto sua, comece com すみません (Sumimasen) e faça uma leve inclinação de cabeça enquanto entrega o celular com as duas mãos dizendo 写真を 撮って ください (Shashin o totte kudasai). Os japoneses costumam ser extremamente prestativos e frequentemente tiram duas ou três fotos de ângulos diferentes para garantir que fique boa.",
+            "Por que todos os celulares no Japão fazem barulho ao fotografar? Por uma diretriz antiga de privacidade e prevenção contra fotos indiscretas em locais públicos (como trens lotados), todos os smartphones vendidos no Japão emitem obrigatoriamente um som audível de clique de câmera (shutter sound) ao tirar fotos ou fazer capturas de tela — mesmo quando o aparelho está no modo silencioso. Ao fotografar em restaurantes ou espaços públicos, evite apontar a câmera diretamente para o rosto de desconhecidos sem consentimento."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-4",
+      "kind": "conceito",
+      "title": "Pedidos Educados (〜てください)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transforme as ações abaixo em pedidos educados em japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Olhe, por favor\" (見る miru):",
+            "\"Espere um pouco, por favor\" (待つ matsu):",
+            "\"Escreva aqui, por favor\" (書く kaku):"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-5",
+      "kind": "conceito",
+      "title": "Ações em Andamento e Estado (〜ている)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases usando a Forma Te + います:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Agora estou lendo um livro.\" ➔ 今、本 を 。 (読む yomu)",
+            "\"Eu moro no Brasil.\" ➔ わたし は ブラジル に 。 (住む sumu)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-sec-6",
+      "kind": "conceito",
+      "title": "A Pegadinha de 知る (Shiru)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como você responde de forma negativa à pergunta \"Kono mise o shitte imasu ka?\" (Você conhece esta loja?)?"
+        },
+        {
+          "type": "list",
+          "items": [
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l42-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "めがねをかける",
+        "promptRomaji": "megane o kakeru",
+        "options": [
+          "Mais uma vez / de novo",
+          "Usar óculos",
+          "Ah, desculpe! Onde você mora atualmente?",
+          "Saber / conhecer"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! めがねをかける (megane o kakeru) corresponde a \"Usar óculos\".",
+        "feedbackWrong": "Quase! めがねをかける (megane o kakeru) significa \"Usar óculos\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-42-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l42-q2",
+        "question": "Como se escreve em japonês: \"Saber / conhecer\"?",
+        "options": [
+          "知る",
+          "写真を撮る",
+          "ゆっくり",
+          "もう 一度"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Saber / conhecer\" se escreve 知る (shiru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Saber / conhecer\" é 知る (shiru)."
+      }
+    },
+    {
+      "id": "aula-42-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l42-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "写真を撮る",
+        "options": [
+          "yukkuri",
+          "mou ichido",
+          "shiru",
+          "shashin o toru"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 写真を撮る se lê \"shashin o toru\" (Tirar foto).",
+        "feedbackWrong": "Atenção à leitura: 写真を撮る se pronuncia \"shashin o toru\" (Tirar foto)."
+      }
+    },
+    {
+      "id": "aula-42-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l42-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ゆっくり",
+        "promptRomaji": "yukkuri",
+        "options": [
+          "Saber / conhecer",
+          "Chover",
+          "Devagar / com calma",
+          "Mais uma vez / de novo"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! ゆっくり (yukkuri) corresponde a \"Devagar / com calma\".",
+        "feedbackWrong": "Quase! ゆっくり (yukkuri) significa \"Devagar / com calma\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-42-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 42 e adicionou 9 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ゆっくり",
+          "romaji": "yukkuri",
+          "pt": "Devagar / com calma"
+        },
+        {
+          "jp": "もう 一度",
+          "romaji": "mou ichido",
+          "pt": "Mais uma vez / de novo"
+        },
+        {
+          "jp": "住む",
+          "romaji": "sumu",
+          "pt": "Morar / residir"
+        },
+        {
+          "jp": "知る",
+          "romaji": "shiru",
+          "pt": "Saber / conhecer"
+        },
+        {
+          "jp": "雨が降る",
+          "romaji": "ame ga furu",
+          "pt": "Chover"
+        },
+        {
+          "jp": "写真を撮る",
+          "romaji": "shashin o toru",
+          "pt": "Tirar foto"
+        },
+        {
+          "jp": "めがねをかける",
+          "romaji": "megane o kakeru",
+          "pt": "Usar óculos"
+        },
+        {
+          "jp": "— すみません、ゆっくり 話して ください。",
+          "romaji": "Sumimasen, yukkuri hanashite kudasai.",
+          "pt": "Com licença, fale devagar, por favor."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Pedidos e Instruções Educadas: Forma Te + ください (-te kudasai)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quando você deseja pedir a alguém que faça algo de forma polida, basta colocar o verbo na Forma Te e adicionar ください (kudasai):"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Te] + ください。 (Por favor, faça [ação].)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ちょっと 待って ください。 (Chotto matte kudasai.) ➔ Espere um momento, por favor.",
+            "ここ に 名前 を 書いて ください。 (Koko ni namae o kaite kudasai.) ➔ Escreva o seu nome aqui, por favor.",
+            "もう 一度 言って ください。 (Mou ichido itte kudasai.) ➔ Diga mais uma vez, por favor.",
+            "ゆっくり 話して ください。 (Yukkuri hanashite kudasai.) ➔ Fale devagar, por favor. (Frase de ouro para viajantes!)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "💡 Dica de Polidez: Em situações casuais entre amigos íntimos, omite-se o kudasai (ex.: 待って！ Matte! = Espera!). Já para solicitações cotidianas em lojas, hotéis, táxis e restaurantes, 〜てください é o padrão educado e seguro."
+        }
+      ]
+    },
+    {
+      "title": "Ações em Andamento & Estado Resultante: Forma Te + います (-te imasu)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao unir a Forma Te ao verbo auxiliar います (imasu) (ou いる no informal), você cria a estrutura equivalente ao nosso gerúndio — mas com dois sentidos principais no japonês:"
+        },
+        {
+          "type": "paragraph",
+          "text": "[Verbo na Forma Te] + います (afirmativo) / いません (negativo) / いました (passado)"
+        },
+        {
+          "type": "subheading",
+          "text": "Sentido A: Ação Acontecendo Neste Exato Momento (Gerúndio)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Descreve uma atividade em progresso no instante da fala:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "今、日本語 を 勉強して います。 Ima, nihongo o benkyou shite imasu. ➔ Agora estou estudando japonês.",
+            "外 は 雨 が 降って います。 Soto wa ame ga futte imasu. ➔ Lá fora está chovendo.",
+            "今、ご飯 を 食べて います。 Ima, gohan o tabete imasu. ➔ Estou comendo agora."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Sentido B: Estado Resultante & Hábito Contínuo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muitos verbos japoneses expressam uma mudança de estado que já aconteceu e cujo resultado permanece ativo no presente (morar, conhecer, casar-se, vestir algo, trabalhar em um lugar):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "東京 に 住んで います。 Toukyou ni sunde imasu. ➔ Moro em Tóquio (mudei-me e continuo morando lá).",
+            "結婚して います。 Kekkon shite imasu. ➔ Sou casado(a).",
+            "めがね を かけて います。 Megane o kakete imasu. ➔ Estou usando óculos.",
+            "田中さん を 知って います か。 Tanaka-san o shitte imasu ka. ➔ Você conhece o Sr. Tanaka?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "🚨 EXCEÇÃO OBRIGATÓRIA COM 知る (Shiru = Saber / Conhecer): Na forma afirmativa, dizemos 知って います (shitte imasu = eu sei / eu conheço).Porém, NUNCA se diz \"shitte imasen\" na negativa! A forma negativa correta é sempre:いいえ、知りません (Iie, shirimasen = Não, não sei / não conheço)."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático & Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão / Verbo",
+            "Romaji",
+            "Forma Te",
+            "Tradução / Uso"
+          ],
+          "rows": [
+            [
+              "ゆっくり",
+              "yukkuri",
+              "—",
+              "Devagar / com calma"
+            ],
+            [
+              "もう 一度",
+              "mou ichido",
+              "—",
+              "Mais uma vez / de novo"
+            ],
+            [
+              "住む",
+              "sumu",
+              "住んで (sunde)",
+              "Morar / residir"
+            ],
+            [
+              "知る",
+              "shiru",
+              "知って (shitte)",
+              "Saber / conhecer"
+            ],
+            [
+              "雨が降る",
+              "ame ga furu",
+              "降って (futte)",
+              "Chover"
+            ],
+            [
+              "写真を撮る",
+              "shashin o toru",
+              "撮って (totte)",
+              "Tirar foto"
+            ],
+            [
+              "めがねをかける",
+              "megane o kakeru",
+              "かけて (kakete)",
+              "Usar óculos"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem e Conversação"
+        },
+        {
+          "type": "list",
+          "items": [
+            "— すみません、ゆっくり 話して ください。 (Sumimasen, yukkuri hanashite kudasai. — Com licença, fale devagar, por favor.)",
+            "— あ、すみません！今、どこ に 住んで います か。 (A, sumimasen! Ima, doko ni sunde imasu ka. — Ah, desculpe! Onde você mora atualmente?)",
+            "— ブラジル に 住んで います。東京駅 の 近く で 写真を撮って ください！ (Burajiru ni sunde imasu. Toukyou-eki no chikaku de shashin o totte kudasai! — Moro no Brasil. Tire uma foto perto da Estação de Tóquio, por favor!)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Etiqueta de Fotos no Japão & O Som Obrigatório do Obturador",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Pedindo Fotos em Pontos Turísticos: Ao abordar alguém na rua para pedir que tire uma foto sua, comece com すみません (Sumimasen) e faça uma leve inclinação de cabeça enquanto entrega o celular com as duas mãos dizendo 写真を 撮って ください (Shashin o totte kudasai). Os japoneses costumam ser extremamente prestativos e frequentemente tiram duas ou três fotos de ângulos diferentes para garantir que fique boa.",
+            "Por que todos os celulares no Japão fazem barulho ao fotografar? Por uma diretriz antiga de privacidade e prevenção contra fotos indiscretas em locais públicos (como trens lotados), todos os smartphones vendidos no Japão emitem obrigatoriamente um som audível de clique de câmera (shutter sound) ao tirar fotos ou fazer capturas de tela — mesmo quando o aparelho está no modo silencioso. Ao fotografar em restaurantes ou espaços públicos, evite apontar a câmera diretamente para o rosto de desconhecidos sem consentimento."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pedidos Educados (〜てください)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Transforme as ações abaixo em pedidos educados em japonês:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Olhe, por favor\" (見る miru):",
+            "\"Espere um pouco, por favor\" (待つ matsu):",
+            "\"Escreva aqui, por favor\" (書く kaku):"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ações em Andamento e Estado (〜ている)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Complete as frases usando a Forma Te + います:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Agora estou lendo um livro.\" ➔ 今、本 を 。 (読む yomu)",
+            "\"Eu moro no Brasil.\" ➔ わたし は ブラジル に 。 (住む sumu)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Pegadinha de 知る (Shiru)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Como você responde de forma negativa à pergunta \"Kono mise o shitte imasu ka?\" (Você conhece esta loja?)?"
+        },
+        {
+          "type": "list",
+          "items": [
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

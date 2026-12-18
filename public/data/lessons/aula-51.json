@@ -1,0 +1,590 @@
+{
+  "id": 51,
+  "slug": "aula-51",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Aula 51 — Expressando Intenção, Vontade e Tentativa (Forma Volitiva 〜よう e 〜てみる)",
+  "summary": "Você já conhece a forma polida 〜ましょう (\"vamos...!\"). A Forma Volitiva é o equivalente casual e estrutural dessa ideia, servindo tanto para propor algo entre amigos quanto para expr…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "行こう",
+      "romaji": "いこう / ikou",
+      "pt": "[i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir."
+    },
+    {
+      "jp": "食べよう",
+      "romaji": "たべよう / tabeyou",
+      "pt": "[ta-be-yô-u (ô longo)] — Vamos comer / Pretendo comer."
+    },
+    {
+      "jp": "しよう",
+      "romaji": "shiyou",
+      "pt": "[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer."
+    },
+    {
+      "jp": "来よう",
+      "romaji": "こよう / koyou",
+      "pt": "[ko-yô-u (ô longo)] — Vamos vir."
+    },
+    {
+      "jp": "〜てみる",
+      "romaji": "-te miru",
+      "pt": "[te mi-ru] — Tentar / Experimentar fazer."
+    },
+    {
+      "jp": "やってみる",
+      "romaji": "yatte miru",
+      "pt": "[yat-te mi-ru] — Tentar fazer (na prática)."
+    },
+    {
+      "jp": "着てみる",
+      "romaji": "きてみる / kite miru",
+      "pt": "[ki-te mi-ru] — Experimentar (roupa da parte superior)."
+    },
+    {
+      "jp": "試着",
+      "romaji": "しちゃく / shichaku",
+      "pt": "[shi-cha-ku] — Prova de roupa (em loja)."
+    },
+    {
+      "jp": "試食",
+      "romaji": "ししょく / shishoku",
+      "pt": "[shi-sho-ku] — Degustação gratuita de alimentos."
+    },
+    {
+      "jp": "そろそろ",
+      "romaji": "sorosoro",
+      "pt": "[so-ro-so-ro] — Já está na hora de / Em breve."
+    },
+    {
+      "jp": "週末（しゅうまつ）は 家で ゆっくり 休もうと 思っています。",
+      "romaji": "Shuumatsu wa ie de yukkuri yasumou to omotte imasu.",
+      "pt": "Estou pensando em descansar com calma em casa no fim de semana."
+    },
+    {
+      "jp": "日本語が 難（むずか）しいですが、毎日 勉強して みます。",
+      "romaji": "Nihongo ga muzukashii desu ga, mainichi benkyou shite mimasu.",
+      "pt": "Japonês é difícil, mas vou tentar estudar todos os dias."
+    },
+    {
+      "jp": "駅まで 歩（ある）いて 行ってみましょうか。",
+      "romaji": "Eki made aruite itte mimashou ka?",
+      "pt": "Que tal tentarmos ir a pé até a estação?"
+    },
+    {
+      "jp": "すみません、この ジャケットを 着て みても いいですか。",
+      "romaji": "Sumimasen, kono jaketto o kite mitemo ii desu ka?",
+      "pt": "Com licença, posso experimentar esta jaqueta?"
+    },
+    {
+      "jp": "Rafael: わかりました。ありがとう ございます。",
+      "romaji": "Wakarimashita. Arigatou gozaimasu.",
+      "pt": "Entendido. Muito obrigado."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-51-s0",
+      "kind": "abertura",
+      "title": "Aula 51 — Expressando Intenção, Vontade e Tentativa (Forma Volitiva 〜よう e 〜てみる)",
+      "lead": "Você já conhece a forma polida 〜ましょう (\"vamos...!\"). A Forma Volitiva é o equivalente casual e estrutural dessa ideia, servindo tanto para propor algo entre amigos quanto para expressar planos e intenções pessoais.",
+      "previewItems": [
+        {
+          "jp": "行こう",
+          "romaji": "いこう / ikou",
+          "pt": "[i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir."
+        },
+        {
+          "jp": "食べよう",
+          "romaji": "たべよう / tabeyou",
+          "pt": "[ta-be-yô-u (ô longo)] — Vamos comer / Pretendo comer."
+        },
+        {
+          "jp": "しよう",
+          "romaji": "shiyou",
+          "pt": "[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer."
+        },
+        {
+          "jp": "来よう",
+          "romaji": "こよう / koyou",
+          "pt": "[ko-yô-u (ô longo)] — Vamos vir."
+        },
+        {
+          "jp": "〜てみる",
+          "romaji": "-te miru",
+          "pt": "[te mi-ru] — Tentar / Experimentar fazer."
+        },
+        {
+          "jp": "やってみる",
+          "romaji": "yatte miru",
+          "pt": "[yat-te mi-ru] — Tentar fazer (na prática)."
+        }
+      ]
+    },
+    {
+      "id": "aula-51-sec-0",
+      "kind": "conceito",
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A. A Forma Volitiva (意向形 — Ikoukei)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Você já conhece a forma polida 〜ましょう (\"vamos...!\"). A Forma Volitiva é o equivalente casual e estrutural dessa ideia, servindo tanto para propor algo entre amigos quanto para expressar planos e intenções pessoais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regras de Conjugação (a partir da Forma Dicionário):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Grupo 2 (Ichidan): Remove-se o る final e adiciona-se よう.",
+            "食べる (comer) ➔ 食べよう (tabeyou)",
+            "見る (ver) ➔ 見よう (miyou)",
+            "Grupo 3 (Irregulares): Apenas dois verbos.",
+            "する (fazer) ➔ しよう (shiyou)",
+            "来る (vir) ➔ 来よう (koyou)",
+            "Grupo 1 (Godan): Troca-se o som final U pela vogal correspondente da coluna O + う (alongando o som de \"o\").",
+            "行く (ir) ➔ 行こう (ikou)",
+            "飲む (beber) ➔ 飲もう (nomou)",
+            "話す (falar) ➔ 話そう (hanasou)",
+            "待つ (esperar) ➔ 待とう (matou)",
+            "買う (comprar) ➔ 買おう (kaou)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 3 Usos Principais da Forma Volitiva:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Convite casual (\"Vamos...!\"): 一緒に 昼ご飯を 食べよう！ (Vamos almoçar juntos!)",
+            "Decisão imediata / Pensamento em voz alta: そろそろ 帰ろう。 (Acho que já vou voltar para casa.)",
+            "Expressar planos e intenções ([Forma Volitiva] + と 思っています):",
+            "Significa \"Estou pensando em [fazer algo]\" ou \"Pretendo...\".",
+            "Atenção: Usa-se と思っています (contínuo) em vez de apenas と思います porque indica uma intenção que você já vem considerando há algum tempo.",
+            "Exemplo: 来年、日本へ 行こうと 思っています。 (Estou pensando em ir para o Japão no ano que vem.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Tentar ou Experimentar Fazer Algo (〜てみる)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando você quer dizer que vai experimentar, provar ou tentar fazer algo para ver como é ou qual será o resultado, basta unir a Forma Te (〜て) do verbo principal ao verbo auxiliar みる (conjugado como Grupo 2: みます, みた, みませんか)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nota de escrita: Quando usado como auxiliar (\"tentar/experimentar\"), みる é escrito em hiragana (みる), e não com o kanji 見る.",
+            "Estrutura: [Verbo na Forma Te] + みる / みます",
+            "Exemplos:",
+            "この ラーメンを 食べて みます。 (Vou experimentar este lámen.)",
+            "先生に 聞いて みます。 (Vou perguntar ao professor para ver.)",
+            "これを 着て みても いいですか。 (Posso experimentar vestir isto?)",
+            "Combinação poderosa (Volitiva + 〜てみる): やって みよう！ (Vamos tentar fazer!)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-51-sec-1",
+      "kind": "conceito",
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "行こう (いこう / ikou) — [i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir.",
+            "食べよう (たべよう / tabeyou) — [ta-be-yô-u (ô longo)] — Vamos comer / Pretendo comer.",
+            "しよう (shiyou) — [shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer.",
+            "来よう (こよう / koyou) — [ko-yô-u (ô longo)] — Vamos vir.",
+            "〜てみる (-te miru) — [te mi-ru] — Tentar / Experimentar fazer.",
+            "やってみる (yatte miru) — [yat-te mi-ru] — Tentar fazer (na prática).",
+            "着てみる (きてみる / kite miru) — [ki-te mi-ru] — Experimentar (roupa da parte superior).",
+            "試着 (しちゃく / shichaku) — [shi-cha-ku] — Prova de roupa (em loja).",
+            "試食 (ししょく / shishoku) — [shi-sho-ku] — Degustação gratuita de alimentos.",
+            "そろそろ (sorosoro) — [so-ro-so-ro] — Já está na hora de / Em breve."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-51-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "週末（しゅうまつ）は 家で ゆっくり 休もうと 思っています。 (Shuumatsu wa ie de yukkuri yasumou to omotte imasu.) — Estou pensando em descansar com calma em casa no fim de semana.",
+            "日本語が 難（むずか）しいですが、毎日 勉強して みます。 (Nihongo ga muzukashii desu ga, mainichi benkyou shite mimasu.) — Japonês é difícil, mas vou tentar estudar todos os dias.",
+            "駅まで 歩（ある）いて 行ってみましょうか。 (Eki made aruite itte mimashou ka?) — Que tal tentarmos ir a pé até a estação?",
+            "すみません、この ジャケットを 着て みても いいですか。 (Sumimasen, kono jaketto o kite mitemo ii desu ka?) — Com licença, posso experimentar esta jaqueta?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo em uma Loja de Roupas em Tóquio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、この シャツの Ｍサイズを 着て みても いいですか。 (Sumimasen, kono shatsu no emu-saizu o kite mitemo ii desu ka?) — Com licença, posso experimentar o tamanho M desta camisa?",
+            "Atendente: はい、どうぞ。試着室（しちゃくしつ）は あちらです。靴（くつ）を 脱（ぬ）いで お入りください。 (Hai, douzo. Shichakushitsu wa achira desu. Kutsu o nuide ohairi kudasai.) — Sim, fique à vontade. O provador é logo ali. Por favor, tire os sapatos ao entrar.",
+            "Rafael: わかりました。ありがとう ございます。 (Wakarimashita. Arigatou gozaimasu.) — Entendido. Muito obrigado."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "週末（しゅうまつ）は 家で ゆっくり 休もうと 思っています。",
+          "romaji": "Shuumatsu wa ie de yukkuri yasumou to omotte imasu.",
+          "pt": "Estou pensando em descansar com calma em casa no fim de semana."
+        },
+        {
+          "jp": "日本語が 難（むずか）しいですが、毎日 勉強して みます。",
+          "romaji": "Nihongo ga muzukashii desu ga, mainichi benkyou shite mimasu.",
+          "pt": "Japonês é difícil, mas vou tentar estudar todos os dias."
+        },
+        {
+          "jp": "駅まで 歩（ある）いて 行ってみましょうか。",
+          "romaji": "Eki made aruite itte mimashou ka?",
+          "pt": "Que tal tentarmos ir a pé até a estação?"
+        },
+        {
+          "jp": "すみません、この ジャケットを 着て みても いいですか。",
+          "romaji": "Sumimasen, kono jaketto o kite mitemo ii desu ka?",
+          "pt": "Com licença, posso experimentar esta jaqueta?"
+        },
+        {
+          "jp": "Rafael: わかりました。ありがとう ございます。",
+          "romaji": "Wakarimashita. Arigatou gozaimasu.",
+          "pt": "Entendido. Muito obrigado."
+        }
+      ]
+    },
+    {
+      "id": "aula-51-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural & Hábitos Locais: Provadores (Shichakushitsu) e Degustação (Shishoku)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você for fazer compras ou passear por mercados tradicionais no Japão, o uso de 〜てみる será constante — e vem acompanhado de regras de etiqueta bem específicas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tirar os sapatos no provador (Shichakushitsu 試着室): Quase todos os provadores de lojas de roupas no Japão têm um pequeno tapete ou degrau elevado. É obrigatório tirar os sapatos antes de pisar dentro do espaço do provador (deixe-os alinhados do lado de fora ou na área indicada).",
+            "O protetor facial (Face Cover): Ao experimentar camisetas, suéteres ou qualquer peça que passe pela cabeça, o atendente geralmente entrega um saquinho fino de tecido ou papel (Face Cover) para você colocar sobre o rosto. Isso evita que maquiagem, protetor solar ou suor encostem na peça.",
+            "Calçados: Para experimentar tênis ou sapatos, nunca pise no calcanhar dobrando a parte de trás; peça uma calçadeira (Kutsu-bera 靴べら), quase sempre disponível ao lado dos bancos.",
+            "Degustação (Shishoku 試食): Nos subsolos gastronômicos de lojas de departamento (Depachika) e mercados como Nishiki (Kyoto) ou Tsukiji (Tóquio), é comum haver bandejas de degustação. Aceite com um leve aceno, coma ali mesmo (nunca saia andando com o palito na mão) e devolva o palito ou copinho na lixeira própria da banca."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-51-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l51-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "しよう",
+        "promptRomaji": "shiyou",
+        "options": [
+          "[so-ro-so-ro] — Já está na hora de / Em breve.",
+          "[i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir.",
+          "[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer.",
+          "[ko-yô-u (ô longo)] — Vamos vir."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! しよう (shiyou) corresponde a \"[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer.\".",
+        "feedbackWrong": "Quase! しよう (shiyou) significa \"[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-51-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l51-q2",
+        "question": "Como se escreve em japonês: \"[yat-te mi-ru] — Tentar fazer (na prática).\"?",
+        "options": [
+          "食べよう",
+          "駅まで 歩（ある）いて 行ってみましょうか。",
+          "〜てみる",
+          "やってみる"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"[yat-te mi-ru] — Tentar fazer (na prática).\" se escreve やってみる (yatte miru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"[yat-te mi-ru] — Tentar fazer (na prática).\" é やってみる (yatte miru)."
+      }
+    },
+    {
+      "id": "aula-51-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l51-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "行こう",
+        "options": [
+          "いこう / ikou",
+          "しちゃく / shichaku",
+          "sorosoro",
+          "たべよう / tabeyou"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 行こう se lê \"いこう / ikou\" ([i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir.).",
+        "feedbackWrong": "Atenção à leitura: 行こう se pronuncia \"いこう / ikou\" ([i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir.)."
+      }
+    },
+    {
+      "id": "aula-51-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l51-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "着てみる",
+        "promptRomaji": "きてみる / kite miru",
+        "options": [
+          "[ko-yô-u (ô longo)] — Vamos vir.",
+          "Estou pensando em descansar com calma em casa no fim de semana.",
+          "Com licença, posso experimentar esta jaqueta?",
+          "[ki-te mi-ru] — Experimentar (roupa da parte superior)."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 着てみる (きてみる / kite miru) corresponde a \"[ki-te mi-ru] — Experimentar (roupa da parte superior).\".",
+        "feedbackWrong": "Quase! 着てみる (きてみる / kite miru) significa \"[ki-te mi-ru] — Experimentar (roupa da parte superior).\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-51-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 51 e adicionou 15 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "行こう",
+          "romaji": "いこう / ikou",
+          "pt": "[i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir."
+        },
+        {
+          "jp": "食べよう",
+          "romaji": "たべよう / tabeyou",
+          "pt": "[ta-be-yô-u (ô longo)] — Vamos comer / Pretendo comer."
+        },
+        {
+          "jp": "しよう",
+          "romaji": "shiyou",
+          "pt": "[shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer."
+        },
+        {
+          "jp": "来よう",
+          "romaji": "こよう / koyou",
+          "pt": "[ko-yô-u (ô longo)] — Vamos vir."
+        },
+        {
+          "jp": "〜てみる",
+          "romaji": "-te miru",
+          "pt": "[te mi-ru] — Tentar / Experimentar fazer."
+        },
+        {
+          "jp": "やってみる",
+          "romaji": "yatte miru",
+          "pt": "[yat-te mi-ru] — Tentar fazer (na prática)."
+        },
+        {
+          "jp": "着てみる",
+          "romaji": "きてみる / kite miru",
+          "pt": "[ki-te mi-ru] — Experimentar (roupa da parte superior)."
+        },
+        {
+          "jp": "試着",
+          "romaji": "しちゃく / shichaku",
+          "pt": "[shi-cha-ku] — Prova de roupa (em loja)."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A. A Forma Volitiva (意向形 — Ikoukei)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Você já conhece a forma polida 〜ましょう (\"vamos...!\"). A Forma Volitiva é o equivalente casual e estrutural dessa ideia, servindo tanto para propor algo entre amigos quanto para expressar planos e intenções pessoais."
+        },
+        {
+          "type": "paragraph",
+          "text": "Regras de Conjugação (a partir da Forma Dicionário):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Grupo 2 (Ichidan): Remove-se o る final e adiciona-se よう.",
+            "食べる (comer) ➔ 食べよう (tabeyou)",
+            "見る (ver) ➔ 見よう (miyou)",
+            "Grupo 3 (Irregulares): Apenas dois verbos.",
+            "する (fazer) ➔ しよう (shiyou)",
+            "来る (vir) ➔ 来よう (koyou)",
+            "Grupo 1 (Godan): Troca-se o som final U pela vogal correspondente da coluna O + う (alongando o som de \"o\").",
+            "行く (ir) ➔ 行こう (ikou)",
+            "飲む (beber) ➔ 飲もう (nomou)",
+            "話す (falar) ➔ 話そう (hanasou)",
+            "待つ (esperar) ➔ 待とう (matou)",
+            "買う (comprar) ➔ 買おう (kaou)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 3 Usos Principais da Forma Volitiva:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Convite casual (\"Vamos...!\"): 一緒に 昼ご飯を 食べよう！ (Vamos almoçar juntos!)",
+            "Decisão imediata / Pensamento em voz alta: そろそろ 帰ろう。 (Acho que já vou voltar para casa.)",
+            "Expressar planos e intenções ([Forma Volitiva] + と 思っています):",
+            "Significa \"Estou pensando em [fazer algo]\" ou \"Pretendo...\".",
+            "Atenção: Usa-se と思っています (contínuo) em vez de apenas と思います porque indica uma intenção que você já vem considerando há algum tempo.",
+            "Exemplo: 来年、日本へ 行こうと 思っています。 (Estou pensando em ir para o Japão no ano que vem.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. Tentar ou Experimentar Fazer Algo (〜てみる)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quando você quer dizer que vai experimentar, provar ou tentar fazer algo para ver como é ou qual será o resultado, basta unir a Forma Te (〜て) do verbo principal ao verbo auxiliar みる (conjugado como Grupo 2: みます, みた, みませんか)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nota de escrita: Quando usado como auxiliar (\"tentar/experimentar\"), みる é escrito em hiragana (みる), e não com o kanji 見る.",
+            "Estrutura: [Verbo na Forma Te] + みる / みます",
+            "Exemplos:",
+            "この ラーメンを 食べて みます。 (Vou experimentar este lámen.)",
+            "先生に 聞いて みます。 (Vou perguntar ao professor para ver.)",
+            "これを 着て みても いいですか。 (Posso experimentar vestir isto?)",
+            "Combinação poderosa (Volitiva + 〜てみる): やって みよう！ (Vamos tentar fazer!)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "行こう (いこう / ikou) — [i-kô-u (ô longo)] — Vamos ir / Estou pensando em ir.",
+            "食べよう (たべよう / tabeyou) — [ta-be-yô-u (ô longo)] — Vamos comer / Pretendo comer.",
+            "しよう (shiyou) — [shi-yô-u (ô longo)] — Vamos fazer / Pretendo fazer.",
+            "来よう (こよう / koyou) — [ko-yô-u (ô longo)] — Vamos vir.",
+            "〜てみる (-te miru) — [te mi-ru] — Tentar / Experimentar fazer.",
+            "やってみる (yatte miru) — [yat-te mi-ru] — Tentar fazer (na prática).",
+            "着てみる (きてみる / kite miru) — [ki-te mi-ru] — Experimentar (roupa da parte superior).",
+            "試着 (しちゃく / shichaku) — [shi-cha-ku] — Prova de roupa (em loja).",
+            "試食 (ししょく / shishoku) — [shi-sho-ku] — Degustação gratuita de alimentos.",
+            "そろそろ (sorosoro) — [so-ro-so-ro] — Já está na hora de / Em breve."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "週末（しゅうまつ）は 家で ゆっくり 休もうと 思っています。 (Shuumatsu wa ie de yukkuri yasumou to omotte imasu.) — Estou pensando em descansar com calma em casa no fim de semana.",
+            "日本語が 難（むずか）しいですが、毎日 勉強して みます。 (Nihongo ga muzukashii desu ga, mainichi benkyou shite mimasu.) — Japonês é difícil, mas vou tentar estudar todos os dias.",
+            "駅まで 歩（ある）いて 行ってみましょうか。 (Eki made aruite itte mimashou ka?) — Que tal tentarmos ir a pé até a estação?",
+            "すみません、この ジャケットを 着て みても いいですか。 (Sumimasen, kono jaketto o kite mitemo ii desu ka?) — Com licença, posso experimentar esta jaqueta?"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo em uma Loja de Roupas em Tóquio"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: すみません、この シャツの Ｍサイズを 着て みても いいですか。 (Sumimasen, kono shatsu no emu-saizu o kite mitemo ii desu ka?) — Com licença, posso experimentar o tamanho M desta camisa?",
+            "Atendente: はい、どうぞ。試着室（しちゃくしつ）は あちらです。靴（くつ）を 脱（ぬ）いで お入りください。 (Hai, douzo. Shichakushitsu wa achira desu. Kutsu o nuide ohairi kudasai.) — Sim, fique à vontade. O provador é logo ali. Por favor, tire os sapatos ao entrar.",
+            "Rafael: わかりました。ありがとう ございます。 (Wakarimashita. Arigatou gozaimasu.) — Entendido. Muito obrigado."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural & Hábitos Locais: Provadores (Shichakushitsu) e Degustação (Shishoku)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você for fazer compras ou passear por mercados tradicionais no Japão, o uso de 〜てみる será constante — e vem acompanhado de regras de etiqueta bem específicas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tirar os sapatos no provador (Shichakushitsu 試着室): Quase todos os provadores de lojas de roupas no Japão têm um pequeno tapete ou degrau elevado. É obrigatório tirar os sapatos antes de pisar dentro do espaço do provador (deixe-os alinhados do lado de fora ou na área indicada).",
+            "O protetor facial (Face Cover): Ao experimentar camisetas, suéteres ou qualquer peça que passe pela cabeça, o atendente geralmente entrega um saquinho fino de tecido ou papel (Face Cover) para você colocar sobre o rosto. Isso evita que maquiagem, protetor solar ou suor encostem na peça.",
+            "Calçados: Para experimentar tênis ou sapatos, nunca pise no calcanhar dobrando a parte de trás; peça uma calçadeira (Kutsu-bera 靴べら), quase sempre disponível ao lado dos bancos.",
+            "Degustação (Shishoku 試食): Nos subsolos gastronômicos de lojas de departamento (Depachika) e mercados como Nishiki (Kyoto) ou Tsukiji (Tóquio), é comum haver bandejas de degustação. Aceite com um leve aceno, coma ali mesmo (nunca saia andando com o palito na mão) e devolva o palito ou copinho na lixeira própria da banca."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "1. Passe os verbos abaixo para a Forma Volitiva (意向形): a) 飲む (beber) ➔ ＿＿＿＿＿＿ b) 見る (ver) ➔ ＿＿＿＿＿＿ c) する (fazer) ➔ ＿＿＿＿＿＿ d) 買う (comprar) ➔ ＿＿＿＿＿＿",
+            "2. Traduza para o japonês usando [Forma Volitiva] + と思っています:",
+            "\"Estou pensando em estudar japonês amanhã.\" (明日 / 日本語を勉強する) ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿",
+            "3. Como você perguntaria educadamente a um atendente se pode experimentar um prato típico ou comida usando 〜てみる + 〜てもいいですか?",
+            "Verbo base: 食べる (comer) ➔ これを ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿？"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Gabarito Comentado"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. a) 飲もう (nomou — Grupo 1) | b) 見よう (miyou — Grupo 2) | c) しよう (shiyou — Grupo 3) | d) 買おう (kaou — Grupo 1, う vira お + う). |---|---|shiyou to omotte imasu.)",
+            "3. これを 食べて みても いいですか。 (Kore o tabete mitemo ii desu ka?) — 食べる vai para a Forma Te (食べて), seguido de みる também na Forma Te (みて) + もいいですか."
+          ]
+        }
+      ]
+    }
+  ]
+}

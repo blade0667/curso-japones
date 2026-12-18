@@ -1,0 +1,917 @@
+{
+  "id": 36,
+  "slug": "aula-36",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Ações e Verbos Fundamentais (行, 来, 食, 飲, 見, 聞) & Conjugação em Ideogramas (Okurigana)",
+  "summary": "Hoje daremos um passo definitivo na leitura do japonês autêntico: aprenderemos os 6 Kanjis dos verbos mais utilizados na comunicação diária e entenderemos como os ideogramas se co…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "行く / 行きます",
+      "romaji": "iku / ikimasu",
+      "pt": "Ir / Vou"
+    },
+    {
+      "jp": "旅行",
+      "romaji": "ryokou",
+      "pt": "Viagem (Viajar 旅 + Ir 行)"
+    },
+    {
+      "jp": "銀行",
+      "romaji": "ginkou",
+      "pt": "Banco (Prata 銀 + Andar/Negócio 行)"
+    },
+    {
+      "jp": "行動",
+      "romaji": "koudou",
+      "pt": "Ação / Conduta"
+    },
+    {
+      "jp": "Dicionário: 来る",
+      "romaji": "kuru",
+      "pt": "o Kanji lê-se ku"
+    },
+    {
+      "jp": "Forma polida: 来ます",
+      "romaji": "kimasu",
+      "pt": "o Kanji lê-se ki"
+    },
+    {
+      "jp": "Forma negativa: 来ない",
+      "romaji": "konai",
+      "pt": "o Kanji lê-se ko"
+    },
+    {
+      "jp": "来週",
+      "romaji": "raishuu",
+      "pt": "Semana que vem (Vir 来 + Semana 週)"
+    },
+    {
+      "jp": "来月",
+      "romaji": "raigetsu",
+      "pt": "Mês que vem (Vir 来 + Mês 月)"
+    },
+    {
+      "jp": "来年",
+      "romaji": "rainen",
+      "pt": "Ano que vem (Vir 来 + Ano 年)"
+    },
+    {
+      "jp": "未来",
+      "romaji": "mirai",
+      "pt": "Futuro (Ainda não 未 + Vir 来)"
+    },
+    {
+      "jp": "食べる / 食べます",
+      "romaji": "taberu / tabemasu",
+      "pt": "Comer / Como"
+    },
+    {
+      "jp": "食べ物",
+      "romaji": "tabemono",
+      "pt": "Comida / Alimento (Comer 食 + Coisa 物)"
+    },
+    {
+      "jp": "食堂",
+      "romaji": "shokudou",
+      "pt": "Refeitório / Cantina"
+    },
+    {
+      "jp": "朝食",
+      "romaji": "choushoku",
+      "pt": "Café da manhã / Desjejum (Manhã 朝 + Refeição 食)"
+    },
+    {
+      "jp": "昼食",
+      "romaji": "chuushoku",
+      "pt": "Almoço (Meio-dia 昼 + Refeição 食)"
+    },
+    {
+      "jp": "夕食",
+      "romaji": "yuushoku",
+      "pt": "Jantar (Entardecer 夕 + Refeição 食)"
+    },
+    {
+      "jp": "飲む / 飲みます",
+      "romaji": "nomu / nomimasu",
+      "pt": "Beber / Bebo"
+    },
+    {
+      "jp": "飲み物",
+      "romaji": "nomimono",
+      "pt": "Bebida (Beber 飲 + Coisa 物)"
+    },
+    {
+      "jp": "飲み会",
+      "romaji": "nomikai",
+      "pt": "Confraternização de bebida / Festa com colegas"
+    },
+    {
+      "jp": "飲食店",
+      "romaji": "inshokuten",
+      "pt": "Restaurante / Bar gastronômico (Beber 飲 + Comer 食 + Loja 店)"
+    },
+    {
+      "jp": "見る / 見ます",
+      "romaji": "miru / mimasu",
+      "pt": "Ver / Olhar / Assistir"
+    },
+    {
+      "jp": "見せる / 見せます",
+      "romaji": "miseru / misemasu",
+      "pt": "Mostrar / Apresentar"
+    },
+    {
+      "jp": "花見",
+      "romaji": "hanami",
+      "pt": "Contemplação das flores de cerejeira (Flor 花 + Ver 見)"
+    },
+    {
+      "jp": "意見",
+      "romaji": "iken",
+      "pt": "Opinião (Intenção 意 + Visão/Ver 見)"
+    },
+    {
+      "jp": "聞く / 聞きます",
+      "romaji": "kiku / kikimasu",
+      "pt": "Ouvir / Escutar / Perguntar"
+    },
+    {
+      "jp": "聞こえる",
+      "romaji": "kikoeru",
+      "pt": "Ser audível / Dar para ouvir"
+    },
+    {
+      "jp": "新聞",
+      "romaji": "shinbun",
+      "pt": "Jornal impresso (Novo 新 + Notícia/Ouvir 聞)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-36-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Ações e Verbos Fundamentais (行, 来, 食, 飲, 見, 聞) & Conjugação em Ideogramas (Okurigana)",
+      "lead": "Hoje daremos um passo definitivo na leitura do japonês autêntico: aprenderemos os 6 Kanjis dos verbos mais utilizados na comunicação diária e entenderemos como os ideogramas se combinam com o Hiragana para conjugar ações em qualquer tempo…",
+      "previewItems": [
+        {
+          "jp": "行く / 行きます",
+          "romaji": "iku / ikimasu",
+          "pt": "Ir / Vou"
+        },
+        {
+          "jp": "旅行",
+          "romaji": "ryokou",
+          "pt": "Viagem (Viajar 旅 + Ir 行)"
+        },
+        {
+          "jp": "銀行",
+          "romaji": "ginkou",
+          "pt": "Banco (Prata 銀 + Andar/Negócio 行)"
+        },
+        {
+          "jp": "行動",
+          "romaji": "koudou",
+          "pt": "Ação / Conduta"
+        },
+        {
+          "jp": "Dicionário: 来る",
+          "romaji": "kuru",
+          "pt": "o Kanji lê-se ku"
+        },
+        {
+          "jp": "Forma polida: 来ます",
+          "romaji": "kimasu",
+          "pt": "o Kanji lê-se ki"
+        }
+      ]
+    },
+    {
+      "id": "aula-36-sec-0",
+      "kind": "tabela",
+      "title": "O Conceito de Okurigana (送り仮名): Como Verbos são Escritos em Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês real, os verbos não são escritos apenas em Hiragana e nem 100% em Kanji. Eles utilizam uma combinação perfeita entre os dois alfabetos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Raiz Semântica (Imutável): Escrita em Kanji, carrega o significado nuclear da ação (ir, comer, ver, etc.).",
+            "O Okurigana (Desinência Flexível): É o Hiragana que \"acompanha\" o Kanji, sofrendo as alterações de tempo (passado/presente), polaridade (positivo/negativo) e polidez (masu)."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Flexão do Verbo Comer (食べる / たべる)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma Verbal",
+            "Escrita com Kanji + Okurigana",
+            "Leitura (Romaji)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Dicionário (Infinitivo)",
+              "食べる",
+              "taberu",
+              "Comer"
+            ],
+            [
+              "Presente Polido",
+              "食べます",
+              "tabemasu",
+              "Como / Come / Comemos"
+            ],
+            [
+              "Negativo Polido",
+              "食べません",
+              "tabemasen",
+              "Não como"
+            ],
+            [
+              "Passado Polido",
+              "食べました",
+              "tabemashita",
+              "Comi / Comeu"
+            ],
+            [
+              "Desiderativo",
+              "食べたい です",
+              "tabetai desu",
+              "Quero comer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Repare: O ideograma 食 permanece inalterado em todas as flexões; apenas o Hiragana final (Okurigana) muda!"
+        }
+      ]
+    },
+    {
+      "id": "aula-36-sec-1",
+      "kind": "conceito",
+      "title": "Os 6 Kanjis de Ações Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "行 (Ir / Realizar / Conduta)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma encruzilhada de quatro caminhos vista de cima (o cruzamento de estradas por onde as pessoas transitam).",
+            "Número de Traços: 6 traços (dois traços curtos à esquerda ➔ traço vertical esquerdo ➔ traço horizontal superior direito ➔ traço horizontal intermediário ➔ gancho vertical descendo).",
+            "Leitura On'yomi: KOU (コウ), GYOU (ギョウ)",
+            "Leitura Kun'yomi: i(ku) (い・く), y(uku) (ゆ・く), okona(u) (おこな・う)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "行く / 行きます (iku / ikimasu) = Ir / Vou",
+            "旅行 (ryokou) = Viagem (Viajar 旅 + Ir 行)",
+            "銀行 (ginkou) = Banco (Prata 銀 + Andar/Negócio 行)",
+            "行動 (koudou) = Ação / Conduta"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "来 (Vir / Chegar / Futuro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma espiga de trigo espessa com grãos pesados, que na antiguidade chinesa chegou trazida de terras distantes.",
+            "Número de Traços: 7 traços (traço horizontal superior ➔ duas gotas diagonais ➔ traço horizontal longo ➔ linha vertical central ➔ perna esquerda e perna direita).",
+            "Leitura On'yomi: RAI (ライ)",
+            "Leitura Kun'yomi: ku(ru) (く・る), ki(masu) (き・ます), ko(nai) (こ・ない)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "⚠️ Atenção à leitura do verbo irregular 来る (kuru):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dicionário: 来る (kuru — o Kanji lê-se ku)",
+            "Forma polida: 来ます (kimasu — o Kanji lê-se ki)",
+            "Forma negativa: 来ない (konai — o Kanji lê-se ko)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "来週 (raishuu) = Semana que vem (Vir 来 + Semana 週)",
+            "来月 (raigetsu) = Mês que vem (Vir 来 + Mês 月)",
+            "来年 (rainen) = Ano que vem (Vir 来 + Ano 年)",
+            "未来 (mirai) = Futuro (Ainda não 未 + Vir 来)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "食 (Comer / Alimento / Refeição)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma tigela funda com pedestal contendo comida fumegante coberta por uma tampa triangular.",
+            "Número de Traços: 9 traços (telhado triangular ➔ traço horizontal com vertical curta ➔ moldura inferior e traços internos).",
+            "Leitura On'yomi: SHOKU (ショク), JIKI (ジキ)",
+            "Leitura Kun'yomi: ta(beru) (た・べる), ku(u) (く・う)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べる / 食べます (taberu / tabemasu) = Comer / Como",
+            "食べ物 (tabemono) = Comida / Alimento (Comer 食 + Coisa 物)",
+            "食堂 (shokudou) = Refeitório / Cantina",
+            "朝食 (choushoku) = Café da manhã / Desjejum (Manhã 朝 + Refeição 食)",
+            "昼食 (chuushoku) = Almoço (Meio-dia 昼 + Refeição 食)",
+            "夕食 (yuushoku) = Jantar (Entardecer 夕 + Refeição 食)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "飲 (Beber / Ingerir)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: É formado por dois elementos:",
+            "À esquerda: 飠 / 食 (o radical de comida / nutrição).",
+            "À direita: 欠 (uma pessoa de boca aberta bocejando ou inclinando-se para engolir um líquido).",
+            "Número de Traços: 12 traços.",
+            "Leitura On'yomi: IN (イン)",
+            "Leitura Kun'yomi: no(mu) (の・む)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む / 飲みます (nomu / nomimasu) = Beber / Bebo",
+            "飲み物 (nomimono) = Bebida (Beber 飲 + Coisa 物)",
+            "飲み会 (nomikai) = Confraternização de bebida / Festa com colegas",
+            "飲食店 (inshokuten) = Restaurante / Bar gastronômico (Beber 飲 + Comer 食 + Loja 店)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "見 (Ver / Olhar / Assistir / Opinião)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um olho humano detalhado (目) apoiado sobre pernas caminhando (儿), transmitindo a ideia de alguém em movimento que para e olha atentamente.",
+            "Número de Traços: 7 traços (desenha-se o olho 目 com 5 traços ➔ perna esquerda ➔ perna direita com gancho).",
+            "Leitura On'yomi: KEN (ケン)",
+            "Leitura Kun'yomi: mi(ru) (み・る), mi(seru) (み・せる), mi(eru) (み・える)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "見る / 見ます (miru / mimasu) = Ver / Olhar / Assistir",
+            "見せる / 見せます (miseru / misemasu) = Mostrar / Apresentar",
+            "花見 (hanami) = Contemplação das flores de cerejeira (Flor 花 + Ver 見)",
+            "意見 (iken) = Opinião (Intenção 意 + Visão/Ver 見)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "聞 (Ouvir / Escutar / Notícia)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: Composto por dois Kanjis clássicos:",
+            "O contorno externo: 門 (um portão monumental tradicional de duas folhas).",
+            "O centro: 耳 (uma orelha humana).",
+            "Lógica mnemônica: \"Aproximar o ouvido (耳) à fresta do portão (門) para escutar as conversas e novidades que chegam da rua\".",
+            "Número de Traços: 14 traços.",
+            "Leitura On'yomi: BUN (ブン), MON (モン)",
+            "Leitura Kun'yomi: ki(ku) (き・く), ki(koeru) (き・こえる)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "聞く / 聞きます (kiku / kikimasu) = Ouvir / Escutar / Perguntar",
+            "聞こえる (kikoeru) = Ser audível / Dar para ouvir",
+            "新聞 (shinbun) = Jornal impresso (Novo 新 + Notícia/Ouvir 聞)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-36-sec-2",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "来週、友達 と 日本 へ 行きます。 Raishuu, tomodachi to Nihon e ikimasu. ➔ Semana que vem vou ao Japão com um amigo.",
+            "レストラン で 何 を 食べました か。 Resutoran de nani o tabemashita ka. ➔ O que você comeu no restaurante?",
+            "美味しい ラーメン を 食べて、お茶 を 飲みました。 Oishii raamen o tabete, ocha o nomimashita. ➔ Comi um lámen delicioso e bebi chá verde.",
+            "毎朝 新聞 を 読みます か、それとも ニュース を 見ます か。 Maiasa shinbun o yomimasu ka, soretomo nyuusu o mimasu ka. ➔ Toda manhã você lê o jornal ou assiste às notícias?",
+            "パスポート を 見せて ください。 Pasupooto o misete kudasai. ➔ Mostre o passaporte, por favor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-36-sec-3",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: O Festival do Hanami (花見) & A Etiqueta sob as Cerejeiras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A Filosofia do Hanami (Flor 花 + Ver 見)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Durante a primavera japonesa (final de março a meados de abril), as flores de cerejeira (Sakura 桜) florescem e caem em apenas uma a duas semanas. Os japoneses reúnem-se em parques e margens de rios para confraternizar sob as copas floridas, celebrando a beleza efêmera da vida."
+        },
+        {
+          "type": "subheading",
+          "text": "As Três Regras de Etiqueta do Hanami"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Toque Zero nas Árvores: É estritamente proibido quebrar galhos, puxar ramos para fotos, sacudir o tronco para fazer \"chuva de pétalas\" ou subir nas cerejeiras.",
+            "2. Reserva do Piquenique (Bashotori 場所取り): As pessoas estendem lonas plásticas azuis (Blue sheet) com antecedência, delimitando apenas o espaço exato do grupo sem obstruir as pistas de caminhada de idosos e carrinhos de bebê.",
+            "3. Lixo Zero (Gomi o mochikaeru): Nos parques japoneses quase não há lixeiras públicas. Ao final do piquenique, cada participante recolhe até a menor garrafa ou guardanapo, colocando tudo em sacolas plásticas trazidas de casa para descarte no próprio hotel ou residência."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-36-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l36-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "行く / 行きます",
+        "promptRomaji": "iku / ikimasu",
+        "options": [
+          "Mostrar / Apresentar",
+          "Refeitório / Cantina",
+          "Ouvir / Escutar / Perguntar",
+          "Ir / Vou"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 行く / 行きます (iku / ikimasu) corresponde a \"Ir / Vou\".",
+        "feedbackWrong": "Quase! 行く / 行きます (iku / ikimasu) significa \"Ir / Vou\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-36-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l36-q2",
+        "question": "Como se escreve em japonês: \"Comida / Alimento (Comer 食 + Coisa 物)\"?",
+        "options": [
+          "食べ物",
+          "行動",
+          "来週",
+          "朝食"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Comida / Alimento (Comer 食 + Coisa 物)\" se escreve 食べ物 (tabemono).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Comida / Alimento (Comer 食 + Coisa 物)\" é 食べ物 (tabemono)."
+      }
+    },
+    {
+      "id": "aula-36-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l36-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "来年",
+        "options": [
+          "ginkou",
+          "rainen",
+          "taberu / tabemasu",
+          "kuru"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 来年 se lê \"rainen\" (Ano que vem (Vir 来 + Ano 年)).",
+        "feedbackWrong": "Atenção à leitura: 来年 se pronuncia \"rainen\" (Ano que vem (Vir 来 + Ano 年))."
+      }
+    },
+    {
+      "id": "aula-36-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l36-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "Dicionário: 来る",
+        "promptRomaji": "kuru",
+        "options": [
+          "o Kanji lê-se ku",
+          "Mês que vem (Vir 来 + Mês 月)",
+          "Comer / Como",
+          "Ação / Conduta"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! Dicionário: 来る (kuru) corresponde a \"o Kanji lê-se ku\".",
+        "feedbackWrong": "Quase! Dicionário: 来る (kuru) significa \"o Kanji lê-se ku\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-36-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 36 e adicionou 28 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "行く / 行きます",
+          "romaji": "iku / ikimasu",
+          "pt": "Ir / Vou"
+        },
+        {
+          "jp": "旅行",
+          "romaji": "ryokou",
+          "pt": "Viagem (Viajar 旅 + Ir 行)"
+        },
+        {
+          "jp": "銀行",
+          "romaji": "ginkou",
+          "pt": "Banco (Prata 銀 + Andar/Negócio 行)"
+        },
+        {
+          "jp": "行動",
+          "romaji": "koudou",
+          "pt": "Ação / Conduta"
+        },
+        {
+          "jp": "Dicionário: 来る",
+          "romaji": "kuru",
+          "pt": "o Kanji lê-se ku"
+        },
+        {
+          "jp": "Forma polida: 来ます",
+          "romaji": "kimasu",
+          "pt": "o Kanji lê-se ki"
+        },
+        {
+          "jp": "Forma negativa: 来ない",
+          "romaji": "konai",
+          "pt": "o Kanji lê-se ko"
+        },
+        {
+          "jp": "来週",
+          "romaji": "raishuu",
+          "pt": "Semana que vem (Vir 来 + Semana 週)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O Conceito de Okurigana (送り仮名): Como Verbos são Escritos em Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No japonês real, os verbos não são escritos apenas em Hiragana e nem 100% em Kanji. Eles utilizam uma combinação perfeita entre os dois alfabetos:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Raiz Semântica (Imutável): Escrita em Kanji, carrega o significado nuclear da ação (ir, comer, ver, etc.).",
+            "O Okurigana (Desinência Flexível): É o Hiragana que \"acompanha\" o Kanji, sofrendo as alterações de tempo (passado/presente), polaridade (positivo/negativo) e polidez (masu)."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Flexão do Verbo Comer (食べる / たべる)"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Forma Verbal",
+            "Escrita com Kanji + Okurigana",
+            "Leitura (Romaji)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "Dicionário (Infinitivo)",
+              "食べる",
+              "taberu",
+              "Comer"
+            ],
+            [
+              "Presente Polido",
+              "食べます",
+              "tabemasu",
+              "Como / Come / Comemos"
+            ],
+            [
+              "Negativo Polido",
+              "食べません",
+              "tabemasen",
+              "Não como"
+            ],
+            [
+              "Passado Polido",
+              "食べました",
+              "tabemashita",
+              "Comi / Comeu"
+            ],
+            [
+              "Desiderativo",
+              "食べたい です",
+              "tabetai desu",
+              "Quero comer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Repare: O ideograma 食 permanece inalterado em todas as flexões; apenas o Hiragana final (Okurigana) muda!"
+        }
+      ]
+    },
+    {
+      "title": "Os 6 Kanjis de Ações Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "行 (Ir / Realizar / Conduta)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma encruzilhada de quatro caminhos vista de cima (o cruzamento de estradas por onde as pessoas transitam).",
+            "Número de Traços: 6 traços (dois traços curtos à esquerda ➔ traço vertical esquerdo ➔ traço horizontal superior direito ➔ traço horizontal intermediário ➔ gancho vertical descendo).",
+            "Leitura On'yomi: KOU (コウ), GYOU (ギョウ)",
+            "Leitura Kun'yomi: i(ku) (い・く), y(uku) (ゆ・く), okona(u) (おこな・う)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "行く / 行きます (iku / ikimasu) = Ir / Vou",
+            "旅行 (ryokou) = Viagem (Viajar 旅 + Ir 行)",
+            "銀行 (ginkou) = Banco (Prata 銀 + Andar/Negócio 行)",
+            "行動 (koudou) = Ação / Conduta"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "来 (Vir / Chegar / Futuro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma espiga de trigo espessa com grãos pesados, que na antiguidade chinesa chegou trazida de terras distantes.",
+            "Número de Traços: 7 traços (traço horizontal superior ➔ duas gotas diagonais ➔ traço horizontal longo ➔ linha vertical central ➔ perna esquerda e perna direita).",
+            "Leitura On'yomi: RAI (ライ)",
+            "Leitura Kun'yomi: ku(ru) (く・る), ki(masu) (き・ます), ko(nai) (こ・ない)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "⚠️ Atenção à leitura do verbo irregular 来る (kuru):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Dicionário: 来る (kuru — o Kanji lê-se ku)",
+            "Forma polida: 来ます (kimasu — o Kanji lê-se ki)",
+            "Forma negativa: 来ない (konai — o Kanji lê-se ko)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "来週 (raishuu) = Semana que vem (Vir 来 + Semana 週)",
+            "来月 (raigetsu) = Mês que vem (Vir 来 + Mês 月)",
+            "来年 (rainen) = Ano que vem (Vir 来 + Ano 年)",
+            "未来 (mirai) = Futuro (Ainda não 未 + Vir 来)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "食 (Comer / Alimento / Refeição)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa uma tigela funda com pedestal contendo comida fumegante coberta por uma tampa triangular.",
+            "Número de Traços: 9 traços (telhado triangular ➔ traço horizontal com vertical curta ➔ moldura inferior e traços internos).",
+            "Leitura On'yomi: SHOKU (ショク), JIKI (ジキ)",
+            "Leitura Kun'yomi: ta(beru) (た・べる), ku(u) (く・う)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "食べる / 食べます (taberu / tabemasu) = Comer / Como",
+            "食べ物 (tabemono) = Comida / Alimento (Comer 食 + Coisa 物)",
+            "食堂 (shokudou) = Refeitório / Cantina",
+            "朝食 (choushoku) = Café da manhã / Desjejum (Manhã 朝 + Refeição 食)",
+            "昼食 (chuushoku) = Almoço (Meio-dia 昼 + Refeição 食)",
+            "夕食 (yuushoku) = Jantar (Entardecer 夕 + Refeição 食)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "飲 (Beber / Ingerir)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: É formado por dois elementos:",
+            "À esquerda: 飠 / 食 (o radical de comida / nutrição).",
+            "À direita: 欠 (uma pessoa de boca aberta bocejando ou inclinando-se para engolir um líquido).",
+            "Número de Traços: 12 traços.",
+            "Leitura On'yomi: IN (イン)",
+            "Leitura Kun'yomi: no(mu) (の・む)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "飲む / 飲みます (nomu / nomimasu) = Beber / Bebo",
+            "飲み物 (nomimono) = Bebida (Beber 飲 + Coisa 物)",
+            "飲み会 (nomikai) = Confraternização de bebida / Festa com colegas",
+            "飲食店 (inshokuten) = Restaurante / Bar gastronômico (Beber 飲 + Comer 食 + Loja 店)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "見 (Ver / Olhar / Assistir / Opinião)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um olho humano detalhado (目) apoiado sobre pernas caminhando (儿), transmitindo a ideia de alguém em movimento que para e olha atentamente.",
+            "Número de Traços: 7 traços (desenha-se o olho 目 com 5 traços ➔ perna esquerda ➔ perna direita com gancho).",
+            "Leitura On'yomi: KEN (ケン)",
+            "Leitura Kun'yomi: mi(ru) (み・る), mi(seru) (み・せる), mi(eru) (み・える)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "見る / 見ます (miru / mimasu) = Ver / Olhar / Assistir",
+            "見せる / 見せます (miseru / misemasu) = Mostrar / Apresentar",
+            "花見 (hanami) = Contemplação das flores de cerejeira (Flor 花 + Ver 見)",
+            "意見 (iken) = Opinião (Intenção 意 + Visão/Ver 見)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "聞 (Ouvir / Escutar / Notícia)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Ideográfica Composta: Composto por dois Kanjis clássicos:",
+            "O contorno externo: 門 (um portão monumental tradicional de duas folhas).",
+            "O centro: 耳 (uma orelha humana).",
+            "Lógica mnemônica: \"Aproximar o ouvido (耳) à fresta do portão (門) para escutar as conversas e novidades que chegam da rua\".",
+            "Número de Traços: 14 traços.",
+            "Leitura On'yomi: BUN (ブン), MON (モン)",
+            "Leitura Kun'yomi: ki(ku) (き・く), ki(koeru) (き・こえる)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Vocabulário Prático"
+        },
+        {
+          "type": "list",
+          "items": [
+            "聞く / 聞きます (kiku / kikimasu) = Ouvir / Escutar / Perguntar",
+            "聞こえる (kikoeru) = Ser audível / Dar para ouvir",
+            "新聞 (shinbun) = Jornal impresso (Novo 新 + Notícia/Ouvir 聞)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "来週、友達 と 日本 へ 行きます。 Raishuu, tomodachi to Nihon e ikimasu. ➔ Semana que vem vou ao Japão com um amigo.",
+            "レストラン で 何 を 食べました か。 Resutoran de nani o tabemashita ka. ➔ O que você comeu no restaurante?",
+            "美味しい ラーメン を 食べて、お茶 を 飲みました。 Oishii raamen o tabete, ocha o nomimashita. ➔ Comi um lámen delicioso e bebi chá verde.",
+            "毎朝 新聞 を 読みます か、それとも ニュース を 見ます か。 Maiasa shinbun o yomimasu ka, soretomo nyuusu o mimasu ka. ➔ Toda manhã você lê o jornal ou assiste às notícias?",
+            "パスポート を 見せて ください。 Pasupooto o misete kudasai. ➔ Mostre o passaporte, por favor."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: O Festival do Hanami (花見) & A Etiqueta sob as Cerejeiras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "A Filosofia do Hanami (Flor 花 + Ver 見)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Durante a primavera japonesa (final de março a meados de abril), as flores de cerejeira (Sakura 桜) florescem e caem em apenas uma a duas semanas. Os japoneses reúnem-se em parques e margens de rios para confraternizar sob as copas floridas, celebrando a beleza efêmera da vida."
+        },
+        {
+          "type": "subheading",
+          "text": "As Três Regras de Etiqueta do Hanami"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1. Toque Zero nas Árvores: É estritamente proibido quebrar galhos, puxar ramos para fotos, sacudir o tronco para fazer \"chuva de pétalas\" ou subir nas cerejeiras.",
+            "2. Reserva do Piquenique (Bashotori 場所取り): As pessoas estendem lonas plásticas azuis (Blue sheet) com antecedência, delimitando apenas o espaço exato do grupo sem obstruir as pistas de caminhada de idosos e carrinhos de bebê.",
+            "3. Lixo Zero (Gomi o mochikaeru): Nos parques japoneses quase não há lixeiras públicas. Ao final do piquenique, cada participante recolhe até a menor garrafa ou guardanapo, colocando tudo em sacolas plásticas trazidas de casa para descarte no próprio hotel ou residência."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Identificação do Okurigana: No verbo 食べました (tabemashita), qual parte corresponde ao Kanji semântico e qual parte é o Okurigana que indica o tempo verbal?",
+            "Resposta: Kanji semântico = 食 (tabe-) | Okurigana = ました (-mashita)",
+            "Decodificação de Palavras Compostas: Identifique o significado em português das palavras:",
+            "旅行 (ryokou): Viagem",
+            "飲み物 (nomimono): Bebida",
+            "新聞 (shinbun): Jornal (impresso)",
+            "花見 (hanami): Contemplação das flores de cerejeira",
+            "Leitura de Sentenças: Transcreva para o Romaji e traduza:",
+            "来年、日本 へ 行きたい です。",
+            "Romaji: Rainen, Nihon e ikitai desu.",
+            "Tradução: Ano que vem, quero ir ao Japão."
+          ]
+        }
+      ]
+    }
+  ]
+}

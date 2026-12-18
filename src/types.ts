@@ -1,0 +1,132 @@
+export type RouteView = 'trilha' | 'aula' | 'kana' | 'flashcards' | 'progresso';
+
+export interface CourseModule {
+  id: number;
+  title: string;
+  jlpt: 'N5' | 'N4';
+  lessonIds: number[];
+}
+
+export interface LessonIndexItem {
+  id: number;
+  slug: string;
+  moduleId: number;
+  moduleTitle: string;
+  jlpt: 'N5' | 'N4';
+  title: string;
+  summary: string;
+  estimatedMinutes: number;
+  stepCount: number;
+  quizCount: number;
+  vocabCount: number;
+}
+
+export interface CourseIndex {
+  title: string;
+  totalLessons: number;
+  modules: CourseModule[];
+  lessons: LessonIndexItem[];
+}
+
+export interface VocabItem {
+  jp: string;
+  romaji?: string;
+  pt: string;
+  note?: string;
+}
+
+export interface QuizQuestion {
+  id: string;
+  question: string;
+  promptJp?: string;
+  promptRomaji?: string;
+  options: string[];
+  correctIndex: number;
+  feedbackCorrect: string;
+  feedbackWrong: string;
+}
+
+export interface LessonSectionBlock {
+  type: 'paragraph' | 'list' | 'table' | 'subheading';
+  text?: string;
+  items?: string[];
+  headers?: string[];
+  rows?: string[][];
+}
+
+export interface LessonStep {
+  id: string;
+  kind: 'abertura' | 'conceito' | 'tabela' | 'vocabulario' | 'cultura' | 'pratica' | 'resumo';
+  title: string;
+  lead?: string;
+  blocks?: LessonSectionBlock[];
+  previewItems?: VocabItem[];
+  vocabItems?: VocabItem[];
+  quiz?: QuizQuestion;
+}
+
+export interface RawSection {
+  title: string;
+  blocks: LessonSectionBlock[];
+}
+
+export interface LessonData {
+  id: number;
+  slug: string;
+  moduleId: number;
+  moduleTitle: string;
+  jlpt: 'N5' | 'N4';
+  title: string;
+  summary: string;
+  estimatedMinutes: number;
+  vocab: VocabItem[];
+  quizCount: number;
+  steps: LessonStep[];
+  rawSections: RawSection[];
+}
+
+export interface FlashcardItem {
+  id: string;
+  lessonId: number;
+  moduleId: number;
+  jp: string;
+  romaji?: string;
+  pt: string;
+  note?: string;
+}
+
+export interface KanjiItem {
+  char: string;
+  meaning: string;
+  readings: string;
+  examples: string;
+  lessonId: number;
+}
+
+export interface SrsCardState {
+  interval: number;
+  ease: number;
+  reps: number;
+  dueAt: string;
+}
+
+export interface LessonProgressEntry {
+  completedAt: string;
+  bestScore: number;
+  totalQuestions: number;
+}
+
+export interface AppPrefs {
+  showRomaji: boolean;
+  soundEnabled: boolean;
+  theme: 'light' | 'dark';
+}
+
+export interface ProgressState {
+  version: 1;
+  completedLessons: Record<number, LessonProgressEntry>;
+  lessonLastStep: Record<number, number>;
+  srsCards: Record<string, SrsCardState>;
+  studyDays: string[];
+  prefs: AppPrefs;
+}

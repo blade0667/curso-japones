@@ -1,0 +1,687 @@
+{
+  "id": 52,
+  "slug": "aula-52",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Aula 52 — Expressando Condições e Hipóteses (〜たら e 〜なら)",
+  "summary": "Em japonês, existem quatro formas principais de expressar \"se\" (condicionais). Nesta aula, vamos dominar as duas mais versáteis e usadas no dia a dia: 〜たら e 〜なら.",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "行く (ir) ➔ 行った ➔ 行ったら",
+      "romaji": "ittara",
+      "pt": "se for / quando for"
+    },
+    {
+      "jp": "食べる (comer) ➔ 食べた ➔ 食べたら",
+      "romaji": "tabetara",
+      "pt": "se comer / quando comer"
+    },
+    {
+      "jp": "する (fazer) ➔ した ➔ したら",
+      "romaji": "shitara",
+      "pt": "se fizer / quando fizer"
+    },
+    {
+      "jp": "安い (barato) ➔ 安かったら",
+      "romaji": "yasukattara",
+      "pt": "se for barato"
+    },
+    {
+      "jp": "いい (bom) ➔ よかったら",
+      "romaji": "yokattara",
+      "pt": "se for bom / se você quiser"
+    },
+    {
+      "jp": "暇（ひま） (livre) ➔ 暇だったら",
+      "romaji": "hima dattara",
+      "pt": "se estiver livre"
+    },
+    {
+      "jp": "雨（あめ） (chuva) ➔ 雨だったら",
+      "romaji": "ame dattara",
+      "pt": "se chover / se for chuva"
+    },
+    {
+      "jp": "京都（きょうと） ➔ 京都なら",
+      "romaji": "Kyouto nara",
+      "pt": "Se for Kyoto / Falando em Kyoto..."
+    },
+    {
+      "jp": "行く ➔ 行くなら",
+      "romaji": "iku nara",
+      "pt": "Se você vai / Se for ir..."
+    },
+    {
+      "jp": "もし",
+      "romaji": "moshi",
+      "pt": "[mo-shi] — Por acaso / Se (usado no início de frases com 〜たら)."
+    },
+    {
+      "jp": "着く",
+      "romaji": "つく / tsuku",
+      "pt": "[tsu-ku] — Chegar (Forma Ta + ら: 着いたら / tsuitara)."
+    },
+    {
+      "jp": "降る",
+      "romaji": "ふる / furu",
+      "pt": "[fu-ru] — Cair (chuva/neve) (Forma Ta + ら: 降ったら / futtara)."
+    },
+    {
+      "jp": "暇",
+      "romaji": "ひま / hima",
+      "pt": "[hi-ma] — Tempo livre / Desocupado (Adj-Na)."
+    },
+    {
+      "jp": "よかったら",
+      "romaji": "yokattara",
+      "pt": "[yo-kat-ta-ra] — Se você quiser / Se não for incômodo."
+    },
+    {
+      "jp": "おすすめ",
+      "romaji": "osusume",
+      "pt": "[o-su-su-me] — Recomendação / Sugestão."
+    },
+    {
+      "jp": "新幹線",
+      "romaji": "しんかんせん / shinkansen",
+      "pt": "[shin-kan-sen] — Trem-bala japonês."
+    },
+    {
+      "jp": "時間",
+      "romaji": "じかん / jikan",
+      "pt": "[ji-kan] — Tempo / Duração."
+    },
+    {
+      "jp": "安かったら",
+      "romaji": "やすかったら / yasukattara",
+      "pt": "[ya-su-kat-ta-ra] — Se for barato."
+    },
+    {
+      "jp": "〜なら",
+      "romaji": "-nara",
+      "pt": "[na-ra] — Se for o caso de / Quanto a."
+    },
+    {
+      "jp": "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。",
+      "romaji": "Ie ni kaettara, sugu shawaa o abimasu.",
+      "pt": "Quando eu voltar para casa, vou tomar banho imediatamente."
+    },
+    {
+      "jp": "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。",
+      "romaji": "Moshi kono kamera ga yasukattara, kaou to omotte imasu.",
+      "pt": "Se esta câmera for barata, estou pensando em comprar."
+    },
+    {
+      "jp": "ラーメンなら、駅の 前の 店が おいしいですよ。",
+      "romaji": "Raamen nara, eki no mae no mise ga oishii desu yo.",
+      "pt": "Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+    },
+    {
+      "jp": "Rafael: 来年、京都へ 行こうと 思っています。",
+      "romaji": "Rainen, Kyouto e ikou to omotte imasu.",
+      "pt": "Estou pensando em ir para Kyoto no ano que vem."
+    },
+    {
+      "jp": "Kenji: ええ、もちろん！よかったら、一緒に ご飯を 食べましょう。",
+      "romaji": "Ee, mochiron! Yokattara, issho ni gohan o tabemashou.",
+      "pt": "Sim, claro! Se você quiser, vamos jantar juntos."
+    },
+    {
+      "jp": "Em convites: 「よかったら、一緒に行きませんか。」",
+      "romaji": "\"Se quiser, não gostaria de ir junto?\"",
+      "pt": "Dá ao outro uma saída elegante e confortável."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-52-s0",
+      "kind": "abertura",
+      "title": "Aula 52 — Expressando Condições e Hipóteses (〜たら e 〜なら)",
+      "lead": "Em japonês, existem quatro formas principais de expressar \"se\" (condicionais). Nesta aula, vamos dominar as duas mais versáteis e usadas no dia a dia: 〜たら e 〜なら.",
+      "previewItems": [
+        {
+          "jp": "行く (ir) ➔ 行った ➔ 行ったら",
+          "romaji": "ittara",
+          "pt": "se for / quando for"
+        },
+        {
+          "jp": "食べる (comer) ➔ 食べた ➔ 食べたら",
+          "romaji": "tabetara",
+          "pt": "se comer / quando comer"
+        },
+        {
+          "jp": "する (fazer) ➔ した ➔ したら",
+          "romaji": "shitara",
+          "pt": "se fizer / quando fizer"
+        },
+        {
+          "jp": "安い (barato) ➔ 安かったら",
+          "romaji": "yasukattara",
+          "pt": "se for barato"
+        },
+        {
+          "jp": "いい (bom) ➔ よかったら",
+          "romaji": "yokattara",
+          "pt": "se for bom / se você quiser"
+        },
+        {
+          "jp": "暇（ひま） (livre) ➔ 暇だったら",
+          "romaji": "hima dattara",
+          "pt": "se estiver livre"
+        }
+      ]
+    },
+    {
+      "id": "aula-52-sec-0",
+      "kind": "conceito",
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, existem quatro formas principais de expressar \"se\" (condicionais). Nesta aula, vamos dominar as duas mais versáteis e usadas no dia a dia: 〜たら e 〜なら."
+        },
+        {
+          "type": "subheading",
+          "text": "A. O Condicional Universal: 〜たら (\"Se...\" / \"Quando...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "O 〜たら é o condicional mais flexível do japonês porque pode ser usado com quase qualquer tipo de frase (pedidos, convites, vontades, fatos). A sua formação é muito prática: basta pegar o passado informal (Forma Ta) e adicionar ら."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como Formar:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Verbos (Forma Ta + ら):",
+            "行く (ir) ➔ 行った ➔ 行ったら (ittara — se for / quando for)",
+            "食べる (comer) ➔ 食べた ➔ 食べたら (tabetara — se comer / quando comer)",
+            "する (fazer) ➔ した ➔ したら (shitara — se fizer / quando fizer)",
+            "Negativo (〜ない ➔ 〜なかったら): 来ない ➔ 来なかったら (konakattara — se não vier)",
+            "Adjetivos-I (troca い por かったら):",
+            "安い (barato) ➔ 安かったら (yasukattara — se for barato)",
+            "いい (bom) ➔ よかったら (yokattara — se for bom / se você quiser)",
+            "Adjetivos-Na e Substantivos (adiciona だったら):",
+            "暇（ひま） (livre) ➔ 暇だったら (hima dattara — se estiver livre)",
+            "雨（あめ） (chuva) ➔ 雨だったら (ame dattara — se chover / se for chuva)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 2 Usos Principais de 〜たら:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Condição hipotética (\"Se...\"): Muitas vezes acompanhado de もし (moshi — \"caso / por acaso\") no início da frase para dar ênfase.",
+            "Exemplo: もし 明日 雨だったら、どこへも 行きません。 (Se chover amanhã, não vou a lugar nenhum.)",
+            "Sequência temporal certa (\"Quando / Assim que...\"): Ao contrário do português, 〜たら é usado para eventos futuros que você sabe que vão acontecer, indicando que a segunda ação ocorrerá logo após a primeira ser concluída.",
+            "Exemplo: 駅に 着（つ）いたら、電話して ください。 (Quando chegar à estação, por favor, me ligue.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. O Condicional Contextual: 〜なら (\"Se for o caso de...\" / \"Quanto a...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Enquanto 〜たら exige que uma condição aconteça primeiro no tempo, 〜なら é usado para reagir a algo que acabou de ser dito ou sugerido na conversa e dar um conselho, recomendação ou informação sobre esse tema."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como Formar:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "[Substantivo / Adjetivo-Na] + なら (sem だ!)",
+            "京都（きょうと） ➔ 京都なら (Kyouto nara — Se for Kyoto / Falando em Kyoto...)",
+            "[Verbo Forma Dicionário / Forma Ta / Adjetivo-I] + なら",
+            "行く ➔ 行くなら (iku nara — Se você vai / Se for ir...)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo em Diálogo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pessoa A: 来月、日本へ 行きたいんです。 (No mês que vem, quero ir para o Japão.)",
+            "Pessoa B: 日本へ 行くなら、京都が おすすめですよ。 (Se for para o Japão, recomendo Kyoto!)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica Rápida (〜たら vs 〜なら):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use 〜たら para ações sequenciais ou condições futuras (\"Quando eu chegar em Tóquio, vou comer lámen\" ➔ 東京に着いたら…).",
+            "Use 〜なら para recomendações sobre um tema mencionado (\"Se o destino for Tóquio, o metrô é muito prático\" ➔ 東京なら…)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-52-sec-1",
+      "kind": "conceito",
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "もし (moshi) — [mo-shi] — Por acaso / Se (usado no início de frases com 〜たら).",
+            "着く (つく / tsuku) — [tsu-ku] — Chegar (Forma Ta + ら: 着いたら / tsuitara).",
+            "降る (ふる / furu) — [fu-ru] — Cair (chuva/neve) (Forma Ta + ら: 降ったら / futtara).",
+            "暇 (ひま / hima) — [hi-ma] — Tempo livre / Desocupado (Adj-Na).",
+            "よかったら (yokattara) — [yo-kat-ta-ra] — Se você quiser / Se não for incômodo.",
+            "おすすめ (osusume) — [o-su-su-me] — Recomendação / Sugestão.",
+            "新幹線 (しんかんせん / shinkansen) — [shin-kan-sen] — Trem-bala japonês.",
+            "時間 (じかん / jikan) — [ji-kan] — Tempo / Duração.",
+            "安かったら (やすかったら / yasukattara) — [ya-su-kat-ta-ra] — Se for barato.",
+            "〜なら (-nara) — [na-ra] — Se for o caso de / Quanto a."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-52-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。 (Ie ni kaettara, sugu shawaa o abimasu.) — Quando eu voltar para casa, vou tomar banho imediatamente.",
+            "時間（じかん）が あったら、一緒（いっしょ）に コーヒーを 飲（の）みませんか。 (Jikan ga attara, issho ni koohii o nomimasen ka?) — Se tiver tempo, gostaria de tomar um café juntos?",
+            "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 (Moshi kono kamera ga yasukattara, kaou to omotte imasu.) — Se esta câmera for barata, estou pensando em comprar.",
+            "ラーメンなら、駅の 前の 店が おいしいですよ。 (Raamen nara, eki no mae no mise ga oishii desu yo.) — Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo: Pedindo Dicas de Viagem e Combinando Encontro"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: 来年、京都へ 行こうと 思っています。 (Rainen, Kyouto e ikou to omotte imasu.) — Estou pensando em ir para Kyoto no ano que vem.",
+            "Kenji: そうですか！京都へ 行くなら、春（はる）か 秋（あき）が いいですよ。とても きれいです。 (Sou desu ka! Kyouto e iku nara, haru ka aki ga ii desu yo. Totemo kirei desu.) — É mesmo? Se você for para Kyoto, a primavera ou o outono são ótimos! É muito bonito.",
+            "Rafael: わかりました！あ、日本に 着いたら、連絡（れんらく）しても いいですか。 (Wakarimashita! A, Nihon ni tsuitara, renraku shitemo ii desu ka?) — Entendi! Ah, quando eu chegar ao Japão, posso entrar em contato com você?",
+            "Kenji: ええ、もちろん！よかったら、一緒に ご飯を 食べましょう。 (Ee, mochiron! Yokattara, issho ni gohan o tabemashou.) — Sim, claro! Se você quiser, vamos jantar juntos."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。",
+          "romaji": "Ie ni kaettara, sugu shawaa o abimasu.",
+          "pt": "Quando eu voltar para casa, vou tomar banho imediatamente."
+        },
+        {
+          "jp": "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。",
+          "romaji": "Moshi kono kamera ga yasukattara, kaou to omotte imasu.",
+          "pt": "Se esta câmera for barata, estou pensando em comprar."
+        },
+        {
+          "jp": "ラーメンなら、駅の 前の 店が おいしいですよ。",
+          "romaji": "Raamen nara, eki no mae no mise ga oishii desu yo.",
+          "pt": "Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+        },
+        {
+          "jp": "Rafael: 来年、京都へ 行こうと 思っています。",
+          "romaji": "Rainen, Kyouto e ikou to omotte imasu.",
+          "pt": "Estou pensando em ir para Kyoto no ano que vem."
+        },
+        {
+          "jp": "Kenji: ええ、もちろん！よかったら、一緒に ご飯を 食べましょう。",
+          "romaji": "Ee, mochiron! Yokattara, issho ni gohan o tabemashou.",
+          "pt": "Sim, claro! Se você quiser, vamos jantar juntos."
+        }
+      ]
+    },
+    {
+      "id": "aula-52-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural & Hábitos Locais: A Etiqueta do よかったら (Yokattara)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, impor um convite ou um presente pode deixar a outra pessoa sem graça caso ela precise recusar. Por isso, os japoneses usam constantemente a expressão よかったら (yokattara — literalmente \"se for bom para você\", equivalente a \"se você quiser / se não for incômodo\") antes de oferecer algo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Em convites: 「よかったら、一緒に行きませんか。」 (\"Se quiser, não gostaria de ir junto?\") — Dá ao outro uma saída elegante e confortável.",
+            "Ao oferecer comida ou lembrancinhas: 「よかったら、どうぞ。」 (\"Se gostar / se quiser, sirva-se.\") — Muito comum quando um colega traz doces (omiyage) para o escritório.",
+            "Dica de viagem: Ao combinar com amigos japoneses ou anfitriões de Airbnb/Ryokan, dizer 駅に着いたら連絡します (Eki ni tsuitara renraku shimasu — \"Aviso assim que chegar à estação\") é um gesto de consideração muito apreciado no Japão, onde a pontualidade e a previsibilidade trazem tranquilidade a quem está esperando."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-52-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l52-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。",
+        "promptRomaji": "Ie ni kaettara, sugu shawaa o abimasu.",
+        "options": [
+          "se comer / quando comer",
+          "se for / quando for",
+          "[na-ra] — Se for o caso de / Quanto a.",
+          "Quando eu voltar para casa, vou tomar banho imediatamente."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。 (Ie ni kaettara, sugu shawaa o abimasu.) corresponde a \"Quando eu voltar para casa, vou tomar banho imediatamente.\".",
+        "feedbackWrong": "Quase! 家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。 (Ie ni kaettara, sugu shawaa o abimasu.) significa \"Quando eu voltar para casa, vou tomar banho imediatamente.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-52-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l52-q2",
+        "question": "Como se escreve em japonês: \"se for barato\"?",
+        "options": [
+          "Em convites: 「よかったら、一緒に行きませんか。」",
+          "安かったら",
+          "安い (barato) ➔ 安かったら",
+          "行く (ir) ➔ 行った ➔ 行ったら"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"se for barato\" se escreve 安い (barato) ➔ 安かったら (yasukattara).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"se for barato\" é 安い (barato) ➔ 安かったら (yasukattara)."
+      }
+    },
+    {
+      "id": "aula-52-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l52-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。",
+        "options": [
+          "tabetara",
+          "Moshi kono kamera ga yasukattara, kaou to omotte imasu.",
+          "じかん / jikan",
+          "Ee, mochiron! Yokattara, issho ni gohan o tabemashou."
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 se lê \"Moshi kono kamera ga yasukattara, kaou to omotte imasu.\" (Se esta câmera for barata, estou pensando em comprar.).",
+        "feedbackWrong": "Atenção à leitura: もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 se pronuncia \"Moshi kono kamera ga yasukattara, kaou to omotte imasu.\" (Se esta câmera for barata, estou pensando em comprar.)."
+      }
+    },
+    {
+      "id": "aula-52-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l52-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "暇（ひま） (livre) ➔ 暇だったら",
+        "promptRomaji": "hima dattara",
+        "options": [
+          "se for bom / se você quiser",
+          "se for / quando for",
+          "se estiver livre",
+          "Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 暇（ひま） (livre) ➔ 暇だったら (hima dattara) corresponde a \"se estiver livre\".",
+        "feedbackWrong": "Quase! 暇（ひま） (livre) ➔ 暇だったら (hima dattara) significa \"se estiver livre\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-52-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 52 e adicionou 25 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "行く (ir) ➔ 行った ➔ 行ったら",
+          "romaji": "ittara",
+          "pt": "se for / quando for"
+        },
+        {
+          "jp": "食べる (comer) ➔ 食べた ➔ 食べたら",
+          "romaji": "tabetara",
+          "pt": "se comer / quando comer"
+        },
+        {
+          "jp": "する (fazer) ➔ した ➔ したら",
+          "romaji": "shitara",
+          "pt": "se fizer / quando fizer"
+        },
+        {
+          "jp": "安い (barato) ➔ 安かったら",
+          "romaji": "yasukattara",
+          "pt": "se for barato"
+        },
+        {
+          "jp": "いい (bom) ➔ よかったら",
+          "romaji": "yokattara",
+          "pt": "se for bom / se você quiser"
+        },
+        {
+          "jp": "暇（ひま） (livre) ➔ 暇だったら",
+          "romaji": "hima dattara",
+          "pt": "se estiver livre"
+        },
+        {
+          "jp": "雨（あめ） (chuva) ➔ 雨だったら",
+          "romaji": "ame dattara",
+          "pt": "se chover / se for chuva"
+        },
+        {
+          "jp": "京都（きょうと） ➔ 京都なら",
+          "romaji": "Kyouto nara",
+          "pt": "Se for Kyoto / Falando em Kyoto..."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Conceito & Teoria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, existem quatro formas principais de expressar \"se\" (condicionais). Nesta aula, vamos dominar as duas mais versáteis e usadas no dia a dia: 〜たら e 〜なら."
+        },
+        {
+          "type": "subheading",
+          "text": "A. O Condicional Universal: 〜たら (\"Se...\" / \"Quando...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "O 〜たら é o condicional mais flexível do japonês porque pode ser usado com quase qualquer tipo de frase (pedidos, convites, vontades, fatos). A sua formação é muito prática: basta pegar o passado informal (Forma Ta) e adicionar ら."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como Formar:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Verbos (Forma Ta + ら):",
+            "行く (ir) ➔ 行った ➔ 行ったら (ittara — se for / quando for)",
+            "食べる (comer) ➔ 食べた ➔ 食べたら (tabetara — se comer / quando comer)",
+            "する (fazer) ➔ した ➔ したら (shitara — se fizer / quando fizer)",
+            "Negativo (〜ない ➔ 〜なかったら): 来ない ➔ 来なかったら (konakattara — se não vier)",
+            "Adjetivos-I (troca い por かったら):",
+            "安い (barato) ➔ 安かったら (yasukattara — se for barato)",
+            "いい (bom) ➔ よかったら (yokattara — se for bom / se você quiser)",
+            "Adjetivos-Na e Substantivos (adiciona だったら):",
+            "暇（ひま） (livre) ➔ 暇だったら (hima dattara — se estiver livre)",
+            "雨（あめ） (chuva) ➔ 雨だったら (ame dattara — se chover / se for chuva)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 2 Usos Principais de 〜たら:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Condição hipotética (\"Se...\"): Muitas vezes acompanhado de もし (moshi — \"caso / por acaso\") no início da frase para dar ênfase.",
+            "Exemplo: もし 明日 雨だったら、どこへも 行きません。 (Se chover amanhã, não vou a lugar nenhum.)",
+            "Sequência temporal certa (\"Quando / Assim que...\"): Ao contrário do português, 〜たら é usado para eventos futuros que você sabe que vão acontecer, indicando que a segunda ação ocorrerá logo após a primeira ser concluída.",
+            "Exemplo: 駅に 着（つ）いたら、電話して ください。 (Quando chegar à estação, por favor, me ligue.)"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "B. O Condicional Contextual: 〜なら (\"Se for o caso de...\" / \"Quanto a...\")"
+        },
+        {
+          "type": "paragraph",
+          "text": "Enquanto 〜たら exige que uma condição aconteça primeiro no tempo, 〜なら é usado para reagir a algo que acabou de ser dito ou sugerido na conversa e dar um conselho, recomendação ou informação sobre esse tema."
+        },
+        {
+          "type": "paragraph",
+          "text": "Como Formar:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "[Substantivo / Adjetivo-Na] + なら (sem だ!)",
+            "京都（きょうと） ➔ 京都なら (Kyouto nara — Se for Kyoto / Falando em Kyoto...)",
+            "[Verbo Forma Dicionário / Forma Ta / Adjetivo-I] + なら",
+            "行く ➔ 行くなら (iku nara — Se você vai / Se for ir...)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo em Diálogo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Pessoa A: 来月、日本へ 行きたいんです。 (No mês que vem, quero ir para o Japão.)",
+            "Pessoa B: 日本へ 行くなら、京都が おすすめですよ。 (Se for para o Japão, recomendo Kyoto!)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dica Rápida (〜たら vs 〜なら):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Use 〜たら para ações sequenciais ou condições futuras (\"Quando eu chegar em Tóquio, vou comer lámen\" ➔ 東京に着いたら…).",
+            "Use 〜なら para recomendações sobre um tema mencionado (\"Se o destino for Tóquio, o metrô é muito prático\" ➔ 東京なら…)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Escrita & Fonética",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "もし (moshi) — [mo-shi] — Por acaso / Se (usado no início de frases com 〜たら).",
+            "着く (つく / tsuku) — [tsu-ku] — Chegar (Forma Ta + ら: 着いたら / tsuitara).",
+            "降る (ふる / furu) — [fu-ru] — Cair (chuva/neve) (Forma Ta + ら: 降ったら / futtara).",
+            "暇 (ひま / hima) — [hi-ma] — Tempo livre / Desocupado (Adj-Na).",
+            "よかったら (yokattara) — [yo-kat-ta-ra] — Se você quiser / Se não for incômodo.",
+            "おすすめ (osusume) — [o-su-su-me] — Recomendação / Sugestão.",
+            "新幹線 (しんかんせん / shinkansen) — [shin-kan-sen] — Trem-bala japonês.",
+            "時間 (じかん / jikan) — [ji-kan] — Tempo / Duração.",
+            "安かったら (やすかったら / yasukattara) — [ya-su-kat-ta-ra] — Se for barato.",
+            "〜なら (-nara) — [na-ra] — Se for o caso de / Quanto a."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases Práticas",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Frases Essenciais"
+        },
+        {
+          "type": "list",
+          "items": [
+            "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。 (Ie ni kaettara, sugu shawaa o abimasu.) — Quando eu voltar para casa, vou tomar banho imediatamente.",
+            "時間（じかん）が あったら、一緒（いっしょ）に コーヒーを 飲（の）みませんか。 (Jikan ga attara, issho ni koohii o nomimasen ka?) — Se tiver tempo, gostaria de tomar um café juntos?",
+            "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 (Moshi kono kamera ga yasukattara, kaou to omotte imasu.) — Se esta câmera for barata, estou pensando em comprar.",
+            "ラーメンなら、駅の 前の 店が おいしいですよ。 (Raamen nara, eki no mae no mise ga oishii desu yo.) — Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Minidiálogo: Pedindo Dicas de Viagem e Combinando Encontro"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Rafael: 来年、京都へ 行こうと 思っています。 (Rainen, Kyouto e ikou to omotte imasu.) — Estou pensando em ir para Kyoto no ano que vem.",
+            "Kenji: そうですか！京都へ 行くなら、春（はる）か 秋（あき）が いいですよ。とても きれいです。 (Sou desu ka! Kyouto e iku nara, haru ka aki ga ii desu yo. Totemo kirei desu.) — É mesmo? Se você for para Kyoto, a primavera ou o outono são ótimos! É muito bonito.",
+            "Rafael: わかりました！あ、日本に 着いたら、連絡（れんらく）しても いいですか。 (Wakarimashita! A, Nihon ni tsuitara, renraku shitemo ii desu ka?) — Entendi! Ah, quando eu chegar ao Japão, posso entrar em contato com você?",
+            "Kenji: ええ、もちろん！よかったら、一緒に ご飯を 食べましょう。 (Ee, mochiron! Yokattara, issho ni gohan o tabemashou.) — Sim, claro! Se você quiser, vamos jantar juntos."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural & Hábitos Locais: A Etiqueta do よかったら (Yokattara)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, impor um convite ou um presente pode deixar a outra pessoa sem graça caso ela precise recusar. Por isso, os japoneses usam constantemente a expressão よかったら (yokattara — literalmente \"se for bom para você\", equivalente a \"se você quiser / se não for incômodo\") antes de oferecer algo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Em convites: 「よかったら、一緒に行きませんか。」 (\"Se quiser, não gostaria de ir junto?\") — Dá ao outro uma saída elegante e confortável.",
+            "Ao oferecer comida ou lembrancinhas: 「よかったら、どうぞ。」 (\"Se gostar / se quiser, sirva-se.\") — Muito comum quando um colega traz doces (omiyage) para o escritório.",
+            "Dica de viagem: Ao combinar com amigos japoneses ou anfitriões de Airbnb/Ryokan, dizer 駅に着いたら連絡します (Eki ni tsuitara renraku shimasu — \"Aviso assim que chegar à estação\") é um gesto de consideração muito apreciado no Japão, onde a pontualidade e a previsibilidade trazem tranquilidade a quem está esperando."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Transforme os elementos abaixo na forma condicional 〜たら: a) 見る (ver) ➔ ＿＿＿＿＿＿ b) 忙しい (ocupado) ➔ ＿＿＿＿＿＿ c) 晴れ (tempo ensolarado — substantivo) ➔ ＿＿＿＿＿＿ d) 食べない (não comer) ➔ ＿＿＿＿＿＿",
+            "Escolha entre 〜たら e 〜なら para completar cada frase: a) 仕事が 終わっ＿＿＿＿、飲みに行きましょう。 (Quando o trabalho terminar, vamos beber!) b) パソコンを 買う＿＿＿＿、秋葉原（あきはばら）が いいですよ。 (Se for comprar um computador, Akihabara é ótimo!)",
+            "Como você diria em japonês: \"Se você tiver tempo, por favor, venha à minha casa\"?",
+            "Vocabulário: 時間がある (ter tempo) / うちへ来る (vir para casa) ➔ ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Gabarito Comentado"
+        },
+        {
+          "type": "list",
+          "items": [
+            "a) 見たら (mitara) | b) 忙しかったら (isogashikattara) | c) 晴れだったら (hare dattara) | d) 食べなかったら (tabenakattara). |---|---|買うなら (recomendação baseada no tema \"comprar um computador\").",
+            "時間が あったら、うちへ 来て ください。 (Jikan ga attara, uchi e kite kudasai.) — Combina o condicional あったら com o pedido educado 〜てください da Aula 42!"
+          ]
+        }
+      ]
+    }
+  ]
+}

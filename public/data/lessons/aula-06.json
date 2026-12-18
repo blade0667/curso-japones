@@ -1,0 +1,611 @@
+{
+  "id": 6,
+  "slug": "aula-06",
+  "moduleId": 1,
+  "moduleTitle": "Sistemas de Escrita e Fonética",
+  "jlpt": "N5",
+  "title": "Hiragana — Linha Ha (は, ひ, ふ, へ, ほ), Dakuten (ば, び, ぶ, べ, ぼ) & Handakuten (ぱ, ぴ, ぷ, ぺ, ぽ)",
+  "summary": "A linha do H combina a consoante aspirada com as 5 vogais (A - I - U - E - O). O som de H em japonês é aspirado (semelhante ao h do inglês em hat ou ao r brando de algumas regiões…",
+  "estimatedMinutes": 17,
+  "vocab": [
+    {
+      "jp": "は",
+      "romaji": "ha",
+      "pt": "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramatical de tópico, pronuncia-se wa.",
+      "note": "3 traços: linha vertical esquerda com gancho, traço horizontal superior à direita e linha vertical que cruza e faz um laço na base."
+    },
+    {
+      "jp": "ひ",
+      "romaji": "hi",
+      "pt": "Som de hi aspirado (he em inglês).",
+      "note": "1 traço contínuo: traço horizontal curto que desce em arco largo (lembra um U aberto com perna direita descendente)."
+    },
+    {
+      "jp": "ふ",
+      "romaji": "fu / hu",
+      "pt": "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente com os lábios próximos (sem morder o lábio inferior).",
+      "note": "4 traços: traço superior central, curva central principal e duas pequenas gotas/traços laterais."
+    },
+    {
+      "jp": "へ",
+      "romaji": "he",
+      "pt": "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de direção (\"rumo a\"), pronuncia-se e.",
+      "note": "1 traço contínuo: sobe diagonalmente e desce (formato de telhado ou acento circunflexo aberto)."
+    },
+    {
+      "jp": "ほ",
+      "romaji": "ho",
+      "pt": "Som de ho aspirado (home em inglês).",
+      "note": "4 traços: linha vertical esquerda com gancho, duas linhas horizontais paralelas à direita e linha vertical com laço. (Diferença visual de は: a linha vertical NÃO cruza o traço horizontal do topo)."
+    },
+    {
+      "jp": "はい",
+      "romaji": "hai",
+      "pt": "Sim / Afirmativo (resposta padrão e educada)"
+    },
+    {
+      "jp": "ほん",
+      "romaji": "hon",
+      "pt": "Livro"
+    },
+    {
+      "jp": "ひと",
+      "romaji": "hito",
+      "pt": "Pessoa / Ser humano"
+    },
+    {
+      "jp": "へや",
+      "romaji": "heya",
+      "pt": "Quarto / Cômodo"
+    },
+    {
+      "jp": "ふね",
+      "romaji": "fune",
+      "pt": "Navio / Embarcação"
+    },
+    {
+      "jp": "はな",
+      "romaji": "hana",
+      "pt": "Flor / Nariz (diferenciados pelo Kanji no contexto)"
+    },
+    {
+      "jp": "ぶた",
+      "romaji": "buta",
+      "pt": "Porco"
+    },
+    {
+      "jp": "べんとう",
+      "romaji": "bentou / bento",
+      "pt": "Marmita tradicional japonesa"
+    },
+    {
+      "jp": "きっぷ",
+      "romaji": "kippu",
+      "pt": "Bilhete / Passagem (trem, metrô, ônibus)"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-06-s0",
+      "kind": "abertura",
+      "title": "Hiragana — Linha Ha (は, ひ, ふ, へ, ほ), Dakuten (ば, び, ぶ, べ, ぼ) & Handakuten (ぱ, ぴ, ぷ, ぺ, ぽ)",
+      "lead": "A linha do H combina a consoante aspirada com as 5 vogais (A - I - U - E - O). O som de H em japonês é aspirado (semelhante ao h do inglês em hat ou ao r brando de algumas regiões do Brasil em carro), trazendo uma exceção fonética essencia…",
+      "previewItems": [
+        {
+          "jp": "は",
+          "romaji": "ha",
+          "pt": "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramatical de tópico, pronuncia-se wa.",
+          "note": "3 traços: linha vertical esquerda com gancho, traço horizontal superior à direita e linha vertical que cruza e faz um laço na base."
+        },
+        {
+          "jp": "ひ",
+          "romaji": "hi",
+          "pt": "Som de hi aspirado (he em inglês).",
+          "note": "1 traço contínuo: traço horizontal curto que desce em arco largo (lembra um U aberto com perna direita descendente)."
+        },
+        {
+          "jp": "ふ",
+          "romaji": "fu / hu",
+          "pt": "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente com os lábios próximos (sem morder o lábio inferior).",
+          "note": "4 traços: traço superior central, curva central principal e duas pequenas gotas/traços laterais."
+        },
+        {
+          "jp": "へ",
+          "romaji": "he",
+          "pt": "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de direção (\"rumo a\"), pronuncia-se e.",
+          "note": "1 traço contínuo: sobe diagonalmente e desce (formato de telhado ou acento circunflexo aberto)."
+        },
+        {
+          "jp": "ほ",
+          "romaji": "ho",
+          "pt": "Som de ho aspirado (home em inglês).",
+          "note": "4 traços: linha vertical esquerda com gancho, duas linhas horizontais paralelas à direita e linha vertical com laço. (Diferença visual de は: a linha vertical NÃO cruza o traço horizontal do topo)."
+        },
+        {
+          "jp": "はい",
+          "romaji": "hai",
+          "pt": "Sim / Afirmativo (resposta padrão e educada)"
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-0",
+      "kind": "tabela",
+      "title": "Escrita e Fonética: A Linha Ha e uma Nova Exceção",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do H combina a consoante aspirada com as 5 vogais (A - I - U - E - O). O som de H em japonês é aspirado (semelhante ao h do inglês em hat ou ao r brando de algumas regiões do Brasil em carro), trazendo uma exceção fonética essencial no caractere com U:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "は",
+              "ha",
+              "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramatical de tópico, pronuncia-se wa.",
+              "3 traços: linha vertical esquerda com gancho, traço horizontal superior à direita e linha vertical que cruza e faz um laço na base."
+            ],
+            [
+              "ひ",
+              "hi",
+              "Som de hi aspirado (he em inglês).",
+              "1 traço contínuo: traço horizontal curto que desce em arco largo (lembra um U aberto com perna direita descendente)."
+            ],
+            [
+              "ふ",
+              "fu / hu",
+              "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente com os lábios próximos (sem morder o lábio inferior).",
+              "4 traços: traço superior central, curva central principal e duas pequenas gotas/traços laterais."
+            ],
+            [
+              "へ",
+              "he",
+              "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de direção (\"rumo a\"), pronuncia-se e.",
+              "1 traço contínuo: sobe diagonalmente e desce (formato de telhado ou acento circunflexo aberto)."
+            ],
+            [
+              "ほ",
+              "ho",
+              "Som de ho aspirado (home em inglês).",
+              "4 traços: linha vertical esquerda com gancho, duas linhas horizontais paralelas à direita e linha vertical com laço. (Diferença visual de は: a linha vertical NÃO cruza o traço horizontal do topo)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-1",
+      "kind": "conceito",
+      "title": "Dois Modificadores na Mesma Linha: Dakuten (B) e Handakuten (P)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha Ha é a única do japonês que aceita dois modificadores distintos:"
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-2",
+      "kind": "conceito",
+      "title": "Dakuten (゛) ➔ Converte H em B (Som sonoro plosivo)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "は (ha) ➔ ば (ba) (como em barco)",
+            "ひ (hi) ➔ び (bi) (como em bife)",
+            "ふ (fu) ➔ ぶ (bu) (como em buraco)",
+            "へ (he) ➔ べ (be) (como em belo)",
+            "ほ (ho) ➔ ぼ (bo) (como em bola)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-3",
+      "kind": "conceito",
+      "title": "Handakuten (゜ ou \"Maru\") ➔ Converte H em P (Som surdo plosivo)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Handakuten é um pequeno círculo posicionado no canto superior direito. Ele existe exclusivamente na linha Ha."
+        },
+        {
+          "type": "list",
+          "items": [
+            "は (ha) ➔ ぱ (pa) (como em pato)",
+            "ひ (hi) ➔ ぴ (pi) (como em pipoca)",
+            "ふ (fu) ➔ ぷ (pu) (como em pular)",
+            "へ (he) ➔ ぺ (pe) (como em pele)",
+            "ほ (ho) ➔ ぽ (po) (como em pote)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando todas as linhas estudadas até aqui:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "はい (hai) = Sim / Afirmativo (resposta padrão e educada)",
+            "ほん (hon) = Livro",
+            "ひと (hito) = Pessoa / Ser humano",
+            "へや (heya) = Quarto / Cômodo",
+            "ふね (fune) = Navio / Embarcação",
+            "はな (hana) = Flor / Nariz (diferenciados pelo Kanji no contexto)",
+            "ぶた (buta) = Porco",
+            "べんとう (bentou / bento) = Marmita tradicional japonesa",
+            "きっぷ (kippu) = Bilhete / Passagem (trem, metrô, ônibus)"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "はい",
+          "romaji": "hai",
+          "pt": "Sim / Afirmativo (resposta padrão e educada)"
+        },
+        {
+          "jp": "ほん",
+          "romaji": "hon",
+          "pt": "Livro"
+        },
+        {
+          "jp": "ひと",
+          "romaji": "hito",
+          "pt": "Pessoa / Ser humano"
+        },
+        {
+          "jp": "へや",
+          "romaji": "heya",
+          "pt": "Quarto / Cômodo"
+        },
+        {
+          "jp": "ふね",
+          "romaji": "fune",
+          "pt": "Navio / Embarcação"
+        },
+        {
+          "jp": "はな",
+          "romaji": "hana",
+          "pt": "Flor / Nariz (diferenciados pelo Kanji no contexto)"
+        },
+        {
+          "jp": "ぶた",
+          "romaji": "buta",
+          "pt": "Porco"
+        },
+        {
+          "jp": "べんとう",
+          "romaji": "bentou / bento",
+          "pt": "Marmita tradicional japonesa"
+        },
+        {
+          "jp": "きっぷ",
+          "romaji": "kippu",
+          "pt": "Bilhete / Passagem (trem, metrô, ônibus)"
+        }
+      ]
+    },
+    {
+      "id": "aula-06-sec-5",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Etiqueta à Mesa e Tabus com os Hashi (箸 / Palitinhos)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a forma como você manuseia os pauzinhos (Hashi) reflete respeito à mesa e à cultura local. Alguns costumes são rigorosamente evitados por estarem ligados a rituais fúnebres budistas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tsukitate-bashi (突き立て箸): NUNCA espete os Hashi verticalmente na tigela de arroz. Essa posição é usada exclusivamente em tigelas de oferenda aos falecidos em funerais. Quando não estiver comendo, apoie os Hashi sobre o suporte de cerâmica (Hashioki) ou sobre a borda da bandeja.",
+            "Hashi-watashi (箸渡し): NUNCA passe comida diretamente de um par de Hashi para os Hashi de outra pessoa. Na tradição funerária japonesa, os fragmentos de ossos cremados são passados de pessoa a pessoa dessa forma. Para compartilhar comida, pegue o item e coloque-o diretamente no prato individual (Torizara) do seu colega.",
+            "Itadakimasu (いただきます): Antes de iniciar qualquer refeição, una as palmas das mãos na altura do peito, faça uma leve inclinação e diga \"Itadakimasu\" (\"Recebo com humildade esta refeição\", demonstrando respeito à natureza, aos ingredientes e a quem preparou o prato)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-06-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l6-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "へや",
+        "promptRomaji": "heya",
+        "options": [
+          "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramati…",
+          "Som de hi aspirado (he em inglês).",
+          "Quarto / Cômodo",
+          "Navio / Embarcação"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! へや (heya) corresponde a \"Quarto / Cômodo\".",
+        "feedbackWrong": "Quase! へや (heya) significa \"Quarto / Cômodo\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-06-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l6-q2",
+        "question": "Como se escreve em japonês: \"Som de ho aspirado (home em inglês).\"?",
+        "options": [
+          "ほ",
+          "ぶた",
+          "きっぷ",
+          "ほん"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Som de ho aspirado (home em inglês).\" se escreve ほ (ho).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Som de ho aspirado (home em inglês).\" é ほ (ho)."
+      }
+    },
+    {
+      "id": "aula-06-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l6-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "は",
+        "options": [
+          "buta",
+          "hon",
+          "kippu",
+          "ha"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! は se lê \"ha\" (Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícu…).",
+        "feedbackWrong": "Atenção à leitura: は se pronuncia \"ha\" (Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícu…)."
+      }
+    },
+    {
+      "id": "aula-06-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l6-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ほん",
+        "promptRomaji": "hon",
+        "options": [
+          "Livro",
+          "Porco",
+          "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente…",
+          "Bilhete / Passagem (trem, metrô, ônibus)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! ほん (hon) corresponde a \"Livro\".",
+        "feedbackWrong": "Quase! ほん (hon) significa \"Livro\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-06-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 06 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "は",
+          "romaji": "ha",
+          "pt": "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramatical de tópico, pronuncia-se wa.",
+          "note": "3 traços: linha vertical esquerda com gancho, traço horizontal superior à direita e linha vertical que cruza e faz um laço na base."
+        },
+        {
+          "jp": "ひ",
+          "romaji": "hi",
+          "pt": "Som de hi aspirado (he em inglês).",
+          "note": "1 traço contínuo: traço horizontal curto que desce em arco largo (lembra um U aberto com perna direita descendente)."
+        },
+        {
+          "jp": "ふ",
+          "romaji": "fu / hu",
+          "pt": "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente com os lábios próximos (sem morder o lábio inferior).",
+          "note": "4 traços: traço superior central, curva central principal e duas pequenas gotas/traços laterais."
+        },
+        {
+          "jp": "へ",
+          "romaji": "he",
+          "pt": "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de direção (\"rumo a\"), pronuncia-se e.",
+          "note": "1 traço contínuo: sobe diagonalmente e desce (formato de telhado ou acento circunflexo aberto)."
+        },
+        {
+          "jp": "ほ",
+          "romaji": "ho",
+          "pt": "Som de ho aspirado (home em inglês).",
+          "note": "4 traços: linha vertical esquerda com gancho, duas linhas horizontais paralelas à direita e linha vertical com laço. (Diferença visual de は: a linha vertical NÃO cruza o traço horizontal do topo)."
+        },
+        {
+          "jp": "はい",
+          "romaji": "hai",
+          "pt": "Sim / Afirmativo (resposta padrão e educada)"
+        },
+        {
+          "jp": "ほん",
+          "romaji": "hon",
+          "pt": "Livro"
+        },
+        {
+          "jp": "ひと",
+          "romaji": "hito",
+          "pt": "Pessoa / Ser humano"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Escrita e Fonética: A Linha Ha e uma Nova Exceção",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha do H combina a consoante aspirada com as 5 vogais (A - I - U - E - O). O som de H em japonês é aspirado (semelhante ao h do inglês em hat ou ao r brando de algumas regiões do Brasil em carro), trazendo uma exceção fonética essencial no caractere com U:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Caractere",
+            "Romaji",
+            "Pronúncia aproximada",
+            "Dicas de traçado e escrita"
+          ],
+          "rows": [
+            [
+              "は",
+              "ha",
+              "Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícula gramatical de tópico, pronuncia-se wa.",
+              "3 traços: linha vertical esquerda com gancho, traço horizontal superior à direita e linha vertical que cruza e faz um laço na base."
+            ],
+            [
+              "ひ",
+              "hi",
+              "Som de hi aspirado (he em inglês).",
+              "1 traço contínuo: traço horizontal curto que desce em arco largo (lembra um U aberto com perna direita descendente)."
+            ],
+            [
+              "ふ",
+              "fu / hu",
+              "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente com os lábios próximos (sem morder o lábio inferior).",
+              "4 traços: traço superior central, curva central principal e duas pequenas gotas/traços laterais."
+            ],
+            [
+              "へ",
+              "he",
+              "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de direção (\"rumo a\"), pronuncia-se e.",
+              "1 traço contínuo: sobe diagonalmente e desce (formato de telhado ou acento circunflexo aberto)."
+            ],
+            [
+              "ほ",
+              "ho",
+              "Som de ho aspirado (home em inglês).",
+              "4 traços: linha vertical esquerda com gancho, duas linhas horizontais paralelas à direita e linha vertical com laço. (Diferença visual de は: a linha vertical NÃO cruza o traço horizontal do topo)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dois Modificadores na Mesma Linha: Dakuten (B) e Handakuten (P)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A linha Ha é a única do japonês que aceita dois modificadores distintos:"
+        }
+      ]
+    },
+    {
+      "title": "Dakuten (゛) ➔ Converte H em B (Som sonoro plosivo)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "は (ha) ➔ ば (ba) (como em barco)",
+            "ひ (hi) ➔ び (bi) (como em bife)",
+            "ふ (fu) ➔ ぶ (bu) (como em buraco)",
+            "へ (he) ➔ べ (be) (como em belo)",
+            "ほ (ho) ➔ ぼ (bo) (como em bola)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Handakuten (゜ ou \"Maru\") ➔ Converte H em P (Som surdo plosivo)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Handakuten é um pequeno círculo posicionado no canto superior direito. Ele existe exclusivamente na linha Ha."
+        },
+        {
+          "type": "list",
+          "items": [
+            "は (ha) ➔ ぱ (pa) (como em pato)",
+            "ひ (hi) ➔ ぴ (pi) (como em pipoca)",
+            "ふ (fu) ➔ ぷ (pu) (como em pular)",
+            "へ (he) ➔ ぺ (pe) (como em pele)",
+            "ほ (ho) ➔ ぽ (po) (como em pote)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Integrando todas as linhas estudadas até aqui:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "はい (hai) = Sim / Afirmativo (resposta padrão e educada)",
+            "ほん (hon) = Livro",
+            "ひと (hito) = Pessoa / Ser humano",
+            "へや (heya) = Quarto / Cômodo",
+            "ふね (fune) = Navio / Embarcação",
+            "はな (hana) = Flor / Nariz (diferenciados pelo Kanji no contexto)",
+            "ぶた (buta) = Porco",
+            "べんとう (bentou / bento) = Marmita tradicional japonesa",
+            "きっぷ (kippu) = Bilhete / Passagem (trem, metrô, ônibus)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Etiqueta à Mesa e Tabus com os Hashi (箸 / Palitinhos)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a forma como você manuseia os pauzinhos (Hashi) reflete respeito à mesa e à cultura local. Alguns costumes são rigorosamente evitados por estarem ligados a rituais fúnebres budistas:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tsukitate-bashi (突き立て箸): NUNCA espete os Hashi verticalmente na tigela de arroz. Essa posição é usada exclusivamente em tigelas de oferenda aos falecidos em funerais. Quando não estiver comendo, apoie os Hashi sobre o suporte de cerâmica (Hashioki) ou sobre a borda da bandeja.",
+            "Hashi-watashi (箸渡し): NUNCA passe comida diretamente de um par de Hashi para os Hashi de outra pessoa. Na tradição funerária japonesa, os fragmentos de ossos cremados são passados de pessoa a pessoa dessa forma. Para compartilhar comida, pegue o item e coloque-o diretamente no prato individual (Torizara) do seu colega.",
+            "Itadakimasu (いただきます): Antes de iniciar qualquer refeição, una as palmas das mãos na altura do peito, faça uma leve inclinação e diga \"Itadakimasu\" (\"Recebo com humildade esta refeição\", demonstrando respeito à natureza, aos ingredientes e a quem preparou o prato)."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura: Leia em voz alta:",
+            "はい",
+            "ほん",
+            "へや",
+            "きっぷ",
+            "べんとう",
+            "Escrita em Hiragana:",
+            "\"Sim\": _",
+            "\"Livro\": _",
+            "\"Bilhete / Passagem\": _",
+            "Regra de modificadores: O que acontece quando adicionamos o modificador circular ゜ (Handakuten) ao caractere ふ (fu)? Qual é o novo som e como ele é escrito?"
+          ]
+        }
+      ]
+    }
+  ]
+}

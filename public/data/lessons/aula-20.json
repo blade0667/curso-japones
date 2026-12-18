@@ -1,0 +1,837 @@
+{
+  "id": 20,
+  "slug": "aula-20",
+  "moduleId": 4,
+  "moduleTitle": "Vocabulário do Dia a Dia e Números",
+  "jlpt": "N5",
+  "title": "Horas, Minutos e Partículas Temporais (〜じ, 〜ふん / ぷん, から, まで)",
+  "summary": "Dominar horários no Japão é essencial para utilizar o sistema de transporte mais pontual do mundo, consultar abertura de atrações turísticas e agendar compromissos.",
+  "estimatedMinutes": 21,
+  "vocab": [
+    {
+      "jp": "いちじ",
+      "romaji": "ichiji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "にじ",
+      "romaji": "niji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "さんじ",
+      "romaji": "sanji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "よじ",
+      "romaji": "yoji",
+      "pt": "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+    },
+    {
+      "jp": "ごじ",
+      "romaji": "goji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "ろくじ",
+      "romaji": "rokuji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "しちじ",
+      "romaji": "shichiji",
+      "pt": "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas."
+    },
+    {
+      "jp": "はちじ",
+      "romaji": "hachiji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "くじ",
+      "romaji": "kuji",
+      "pt": "Exceção crítica: Nunca se diz \"kyuuji\". É sempre くじ (kuji)."
+    },
+    {
+      "jp": "じゅうじ",
+      "romaji": "juuji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "じゅういちじ",
+      "romaji": "juuichiji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "じゅうにじ",
+      "romaji": "juuniji",
+      "pt": "Regular."
+    },
+    {
+      "jp": "ごぜん",
+      "romaji": "gozen / 午前",
+      "pt": "Manhã / AM (da 00h às 12h)"
+    },
+    {
+      "jp": "ごご",
+      "romaji": "gogo / 午後",
+      "pt": "Tarde-Noite / PM (das 12h às 24h)"
+    },
+    {
+      "jp": "から",
+      "romaji": "kara",
+      "pt": "A partir de / De / Desde"
+    },
+    {
+      "jp": "まで",
+      "romaji": "made",
+      "pt": "Até"
+    },
+    {
+      "jp": "いま",
+      "romaji": "ima",
+      "pt": "agora"
+    },
+    {
+      "jp": "なんじ",
+      "romaji": "nanji",
+      "pt": "que horas?"
+    },
+    {
+      "jp": "なんぷん",
+      "romaji": "nanpun",
+      "pt": "quantos minutos?"
+    },
+    {
+      "jp": "はん",
+      "romaji": "han",
+      "pt": "meia (meia hora)"
+    },
+    {
+      "jp": "デパート",
+      "romaji": "depaato",
+      "pt": "loja de departamentos"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-20-s0",
+      "kind": "abertura",
+      "title": "Horas, Minutos e Partículas Temporais (〜じ, 〜ふん / ぷん, から, まで)",
+      "lead": "Dominar horários no Japão é essencial para utilizar o sistema de transporte mais pontual do mundo, consultar abertura de atrações turísticas e agendar compromissos.",
+      "previewItems": [
+        {
+          "jp": "いちじ",
+          "romaji": "ichiji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "にじ",
+          "romaji": "niji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "さんじ",
+          "romaji": "sanji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "よじ",
+          "romaji": "yoji",
+          "pt": "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+        },
+        {
+          "jp": "ごじ",
+          "romaji": "goji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "ろくじ",
+          "romaji": "rokuji",
+          "pt": "Regular."
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-0-p1",
+      "kind": "tabela",
+      "title": "Contagem de Horas: O Sufixo 〜じ (-ji / Kanji: 時)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer as horas, adicionamos o sufixo 〜じ (-ji) após o número. Existem três exceções fonéticas obrigatórias que você deve memorizar com atenção:"
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-0-p2",
+      "kind": "tabela",
+      "title": "Contagem de Horas: O Sufixo 〜じ (-ji / Kanji: 時) (parte 2)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Horário",
+            "Hiragana",
+            "Romaji",
+            "Particularidade Fonética"
+          ],
+          "rows": [
+            [
+              "1h",
+              "いちじ",
+              "ichiji",
+              "Regular."
+            ],
+            [
+              "2h",
+              "にじ",
+              "niji",
+              "Regular."
+            ],
+            [
+              "3h",
+              "さんじ",
+              "sanji",
+              "Regular."
+            ],
+            [
+              "4h",
+              "よじ",
+              "yoji",
+              "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+            ],
+            [
+              "5h",
+              "ごじ",
+              "goji",
+              "Regular."
+            ],
+            [
+              "6h",
+              "ろくじ",
+              "rokuji",
+              "Regular."
+            ],
+            [
+              "7h",
+              "しちじ",
+              "shichiji",
+              "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-0-p3",
+      "kind": "tabela",
+      "title": "Contagem de Horas: O Sufixo 〜じ (-ji / Kanji: 時) (parte 3)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Horário",
+            "Hiragana",
+            "Romaji",
+            "Particularidade Fonética"
+          ],
+          "rows": [
+            [
+              "8h",
+              "はちじ",
+              "hachiji",
+              "Regular."
+            ],
+            [
+              "9h",
+              "くじ",
+              "kuji",
+              "Exceção crítica: Nunca se diz \"kyuuji\". É sempre くじ (kuji)."
+            ],
+            [
+              "10h",
+              "じゅうじ",
+              "juuji",
+              "Regular."
+            ],
+            [
+              "11h",
+              "じゅういちじ",
+              "juuichiji",
+              "Regular."
+            ],
+            [
+              "12h",
+              "じゅうにじ",
+              "juuniji",
+              "Regular."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-0-p4",
+      "kind": "tabela",
+      "title": "Contagem de Horas: O Sufixo 〜じ (-ji / Kanji: 時) (parte 4)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Meia hora: Adiciona-se a palavra はん (han / Kanji: 半 = metade):",
+            "2h30 = にじ はん (niji han)",
+            "7h30 = しちじ はん (shichiji han)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-1",
+      "kind": "conceito",
+      "title": "Contagem de Minutos: O Sufixo 〜ふん / 〜ぷん (-fun / -pun / Kanji: 分)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na contagem de minutos, o sufixo varia eufonicamente entre ふん (fun) e a forma plosiva com Handakuten ぷん (pun):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1 min: いっぷん (ippun)",
+            "2 min: にふん (nifun)",
+            "3 min: さんぷん (sanpun)",
+            "4 min: よんぷん (yonpun)",
+            "5 min: ごふん (gofun)",
+            "6 min: ろっぷん (roppun)",
+            "7 min: ななふん (nanafun)",
+            "8 min: はっぷん (happun)",
+            "9 min: きゅうふん (kyuufun)",
+            "10 min: じゅっぷん (juppun)",
+            "15 min: じゅうごふん (juugofun)",
+            "30 min: さんじゅっぷん (sanjuppun) ou simplesmente はん (han)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-2",
+      "kind": "conceito",
+      "title": "Indicando Períodos: AM e PM (ごぜん & ごご)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, os marcadores de período vêm sempre antes da hora:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ごぜん (gozen / 午前) = Manhã / AM (da 00h às 12h)",
+            "ごご (gogo / 午後) = Tarde-Noite / PM (das 12h às 24h)",
+            "8h da manhã = ごぜん はちじ (gozen hachiji)",
+            "7h da noite (19h) = ごご しちじ (gogo shichiji)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-3",
+      "kind": "conceito",
+      "title": "A Pergunta de Horário & As Partículas de Limite: から (kara) e まで (made)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Como perguntar as horas:"
+        },
+        {
+          "type": "paragraph",
+          "text": "いま なんじ です か。 (Ima nanji desu ka. — Que horas são agora?)"
+        },
+        {
+          "type": "subheading",
+          "text": "Partículas de intervalo de tempo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "から (kara) = A partir de / De / Desde",
+            "まで (made) = Até"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Hora Inicial] から [Hora Final] まで です。 (Funciona das [Hora Inicial] até as [Hora Final])."
+        },
+        {
+          "type": "list",
+          "items": [
+            "ぎんこう は 9じ から 3じ まで です。 Ginkou wa kuji kara sanji made desu. ➔ O banco funciona das 9h às 15h."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-4",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いま (ima) = agora",
+            "なんじ (nanji) = que horas?",
+            "なんぷん (nanpun) = quantos minutos?",
+            "はん (han) = meia (meia hora)",
+            "ごぜん (gozen) = manhã / AM",
+            "ごご (gogo) = tarde-noite / PM",
+            "から (kara) = a partir de / de",
+            "まで (made) = até",
+            "デパート (depaato) = loja de departamentos"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、いま なんじ です か。 (Sumimasen, ima nanji desu ka. — Com licença, que horas são agora?) — ごご 2じ はん です。 (Gogo niji han desu. — São duas e meia da tarde / 14h30.) — デパート は なんじ から なんじ まで です か。 (Depaato wa nanji kara nanji made desu ka. — A loja de departamentos funciona de que horas até que horas?) — 10じ から 8じ まで です。 (Juuji kara hachiji made desu. — Funciona das 10h às 20h.)"
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "いま",
+          "romaji": "ima",
+          "pt": "agora"
+        },
+        {
+          "jp": "なんじ",
+          "romaji": "nanji",
+          "pt": "que horas?"
+        },
+        {
+          "jp": "なんぷん",
+          "romaji": "nanpun",
+          "pt": "quantos minutos?"
+        },
+        {
+          "jp": "はん",
+          "romaji": "han",
+          "pt": "meia (meia hora)"
+        },
+        {
+          "jp": "ごぜん",
+          "romaji": "gozen",
+          "pt": "manhã / AM"
+        },
+        {
+          "jp": "ごご",
+          "romaji": "gogo",
+          "pt": "tarde-noite / PM"
+        },
+        {
+          "jp": "から",
+          "romaji": "kara",
+          "pt": "a partir de / de"
+        },
+        {
+          "jp": "まで",
+          "romaji": "made",
+          "pt": "até"
+        },
+        {
+          "jp": "デパート",
+          "romaji": "depaato",
+          "pt": "loja de departamentos"
+        }
+      ]
+    },
+    {
+      "id": "aula-20-sec-5",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Precisão do Relógio Ferroviário & A Disciplina nas Plataformas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a gestão do tempo é tratada como um compromisso coletivo de respeito mútuo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Pontualidade dos Trens-Bala (Shinkansen): O atraso médio anual de toda a malha de Shinkansen é de menos de 30 segundos por trem, índice que inclui até mesmo atrasos ocasionados por tufões e terremotos.",
+            "A Marcação das Portas nas Plataformas: Nas plataformas de trem e metrô, há marcações geométricas pintadas no piso com o número do vagão e o horário do trem. Encontre a marcação correspondente ao seu bilhete, forme uma fila dupla atrás da faixa amarela e aguarde o desembarque completo de todos os passageiros antes de ingressar no vagão."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l20-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "よじ",
+        "promptRomaji": "yoji",
+        "options": [
+          "Regular.",
+          "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas.",
+          "Tarde-Noite / PM (das 12h às 24h)",
+          "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! よじ (yoji) corresponde a \"Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji).\".",
+        "feedbackWrong": "Quase! よじ (yoji) significa \"Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji).\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-20-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l20-q2",
+        "question": "Como se escreve em japonês: \"Regular.\"?",
+        "options": [
+          "ごぜん",
+          "よじ",
+          "ろくじ",
+          "ごご"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Regular.\" se escreve ろくじ (rokuji).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Regular.\" é ろくじ (rokuji)."
+      }
+    },
+    {
+      "id": "aula-20-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l20-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "から",
+        "options": [
+          "juuniji",
+          "kara",
+          "shichiji",
+          "han"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! から se lê \"kara\" (A partir de / De / Desde).",
+        "feedbackWrong": "Atenção à leitura: から se pronuncia \"kara\" (A partir de / De / Desde)."
+      }
+    },
+    {
+      "id": "aula-20-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l20-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "はちじ",
+        "promptRomaji": "hachiji",
+        "options": [
+          "Regular.",
+          "quantos minutos?",
+          "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji).",
+          "Exceção crítica: Nunca se diz \"kyuuji\". É sempre くじ (kuji)."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! はちじ (hachiji) corresponde a \"Regular.\".",
+        "feedbackWrong": "Quase! はちじ (hachiji) significa \"Regular.\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-20-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 20 e adicionou 21 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "いちじ",
+          "romaji": "ichiji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "にじ",
+          "romaji": "niji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "さんじ",
+          "romaji": "sanji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "よじ",
+          "romaji": "yoji",
+          "pt": "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+        },
+        {
+          "jp": "ごじ",
+          "romaji": "goji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "ろくじ",
+          "romaji": "rokuji",
+          "pt": "Regular."
+        },
+        {
+          "jp": "しちじ",
+          "romaji": "shichiji",
+          "pt": "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas."
+        },
+        {
+          "jp": "はちじ",
+          "romaji": "hachiji",
+          "pt": "Regular."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Contagem de Horas: O Sufixo 〜じ (-ji / Kanji: 時)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para dizer as horas, adicionamos o sufixo 〜じ (-ji) após o número. Existem três exceções fonéticas obrigatórias que você deve memorizar com atenção:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Horário",
+            "Hiragana",
+            "Romaji",
+            "Particularidade Fonética"
+          ],
+          "rows": [
+            [
+              "1h",
+              "いちじ",
+              "ichiji",
+              "Regular."
+            ],
+            [
+              "2h",
+              "にじ",
+              "niji",
+              "Regular."
+            ],
+            [
+              "3h",
+              "さんじ",
+              "sanji",
+              "Regular."
+            ],
+            [
+              "4h",
+              "よじ",
+              "yoji",
+              "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji)."
+            ],
+            [
+              "5h",
+              "ごじ",
+              "goji",
+              "Regular."
+            ],
+            [
+              "6h",
+              "ろくじ",
+              "rokuji",
+              "Regular."
+            ],
+            [
+              "7h",
+              "しちじ",
+              "shichiji",
+              "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas."
+            ],
+            [
+              "8h",
+              "はちじ",
+              "hachiji",
+              "Regular."
+            ],
+            [
+              "9h",
+              "くじ",
+              "kuji",
+              "Exceção crítica: Nunca se diz \"kyuuji\". É sempre くじ (kuji)."
+            ],
+            [
+              "10h",
+              "じゅうじ",
+              "juuji",
+              "Regular."
+            ],
+            [
+              "11h",
+              "じゅういちじ",
+              "juuichiji",
+              "Regular."
+            ],
+            [
+              "12h",
+              "じゅうにじ",
+              "juuniji",
+              "Regular."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Meia hora: Adiciona-se a palavra はん (han / Kanji: 半 = metade):",
+            "2h30 = にじ はん (niji han)",
+            "7h30 = しちじ はん (shichiji han)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Contagem de Minutos: O Sufixo 〜ふん / 〜ぷん (-fun / -pun / Kanji: 分)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Na contagem de minutos, o sufixo varia eufonicamente entre ふん (fun) e a forma plosiva com Handakuten ぷん (pun):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "1 min: いっぷん (ippun)",
+            "2 min: にふん (nifun)",
+            "3 min: さんぷん (sanpun)",
+            "4 min: よんぷん (yonpun)",
+            "5 min: ごふん (gofun)",
+            "6 min: ろっぷん (roppun)",
+            "7 min: ななふん (nanafun)",
+            "8 min: はっぷん (happun)",
+            "9 min: きゅうふん (kyuufun)",
+            "10 min: じゅっぷん (juppun)",
+            "15 min: じゅうごふん (juugofun)",
+            "30 min: さんじゅっぷん (sanjuppun) ou simplesmente はん (han)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Indicando Períodos: AM e PM (ごぜん & ごご)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, os marcadores de período vêm sempre antes da hora:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "ごぜん (gozen / 午前) = Manhã / AM (da 00h às 12h)",
+            "ごご (gogo / 午後) = Tarde-Noite / PM (das 12h às 24h)",
+            "8h da manhã = ごぜん はちじ (gozen hachiji)",
+            "7h da noite (19h) = ごご しちじ (gogo shichiji)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Pergunta de Horário & As Partículas de Limite: から (kara) e まで (made)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Como perguntar as horas:"
+        },
+        {
+          "type": "paragraph",
+          "text": "いま なんじ です か。 (Ima nanji desu ka. — Que horas são agora?)"
+        },
+        {
+          "type": "subheading",
+          "text": "Partículas de intervalo de tempo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "から (kara) = A partir de / De / Desde",
+            "まで (made) = Até"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "[Hora Inicial] から [Hora Final] まで です。 (Funciona das [Hora Inicial] até as [Hora Final])."
+        },
+        {
+          "type": "list",
+          "items": [
+            "ぎんこう は 9じ から 3じ まで です。 Ginkou wa kuji kara sanji made desu. ➔ O banco funciona das 9h às 15h."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático do Cotidiano & Diálogo de Viagem",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いま (ima) = agora",
+            "なんじ (nanji) = que horas?",
+            "なんぷん (nanpun) = quantos minutos?",
+            "はん (han) = meia (meia hora)",
+            "ごぜん (gozen) = manhã / AM",
+            "ごご (gogo) = tarde-noite / PM",
+            "から (kara) = a partir de / de",
+            "まで (made) = até",
+            "デパート (depaato) = loja de departamentos"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real de Viagem:"
+        },
+        {
+          "type": "paragraph",
+          "text": "— すみません、いま なんじ です か。 (Sumimasen, ima nanji desu ka. — Com licença, que horas são agora?) — ごご 2じ はん です。 (Gogo niji han desu. — São duas e meia da tarde / 14h30.) — デパート は なんじ から なんじ まで です か。 (Depaato wa nanji kara nanji made desu ka. — A loja de departamentos funciona de que horas até que horas?) — 10じ から 8じ まで です。 (Juuji kara hachiji made desu. — Funciona das 10h às 20h.)"
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Precisão do Relógio Ferroviário & A Disciplina nas Plataformas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, a gestão do tempo é tratada como um compromisso coletivo de respeito mútuo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "A Pontualidade dos Trens-Bala (Shinkansen): O atraso médio anual de toda a malha de Shinkansen é de menos de 30 segundos por trem, índice que inclui até mesmo atrasos ocasionados por tufões e terremotos.",
+            "A Marcação das Portas nas Plataformas: Nas plataformas de trem e metrô, há marcações geométricas pintadas no piso com o número do vagão e o horário do trem. Encontre a marcação correspondente ao seu bilhete, forme uma fila dupla atrás da faixa amarela e aguarde o desembarque completo de todos os passageiros antes de ingressar no vagão."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Leitura e Pronúncia de Horários: Leia em voz alta prestando atenção nas exceções fonéticas:",
+            "よじ (4h)",
+            "しちじ はん (7h30)",
+            "くじ じゅっぷん (9h10)",
+            "Aplicação de AM/PM e Horários:",
+            "Como se escreve/diz em japonês \"10h da manhã\"? .",
+            "Como se escreve/diz em japonês \"4h30 da tarde\"? .",
+            "Construção com から e まで:",
+            "Como você diria em japonês: \"O museu funciona das 9h às 17h\"? ."
+          ]
+        }
+      ]
+    }
+  ]
+}

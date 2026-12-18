@@ -1,0 +1,1346 @@
+{
+  "id": 38,
+  "slug": "aula-38",
+  "moduleId": 7,
+  "moduleTitle": "Kanjis do N5 e Consolidação",
+  "jlpt": "N5",
+  "title": "Kanjis de Tamanho, Quantidade e Contraste (大, 小, 多, 少, 長, 白) & Adjetivos em Ideogramas",
+  "summary": "Dando continuidade ao aprendizado dos Kanjis do nível N5, hoje aprenderemos os ideogramas que representam noções fundamentais de tamanho, proporção, quantidade, pares de antônimos…",
+  "estimatedMinutes": 22,
+  "vocab": [
+    {
+      "jp": "大きい",
+      "romaji": "ookii = grande",
+      "pt": "O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a terminação adjetiva."
+    },
+    {
+      "jp": "大きかった",
+      "romaji": "ookikatta = era grande",
+      "pt": "Ao conjugar no passado, apenas o Hiragana final muda para かった; o ideograma 大 permanece inalterado!"
+    },
+    {
+      "jp": "大学",
+      "romaji": "daigaku",
+      "pt": "Universidade"
+    },
+    {
+      "jp": "大学生",
+      "romaji": "daigakusei",
+      "pt": "Estudante universitário"
+    },
+    {
+      "jp": "大好き",
+      "romaji": "daisuki",
+      "pt": "Adorar / Amar muito"
+    },
+    {
+      "jp": "大人",
+      "romaji": "otona",
+      "pt": "Adulto / Pessoa madura"
+    },
+    {
+      "jp": "大変",
+      "romaji": "taihen",
+      "pt": "Trabalhoso / Difícil / Muito"
+    },
+    {
+      "jp": "小さい",
+      "romaji": "chiisai",
+      "pt": "Pequeno"
+    },
+    {
+      "jp": "小学校",
+      "romaji": "shougakkou",
+      "pt": "Escola primária / Ensino fundamental I"
+    },
+    {
+      "jp": "小学生",
+      "romaji": "shougakusei",
+      "pt": "Estudante do ensino fundamental I"
+    },
+    {
+      "jp": "小川",
+      "romaji": "ogawa",
+      "pt": "Riacho / Córrego pequeno"
+    },
+    {
+      "jp": "小説",
+      "romaji": "shousetsu",
+      "pt": "Romance literário"
+    },
+    {
+      "jp": "多い",
+      "romaji": "ooi",
+      "pt": "Muitos / Abundante"
+    },
+    {
+      "jp": "多分",
+      "romaji": "tabun",
+      "pt": "Provavelmente / Talvez"
+    },
+    {
+      "jp": "多少",
+      "romaji": "tashou",
+      "pt": "Um pouco / Mais ou menos"
+    },
+    {
+      "jp": "少ない",
+      "romaji": "sukunai",
+      "pt": "Poucos / Escasso"
+    },
+    {
+      "jp": "少し",
+      "romaji": "sukoshi",
+      "pt": "Um pouco"
+    },
+    {
+      "jp": "少女",
+      "romaji": "shoujo",
+      "pt": "Menina jovem / Garota"
+    },
+    {
+      "jp": "少年",
+      "romaji": "shounen",
+      "pt": "Menino jovem / Rapaz"
+    },
+    {
+      "jp": "長い",
+      "romaji": "nagai",
+      "pt": "Longo / Comprido"
+    },
+    {
+      "jp": "社長",
+      "romaji": "shachou",
+      "pt": "Presidente de empresa"
+    },
+    {
+      "jp": "駅長",
+      "romaji": "ekichou",
+      "pt": "Chefe da estação de trem"
+    },
+    {
+      "jp": "部長",
+      "romaji": "buchou",
+      "pt": "Diretor / Gerente de departamento"
+    },
+    {
+      "jp": "白い",
+      "romaji": "shiroi",
+      "pt": "Branco"
+    },
+    {
+      "jp": "白",
+      "romaji": "shiro",
+      "pt": "A cor branca"
+    },
+    {
+      "jp": "面白い",
+      "romaji": "omoshiroi",
+      "pt": "Interessante / Divertido"
+    },
+    {
+      "jp": "白鳥",
+      "romaji": "hakuchou",
+      "pt": "Cisne"
+    },
+    {
+      "jp": "課長",
+      "romaji": "Kachou",
+      "pt": "Supervisor / Chefe de Seção."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-38-s0",
+      "kind": "abertura",
+      "title": "Kanjis de Tamanho, Quantidade e Contraste (大, 小, 多, 少, 長, 白) & Adjetivos em Ideogramas",
+      "lead": "Dando continuidade ao aprendizado dos Kanjis do nível N5, hoje aprenderemos os ideogramas que representam noções fundamentais de tamanho, proporção, quantidade, pares de antônimos e cores, compreendendo como os adjetivos são escritos com K…",
+      "previewItems": [
+        {
+          "jp": "大きい",
+          "romaji": "ookii = grande",
+          "pt": "O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a terminação adjetiva."
+        },
+        {
+          "jp": "大きかった",
+          "romaji": "ookikatta = era grande",
+          "pt": "Ao conjugar no passado, apenas o Hiragana final muda para かった; o ideograma 大 permanece inalterado!"
+        },
+        {
+          "jp": "大学",
+          "romaji": "daigaku",
+          "pt": "Universidade"
+        },
+        {
+          "jp": "大学生",
+          "romaji": "daigakusei",
+          "pt": "Estudante universitário"
+        },
+        {
+          "jp": "大好き",
+          "romaji": "daisuki",
+          "pt": "Adorar / Amar muito"
+        },
+        {
+          "jp": "大人",
+          "romaji": "otona",
+          "pt": "Adulto / Pessoa madura"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-0",
+      "kind": "conceito",
+      "title": "Como Adjetivos são Escritos em Kanjis (Raiz + Okurigana)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como vimos nos verbos na Aula 36, os adjetivos japoneses utilizam a raiz conceitual em Kanji e a terminação flexível (-i) em Hiragana (Okurigana):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "大きい (ookii = grande): O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a terminação adjetiva.",
+            "大きかった (ookikatta = era grande): Ao conjugar no passado, apenas o Hiragana final muda para かった; o ideograma 大 permanece inalterado!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p1",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "大 (Grande / Muito / Importante)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p2",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 2)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a figura de uma pessoa (人) em pé de braços e pernas abertos ao máximo, expressando visualmente o conceito de magnitude e tamanho imponente.",
+            "Número de Traços: 3 traços (traço horizontal superior ➔ perna diagonal descendo para a esquerda ➔ perna diagonal descendo para a direita).",
+            "Leitura On'yomi: DAI, TAI",
+            "Leitura Kun'yomi: oo(kii), oo(ini)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p3",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 3)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p4",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "大きい",
+              "ookii",
+              "Grande",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "大学",
+              "daigaku",
+              "Universidade",
+              "Grande 大 + Estudo 学"
+            ],
+            [
+              "大学生",
+              "daigakusei",
+              "Estudante universitário",
+              "Universidade 大学 + Aluno 生"
+            ],
+            [
+              "大好き",
+              "daisuki",
+              "Adorar / Amar muito",
+              "Grande 大 + Gostar 好き"
+            ],
+            [
+              "大人",
+              "otona",
+              "Adulto / Pessoa madura",
+              "Leitura especial irregular"
+            ],
+            [
+              "大変",
+              "taihen",
+              "Trabalhoso / Difícil / Muito",
+              "Grande 大 + Mudança 変"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p5",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 5)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "小 (Pequeno / Menor)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p6",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 6)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um objeto partido ou dividido em três partículas minúsculas.",
+            "Número de Traços: 3 traços (traço vertical central com gancho ➔ gota à esquerda ➔ gota à direita).",
+            "Leitura On'yomi: SHOU",
+            "Leitura Kun'yomi: chii(sai), ko-, o-"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p7",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 7)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p8",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 8)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "小さい",
+              "chiisai",
+              "Pequeno",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "小学校",
+              "shougakkou",
+              "Escola primária / Ensino fundamental I",
+              "Pequeno 小 + Escola 学校"
+            ],
+            [
+              "小学生",
+              "shougakusei",
+              "Estudante do ensino fundamental I",
+              "Primária 小学 + Aluno 生"
+            ],
+            [
+              "小川",
+              "ogawa",
+              "Riacho / Córrego pequeno",
+              "Pequeno 小 + Rio 川"
+            ],
+            [
+              "小説",
+              "shousetsu",
+              "Romance literário",
+              "Pequeno 小 + Narrativa 説"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p9",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 9)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "多 (Muitos / Abundante / Frequente)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p10",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 10)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa fatias fartas de carne empilhadas em duplicidade uma sobre a outra, transmitindo a ideia de fartura e grande quantidade.",
+            "Número de Traços: 6 traços (desenha-se a primeira parte em 3 traços no topo ➔ repete-se a mesma estrutura abaixo).",
+            "Leitura On'yomi: TA",
+            "Leitura Kun'yomi: oo(i)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p11",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 11)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p12",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 12)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "多い",
+              "ooi",
+              "Muitos / Abundante",
+              "Ex.: 人が多い (hito ga ooi) = muitas pessoas"
+            ],
+            [
+              "多分",
+              "tabun",
+              "Provavelmente / Talvez",
+              "Muito 多 + Parte 分"
+            ],
+            [
+              "多少",
+              "tashou",
+              "Um pouco / Mais ou menos",
+              "Muito 多 + Pouco 少"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p13",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 13)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "少 (Pouco / Escasso / Jovem)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p14",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 14)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: É formado pelo ideograma de pequeno (小) cortado por um traço diagonal descendente na base, representando algo que foi ainda mais diminuído e reduzido.",
+            "Número de Traços: 4 traços.",
+            "Leitura On'yomi: SHOU",
+            "Leitura Kun'yomi: suku(nai), suko(shi)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p15",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 15)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p16",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 16)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "少ない",
+              "sukunai",
+              "Poucos / Escasso",
+              "Ex.: 人が少ない (hito ga sukunai) = poucas pessoas"
+            ],
+            [
+              "少し",
+              "sukoshi",
+              "Um pouco",
+              "Advérbio de quantidade"
+            ],
+            [
+              "少女",
+              "shoujo",
+              "Menina jovem / Garota",
+              "Pouco/Jovem 少 + Mulher 女"
+            ],
+            [
+              "少年",
+              "shounen",
+              "Menino jovem / Rapaz",
+              "Pouco/Jovem 少 + Ano 年"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p17",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 17)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "長 (Longo / Comprido / Líder / Chefe)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p18",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 18)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma pessoa idosa e sábia de cabelos longos ondulantes apoiando-se em uma bengala de autoridade. Por isso, carrega o duplo sentido de comprimento físico e de líder/chefe de um grupo.",
+            "Número de Traços: 8 traços (traço vertical e horizontal superior ➔ linhas horizontais paralelas intermediárias ➔ barra vertical e pernas na base).",
+            "Leitura On'yomi: CHOU",
+            "Leitura Kun'yomi: naga(i), osa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p19",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 19)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p20",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 20)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "長い",
+              "nagai",
+              "Longo / Comprido",
+              "Refere-se a tempo ou espaço"
+            ],
+            [
+              "社長",
+              "shachou",
+              "Presidente de empresa",
+              "Empresa 社 + Chefe 長"
+            ],
+            [
+              "駅長",
+              "ekichou",
+              "Chefe da estação de trem",
+              "Estação 駅 + Chefe 長"
+            ],
+            [
+              "部長",
+              "buchou",
+              "Diretor / Gerente de departamento",
+              "Departamento 部 + Chefe 長"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p21",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 21)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "白 (Branco / Puro / Claro)"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p22",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 22)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um grão de arroz perfeitamente descascado e reluzente, ou uma chama branca com um raio de sol emergindo no topo.",
+            "Número de Traços: 5 traços (traço vertical curto no topo ➔ caixa retangular com traço horizontal interno e fechamento da base).",
+            "Leitura On'yomi: HAKU, BYAKU",
+            "Leitura Kun'yomi: shiro(i), shiro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p23",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 23)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-1-p24",
+      "kind": "tabela",
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras (parte 24)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "白い",
+              "shiroi",
+              "Branco",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "白",
+              "shiro",
+              "A cor branca",
+              "Substantivo"
+            ],
+            [
+              "面白い",
+              "omoshiroi",
+              "Interessante / Divertido",
+              "Rosto/Face 面 + Branco/Iluminado 白"
+            ],
+            [
+              "白鳥",
+              "hakuchou",
+              "Cisne",
+              "Branco 白 + Pássaro 鳥"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-2",
+      "kind": "conceito",
+      "title": "Pares de Antônimos Visuais Perfeitos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe a simetria de opostos nos Kanjis de hoje:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tamanho: 大 (Grande) \\$\\\\leftrightarrow\\$ 小 (Pequeno)",
+            "大きい (ookii) \\$\\\\leftrightarrow\\$ 小さい (chiisai)",
+            "Quantidade: 多 (Muitos) \\$\\\\leftrightarrow\\$ 少 (Poucos)",
+            "多い (ooi) \\$\\\\leftrightarrow\\$ 少ない (sukunai)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-3",
+      "kind": "vocabulario",
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "この 部屋 は 少し 小さい です。 Kono heya wa sukoshi chiisai desu. ➔ Este quarto é um pouco pequeno.",
+            "東京 は 人 が とても 多い です。 Toukyou wa hito ga totemo ooi desu. ➔ Tóquio tem muitas pessoas / é muito cheia de gente.",
+            "あの 白い 車 は 社長 の 車 です。 Ano shiroi kuruma wa shachou no kuruma desu. ➔ Aquele carro branco é o carro do presidente da empresa.",
+            "日本 の アニメ は とても 面白い です。 Nihon no anime wa totemo omoshiroi desu. ➔ Os animes japoneses são muito interessantes/divertidos.",
+            "川 の 近く に 長い 道 が あります。 Kawa no chikaku ni nagai michi ga arimasu. ➔ Perto do rio há uma rua/caminho longo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-sec-4",
+      "kind": "cultura",
+      "title": "🗾 Pílula Cultural: A Hierarquia Corporativa e os Títulos de Cargo (Yakushoku 役職)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente corporativo japonês (Kaisha 会社), a forma de se dirigir a superiores segue uma etiqueta rigorosa:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nunca chame o chefe pelo sobrenome + san: Em empresas japonesas, chamar o diretor por \"Tanaka-san\" pode soar informal ou desatencioso.",
+            "O Tratamento pelo Cargo: O protocolo padrão é chamar os superiores pelo próprio título do cargo ou por Sobrenome + Título:",
+            "社長 (Shachou) = Presidente / CEO da empresa.",
+            "部長 (Buchou) = Gerente Geral / Diretor de Departamento.",
+            "課長 (Kachou) = Supervisor / Chefe de Seção."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo: Em vez de dizer \"Tanaka-san\", diz-se com respeito: 田中部長 (Tanaka-buchou) ou simplesmente 社長 (Shachou)."
+        }
+      ]
+    },
+    {
+      "id": "aula-38-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l38-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "大学",
+        "promptRomaji": "daigaku",
+        "options": [
+          "O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a termi…",
+          "Universidade",
+          "Longo / Comprido",
+          "Provavelmente / Talvez"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 大学 (daigaku) corresponde a \"Universidade\".",
+        "feedbackWrong": "Quase! 大学 (daigaku) significa \"Universidade\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-38-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l38-q2",
+        "question": "Como se escreve em japonês: \"Presidente de empresa\"?",
+        "options": [
+          "社長",
+          "部長",
+          "多分",
+          "多少"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Presidente de empresa\" se escreve 社長 (shachou).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Presidente de empresa\" é 社長 (shachou)."
+      }
+    },
+    {
+      "id": "aula-38-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l38-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "大変",
+        "options": [
+          "daigaku",
+          "daisuki",
+          "buchou",
+          "taihen"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 大変 se lê \"taihen\" (Trabalhoso / Difícil / Muito).",
+        "feedbackWrong": "Atenção à leitura: 大変 se pronuncia \"taihen\" (Trabalhoso / Difícil / Muito)."
+      }
+    },
+    {
+      "id": "aula-38-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l38-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "少し",
+        "promptRomaji": "sukoshi",
+        "options": [
+          "Um pouco",
+          "Menino jovem / Rapaz",
+          "Supervisor / Chefe de Seção.",
+          "Pequeno"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 少し (sukoshi) corresponde a \"Um pouco\".",
+        "feedbackWrong": "Quase! 少し (sukoshi) significa \"Um pouco\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-38-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 38 e adicionou 28 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "大きい",
+          "romaji": "ookii = grande",
+          "pt": "O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a terminação adjetiva."
+        },
+        {
+          "jp": "大きかった",
+          "romaji": "ookikatta = era grande",
+          "pt": "Ao conjugar no passado, apenas o Hiragana final muda para かった; o ideograma 大 permanece inalterado!"
+        },
+        {
+          "jp": "大学",
+          "romaji": "daigaku",
+          "pt": "Universidade"
+        },
+        {
+          "jp": "大学生",
+          "romaji": "daigakusei",
+          "pt": "Estudante universitário"
+        },
+        {
+          "jp": "大好き",
+          "romaji": "daisuki",
+          "pt": "Adorar / Amar muito"
+        },
+        {
+          "jp": "大人",
+          "romaji": "otona",
+          "pt": "Adulto / Pessoa madura"
+        },
+        {
+          "jp": "大変",
+          "romaji": "taihen",
+          "pt": "Trabalhoso / Difícil / Muito"
+        },
+        {
+          "jp": "小さい",
+          "romaji": "chiisai",
+          "pt": "Pequeno"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Adjetivos são Escritos em Kanjis (Raiz + Okurigana)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Assim como vimos nos verbos na Aula 36, os adjetivos japoneses utilizam a raiz conceitual em Kanji e a terminação flexível (-i) em Hiragana (Okurigana):"
+        },
+        {
+          "type": "list",
+          "items": [
+            "大きい (ookii = grande): O Kanji 大 carrega o sentido de grandeza, enquanto o Hiragana きい carrega a terminação adjetiva.",
+            "大きかった (ookikatta = era grande): Ao conjugar no passado, apenas o Hiragana final muda para かった; o ideograma 大 permanece inalterado!"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Os 6 Kanjis Fundamentais: Origem, Traçado e Leituras",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "大 (Grande / Muito / Importante)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa a figura de uma pessoa (人) em pé de braços e pernas abertos ao máximo, expressando visualmente o conceito de magnitude e tamanho imponente.",
+            "Número de Traços: 3 traços (traço horizontal superior ➔ perna diagonal descendo para a esquerda ➔ perna diagonal descendo para a direita).",
+            "Leitura On'yomi: DAI, TAI",
+            "Leitura Kun'yomi: oo(kii), oo(ini)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "大きい",
+              "ookii",
+              "Grande",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "大学",
+              "daigaku",
+              "Universidade",
+              "Grande 大 + Estudo 学"
+            ],
+            [
+              "大学生",
+              "daigakusei",
+              "Estudante universitário",
+              "Universidade 大学 + Aluno 生"
+            ],
+            [
+              "大好き",
+              "daisuki",
+              "Adorar / Amar muito",
+              "Grande 大 + Gostar 好き"
+            ],
+            [
+              "大人",
+              "otona",
+              "Adulto / Pessoa madura",
+              "Leitura especial irregular"
+            ],
+            [
+              "大変",
+              "taihen",
+              "Trabalhoso / Difícil / Muito",
+              "Grande 大 + Mudança 変"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "小 (Pequeno / Menor)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um objeto partido ou dividido em três partículas minúsculas.",
+            "Número de Traços: 3 traços (traço vertical central com gancho ➔ gota à esquerda ➔ gota à direita).",
+            "Leitura On'yomi: SHOU",
+            "Leitura Kun'yomi: chii(sai), ko-, o-"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "小さい",
+              "chiisai",
+              "Pequeno",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "小学校",
+              "shougakkou",
+              "Escola primária / Ensino fundamental I",
+              "Pequeno 小 + Escola 学校"
+            ],
+            [
+              "小学生",
+              "shougakusei",
+              "Estudante do ensino fundamental I",
+              "Primária 小学 + Aluno 生"
+            ],
+            [
+              "小川",
+              "ogawa",
+              "Riacho / Córrego pequeno",
+              "Pequeno 小 + Rio 川"
+            ],
+            [
+              "小説",
+              "shousetsu",
+              "Romance literário",
+              "Pequeno 小 + Narrativa 説"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "多 (Muitos / Abundante / Frequente)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa fatias fartas de carne empilhadas em duplicidade uma sobre a outra, transmitindo a ideia de fartura e grande quantidade.",
+            "Número de Traços: 6 traços (desenha-se a primeira parte em 3 traços no topo ➔ repete-se a mesma estrutura abaixo).",
+            "Leitura On'yomi: TA",
+            "Leitura Kun'yomi: oo(i)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "多い",
+              "ooi",
+              "Muitos / Abundante",
+              "Ex.: 人が多い (hito ga ooi) = muitas pessoas"
+            ],
+            [
+              "多分",
+              "tabun",
+              "Provavelmente / Talvez",
+              "Muito 多 + Parte 分"
+            ],
+            [
+              "多少",
+              "tashou",
+              "Um pouco / Mais ou menos",
+              "Muito 多 + Pouco 少"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "少 (Pouco / Escasso / Jovem)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: É formado pelo ideograma de pequeno (小) cortado por um traço diagonal descendente na base, representando algo que foi ainda mais diminuído e reduzido.",
+            "Número de Traços: 4 traços.",
+            "Leitura On'yomi: SHOU",
+            "Leitura Kun'yomi: suku(nai), suko(shi)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "少ない",
+              "sukunai",
+              "Poucos / Escasso",
+              "Ex.: 人が少ない (hito ga sukunai) = poucas pessoas"
+            ],
+            [
+              "少し",
+              "sukoshi",
+              "Um pouco",
+              "Advérbio de quantidade"
+            ],
+            [
+              "少女",
+              "shoujo",
+              "Menina jovem / Garota",
+              "Pouco/Jovem 少 + Mulher 女"
+            ],
+            [
+              "少年",
+              "shounen",
+              "Menino jovem / Rapaz",
+              "Pouco/Jovem 少 + Ano 年"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "長 (Longo / Comprido / Líder / Chefe)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Ilustra uma pessoa idosa e sábia de cabelos longos ondulantes apoiando-se em uma bengala de autoridade. Por isso, carrega o duplo sentido de comprimento físico e de líder/chefe de um grupo.",
+            "Número de Traços: 8 traços (traço vertical e horizontal superior ➔ linhas horizontais paralelas intermediárias ➔ barra vertical e pernas na base).",
+            "Leitura On'yomi: CHOU",
+            "Leitura Kun'yomi: naga(i), osa"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "長い",
+              "nagai",
+              "Longo / Comprido",
+              "Refere-se a tempo ou espaço"
+            ],
+            [
+              "社長",
+              "shachou",
+              "Presidente de empresa",
+              "Empresa 社 + Chefe 長"
+            ],
+            [
+              "駅長",
+              "ekichou",
+              "Chefe da estação de trem",
+              "Estação 駅 + Chefe 長"
+            ],
+            [
+              "部長",
+              "buchou",
+              "Diretor / Gerente de departamento",
+              "Departamento 部 + Chefe 長"
+            ]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "白 (Branco / Puro / Claro)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Origem Pictográfica: Representa um grão de arroz perfeitamente descascado e reluzente, ou uma chama branca com um raio de sol emergindo no topo.",
+            "Número de Traços: 5 traços (traço vertical curto no topo ➔ caixa retangular com traço horizontal interno e fechamento da base).",
+            "Leitura On'yomi: HAKU, BYAKU",
+            "Leitura Kun'yomi: shiro(i), shiro"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Vocabulário Prático:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kanji / Palavra",
+            "Romaji",
+            "Significado",
+            "Composição / Observação"
+          ],
+          "rows": [
+            [
+              "白い",
+              "shiroi",
+              "Branco",
+              "Adjetivo tipo -i"
+            ],
+            [
+              "白",
+              "shiro",
+              "A cor branca",
+              "Substantivo"
+            ],
+            [
+              "面白い",
+              "omoshiroi",
+              "Interessante / Divertido",
+              "Rosto/Face 面 + Branco/Iluminado 白"
+            ],
+            [
+              "白鳥",
+              "hakuchou",
+              "Cisne",
+              "Branco 白 + Pássaro 鳥"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pares de Antônimos Visuais Perfeitos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe a simetria de opostos nos Kanjis de hoje:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Tamanho: 大 (Grande) \\$\\\\leftrightarrow\\$ 小 (Pequeno)",
+            "大きい (ookii) \\$\\\\leftrightarrow\\$ 小さい (chiisai)",
+            "Quantidade: 多 (Muitos) \\$\\\\leftrightarrow\\$ 少 (Poucos)",
+            "多い (ooi) \\$\\\\leftrightarrow\\$ 少ない (sukunai)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais do Cotidiano & Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "この 部屋 は 少し 小さい です。 Kono heya wa sukoshi chiisai desu. ➔ Este quarto é um pouco pequeno.",
+            "東京 は 人 が とても 多い です。 Toukyou wa hito ga totemo ooi desu. ➔ Tóquio tem muitas pessoas / é muito cheia de gente.",
+            "あの 白い 車 は 社長 の 車 です。 Ano shiroi kuruma wa shachou no kuruma desu. ➔ Aquele carro branco é o carro do presidente da empresa.",
+            "日本 の アニメ は とても 面白い です。 Nihon no anime wa totemo omoshiroi desu. ➔ Os animes japoneses são muito interessantes/divertidos.",
+            "川 の 近く に 長い 道 が あります。 Kawa no chikaku ni nagai michi ga arimasu. ➔ Perto do rio há uma rua/caminho longo."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "🗾 Pílula Cultural: A Hierarquia Corporativa e os Títulos de Cargo (Yakushoku 役職)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No ambiente corporativo japonês (Kaisha 会社), a forma de se dirigir a superiores segue uma etiqueta rigorosa:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nunca chame o chefe pelo sobrenome + san: Em empresas japonesas, chamar o diretor por \"Tanaka-san\" pode soar informal ou desatencioso.",
+            "O Tratamento pelo Cargo: O protocolo padrão é chamar os superiores pelo próprio título do cargo ou por Sobrenome + Título:",
+            "社長 (Shachou) = Presidente / CEO da empresa.",
+            "部長 (Buchou) = Gerente Geral / Diretor de Departamento.",
+            "課長 (Kachou) = Supervisor / Chefe de Seção."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exemplo: Em vez de dizer \"Tanaka-san\", diz-se com respeito: 田中部長 (Tanaka-buchou) ou simplesmente 社長 (Shachou)."
+        }
+      ]
+    },
+    {
+      "title": "✍️ Desafio de Fixação",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Identificação de Antônimos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva o Kanji oposto para cada ideograma abaixo:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "大 (grande) \\$\\\\leftrightarrow\\$ 小",
+            "多 (muito) \\$\\\\leftrightarrow\\$ 少"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Decodificação de Palavras Compostas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Identifique o significado em português das palavras:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "大学 (daigaku): Universidade",
+            "大人 (otona): Adulto / Pessoa madura",
+            "社長 (shachou): Presidente de empresa",
+            "面白い (omoshiroi): Interessante / Divertido"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Leitura e Tradução"
+        },
+        {
+          "type": "paragraph",
+          "text": "Transcreva para o Romaji e traduza a frase:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "この 白い シャツ は 少し 大きい です。",
+            "Romaji: Kono shiroi shatsu wa sukoshi ookii desu.",
+            "Tradução: Esta camisa branca é um pouco grande."
+          ]
+        }
+      ]
+    }
+  ]
+}
