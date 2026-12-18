@@ -1,0 +1,454 @@
+{
+  "id": 61,
+  "slug": "aula-61",
+  "moduleId": 9,
+  "moduleTitle": "Kanjis do N4 e Imersão Cultural",
+  "jlpt": "N4",
+  "title": "Kanjis do N4 — Movimento, Transporte e Viagem (歩, 走, 止, 運, 転, 乗, 降, 旅)",
+  "summary": "Iniciamos o Módulo 9 com o estudo sistemático dos Kanjis mais frequentes do JLPT N4. Hoje o foco são 8 ideogramas ligados a deslocamento, veículos e viagem.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "歩",
+      "romaji": "HO / aru-ku",
+      "pt": "Caminhar / andar"
+    },
+    {
+      "jp": "走",
+      "romaji": "SOU / hashi-ru",
+      "pt": "Correr"
+    },
+    {
+      "jp": "止",
+      "romaji": "SHI / to-maru, to-meru",
+      "pt": "Parar"
+    },
+    {
+      "jp": "運",
+      "romaji": "UN / hako-bu",
+      "pt": "Transportar / sorte"
+    },
+    {
+      "jp": "転",
+      "romaji": "TEN / koro-bu",
+      "pt": "Girar / rolar"
+    },
+    {
+      "jp": "乗",
+      "romaji": "JOU / no-ru",
+      "pt": "Embarcar / subir"
+    },
+    {
+      "jp": "降",
+      "romaji": "KOU / o-riru, fu-ru",
+      "pt": "Desembarcar / descer"
+    },
+    {
+      "jp": "旅",
+      "romaji": "RYO / tabi",
+      "pt": "Viagem"
+    },
+    {
+      "jp": "駅まで歩きます",
+      "romaji": "eki made arukimasu",
+      "pt": "vou a pé até a estação"
+    },
+    {
+      "jp": "次の駅で降ります",
+      "romaji": "tsugi no eki de orimasu",
+      "pt": "desço na próxima estação"
+    },
+    {
+      "jp": "自転車に乗ります",
+      "romaji": "jitensha ni norimasu",
+      "pt": "ando de bicicleta"
+    },
+    {
+      "jp": "旅行の計画",
+      "romaji": "ryokou no keikaku",
+      "pt": "plano de viagem"
+    },
+    {
+      "jp": "安全運転",
+      "romaji": "anzen unten",
+      "pt": "direção segura"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-61-s0",
+      "kind": "abertura",
+      "title": "Kanjis do N4 — Movimento, Transporte e Viagem (歩, 走, 止, 運, 転, 乗, 降, 旅)",
+      "lead": "Iniciamos o Módulo 9 com o estudo sistemático dos Kanjis mais frequentes do JLPT N4. Hoje o foco são 8 ideogramas ligados a deslocamento, veículos e viagem.",
+      "previewItems": [
+        {
+          "jp": "歩",
+          "romaji": "HO / aru-ku",
+          "pt": "Caminhar / andar"
+        },
+        {
+          "jp": "走",
+          "romaji": "SOU / hashi-ru",
+          "pt": "Correr"
+        },
+        {
+          "jp": "止",
+          "romaji": "SHI / to-maru, to-meru",
+          "pt": "Parar"
+        },
+        {
+          "jp": "運",
+          "romaji": "UN / hako-bu",
+          "pt": "Transportar / sorte"
+        },
+        {
+          "jp": "転",
+          "romaji": "TEN / koro-bu",
+          "pt": "Girar / rolar"
+        },
+        {
+          "jp": "乗",
+          "romaji": "JOU / no-ru",
+          "pt": "Embarcar / subir"
+        }
+      ]
+    },
+    {
+      "id": "aula-61-sec-0",
+      "kind": "tabela",
+      "title": "Os 8 Kanjis de Movimento e Viagem",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "歩",
+              "Caminhar / andar",
+              "HO / aru-ku",
+              "歩く (aruku = andar), 散歩 (sanpo = passeio)"
+            ],
+            [
+              "走",
+              "Correr",
+              "SOU / hashi-ru",
+              "走る (hashiru = correr), 競走 (kyousou = corrida)"
+            ],
+            [
+              "止",
+              "Parar",
+              "SHI / to-maru, to-meru",
+              "止まる (tomaru = parar), 中止 (chuushi = cancelamento)"
+            ],
+            [
+              "運",
+              "Transportar / sorte",
+              "UN / hako-bu",
+              "運ぶ (hakobu = carregar), 運転 (unten = dirigir)"
+            ],
+            [
+              "転",
+              "Girar / rolar",
+              "TEN / koro-bu",
+              "自転車 (jitensha = bicicleta), 運転手 (untenshu = motorista)"
+            ],
+            [
+              "乗",
+              "Embarcar / subir",
+              "JOU / no-ru",
+              "乗る (noru = embarcar), 乗客 (joukyaku = passageiro)"
+            ],
+            [
+              "降",
+              "Desembarcar / descer",
+              "KOU / o-riru, fu-ru",
+              "降りる (oriru = descer), 雨が降る (ame ga furu = chover)"
+            ],
+            [
+              "旅",
+              "Viagem",
+              "RYO / tabi",
+              "旅行 (ryokou = viagem), 旅館 (ryokan = hospedaria tradicional)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-61-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "駅まで歩きます (eki made arukimasu) = vou a pé até a estação",
+            "次の駅で降ります (tsugi no eki de orimasu) = desço na próxima estação",
+            "自転車に乗ります (jitensha ni norimasu) = ando de bicicleta",
+            "旅行の計画 (ryokou no keikaku) = plano de viagem",
+            "安全運転 (anzen unten) = direção segura"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "駅まで歩きます",
+          "romaji": "eki made arukimasu",
+          "pt": "vou a pé até a estação"
+        },
+        {
+          "jp": "次の駅で降ります",
+          "romaji": "tsugi no eki de orimasu",
+          "pt": "desço na próxima estação"
+        },
+        {
+          "jp": "自転車に乗ります",
+          "romaji": "jitensha ni norimasu",
+          "pt": "ando de bicicleta"
+        },
+        {
+          "jp": "旅行の計画",
+          "romaji": "ryokou no keikaku",
+          "pt": "plano de viagem"
+        },
+        {
+          "jp": "安全運転",
+          "romaji": "anzen unten",
+          "pt": "direção segura"
+        }
+      ]
+    },
+    {
+      "id": "aula-61-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Avisos de Embarque em Trens Japoneses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos trens japoneses você verá constantemente os pares 乗車 (embarque) e 降車 (desembarque). Repare na regra de etiqueta: nas portas do metrô e do JR, passageiros esperam nas laterais para deixar quem vai 降りる (descer) sair antes de 乗る (subir)."
+        }
+      ]
+    },
+    {
+      "id": "aula-61-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l61-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "転",
+        "promptRomaji": "TEN / koro-bu",
+        "options": [
+          "Viagem",
+          "Caminhar / andar",
+          "Girar / rolar",
+          "Embarcar / subir"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 転 (TEN / koro-bu) corresponde a \"Girar / rolar\".",
+        "feedbackWrong": "Quase! 転 (TEN / koro-bu) significa \"Girar / rolar\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-61-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l61-q2",
+        "question": "Como se escreve em japonês: \"vou a pé até a estação\"?",
+        "options": [
+          "転",
+          "駅まで歩きます",
+          "運",
+          "歩"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"vou a pé até a estação\" se escreve 駅まで歩きます (eki made arukimasu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"vou a pé até a estação\" é 駅まで歩きます (eki made arukimasu)."
+      }
+    },
+    {
+      "id": "aula-61-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l61-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "歩",
+        "options": [
+          "HO / aru-ku",
+          "SOU / hashi-ru",
+          "JOU / no-ru",
+          "RYO / tabi"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 歩 se lê \"HO / aru-ku\" (Caminhar / andar).",
+        "feedbackWrong": "Atenção à leitura: 歩 se pronuncia \"HO / aru-ku\" (Caminhar / andar)."
+      }
+    },
+    {
+      "id": "aula-61-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l61-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "安全運転",
+        "promptRomaji": "anzen unten",
+        "options": [
+          "Embarcar / subir",
+          "direção segura",
+          "Correr",
+          "Transportar / sorte"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 安全運転 (anzen unten) corresponde a \"direção segura\".",
+        "feedbackWrong": "Quase! 安全運転 (anzen unten) significa \"direção segura\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-61-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 61 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "歩",
+          "romaji": "HO / aru-ku",
+          "pt": "Caminhar / andar"
+        },
+        {
+          "jp": "走",
+          "romaji": "SOU / hashi-ru",
+          "pt": "Correr"
+        },
+        {
+          "jp": "止",
+          "romaji": "SHI / to-maru, to-meru",
+          "pt": "Parar"
+        },
+        {
+          "jp": "運",
+          "romaji": "UN / hako-bu",
+          "pt": "Transportar / sorte"
+        },
+        {
+          "jp": "転",
+          "romaji": "TEN / koro-bu",
+          "pt": "Girar / rolar"
+        },
+        {
+          "jp": "乗",
+          "romaji": "JOU / no-ru",
+          "pt": "Embarcar / subir"
+        },
+        {
+          "jp": "降",
+          "romaji": "KOU / o-riru, fu-ru",
+          "pt": "Desembarcar / descer"
+        },
+        {
+          "jp": "旅",
+          "romaji": "RYO / tabi",
+          "pt": "Viagem"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 8 Kanjis de Movimento e Viagem",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "歩",
+              "Caminhar / andar",
+              "HO / aru-ku",
+              "歩く (aruku = andar), 散歩 (sanpo = passeio)"
+            ],
+            [
+              "走",
+              "Correr",
+              "SOU / hashi-ru",
+              "走る (hashiru = correr), 競走 (kyousou = corrida)"
+            ],
+            [
+              "止",
+              "Parar",
+              "SHI / to-maru, to-meru",
+              "止まる (tomaru = parar), 中止 (chuushi = cancelamento)"
+            ],
+            [
+              "運",
+              "Transportar / sorte",
+              "UN / hako-bu",
+              "運ぶ (hakobu = carregar), 運転 (unten = dirigir)"
+            ],
+            [
+              "転",
+              "Girar / rolar",
+              "TEN / koro-bu",
+              "自転車 (jitensha = bicicleta), 運転手 (untenshu = motorista)"
+            ],
+            [
+              "乗",
+              "Embarcar / subir",
+              "JOU / no-ru",
+              "乗る (noru = embarcar), 乗客 (joukyaku = passageiro)"
+            ],
+            [
+              "降",
+              "Desembarcar / descer",
+              "KOU / o-riru, fu-ru",
+              "降りる (oriru = descer), 雨が降る (ame ga furu = chover)"
+            ],
+            [
+              "旅",
+              "Viagem",
+              "RYO / tabi",
+              "旅行 (ryokou = viagem), 旅館 (ryokan = hospedaria tradicional)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "駅まで歩きます (eki made arukimasu) = vou a pé até a estação",
+            "次の駅で降ります (tsugi no eki de orimasu) = desço na próxima estação",
+            "自転車に乗ります (jitensha ni norimasu) = ando de bicicleta",
+            "旅行の計画 (ryokou no keikaku) = plano de viagem",
+            "安全運転 (anzen unten) = direção segura"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Avisos de Embarque em Trens Japoneses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nos trens japoneses você verá constantemente os pares 乗車 (embarque) e 降車 (desembarque). Repare na regra de etiqueta: nas portas do metrô e do JR, passageiros esperam nas laterais para deixar quem vai 降りる (descer) sair antes de 乗る (subir)."
+        }
+      ]
+    }
+  ]
+}

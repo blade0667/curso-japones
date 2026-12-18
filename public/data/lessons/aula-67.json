@@ -1,0 +1,373 @@
+{
+  "id": 67,
+  "slug": "aula-67",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Aparência, Boato e Dedução (〜ようだ, 〜みたいだ, 〜らしい e 〜そうだ)",
+  "summary": "Um dos pontos mais cobrados no JLPT N3 é distinguir as quatro maneiras de dizer \"parece que\" ou \"ouvi dizer que\", conforme a fonte da informação.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜そうだ",
+      "romaji": "sou da",
+      "pt": "Boato direto / notícia ouvida ou lida"
+    },
+    {
+      "jp": "〜ようだ",
+      "romaji": "you da",
+      "pt": "Dedução pelos próprios sentidos ou impressão pessoal"
+    },
+    {
+      "jp": "〜みたいだ",
+      "romaji": "mitai da",
+      "pt": "Igual a 〜ようだ, mas natural na fala"
+    },
+    {
+      "jp": "〜らしい",
+      "romaji": "rashii",
+      "pt": "Inferência indireta com base em informações externas"
+    },
+    {
+      "jp": "天気予報によると、明日は雨だそうです",
+      "romaji": "tenki yohou ni yoru to, ashita wa ame da sou desu",
+      "pt": "segundo a previsão do tempo, dizem que amanhã vai chover"
+    },
+    {
+      "jp": "外が暗いですから、雨が降るようです",
+      "romaji": "soto ga kurai desu kara, ame ga furu you desu",
+      "pt": "como lá fora está escuro, parece que vai chover"
+    },
+    {
+      "jp": "田中さんは風邪を引いたみたいです",
+      "romaji": "Tanaka-san wa kaze o hiita mitai desu",
+      "pt": "parece que o Tanaka pegou um resfriado"
+    },
+    {
+      "jp": "その店はすごく人気があるらしいです",
+      "romaji": "sono mise wa sugoku ninki ga aru rashii desu",
+      "pt": "ao que tudo indica, aquela loja é muito popular"
+    },
+    {
+      "jp": "天気予報",
+      "romaji": "tenki yohou",
+      "pt": "previsão do tempo"
+    },
+    {
+      "jp": "風邪を引く",
+      "romaji": "kaze o hiku",
+      "pt": "pegar um resfriado"
+    },
+    {
+      "jp": "人気がある",
+      "romaji": "ninki ga aru",
+      "pt": "ser popular"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-67-s0",
+      "kind": "abertura",
+      "title": "Aparência, Boato e Dedução (〜ようだ, 〜みたいだ, 〜らしい e 〜そうだ)",
+      "lead": "Um dos pontos mais cobrados no JLPT N3 é distinguir as quatro maneiras de dizer \"parece que\" ou \"ouvi dizer que\", conforme a fonte da informação.",
+      "previewItems": [
+        {
+          "jp": "〜そうだ",
+          "romaji": "sou da",
+          "pt": "Boato direto / notícia ouvida ou lida"
+        },
+        {
+          "jp": "〜ようだ",
+          "romaji": "you da",
+          "pt": "Dedução pelos próprios sentidos ou impressão pessoal"
+        },
+        {
+          "jp": "〜みたいだ",
+          "romaji": "mitai da",
+          "pt": "Igual a 〜ようだ, mas natural na fala"
+        },
+        {
+          "jp": "〜らしい",
+          "romaji": "rashii",
+          "pt": "Inferência indireta com base em informações externas"
+        },
+        {
+          "jp": "天気予報によると、明日は雨だそうです",
+          "romaji": "tenki yohou ni yoru to, ashita wa ame da sou desu",
+          "pt": "segundo a previsão do tempo, dizem que amanhã vai chover"
+        },
+        {
+          "jp": "外が暗いですから、雨が降るようです",
+          "romaji": "soto ga kurai desu kara, ame ga furu you desu",
+          "pt": "como lá fora está escuro, parece que vai chover"
+        }
+      ]
+    },
+    {
+      "id": "aula-67-sec-0",
+      "kind": "tabela",
+      "title": "Como Escolher a Expressão Certa",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Fonte da Evidência",
+            "Registro"
+          ],
+          "rows": [
+            [
+              "〜そうだ (forma simples)",
+              "sou da",
+              "Boato direto / notícia ouvida ou lida",
+              "Neutro / jornalístico"
+            ],
+            [
+              "〜ようだ",
+              "you da",
+              "Dedução pelos próprios sentidos ou impressão pessoal",
+              "Formal / escrito"
+            ],
+            [
+              "〜みたいだ",
+              "mitai da",
+              "Igual a 〜ようだ, mas natural na fala",
+              "Casual / conversacional"
+            ],
+            [
+              "〜らしい",
+              "rashii",
+              "Inferência indireta com base em informações externas",
+              "Neutro / conversacional"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-67-sec-1",
+      "kind": "conceito",
+      "title": "Frases Comparativas",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "天気予報によると、明日は雨だそうです (tenki yohou ni yoru to, ashita wa ame da sou desu) = segundo a previsão do tempo, dizem que amanhã vai chover",
+            "外が暗いですから、雨が降るようです (soto ga kurai desu kara, ame ga furu you desu) = como lá fora está escuro, parece que vai chover",
+            "田中さんは風邪を引いたみたいです (Tanaka-san wa kaze o hiita mitai desu) = parece que o Tanaka pegou um resfriado",
+            "その店はすごく人気があるらしいです (sono mise wa sugoku ninki ga aru rashii desu) = ao que tudo indica, aquela loja é muito popular",
+            "天気予報 (tenki yohou) = previsão do tempo",
+            "風邪を引く (kaze o hiku) = pegar um resfriado",
+            "人気がある (ninki ga aru) = ser popular"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-67-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: らしい para Qualidades Típicas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Além de indicar boato ou inferência, 〜らしい também expressa que algo tem exatamente as qualidades esperadas dele: 「今日は春らしい天気です」 (Hoje está um dia típico de primavera) ou 「彼らしいアイデアだね」 (É uma ideia bem a cara dele)."
+        }
+      ]
+    },
+    {
+      "id": "aula-67-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l67-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜そうだ",
+        "promptRomaji": "sou da",
+        "options": [
+          "Boato direto / notícia ouvida ou lida",
+          "Inferência indireta com base em informações externas",
+          "parece que o Tanaka pegou um resfriado",
+          "Dedução pelos próprios sentidos ou impressão pessoal"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜そうだ (sou da) corresponde a \"Boato direto / notícia ouvida ou lida\".",
+        "feedbackWrong": "Quase! 〜そうだ (sou da) significa \"Boato direto / notícia ouvida ou lida\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-67-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l67-q2",
+        "question": "Como se escreve em japonês: \"Igual a 〜ようだ, mas natural na fala\"?",
+        "options": [
+          "〜ようだ",
+          "天気予報によると、明日は雨だそうです",
+          "〜そうだ",
+          "〜みたいだ"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Igual a 〜ようだ, mas natural na fala\" se escreve 〜みたいだ (mitai da).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Igual a 〜ようだ, mas natural na fala\" é 〜みたいだ (mitai da)."
+      }
+    },
+    {
+      "id": "aula-67-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l67-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜ようだ",
+        "options": [
+          "you da",
+          "tenki yohou ni yoru to, ashita wa ame da sou desu",
+          "soto ga kurai desu kara, ame ga furu you desu",
+          "kaze o hiku"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 〜ようだ se lê \"you da\" (Dedução pelos próprios sentidos ou impressão pessoal).",
+        "feedbackWrong": "Atenção à leitura: 〜ようだ se pronuncia \"you da\" (Dedução pelos próprios sentidos ou impressão pessoal)."
+      }
+    },
+    {
+      "id": "aula-67-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l67-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "風邪を引く",
+        "promptRomaji": "kaze o hiku",
+        "options": [
+          "Dedução pelos próprios sentidos ou impressão pessoal",
+          "ao que tudo indica, aquela loja é muito popular",
+          "como lá fora está escuro, parece que vai chover",
+          "pegar um resfriado"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 風邪を引く (kaze o hiku) corresponde a \"pegar um resfriado\".",
+        "feedbackWrong": "Quase! 風邪を引く (kaze o hiku) significa \"pegar um resfriado\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-67-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 67 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜そうだ",
+          "romaji": "sou da",
+          "pt": "Boato direto / notícia ouvida ou lida"
+        },
+        {
+          "jp": "〜ようだ",
+          "romaji": "you da",
+          "pt": "Dedução pelos próprios sentidos ou impressão pessoal"
+        },
+        {
+          "jp": "〜みたいだ",
+          "romaji": "mitai da",
+          "pt": "Igual a 〜ようだ, mas natural na fala"
+        },
+        {
+          "jp": "〜らしい",
+          "romaji": "rashii",
+          "pt": "Inferência indireta com base em informações externas"
+        },
+        {
+          "jp": "天気予報によると、明日は雨だそうです",
+          "romaji": "tenki yohou ni yoru to, ashita wa ame da sou desu",
+          "pt": "segundo a previsão do tempo, dizem que amanhã vai chover"
+        },
+        {
+          "jp": "外が暗いですから、雨が降るようです",
+          "romaji": "soto ga kurai desu kara, ame ga furu you desu",
+          "pt": "como lá fora está escuro, parece que vai chover"
+        },
+        {
+          "jp": "田中さんは風邪を引いたみたいです",
+          "romaji": "Tanaka-san wa kaze o hiita mitai desu",
+          "pt": "parece que o Tanaka pegou um resfriado"
+        },
+        {
+          "jp": "その店はすごく人気があるらしいです",
+          "romaji": "sono mise wa sugoku ninki ga aru rashii desu",
+          "pt": "ao que tudo indica, aquela loja é muito popular"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Escolher a Expressão Certa",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Fonte da Evidência",
+            "Registro"
+          ],
+          "rows": [
+            [
+              "〜そうだ (forma simples)",
+              "sou da",
+              "Boato direto / notícia ouvida ou lida",
+              "Neutro / jornalístico"
+            ],
+            [
+              "〜ようだ",
+              "you da",
+              "Dedução pelos próprios sentidos ou impressão pessoal",
+              "Formal / escrito"
+            ],
+            [
+              "〜みたいだ",
+              "mitai da",
+              "Igual a 〜ようだ, mas natural na fala",
+              "Casual / conversacional"
+            ],
+            [
+              "〜らしい",
+              "rashii",
+              "Inferência indireta com base em informações externas",
+              "Neutro / conversacional"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Comparativas",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "天気予報によると、明日は雨だそうです (tenki yohou ni yoru to, ashita wa ame da sou desu) = segundo a previsão do tempo, dizem que amanhã vai chover",
+            "外が暗いですから、雨が降るようです (soto ga kurai desu kara, ame ga furu you desu) = como lá fora está escuro, parece que vai chover",
+            "田中さんは風邪を引いたみたいです (Tanaka-san wa kaze o hiita mitai desu) = parece que o Tanaka pegou um resfriado",
+            "その店はすごく人気があるらしいです (sono mise wa sugoku ninki ga aru rashii desu) = ao que tudo indica, aquela loja é muito popular",
+            "天気予報 (tenki yohou) = previsão do tempo",
+            "風邪を引く (kaze o hiku) = pegar um resfriado",
+            "人気がある (ninki ga aru) = ser popular"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: らしい para Qualidades Típicas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Além de indicar boato ou inferência, 〜らしい também expressa que algo tem exatamente as qualidades esperadas dele: 「今日は春らしい天気です」 (Hoje está um dia típico de primavera) ou 「彼らしいアイデアだね」 (É uma ideia bem a cara dele)."
+        }
+      ]
+    }
+  ]
+}

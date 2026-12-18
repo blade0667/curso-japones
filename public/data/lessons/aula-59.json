@@ -1,0 +1,397 @@
+{
+  "id": 59,
+  "slug": "aula-59",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Voz Causativa (使役形 — 〜させる) e Causativo-Passivo (〜させられる)",
+  "summary": "Quando queremos dizer que alguém faz, manda ou permite que outra pessoa realize uma ação, usamos a Voz Causativa. E quando somos obrigados a fazer algo contra a nossa vontade, com…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "行く → 行かせる",
+      "romaji": "ikaseru",
+      "pt": "fazer/deixar ir"
+    },
+    {
+      "jp": "買う → 買わせる",
+      "romaji": "kawaseru",
+      "pt": "fazer/deixar comprar"
+    },
+    {
+      "jp": "食べる → 食べさせる",
+      "romaji": "tabesaseru",
+      "pt": "fazer/deixar comer"
+    },
+    {
+      "jp": "する → させる",
+      "romaji": "saseru",
+      "pt": "fazer/deixar fazer"
+    },
+    {
+      "jp": "来る → 来させる",
+      "romaji": "kosaseru",
+      "pt": "fazer/deixar vir"
+    },
+    {
+      "jp": "帰らせてください",
+      "romaji": "kaerasete kudasai",
+      "pt": "por favor, deixe-me voltar para casa"
+    },
+    {
+      "jp": "私に説明させてください",
+      "romaji": "watashi ni setsumei sasete kudasai",
+      "pt": "por favor, deixe-me explicar"
+    },
+    {
+      "jp": "部長は私に資料を作らせました",
+      "romaji": "buchou wa watashi ni shiryou o tsukurasemashita",
+      "pt": "o gerente me fez preparar o material"
+    },
+    {
+      "jp": "母は子供に野菜を食べさせます",
+      "romaji": "haha wa kodomo ni yasai o tabesasemasu",
+      "pt": "a mãe faz o filho comer legumes"
+    },
+    {
+      "jp": "残業させられました",
+      "romaji": "zangyou saseraremashita",
+      "pt": "fui obrigado a fazer hora extra"
+    },
+    {
+      "jp": "長い時間待たされました",
+      "romaji": "nagai jikan matasaremashita",
+      "pt": "fui obrigado a esperar por muito tempo"
+    },
+    {
+      "jp": "説明する",
+      "romaji": "setsumei suru",
+      "pt": "explicar"
+    },
+    {
+      "jp": "残業する",
+      "romaji": "zangyou suru",
+      "pt": "fazer hora extra"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-59-s0",
+      "kind": "abertura",
+      "title": "Voz Causativa (使役形 — 〜させる) e Causativo-Passivo (〜させられる)",
+      "lead": "Quando queremos dizer que alguém faz, manda ou permite que outra pessoa realize uma ação, usamos a Voz Causativa. E quando somos obrigados a fazer algo contra a nossa vontade, combinamos as duas formas no Causativo-Passivo.",
+      "previewItems": [
+        {
+          "jp": "行く → 行かせる",
+          "romaji": "ikaseru",
+          "pt": "fazer/deixar ir"
+        },
+        {
+          "jp": "買う → 買わせる",
+          "romaji": "kawaseru",
+          "pt": "fazer/deixar comprar"
+        },
+        {
+          "jp": "食べる → 食べさせる",
+          "romaji": "tabesaseru",
+          "pt": "fazer/deixar comer"
+        },
+        {
+          "jp": "する → させる",
+          "romaji": "saseru",
+          "pt": "fazer/deixar fazer"
+        },
+        {
+          "jp": "来る → 来させる",
+          "romaji": "kosaseru",
+          "pt": "fazer/deixar vir"
+        },
+        {
+          "jp": "帰らせてください",
+          "romaji": "kaerasete kudasai",
+          "pt": "por favor, deixe-me voltar para casa"
+        }
+      ]
+    },
+    {
+      "id": "aula-59-sec-0",
+      "kind": "tabela",
+      "title": "Como Conjugar a Voz Causativa (〜させる)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Regra",
+            "Exemplo (Dicionário → Causativa)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Grupo 1 (Godan)",
+              "Troca final u pela coluna a + せる",
+              "行く → 行かせる (ikaseru)",
+              "fazer/deixar ir"
+            ],
+            [
+              "Grupo 1 (final う)",
+              "Troca う por わせる",
+              "買う → 買わせる (kawaseru)",
+              "fazer/deixar comprar"
+            ],
+            [
+              "Grupo 2 (Ichidan)",
+              "Remove る + させる",
+              "食べる → 食べさせる (tabesaseru)",
+              "fazer/deixar comer"
+            ],
+            [
+              "Grupo 3 (する)",
+              "Irregular",
+              "する → させる (saseru)",
+              "fazer/deixar fazer"
+            ],
+            [
+              "Grupo 3 (来る)",
+              "Irregular",
+              "来る → 来させる (kosaseru)",
+              "fazer/deixar vir"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-59-sec-1",
+      "kind": "conceito",
+      "title": "Causativo-Passivo e Pedido de Permissão (〜させてください)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "帰らせてください (kaerasete kudasai) = por favor, deixe-me voltar para casa",
+            "私に説明させてください (watashi ni setsumei sasete kudasai) = por favor, deixe-me explicar",
+            "部長は私に資料を作らせました (buchou wa watashi ni shiryou o tsukurasemashita) = o gerente me fez preparar o material",
+            "母は子供に野菜を食べさせます (haha wa kodomo ni yasai o tabesasemasu) = a mãe faz o filho comer legumes",
+            "残業させられました (zangyou saseraremashita) = fui obrigado a fazer hora extra",
+            "長い時間待たされました (nagai jikan matasaremashita) = fui obrigado a esperar por muito tempo",
+            "説明する (setsumei suru) = explicar",
+            "残業する (zangyou suru) = fazer hora extra"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-59-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Humildade ao Pedir Permissão com 〜させてください",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão corporativo e em serviços, pedir licença para agir com 「確認させてください」(Deixe-me confirmar) ou 「紹介させてください」(Permita-me apresentar) soa muito mais respeitoso do que afirmar diretamente que você vai fazer algo. É uma das expressões-ponte para o Keigo."
+        }
+      ]
+    },
+    {
+      "id": "aula-59-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l59-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "食べる → 食べさせる",
+        "promptRomaji": "tabesaseru",
+        "options": [
+          "fazer/deixar comer",
+          "fazer/deixar ir",
+          "a mãe faz o filho comer legumes",
+          "explicar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 食べる → 食べさせる (tabesaseru) corresponde a \"fazer/deixar comer\".",
+        "feedbackWrong": "Quase! 食べる → 食べさせる (tabesaseru) significa \"fazer/deixar comer\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-59-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l59-q2",
+        "question": "Como se escreve em japonês: \"explicar\"?",
+        "options": [
+          "残業する",
+          "長い時間待たされました",
+          "買う → 買わせる",
+          "説明する"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"explicar\" se escreve 説明する (setsumei suru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"explicar\" é 説明する (setsumei suru)."
+      }
+    },
+    {
+      "id": "aula-59-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l59-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "行く → 行かせる",
+        "options": [
+          "nagai jikan matasaremashita",
+          "kawaseru",
+          "ikaseru",
+          "saseru"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 行く → 行かせる se lê \"ikaseru\" (fazer/deixar ir).",
+        "feedbackWrong": "Atenção à leitura: 行く → 行かせる se pronuncia \"ikaseru\" (fazer/deixar ir)."
+      }
+    },
+    {
+      "id": "aula-59-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l59-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "私に説明させてください",
+        "promptRomaji": "watashi ni setsumei sasete kudasai",
+        "options": [
+          "fazer/deixar fazer",
+          "a mãe faz o filho comer legumes",
+          "fui obrigado a fazer hora extra",
+          "por favor, deixe-me explicar"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 私に説明させてください (watashi ni setsumei sasete kudasai) corresponde a \"por favor, deixe-me explicar\".",
+        "feedbackWrong": "Quase! 私に説明させてください (watashi ni setsumei sasete kudasai) significa \"por favor, deixe-me explicar\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-59-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 59 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "行く → 行かせる",
+          "romaji": "ikaseru",
+          "pt": "fazer/deixar ir"
+        },
+        {
+          "jp": "買う → 買わせる",
+          "romaji": "kawaseru",
+          "pt": "fazer/deixar comprar"
+        },
+        {
+          "jp": "食べる → 食べさせる",
+          "romaji": "tabesaseru",
+          "pt": "fazer/deixar comer"
+        },
+        {
+          "jp": "する → させる",
+          "romaji": "saseru",
+          "pt": "fazer/deixar fazer"
+        },
+        {
+          "jp": "来る → 来させる",
+          "romaji": "kosaseru",
+          "pt": "fazer/deixar vir"
+        },
+        {
+          "jp": "帰らせてください",
+          "romaji": "kaerasete kudasai",
+          "pt": "por favor, deixe-me voltar para casa"
+        },
+        {
+          "jp": "私に説明させてください",
+          "romaji": "watashi ni setsumei sasete kudasai",
+          "pt": "por favor, deixe-me explicar"
+        },
+        {
+          "jp": "部長は私に資料を作らせました",
+          "romaji": "buchou wa watashi ni shiryou o tsukurasemashita",
+          "pt": "o gerente me fez preparar o material"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Como Conjugar a Voz Causativa (〜させる)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Regra",
+            "Exemplo (Dicionário → Causativa)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Grupo 1 (Godan)",
+              "Troca final u pela coluna a + せる",
+              "行く → 行かせる (ikaseru)",
+              "fazer/deixar ir"
+            ],
+            [
+              "Grupo 1 (final う)",
+              "Troca う por わせる",
+              "買う → 買わせる (kawaseru)",
+              "fazer/deixar comprar"
+            ],
+            [
+              "Grupo 2 (Ichidan)",
+              "Remove る + させる",
+              "食べる → 食べさせる (tabesaseru)",
+              "fazer/deixar comer"
+            ],
+            [
+              "Grupo 3 (する)",
+              "Irregular",
+              "する → させる (saseru)",
+              "fazer/deixar fazer"
+            ],
+            [
+              "Grupo 3 (来る)",
+              "Irregular",
+              "来る → 来させる (kosaseru)",
+              "fazer/deixar vir"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Causativo-Passivo e Pedido de Permissão (〜させてください)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "帰らせてください (kaerasete kudasai) = por favor, deixe-me voltar para casa",
+            "私に説明させてください (watashi ni setsumei sasete kudasai) = por favor, deixe-me explicar",
+            "部長は私に資料を作らせました (buchou wa watashi ni shiryou o tsukurasemashita) = o gerente me fez preparar o material",
+            "母は子供に野菜を食べさせます (haha wa kodomo ni yasai o tabesasemasu) = a mãe faz o filho comer legumes",
+            "残業させられました (zangyou saseraremashita) = fui obrigado a fazer hora extra",
+            "長い時間待たされました (nagai jikan matasaremashita) = fui obrigado a esperar por muito tempo",
+            "説明する (setsumei suru) = explicar",
+            "残業する (zangyou suru) = fazer hora extra"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Humildade ao Pedir Permissão com 〜させてください",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão corporativo e em serviços, pedir licença para agir com 「確認させてください」(Deixe-me confirmar) ou 「紹介させてください」(Permita-me apresentar) soa muito mais respeitoso do que afirmar diretamente que você vai fazer algo. É uma das expressões-ponte para o Keigo."
+        }
+      ]
+    }
+  ]
+}

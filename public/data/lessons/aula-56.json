@@ -1,0 +1,467 @@
+{
+  "id": 56,
+  "slug": "aula-56",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Ações Simultâneas (〜ながら) e Aparência ou Suposição (〜そうです e 〜でしょう)",
+  "summary": "Neste passo do N4 você aprende a ligar duas ações que acontecem ao mesmo tempo e a expressar impressões visuais, boatos ou suposições com naturalidade.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜ながら",
+      "romaji": "nagara",
+      "pt": "Enquanto faz algo (mesmo sujeito)"
+    },
+    {
+      "jp": "〜そうです",
+      "romaji": "sou desu",
+      "pt": "Parece que... (pelo que vejo)"
+    },
+    {
+      "jp": "〜でしょう",
+      "romaji": "deshou",
+      "pt": "Provavelmente / né?"
+    },
+    {
+      "jp": "音楽を聞きながら勉強します",
+      "romaji": "ongaku o kikinagara benkyou shimasu",
+      "pt": "estudo enquanto ouço música"
+    },
+    {
+      "jp": "歩きながらスマホを見ます",
+      "romaji": "arukinagara sumaho o mimasu",
+      "pt": "olho o celular enquanto caminho"
+    },
+    {
+      "jp": "このケーキはおいしそうです",
+      "romaji": "kono keeki wa oishisou desu",
+      "pt": "este bolo parece delicioso"
+    },
+    {
+      "jp": "雨が降りそうです",
+      "romaji": "ame ga furisou desu",
+      "pt": "parece que vai chover"
+    },
+    {
+      "jp": "明日は晴れるそうです",
+      "romaji": "ashita wa hareru sou desu",
+      "pt": "ouvi dizer que amanhã fará sol"
+    },
+    {
+      "jp": "今日は寒いでしょう",
+      "romaji": "kyou wa samui deshou",
+      "pt": "hoje provavelmente vai estar frio"
+    },
+    {
+      "jp": "急ぐ",
+      "romaji": "isogu",
+      "pt": "apressar-se"
+    },
+    {
+      "jp": "晴れる",
+      "romaji": "hareru",
+      "pt": "ficar ensolarado / limpar o tempo"
+    },
+    {
+      "jp": "いい",
+      "romaji": "ii",
+      "pt": "bom — vira よさそうです (yosasou desu) = parece bom"
+    },
+    {
+      "jp": "ない",
+      "romaji": "nai",
+      "pt": "não há — vira なさそうです (nasasou desu) = parece que não há"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-56-s0",
+      "kind": "abertura",
+      "title": "Ações Simultâneas (〜ながら) e Aparência ou Suposição (〜そうです e 〜でしょう)",
+      "lead": "Neste passo do N4 você aprende a ligar duas ações que acontecem ao mesmo tempo e a expressar impressões visuais, boatos ou suposições com naturalidade.",
+      "previewItems": [
+        {
+          "jp": "〜ながら",
+          "romaji": "nagara",
+          "pt": "Enquanto faz algo (mesmo sujeito)"
+        },
+        {
+          "jp": "〜そうです",
+          "romaji": "sou desu",
+          "pt": "Parece que... (pelo que vejo)"
+        },
+        {
+          "jp": "〜でしょう",
+          "romaji": "deshou",
+          "pt": "Provavelmente / né?"
+        },
+        {
+          "jp": "音楽を聞きながら勉強します",
+          "romaji": "ongaku o kikinagara benkyou shimasu",
+          "pt": "estudo enquanto ouço música"
+        },
+        {
+          "jp": "歩きながらスマホを見ます",
+          "romaji": "arukinagara sumaho o mimasu",
+          "pt": "olho o celular enquanto caminho"
+        },
+        {
+          "jp": "このケーキはおいしそうです",
+          "romaji": "kono keeki wa oishisou desu",
+          "pt": "este bolo parece delicioso"
+        }
+      ]
+    },
+    {
+      "id": "aula-56-sec-0",
+      "kind": "tabela",
+      "title": "Estruturas de Simultaneidade e Aparência",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Regra Principal"
+          ],
+          "rows": [
+            [
+              "〜ながら",
+              "nagara",
+              "Enquanto faz algo (mesmo sujeito)",
+              "Raiz da Forma Masu + ながら + ação principal"
+            ],
+            [
+              "〜そうです (aparência)",
+              "sou desu",
+              "Parece que... (pelo que vejo)",
+              "Raiz de adjetivo (sem い / な) ou raiz Masu + そうです"
+            ],
+            [
+              "〜そうです (boato)",
+              "sou desu",
+              "Ouvi dizer que... / Dizem que...",
+              "Forma simples da frase + そうです"
+            ],
+            [
+              "〜でしょう",
+              "deshou",
+              "Provavelmente / né?",
+              "Forma simples (sem だ em substantivo/na) + でしょう"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na estrutura 〜ながら, a ação mais importante (o foco principal) vem sempre no final da frase."
+        }
+      ]
+    },
+    {
+      "id": "aula-56-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático e Exemplos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "音楽を聞きながら勉強します (ongaku o kikinagara benkyou shimasu) = estudo enquanto ouço música",
+            "歩きながらスマホを見ます (arukinagara sumaho o mimasu) = olho o celular enquanto caminho",
+            "このケーキはおいしそうです (kono keeki wa oishisou desu) = este bolo parece delicioso",
+            "雨が降りそうです (ame ga furisou desu) = parece que vai chover",
+            "明日は晴れるそうです (ashita wa hareru sou desu) = ouvi dizer que amanhã fará sol",
+            "今日は寒いでしょう (kyou wa samui deshou) = hoje provavelmente vai estar frio",
+            "急ぐ (isogu) = apressar-se",
+            "晴れる (hareru) = ficar ensolarado / limpar o tempo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Atenção aos Irregulares de Aparência"
+        },
+        {
+          "type": "list",
+          "items": [
+            "いい (ii) = bom — vira よさそうです (yosasou desu) = parece bom",
+            "ない (nai) = não há — vira なさそうです (nasasou desu) = parece que não há"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "音楽を聞きながら勉強します",
+          "romaji": "ongaku o kikinagara benkyou shimasu",
+          "pt": "estudo enquanto ouço música"
+        },
+        {
+          "jp": "歩きながらスマホを見ます",
+          "romaji": "arukinagara sumaho o mimasu",
+          "pt": "olho o celular enquanto caminho"
+        },
+        {
+          "jp": "このケーキはおいしそうです",
+          "romaji": "kono keeki wa oishisou desu",
+          "pt": "este bolo parece delicioso"
+        },
+        {
+          "jp": "雨が降りそうです",
+          "romaji": "ame ga furisou desu",
+          "pt": "parece que vai chover"
+        },
+        {
+          "jp": "明日は晴れるそうです",
+          "romaji": "ashita wa hareru sou desu",
+          "pt": "ouvi dizer que amanhã fará sol"
+        },
+        {
+          "jp": "今日は寒いでしょう",
+          "romaji": "kyou wa samui deshou",
+          "pt": "hoje provavelmente vai estar frio"
+        },
+        {
+          "jp": "急ぐ",
+          "romaji": "isogu",
+          "pt": "apressar-se"
+        },
+        {
+          "jp": "晴れる",
+          "romaji": "hareru",
+          "pt": "ficar ensolarado / limpar o tempo"
+        },
+        {
+          "jp": "いい",
+          "romaji": "ii",
+          "pt": "bom — vira よさそうです (yosasou desu) = parece bom"
+        },
+        {
+          "jp": "ない",
+          "romaji": "nai",
+          "pt": "não há — vira なさそうです (nasasou desu) = parece que não há"
+        }
+      ]
+    },
+    {
+      "id": "aula-56-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Prudência do Japonês em Suposições",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, afirmar algo categoricamente sobre o futuro ou sobre o sentimento de outra pessoa costuma soar direto demais. Por isso, nativos usam 〜そうです (parece), 〜でしょう (provavelmente) e 〜と思います (eu acho) mesmo quando têm bastante certeza, mantendo o tom respeitoso e aberto ao diálogo."
+        }
+      ]
+    },
+    {
+      "id": "aula-56-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l56-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "歩きながらスマホを見ます",
+        "promptRomaji": "arukinagara sumaho o mimasu",
+        "options": [
+          "hoje provavelmente vai estar frio",
+          "estudo enquanto ouço música",
+          "Parece que... (pelo que vejo)",
+          "olho o celular enquanto caminho"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 歩きながらスマホを見ます (arukinagara sumaho o mimasu) corresponde a \"olho o celular enquanto caminho\".",
+        "feedbackWrong": "Quase! 歩きながらスマホを見ます (arukinagara sumaho o mimasu) significa \"olho o celular enquanto caminho\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-56-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l56-q2",
+        "question": "Como se escreve em japonês: \"apressar-se\"?",
+        "options": [
+          "急ぐ",
+          "いい",
+          "晴れる",
+          "〜でしょう"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"apressar-se\" se escreve 急ぐ (isogu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"apressar-se\" é 急ぐ (isogu)."
+      }
+    },
+    {
+      "id": "aula-56-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l56-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "明日は晴れるそうです",
+        "options": [
+          "kyou wa samui deshou",
+          "ashita wa hareru sou desu",
+          "ame ga furisou desu",
+          "ongaku o kikinagara benkyou shimasu"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 明日は晴れるそうです se lê \"ashita wa hareru sou desu\" (ouvi dizer que amanhã fará sol).",
+        "feedbackWrong": "Atenção à leitura: 明日は晴れるそうです se pronuncia \"ashita wa hareru sou desu\" (ouvi dizer que amanhã fará sol)."
+      }
+    },
+    {
+      "id": "aula-56-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l56-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "今日は寒いでしょう",
+        "promptRomaji": "kyou wa samui deshou",
+        "options": [
+          "este bolo parece delicioso",
+          "olho o celular enquanto caminho",
+          "hoje provavelmente vai estar frio",
+          "Enquanto faz algo (mesmo sujeito)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 今日は寒いでしょう (kyou wa samui deshou) corresponde a \"hoje provavelmente vai estar frio\".",
+        "feedbackWrong": "Quase! 今日は寒いでしょう (kyou wa samui deshou) significa \"hoje provavelmente vai estar frio\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-56-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 56 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜ながら",
+          "romaji": "nagara",
+          "pt": "Enquanto faz algo (mesmo sujeito)"
+        },
+        {
+          "jp": "〜そうです",
+          "romaji": "sou desu",
+          "pt": "Parece que... (pelo que vejo)"
+        },
+        {
+          "jp": "〜でしょう",
+          "romaji": "deshou",
+          "pt": "Provavelmente / né?"
+        },
+        {
+          "jp": "音楽を聞きながら勉強します",
+          "romaji": "ongaku o kikinagara benkyou shimasu",
+          "pt": "estudo enquanto ouço música"
+        },
+        {
+          "jp": "歩きながらスマホを見ます",
+          "romaji": "arukinagara sumaho o mimasu",
+          "pt": "olho o celular enquanto caminho"
+        },
+        {
+          "jp": "このケーキはおいしそうです",
+          "romaji": "kono keeki wa oishisou desu",
+          "pt": "este bolo parece delicioso"
+        },
+        {
+          "jp": "雨が降りそうです",
+          "romaji": "ame ga furisou desu",
+          "pt": "parece que vai chover"
+        },
+        {
+          "jp": "明日は晴れるそうです",
+          "romaji": "ashita wa hareru sou desu",
+          "pt": "ouvi dizer que amanhã fará sol"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estruturas de Simultaneidade e Aparência",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Regra Principal"
+          ],
+          "rows": [
+            [
+              "〜ながら",
+              "nagara",
+              "Enquanto faz algo (mesmo sujeito)",
+              "Raiz da Forma Masu + ながら + ação principal"
+            ],
+            [
+              "〜そうです (aparência)",
+              "sou desu",
+              "Parece que... (pelo que vejo)",
+              "Raiz de adjetivo (sem い / な) ou raiz Masu + そうです"
+            ],
+            [
+              "〜そうです (boato)",
+              "sou desu",
+              "Ouvi dizer que... / Dizem que...",
+              "Forma simples da frase + そうです"
+            ],
+            [
+              "〜でしょう",
+              "deshou",
+              "Provavelmente / né?",
+              "Forma simples (sem だ em substantivo/na) + でしょう"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na estrutura 〜ながら, a ação mais importante (o foco principal) vem sempre no final da frase."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático e Exemplos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "音楽を聞きながら勉強します (ongaku o kikinagara benkyou shimasu) = estudo enquanto ouço música",
+            "歩きながらスマホを見ます (arukinagara sumaho o mimasu) = olho o celular enquanto caminho",
+            "このケーキはおいしそうです (kono keeki wa oishisou desu) = este bolo parece delicioso",
+            "雨が降りそうです (ame ga furisou desu) = parece que vai chover",
+            "明日は晴れるそうです (ashita wa hareru sou desu) = ouvi dizer que amanhã fará sol",
+            "今日は寒いでしょう (kyou wa samui deshou) = hoje provavelmente vai estar frio",
+            "急ぐ (isogu) = apressar-se",
+            "晴れる (hareru) = ficar ensolarado / limpar o tempo"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Atenção aos Irregulares de Aparência"
+        },
+        {
+          "type": "list",
+          "items": [
+            "いい (ii) = bom — vira よさそうです (yosasou desu) = parece bom",
+            "ない (nai) = não há — vira なさそうです (nasasou desu) = parece que não há"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Prudência do Japonês em Suposições",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, afirmar algo categoricamente sobre o futuro ou sobre o sentimento de outra pessoa costuma soar direto demais. Por isso, nativos usam 〜そうです (parece), 〜でしょう (provavelmente) e 〜と思います (eu acho) mesmo quando têm bastante certeza, mantendo o tom respeitoso e aberto ao diálogo."
+        }
+      ]
+    }
+  ]
+}

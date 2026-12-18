@@ -1,0 +1,410 @@
+{
+  "id": 68,
+  "slug": "aula-68",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Contraste, Concessão e Expectativa (〜のに, 〜くせに, 〜はずだ e 〜わけだ)",
+  "summary": "Para argumentar com emoção, surpresa ou lógica no nível N3, você precisa de conectores que vão além do simples が ou でも.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜のに",
+      "romaji": "noni",
+      "pt": "Apesar de / mesmo que (surpresa ou frustração)"
+    },
+    {
+      "jp": "〜くせに",
+      "romaji": "kuse ni",
+      "pt": "Mesmo sendo... (crítica direta ou reprovação)"
+    },
+    {
+      "jp": "〜はずだ",
+      "romaji": "hazu da",
+      "pt": "Deveria / com certeza é esperado que"
+    },
+    {
+      "jp": "〜わけだ",
+      "romaji": "wake da",
+      "pt": "Então é por isso que / faz sentido que"
+    },
+    {
+      "jp": "たくさん勉強したのに、合格できませんでした",
+      "romaji": "takusan benkyou shita noni, goukaku dekimasen deshita",
+      "pt": "apesar de ter estudado muito, não passei"
+    },
+    {
+      "jp": "雨が降っているのに、出かけますか",
+      "romaji": "ame ga futte iru noni, dekakemasu ka",
+      "pt": "mesmo estando chovendo, você vai sair?"
+    },
+    {
+      "jp": "知っているくせに、教えてくれませんでした",
+      "romaji": "shitte iru kuse ni, oshiete kuremasen deshita",
+      "pt": "mesmo sabendo, não quis me contar"
+    },
+    {
+      "jp": "薬を飲んだから、すぐ良くなるはずです",
+      "romaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
+      "pt": "como tomei o remédio, devo melhorar logo"
+    },
+    {
+      "jp": "10年も日本に住んでいたから、日本語が上手なわけだ",
+      "romaji": "juunen mo Nihon ni sunde ita kara, nihongo ga jouzu na wake da",
+      "pt": "morou 10 anos no Japão, então é por isso que fala tão bem"
+    },
+    {
+      "jp": "合格する",
+      "romaji": "goukaku suru",
+      "pt": "ser aprovado em prova"
+    },
+    {
+      "jp": "出かける",
+      "romaji": "dekakeru",
+      "pt": "sair de casa"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-68-s0",
+      "kind": "abertura",
+      "title": "Contraste, Concessão e Expectativa (〜のに, 〜くせに, 〜はずだ e 〜わけだ)",
+      "lead": "Para argumentar com emoção, surpresa ou lógica no nível N3, você precisa de conectores que vão além do simples が ou でも.",
+      "previewItems": [
+        {
+          "jp": "〜のに",
+          "romaji": "noni",
+          "pt": "Apesar de / mesmo que (surpresa ou frustração)"
+        },
+        {
+          "jp": "〜くせに",
+          "romaji": "kuse ni",
+          "pt": "Mesmo sendo... (crítica direta ou reprovação)"
+        },
+        {
+          "jp": "〜はずだ",
+          "romaji": "hazu da",
+          "pt": "Deveria / com certeza é esperado que"
+        },
+        {
+          "jp": "〜わけだ",
+          "romaji": "wake da",
+          "pt": "Então é por isso que / faz sentido que"
+        },
+        {
+          "jp": "たくさん勉強したのに、合格できませんでした",
+          "romaji": "takusan benkyou shita noni, goukaku dekimasen deshita",
+          "pt": "apesar de ter estudado muito, não passei"
+        },
+        {
+          "jp": "雨が降っているのに、出かけますか",
+          "romaji": "ame ga futte iru noni, dekakemasu ka",
+          "pt": "mesmo estando chovendo, você vai sair?"
+        }
+      ]
+    },
+    {
+      "id": "aula-68-sec-0",
+      "kind": "tabela",
+      "title": "Os Quatro Conectores de Contraste e Lógica",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Tom"
+          ],
+          "rows": [
+            [
+              "〜のに",
+              "noni",
+              "Apesar de / mesmo que (surpresa ou frustração)",
+              "Emocional / neutro"
+            ],
+            [
+              "〜くせに",
+              "kuse ni",
+              "Mesmo sendo... (crítica direta ou reprovação)",
+              "Crítico / informal"
+            ],
+            [
+              "〜はずだ",
+              "hazu da",
+              "Deveria / com certeza é esperado que",
+              "Expectativa lógica"
+            ],
+            [
+              "〜わけだ",
+              "wake da",
+              "Então é por isso que / faz sentido que",
+              "Conclusão explicada"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-68-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Exemplos Reais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たくさん勉強したのに、合格できませんでした (takusan benkyou shita noni, goukaku dekimasen deshita) = apesar de ter estudado muito, não passei",
+            "雨が降っているのに、出かけますか (ame ga futte iru noni, dekakemasu ka) = mesmo estando chovendo, você vai sair?",
+            "知っているくせに、教えてくれませんでした (shitte iru kuse ni, oshiete kuremasen deshita) = mesmo sabendo, não quis me contar",
+            "薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) = como tomei o remédio, devo melhorar logo",
+            "10年も日本に住んでいたから、日本語が上手なわけだ (juunen mo Nihon ni sunde ita kara, nihongo ga jouzu na wake da) = morou 10 anos no Japão, então é por isso que fala tão bem",
+            "合格する (goukaku suru) = ser aprovado em prova",
+            "出かける (dekakeru) = sair de casa"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "たくさん勉強したのに、合格できませんでした",
+          "romaji": "takusan benkyou shita noni, goukaku dekimasen deshita",
+          "pt": "apesar de ter estudado muito, não passei"
+        },
+        {
+          "jp": "雨が降っているのに、出かけますか",
+          "romaji": "ame ga futte iru noni, dekakemasu ka",
+          "pt": "mesmo estando chovendo, você vai sair?"
+        },
+        {
+          "jp": "知っているくせに、教えてくれませんでした",
+          "romaji": "shitte iru kuse ni, oshiete kuremasen deshita",
+          "pt": "mesmo sabendo, não quis me contar"
+        },
+        {
+          "jp": "薬を飲んだから、すぐ良くなるはずです",
+          "romaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
+          "pt": "como tomei o remédio, devo melhorar logo"
+        },
+        {
+          "jp": "10年も日本に住んでいたから、日本語が上手なわけだ",
+          "romaji": "juunen mo Nihon ni sunde ita kara, nihongo ga jouzu na wake da",
+          "pt": "morou 10 anos no Japão, então é por isso que fala tão bem"
+        },
+        {
+          "jp": "合格する",
+          "romaji": "goukaku suru",
+          "pt": "ser aprovado em prova"
+        },
+        {
+          "jp": "出かける",
+          "romaji": "dekakeru",
+          "pt": "sair de casa"
+        }
+      ]
+    },
+    {
+      "id": "aula-68-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Cuidado com 〜くせに",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto 〜のに pode ser usado de forma neutra para expressar frustração ou surpresa, 〜くせに carrega uma crítica clara à postura de alguém. Evite usá-lo com superiores, clientes ou pessoas que você não conhece bem."
+        }
+      ]
+    },
+    {
+      "id": "aula-68-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l68-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "出かける",
+        "promptRomaji": "dekakeru",
+        "options": [
+          "ser aprovado em prova",
+          "Então é por isso que / faz sentido que",
+          "Deveria / com certeza é esperado que",
+          "sair de casa"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 出かける (dekakeru) corresponde a \"sair de casa\".",
+        "feedbackWrong": "Quase! 出かける (dekakeru) significa \"sair de casa\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-68-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l68-q2",
+        "question": "Como se escreve em japonês: \"ser aprovado em prova\"?",
+        "options": [
+          "合格する",
+          "たくさん勉強したのに、合格できませんでした",
+          "出かける",
+          "〜のに"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"ser aprovado em prova\" se escreve 合格する (goukaku suru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ser aprovado em prova\" é 合格する (goukaku suru)."
+      }
+    },
+    {
+      "id": "aula-68-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l68-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "雨が降っているのに、出かけますか",
+        "options": [
+          "goukaku suru",
+          "ame ga futte iru noni, dekakemasu ka",
+          "shitte iru kuse ni, oshiete kuremasen deshita",
+          "wake da"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 雨が降っているのに、出かけますか se lê \"ame ga futte iru noni, dekakemasu ka\" (mesmo estando chovendo, você vai sair?).",
+        "feedbackWrong": "Atenção à leitura: 雨が降っているのに、出かけますか se pronuncia \"ame ga futte iru noni, dekakemasu ka\" (mesmo estando chovendo, você vai sair?)."
+      }
+    },
+    {
+      "id": "aula-68-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l68-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "薬を飲んだから、すぐ良くなるはずです",
+        "promptRomaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
+        "options": [
+          "como tomei o remédio, devo melhorar logo",
+          "Então é por isso que / faz sentido que",
+          "apesar de ter estudado muito, não passei",
+          "mesmo sabendo, não quis me contar"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) corresponde a \"como tomei o remédio, devo melhorar logo\".",
+        "feedbackWrong": "Quase! 薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) significa \"como tomei o remédio, devo melhorar logo\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-68-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 68 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜のに",
+          "romaji": "noni",
+          "pt": "Apesar de / mesmo que (surpresa ou frustração)"
+        },
+        {
+          "jp": "〜くせに",
+          "romaji": "kuse ni",
+          "pt": "Mesmo sendo... (crítica direta ou reprovação)"
+        },
+        {
+          "jp": "〜はずだ",
+          "romaji": "hazu da",
+          "pt": "Deveria / com certeza é esperado que"
+        },
+        {
+          "jp": "〜わけだ",
+          "romaji": "wake da",
+          "pt": "Então é por isso que / faz sentido que"
+        },
+        {
+          "jp": "たくさん勉強したのに、合格できませんでした",
+          "romaji": "takusan benkyou shita noni, goukaku dekimasen deshita",
+          "pt": "apesar de ter estudado muito, não passei"
+        },
+        {
+          "jp": "雨が降っているのに、出かけますか",
+          "romaji": "ame ga futte iru noni, dekakemasu ka",
+          "pt": "mesmo estando chovendo, você vai sair?"
+        },
+        {
+          "jp": "知っているくせに、教えてくれませんでした",
+          "romaji": "shitte iru kuse ni, oshiete kuremasen deshita",
+          "pt": "mesmo sabendo, não quis me contar"
+        },
+        {
+          "jp": "薬を飲んだから、すぐ良くなるはずです",
+          "romaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
+          "pt": "como tomei o remédio, devo melhorar logo"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os Quatro Conectores de Contraste e Lógica",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Tom"
+          ],
+          "rows": [
+            [
+              "〜のに",
+              "noni",
+              "Apesar de / mesmo que (surpresa ou frustração)",
+              "Emocional / neutro"
+            ],
+            [
+              "〜くせに",
+              "kuse ni",
+              "Mesmo sendo... (crítica direta ou reprovação)",
+              "Crítico / informal"
+            ],
+            [
+              "〜はずだ",
+              "hazu da",
+              "Deveria / com certeza é esperado que",
+              "Expectativa lógica"
+            ],
+            [
+              "〜わけだ",
+              "wake da",
+              "Então é por isso que / faz sentido que",
+              "Conclusão explicada"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Exemplos Reais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "たくさん勉強したのに、合格できませんでした (takusan benkyou shita noni, goukaku dekimasen deshita) = apesar de ter estudado muito, não passei",
+            "雨が降っているのに、出かけますか (ame ga futte iru noni, dekakemasu ka) = mesmo estando chovendo, você vai sair?",
+            "知っているくせに、教えてくれませんでした (shitte iru kuse ni, oshiete kuremasen deshita) = mesmo sabendo, não quis me contar",
+            "薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) = como tomei o remédio, devo melhorar logo",
+            "10年も日本に住んでいたから、日本語が上手なわけだ (juunen mo Nihon ni sunde ita kara, nihongo ga jouzu na wake da) = morou 10 anos no Japão, então é por isso que fala tão bem",
+            "合格する (goukaku suru) = ser aprovado em prova",
+            "出かける (dekakeru) = sair de casa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Cuidado com 〜くせに",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto 〜のに pode ser usado de forma neutra para expressar frustração ou surpresa, 〜くせに carrega uma crítica clara à postura de alguém. Evite usá-lo com superiores, clientes ou pessoas que você não conhece bem."
+        }
+      ]
+    }
+  ]
+}

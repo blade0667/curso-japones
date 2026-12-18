@@ -1,0 +1,379 @@
+{
+  "id": 78,
+  "slug": "aula-78",
+  "moduleId": 12,
+  "moduleTitle": "Nuances, Provérbios e Fluência Total (N1)",
+  "jlpt": "N1",
+  "title": "Provérbios (Kotowaza) e Yojijukugo (一期一会, 七転び八起き)",
+  "summary": "Nada conecta mais profundamente um estudante à alma de um idioma do que seus provérbios (kotowaza) e expressões idiomáticas de quatro kanjis (yojijukugo).",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "一期一会",
+      "romaji": "ichigo ichie",
+      "pt": "Um encontro, uma oportunidade — valorize cada momento único"
+    },
+    {
+      "jp": "七転び八起き",
+      "romaji": "nanakorobi yaoki",
+      "pt": "Cair sete vezes, levantar oito — resiliência inabalável"
+    },
+    {
+      "jp": "以心伝心",
+      "romaji": "ishin denshin",
+      "pt": "De coração para coração — compreensão tácita sem palavras"
+    },
+    {
+      "jp": "自業自得",
+      "romaji": "jigou jitoku",
+      "pt": "Colher exatamente o que se plantou"
+    },
+    {
+      "jp": "猿も木から落ちる",
+      "romaji": "saru mo ki kara ochiru",
+      "pt": "Até macacos caem de árvores — mesmo especialistas erram"
+    },
+    {
+      "jp": "塵も積もれば山となる",
+      "romaji": "chiri mo tsumoreba yama to naru",
+      "pt": "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+    },
+    {
+      "jp": "一期一会を大切にする",
+      "romaji": "ichigo ichie o taisetsu ni suru",
+      "pt": "valorizar cada encontro como único"
+    },
+    {
+      "jp": "継続は力なり",
+      "romaji": "keizoku wa chikara nari",
+      "pt": "a constância é a verdadeira força"
+    },
+    {
+      "jp": "石の上にも三年",
+      "romaji": "ishi no ue ni mo sannen",
+      "pt": "até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)"
+    },
+    {
+      "jp": "伝統",
+      "romaji": "dentou",
+      "pt": "tradição"
+    },
+    {
+      "jp": "継続",
+      "romaji": "keizoku",
+      "pt": "continuidade / persistência"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-78-s0",
+      "kind": "abertura",
+      "title": "Provérbios (Kotowaza) e Yojijukugo (一期一会, 七転び八起き)",
+      "lead": "Nada conecta mais profundamente um estudante à alma de um idioma do que seus provérbios (kotowaza) e expressões idiomáticas de quatro kanjis (yojijukugo).",
+      "previewItems": [
+        {
+          "jp": "一期一会",
+          "romaji": "ichigo ichie",
+          "pt": "Um encontro, uma oportunidade — valorize cada momento único"
+        },
+        {
+          "jp": "七転び八起き",
+          "romaji": "nanakorobi yaoki",
+          "pt": "Cair sete vezes, levantar oito — resiliência inabalável"
+        },
+        {
+          "jp": "以心伝心",
+          "romaji": "ishin denshin",
+          "pt": "De coração para coração — compreensão tácita sem palavras"
+        },
+        {
+          "jp": "自業自得",
+          "romaji": "jigou jitoku",
+          "pt": "Colher exatamente o que se plantou"
+        },
+        {
+          "jp": "猿も木から落ちる",
+          "romaji": "saru mo ki kara ochiru",
+          "pt": "Até macacos caem de árvores — mesmo especialistas erram"
+        },
+        {
+          "jp": "塵も積もれば山となる",
+          "romaji": "chiri mo tsumoreba yama to naru",
+          "pt": "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+        }
+      ]
+    },
+    {
+      "id": "aula-78-sec-0",
+      "kind": "tabela",
+      "title": "Yojijukugo e Provérbios Mais Citados",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado Literal e Sentido Real"
+          ],
+          "rows": [
+            [
+              "一期一会",
+              "ichigo ichie",
+              "Um encontro, uma oportunidade — valorize cada momento único"
+            ],
+            [
+              "七転び八起き",
+              "nanakorobi yaoki",
+              "Cair sete vezes, levantar oito — resiliência inabalável"
+            ],
+            [
+              "以心伝心",
+              "ishin denshin",
+              "De coração para coração — compreensão tácita sem palavras"
+            ],
+            [
+              "自業自得",
+              "jigou jitoku",
+              "Colher exatamente o que se plantou"
+            ],
+            [
+              "猿も木から落ちる",
+              "saru mo ki kara ochiru",
+              "Até macacos caem de árvores — mesmo especialistas erram"
+            ],
+            [
+              "塵も積もれば山となる",
+              "chiri mo tsumoreba yama to naru",
+              "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-78-sec-1",
+      "kind": "cultura",
+      "title": "Vocabulário Cultural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "一期一会を大切にする (ichigo ichie o taisetsu ni suru) = valorizar cada encontro como único",
+            "継続は力なり (keizoku wa chikara nari) = a constância é a verdadeira força",
+            "石の上にも三年 (ishi no ue ni mo sannen) = até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)",
+            "伝統 (dentou) = tradição",
+            "継続 (keizoku) = continuidade / persistência"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-78-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Ichigo Ichie na Cerimônia do Chá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A filosofia ichigo ichie (一期一会) nasceu na cerimônia do chá (chadou). Ela lembra anfitrião e convidado de que, mesmo que se encontrem outras vezes, aquele instante específico jamais se repetirá exatamente igual — por isso merece atenção e respeito plenos."
+        }
+      ]
+    },
+    {
+      "id": "aula-78-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l78-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "自業自得",
+        "promptRomaji": "jigou jitoku",
+        "options": [
+          "Cair sete vezes, levantar oito — resiliência inabalável",
+          "valorizar cada encontro como único",
+          "Colher exatamente o que se plantou",
+          "Até macacos caem de árvores — mesmo especialistas erram"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 自業自得 (jigou jitoku) corresponde a \"Colher exatamente o que se plantou\".",
+        "feedbackWrong": "Quase! 自業自得 (jigou jitoku) significa \"Colher exatamente o que se plantou\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-78-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l78-q2",
+        "question": "Como se escreve em japonês: \"continuidade / persistência\"?",
+        "options": [
+          "継続",
+          "一期一会を大切にする",
+          "石の上にも三年",
+          "一期一会"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"continuidade / persistência\" se escreve 継続 (keizoku).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"continuidade / persistência\" é 継続 (keizoku)."
+      }
+    },
+    {
+      "id": "aula-78-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l78-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "七転び八起き",
+        "options": [
+          "jigou jitoku",
+          "saru mo ki kara ochiru",
+          "ishin denshin",
+          "nanakorobi yaoki"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 七転び八起き se lê \"nanakorobi yaoki\" (Cair sete vezes, levantar oito — resiliência inabalável).",
+        "feedbackWrong": "Atenção à leitura: 七転び八起き se pronuncia \"nanakorobi yaoki\" (Cair sete vezes, levantar oito — resiliência inabalável)."
+      }
+    },
+    {
+      "id": "aula-78-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l78-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "石の上にも三年",
+        "promptRomaji": "ishi no ue ni mo sannen",
+        "options": [
+          "até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)",
+          "valorizar cada encontro como único",
+          "Até macacos caem de árvores — mesmo especialistas erram",
+          "Um encontro, uma oportunidade — valorize cada momento único"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 石の上にも三年 (ishi no ue ni mo sannen) corresponde a \"até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)\".",
+        "feedbackWrong": "Quase! 石の上にも三年 (ishi no ue ni mo sannen) significa \"até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-78-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 78 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "一期一会",
+          "romaji": "ichigo ichie",
+          "pt": "Um encontro, uma oportunidade — valorize cada momento único"
+        },
+        {
+          "jp": "七転び八起き",
+          "romaji": "nanakorobi yaoki",
+          "pt": "Cair sete vezes, levantar oito — resiliência inabalável"
+        },
+        {
+          "jp": "以心伝心",
+          "romaji": "ishin denshin",
+          "pt": "De coração para coração — compreensão tácita sem palavras"
+        },
+        {
+          "jp": "自業自得",
+          "romaji": "jigou jitoku",
+          "pt": "Colher exatamente o que se plantou"
+        },
+        {
+          "jp": "猿も木から落ちる",
+          "romaji": "saru mo ki kara ochiru",
+          "pt": "Até macacos caem de árvores — mesmo especialistas erram"
+        },
+        {
+          "jp": "塵も積もれば山となる",
+          "romaji": "chiri mo tsumoreba yama to naru",
+          "pt": "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+        },
+        {
+          "jp": "一期一会を大切にする",
+          "romaji": "ichigo ichie o taisetsu ni suru",
+          "pt": "valorizar cada encontro como único"
+        },
+        {
+          "jp": "継続は力なり",
+          "romaji": "keizoku wa chikara nari",
+          "pt": "a constância é a verdadeira força"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Yojijukugo e Provérbios Mais Citados",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado Literal e Sentido Real"
+          ],
+          "rows": [
+            [
+              "一期一会",
+              "ichigo ichie",
+              "Um encontro, uma oportunidade — valorize cada momento único"
+            ],
+            [
+              "七転び八起き",
+              "nanakorobi yaoki",
+              "Cair sete vezes, levantar oito — resiliência inabalável"
+            ],
+            [
+              "以心伝心",
+              "ishin denshin",
+              "De coração para coração — compreensão tácita sem palavras"
+            ],
+            [
+              "自業自得",
+              "jigou jitoku",
+              "Colher exatamente o que se plantou"
+            ],
+            [
+              "猿も木から落ちる",
+              "saru mo ki kara ochiru",
+              "Até macacos caem de árvores — mesmo especialistas erram"
+            ],
+            [
+              "塵も積もれば山となる",
+              "chiri mo tsumoreba yama to naru",
+              "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Cultural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "一期一会を大切にする (ichigo ichie o taisetsu ni suru) = valorizar cada encontro como único",
+            "継続は力なり (keizoku wa chikara nari) = a constância é a verdadeira força",
+            "石の上にも三年 (ishi no ue ni mo sannen) = até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)",
+            "伝統 (dentou) = tradição",
+            "継続 (keizoku) = continuidade / persistência"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Ichigo Ichie na Cerimônia do Chá",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A filosofia ichigo ichie (一期一会) nasceu na cerimônia do chá (chadou). Ela lembra anfitrião e convidado de que, mesmo que se encontrem outras vezes, aquele instante específico jamais se repetirá exatamente igual — por isso merece atenção e respeito plenos."
+        }
+      ]
+    }
+  ]
+}

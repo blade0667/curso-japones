@@ -1,0 +1,320 @@
+{
+  "id": 73,
+  "slug": "aula-73",
+  "moduleId": 11,
+  "moduleTitle": "Keigo e Japonês Profissional (N2)",
+  "jlpt": "N2",
+  "title": "Fundamentos do Keigo (敬語): Teineigo, Sonkeigo e Kenjougo",
+  "summary": "Entramos no Nível N2. O Keigo (linguagem honorífica) é o sistema que expressa distância social, respeito profissional e cuidado com clientes e superiores no Japão.",
+  "estimatedMinutes": 11,
+  "vocab": [
+    {
+      "jp": "丁寧語",
+      "pt": "Teineigo"
+    },
+    {
+      "jp": "尊敬語",
+      "pt": "Sonkeigo"
+    },
+    {
+      "jp": "謙譲語",
+      "pt": "Kenjougo"
+    },
+    {
+      "jp": "お名前 / お電話",
+      "romaji": "onamae / odenwa",
+      "pt": "nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)"
+    },
+    {
+      "jp": "ご案内 / ご確認",
+      "romaji": "goannai / gokakunin",
+      "pt": "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)"
+    },
+    {
+      "jp": "お＋raiz Masu＋になる",
+      "romaji": "Sonkeigo regular",
+      "pt": "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)"
+    },
+    {
+      "jp": "お＋raiz Masu＋する",
+      "romaji": "Kenjougo regular",
+      "pt": "ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)"
+    },
+    {
+      "jp": "こちらでお待ちください",
+      "romaji": "kochira de omachi kudasai",
+      "pt": "por favor, aguarde aqui"
+    },
+    {
+      "jp": "明日、資料をお送りします",
+      "romaji": "ashita, shiryou o ookuri shimasu",
+      "pt": "amanhã enviarei o material respeitosamente"
+    }
+  ],
+  "quizCount": 3,
+  "steps": [
+    {
+      "id": "aula-73-s0",
+      "kind": "abertura",
+      "title": "Fundamentos do Keigo (敬語): Teineigo, Sonkeigo e Kenjougo",
+      "lead": "Entramos no Nível N2. O Keigo (linguagem honorífica) é o sistema que expressa distância social, respeito profissional e cuidado com clientes e superiores no Japão.",
+      "previewItems": [
+        {
+          "jp": "丁寧語",
+          "pt": "Teineigo"
+        },
+        {
+          "jp": "尊敬語",
+          "pt": "Sonkeigo"
+        },
+        {
+          "jp": "謙譲語",
+          "pt": "Kenjougo"
+        },
+        {
+          "jp": "お名前 / お電話",
+          "romaji": "onamae / odenwa",
+          "pt": "nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)"
+        },
+        {
+          "jp": "ご案内 / ご確認",
+          "romaji": "goannai / gokakunin",
+          "pt": "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)"
+        },
+        {
+          "jp": "お＋raiz Masu＋になる",
+          "romaji": "Sonkeigo regular",
+          "pt": "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)"
+        }
+      ]
+    },
+    {
+      "id": "aula-73-sec-0",
+      "kind": "tabela",
+      "title": "Os Três Pilares do Keigo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Nome em Kanji",
+            "Função",
+            "Quem é Elevado ou Rebaixado"
+          ],
+          "rows": [
+            [
+              "Teineigo",
+              "丁寧語",
+              "Linguagem polida padrão (です / ます / お / ご)",
+              "Neutro — apenas educa o discurso"
+            ],
+            [
+              "Sonkeigo",
+              "尊敬語",
+              "Linguagem honorífica",
+              "Eleva as ações do interlocutor / cliente / superior"
+            ],
+            [
+              "Kenjougo",
+              "謙譲語",
+              "Linguagem humilde",
+              "Rebaixa as próprias ações (ou do seu grupo uchi) para honrar o outro"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-73-sec-1",
+      "kind": "conceito",
+      "title": "Prefixos お e ご + Fórmula Regular de Sonkeigo e Kenjougo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "お名前 / お電話 (onamae / odenwa) = nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)",
+            "ご案内 / ご確認 (goannai / gokakunin) = orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)",
+            "お＋raiz Masu＋になる (Sonkeigo regular) = ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)",
+            "お＋raiz Masu＋する (Kenjougo regular) = ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)",
+            "こちらでお待ちください (kochira de omachi kudasai) = por favor, aguarde aqui",
+            "明日、資料をお送りします (ashita, shiryou o ookuri shimasu) = amanhã enviarei o material respeitosamente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-73-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Regra de Ouro do Uchi vs. Soto no Keigo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nunca use Sonkeigo (linguagem honorífica) para falar do seu próprio chefe diante de um cliente externo. Para o cliente (soto = de fora), sua empresa inteira — incluindo seu diretor — faz parte do seu grupo (uchi = de dentro). Por isso, ao falar com clientes, refere-se ao próprio diretor de forma humilde: 「部長の佐藤はただいま外出しております」."
+        }
+      ]
+    },
+    {
+      "id": "aula-73-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 3",
+      "quiz": {
+        "id": "l73-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "明日、資料をお送りします",
+        "promptRomaji": "ashita, shiryou o ookuri shimasu",
+        "options": [
+          "amanhã enviarei o material respeitosamente",
+          "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)",
+          "ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)",
+          "Kenjougo"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 明日、資料をお送りします (ashita, shiryou o ookuri shimasu) corresponde a \"amanhã enviarei o material respeitosamente\".",
+        "feedbackWrong": "Quase! 明日、資料をお送りします (ashita, shiryou o ookuri shimasu) significa \"amanhã enviarei o material respeitosamente\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-73-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 3",
+      "quiz": {
+        "id": "l73-q2",
+        "question": "Como se escreve em japonês: \"Kenjougo\"?",
+        "options": [
+          "ご案内 / ご確認",
+          "謙譲語",
+          "尊敬語",
+          "お＋raiz Masu＋する"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"Kenjougo\" se escreve 謙譲語.",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Kenjougo\" é 謙譲語."
+      }
+    },
+    {
+      "id": "aula-73-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 3",
+      "quiz": {
+        "id": "l73-q3",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "謙譲語",
+        "options": [
+          "Kenjougo",
+          "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)",
+          "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japones…",
+          "Teineigo"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 謙譲語 corresponde a \"Kenjougo\".",
+        "feedbackWrong": "Quase! 謙譲語 significa \"Kenjougo\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-73-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 73 e adicionou 9 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "丁寧語",
+          "pt": "Teineigo"
+        },
+        {
+          "jp": "尊敬語",
+          "pt": "Sonkeigo"
+        },
+        {
+          "jp": "謙譲語",
+          "pt": "Kenjougo"
+        },
+        {
+          "jp": "お名前 / お電話",
+          "romaji": "onamae / odenwa",
+          "pt": "nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)"
+        },
+        {
+          "jp": "ご案内 / ご確認",
+          "romaji": "goannai / gokakunin",
+          "pt": "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)"
+        },
+        {
+          "jp": "お＋raiz Masu＋になる",
+          "romaji": "Sonkeigo regular",
+          "pt": "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)"
+        },
+        {
+          "jp": "お＋raiz Masu＋する",
+          "romaji": "Kenjougo regular",
+          "pt": "ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)"
+        },
+        {
+          "jp": "こちらでお待ちください",
+          "romaji": "kochira de omachi kudasai",
+          "pt": "por favor, aguarde aqui"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os Três Pilares do Keigo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Tipo",
+            "Nome em Kanji",
+            "Função",
+            "Quem é Elevado ou Rebaixado"
+          ],
+          "rows": [
+            [
+              "Teineigo",
+              "丁寧語",
+              "Linguagem polida padrão (です / ます / お / ご)",
+              "Neutro — apenas educa o discurso"
+            ],
+            [
+              "Sonkeigo",
+              "尊敬語",
+              "Linguagem honorífica",
+              "Eleva as ações do interlocutor / cliente / superior"
+            ],
+            [
+              "Kenjougo",
+              "謙譲語",
+              "Linguagem humilde",
+              "Rebaixa as próprias ações (ou do seu grupo uchi) para honrar o outro"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prefixos お e ご + Fórmula Regular de Sonkeigo e Kenjougo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "お名前 / お電話 (onamae / odenwa) = nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)",
+            "ご案内 / ご確認 (goannai / gokakunin) = orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)",
+            "お＋raiz Masu＋になる (Sonkeigo regular) = ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)",
+            "お＋raiz Masu＋する (Kenjougo regular) = ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)",
+            "こちらでお待ちください (kochira de omachi kudasai) = por favor, aguarde aqui",
+            "明日、資料をお送りします (ashita, shiryou o ookuri shimasu) = amanhã enviarei o material respeitosamente"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Regra de Ouro do Uchi vs. Soto no Keigo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nunca use Sonkeigo (linguagem honorífica) para falar do seu próprio chefe diante de um cliente externo. Para o cliente (soto = de fora), sua empresa inteira — incluindo seu diretor — faz parte do seu grupo (uchi = de dentro). Por isso, ao falar com clientes, refere-se ao próprio diretor de forma humilde: 「部長の佐藤はただいま外出しております」."
+        }
+      ]
+    }
+  ]
+}

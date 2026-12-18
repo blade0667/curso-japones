@@ -1,0 +1,400 @@
+{
+  "id": 65,
+  "slug": "aula-65",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Linguagem Casual (Tameguchi) e Contrações da Fala Real (〜てる, 〜ちゃう, 〜なきゃ)",
+  "summary": "Bem-vindo ao Nível N3. Na fala real entre amigos, em animes, séries e podcasts japoneses, os falantes comprimem formas gramaticais do N4. Entender essas contrações destrava a comp…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜ている",
+      "romaji": "-teru",
+      "pt": "estar fazendo / estado atual"
+    },
+    {
+      "jp": "〜てしまう",
+      "romaji": "-chau",
+      "pt": "acabar fazendo / concluir"
+    },
+    {
+      "jp": "〜でしまう",
+      "romaji": "-jau",
+      "pt": "acabar fazendo (após で)"
+    },
+    {
+      "jp": "〜ておく",
+      "romaji": "-toku",
+      "pt": "deixar pronto antes"
+    },
+    {
+      "jp": "〜なければいけない",
+      "romaji": "-nakya",
+      "pt": "ter que fazer"
+    },
+    {
+      "jp": "〜てはだめ",
+      "romaji": "-cha dame",
+      "pt": "não pode fazer"
+    },
+    {
+      "jp": "今、家に着いたところだよ。今、映画観てる。",
+      "romaji": "Ima, ie ni tsuita tokoro da yo. Ima, eiga miteru.",
+      "pt": "Acabei de chegar em casa. Estou vendo um filme."
+    },
+    {
+      "jp": "ケーキ全部食べちゃった！",
+      "romaji": "Keeki zenbu tabechatta!",
+      "pt": "Acabei comendo o bolo todo!"
+    },
+    {
+      "jp": "もう行かなきゃ。",
+      "romaji": "Mou ikanakya.",
+      "pt": "Já tenho que ir."
+    },
+    {
+      "jp": "明日までに読んどくね。",
+      "romaji": "Ashita made ni yondoku ne.",
+      "pt": "Vou deixar lido até amanhã, tá?"
+    },
+    {
+      "jp": "それ、触っちゃだめだよ。",
+      "romaji": "Sore, sawatcha dame da yo.",
+      "pt": "Não pode tocar nisso."
+    },
+    {
+      "jp": "本当だ / マジで",
+      "romaji": "hontou da / maji de",
+      "pt": "é verdade / sério mesmo?"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-65-s0",
+      "kind": "abertura",
+      "title": "Linguagem Casual (Tameguchi) e Contrações da Fala Real (〜てる, 〜ちゃう, 〜なきゃ)",
+      "lead": "Bem-vindo ao Nível N3. Na fala real entre amigos, em animes, séries e podcasts japoneses, os falantes comprimem formas gramaticais do N4. Entender essas contrações destrava a compreensão auditiva imediatamente.",
+      "previewItems": [
+        {
+          "jp": "〜ている",
+          "romaji": "-teru",
+          "pt": "estar fazendo / estado atual"
+        },
+        {
+          "jp": "〜てしまう",
+          "romaji": "-chau",
+          "pt": "acabar fazendo / concluir"
+        },
+        {
+          "jp": "〜でしまう",
+          "romaji": "-jau",
+          "pt": "acabar fazendo (após で)"
+        },
+        {
+          "jp": "〜ておく",
+          "romaji": "-toku",
+          "pt": "deixar pronto antes"
+        },
+        {
+          "jp": "〜なければいけない",
+          "romaji": "-nakya",
+          "pt": "ter que fazer"
+        },
+        {
+          "jp": "〜てはだめ",
+          "romaji": "-cha dame",
+          "pt": "não pode fazer"
+        }
+      ]
+    },
+    {
+      "id": "aula-65-sec-0",
+      "kind": "tabela",
+      "title": "Tabela de Contrações da Fala Cotidiana",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Forma Formal / Escrita",
+            "Contração Falada",
+            "Romaji",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "〜ている",
+              "〜てる",
+              "-teru",
+              "estar fazendo / estado atual"
+            ],
+            [
+              "〜てしまう",
+              "〜ちゃう",
+              "-chau",
+              "acabar fazendo / concluir"
+            ],
+            [
+              "〜でしまう",
+              "〜じゃう",
+              "-jau",
+              "acabar fazendo (após で)"
+            ],
+            [
+              "〜ておく",
+              "〜とく",
+              "-toku",
+              "deixar pronto antes"
+            ],
+            [
+              "〜なければいけない",
+              "〜なきゃ",
+              "-nakya",
+              "ter que fazer"
+            ],
+            [
+              "〜てはだめ",
+              "〜ちゃだめ",
+              "-cha dame",
+              "não pode fazer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-65-sec-1",
+      "kind": "conceito",
+      "title": "Exemplos em Conversação Natural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "今、家に着いたところだよ。今、映画観てる。 (Ima, ie ni tsuita tokoro da yo. Ima, eiga miteru.) = Acabei de chegar em casa. Estou vendo um filme.",
+            "ケーキ全部食べちゃった！ (Keeki zenbu tabechatta!) = Acabei comendo o bolo todo!",
+            "もう行かなきゃ。 (Mou ikanakya.) = Já tenho que ir.",
+            "明日までに読んどくね。 (Ashita made ni yondoku ne.) = Vou deixar lido até amanhã, tá?",
+            "それ、触っちゃだめだよ。 (Sore, sawatcha dame da yo.) = Não pode tocar nisso.",
+            "本当だ / マジで (hontou da / maji de) = é verdade / sério mesmo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-65-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Quando Usar Tameguchi Sem Ser Rude",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tameguchi (linguagem casual) aproxima pessoas da mesma idade, amigos íntimos e familiares. Por outro lado, usá-lo cedo demais com desconhecidos, colegas mais velhos ou em lojas pode soar desrespeitoso. No Japão, o padrão seguro é começar no registro polido (desu/masu) e mudar para casual somente quando houver intimidade mútua."
+        }
+      ]
+    },
+    {
+      "id": "aula-65-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l65-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "明日までに読んどくね。",
+        "promptRomaji": "Ashita made ni yondoku ne.",
+        "options": [
+          "Vou deixar lido até amanhã, tá?",
+          "Não pode tocar nisso.",
+          "deixar pronto antes",
+          "acabar fazendo / concluir"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 明日までに読んどくね。 (Ashita made ni yondoku ne.) corresponde a \"Vou deixar lido até amanhã, tá?\".",
+        "feedbackWrong": "Quase! 明日までに読んどくね。 (Ashita made ni yondoku ne.) significa \"Vou deixar lido até amanhã, tá?\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-65-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l65-q2",
+        "question": "Como se escreve em japonês: \"deixar pronto antes\"?",
+        "options": [
+          "明日までに読んどくね。",
+          "〜ておく",
+          "〜ている",
+          "〜てしまう"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Excelente! \"deixar pronto antes\" se escreve 〜ておく (-toku).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"deixar pronto antes\" é 〜ておく (-toku)."
+      }
+    },
+    {
+      "id": "aula-65-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l65-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜なければいけない",
+        "options": [
+          "-nakya",
+          "-toku",
+          "Keeki zenbu tabechatta!",
+          "-teru"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 〜なければいけない se lê \"-nakya\" (ter que fazer).",
+        "feedbackWrong": "Atenção à leitura: 〜なければいけない se pronuncia \"-nakya\" (ter que fazer)."
+      }
+    },
+    {
+      "id": "aula-65-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l65-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜てはだめ",
+        "promptRomaji": "-cha dame",
+        "options": [
+          "é verdade / sério mesmo?",
+          "não pode fazer",
+          "estar fazendo / estado atual",
+          "acabar fazendo (após で)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 〜てはだめ (-cha dame) corresponde a \"não pode fazer\".",
+        "feedbackWrong": "Quase! 〜てはだめ (-cha dame) significa \"não pode fazer\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-65-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 65 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜ている",
+          "romaji": "-teru",
+          "pt": "estar fazendo / estado atual"
+        },
+        {
+          "jp": "〜てしまう",
+          "romaji": "-chau",
+          "pt": "acabar fazendo / concluir"
+        },
+        {
+          "jp": "〜でしまう",
+          "romaji": "-jau",
+          "pt": "acabar fazendo (após で)"
+        },
+        {
+          "jp": "〜ておく",
+          "romaji": "-toku",
+          "pt": "deixar pronto antes"
+        },
+        {
+          "jp": "〜なければいけない",
+          "romaji": "-nakya",
+          "pt": "ter que fazer"
+        },
+        {
+          "jp": "〜てはだめ",
+          "romaji": "-cha dame",
+          "pt": "não pode fazer"
+        },
+        {
+          "jp": "今、家に着いたところだよ。今、映画観てる。",
+          "romaji": "Ima, ie ni tsuita tokoro da yo. Ima, eiga miteru.",
+          "pt": "Acabei de chegar em casa. Estou vendo um filme."
+        },
+        {
+          "jp": "ケーキ全部食べちゃった！",
+          "romaji": "Keeki zenbu tabechatta!",
+          "pt": "Acabei comendo o bolo todo!"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Tabela de Contrações da Fala Cotidiana",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Forma Formal / Escrita",
+            "Contração Falada",
+            "Romaji",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "〜ている",
+              "〜てる",
+              "-teru",
+              "estar fazendo / estado atual"
+            ],
+            [
+              "〜てしまう",
+              "〜ちゃう",
+              "-chau",
+              "acabar fazendo / concluir"
+            ],
+            [
+              "〜でしまう",
+              "〜じゃう",
+              "-jau",
+              "acabar fazendo (após で)"
+            ],
+            [
+              "〜ておく",
+              "〜とく",
+              "-toku",
+              "deixar pronto antes"
+            ],
+            [
+              "〜なければいけない",
+              "〜なきゃ",
+              "-nakya",
+              "ter que fazer"
+            ],
+            [
+              "〜てはだめ",
+              "〜ちゃだめ",
+              "-cha dame",
+              "não pode fazer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exemplos em Conversação Natural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "今、家に着いたところだよ。今、映画観てる。 (Ima, ie ni tsuita tokoro da yo. Ima, eiga miteru.) = Acabei de chegar em casa. Estou vendo um filme.",
+            "ケーキ全部食べちゃった！ (Keeki zenbu tabechatta!) = Acabei comendo o bolo todo!",
+            "もう行かなきゃ。 (Mou ikanakya.) = Já tenho que ir.",
+            "明日までに読んどくね。 (Ashita made ni yondoku ne.) = Vou deixar lido até amanhã, tá?",
+            "それ、触っちゃだめだよ。 (Sore, sawatcha dame da yo.) = Não pode tocar nisso.",
+            "本当だ / マジで (hontou da / maji de) = é verdade / sério mesmo?"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Quando Usar Tameguchi Sem Ser Rude",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tameguchi (linguagem casual) aproxima pessoas da mesma idade, amigos íntimos e familiares. Por outro lado, usá-lo cedo demais com desconhecidos, colegas mais velhos ou em lojas pode soar desrespeitoso. No Japão, o padrão seguro é começar no registro polido (desu/masu) e mudar para casual somente quando houver intimidade mútua."
+        }
+      ]
+    }
+  ]
+}

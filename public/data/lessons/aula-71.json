@@ -1,0 +1,460 @@
+{
+  "id": 71,
+  "slug": "aula-71",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Onomatopeias Japonesas (Giongo e Gitaigo) no Cotidiano",
+  "summary": "O japonês possui milhares de expressões onomatopaicas que descrevem não apenas sons reais (giongo), mas também texturas, sentimentos e maneiras de agir (gitaigo). Elas dão vida e…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "ワクワク",
+      "romaji": "wakuwaku",
+      "pt": "Gitaigo — empolgação, ansiedade boa"
+    },
+    {
+      "jp": "ドキドキ",
+      "romaji": "dokidoki",
+      "pt": "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+    },
+    {
+      "jp": "ペラペラ",
+      "romaji": "perapera",
+      "pt": "Gitaigo — falar um idioma fluentemente"
+    },
+    {
+      "jp": "ピカピカ",
+      "romaji": "pikapika",
+      "pt": "Gitaigo — brilhando, limpo, novinho"
+    },
+    {
+      "jp": "ゆっくり",
+      "romaji": "yukkuri",
+      "pt": "Gitaigo — devagar, com calma"
+    },
+    {
+      "jp": "ぎりぎり",
+      "romaji": "girigiri",
+      "pt": "Gitaigo — por um triz, no limite do tempo"
+    },
+    {
+      "jp": "もちもち",
+      "romaji": "mochimochi",
+      "pt": "Gitaigo — textura macia e elástica (como mochi ou pão)"
+    },
+    {
+      "jp": "ぺこぺこ",
+      "romaji": "pekopeko",
+      "pt": "Gitaigo — morrendo de fome (estômago vazio)"
+    },
+    {
+      "jp": "明日の旅行がワクワクします",
+      "romaji": "ashita no ryokou ga wakuwaku shimasu",
+      "pt": "estou muito animado com a viagem de amanhã"
+    },
+    {
+      "jp": "面接の前でドキドキしています",
+      "romaji": "mensetsu no mae de dokidoki shite imasu",
+      "pt": "estou nervoso antes da entrevista"
+    },
+    {
+      "jp": "お腹がぺこぺこです",
+      "romaji": "onaka ga pekopeko desu",
+      "pt": "estou morrendo de fome"
+    },
+    {
+      "jp": "終電にぎりぎり間に合いました",
+      "romaji": "shuuden ni girigiri ma ni aimashita",
+      "pt": "cheguei por um triz para o último trem"
+    },
+    {
+      "jp": "日本語がペラペラになりたいです",
+      "romaji": "nihongo ga perapera ni naritai desu",
+      "pt": "quero falar japonês fluentemente"
+    },
+    {
+      "jp": "間に合う",
+      "romaji": "ma ni au",
+      "pt": "chegar a tempo"
+    },
+    {
+      "jp": "終電",
+      "romaji": "shuuden",
+      "pt": "último trem da noite"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-71-s0",
+      "kind": "abertura",
+      "title": "Onomatopeias Japonesas (Giongo e Gitaigo) no Cotidiano",
+      "lead": "O japonês possui milhares de expressões onomatopaicas que descrevem não apenas sons reais (giongo), mas também texturas, sentimentos e maneiras de agir (gitaigo). Elas dão vida e naturalidade à sua fala.",
+      "previewItems": [
+        {
+          "jp": "ワクワク",
+          "romaji": "wakuwaku",
+          "pt": "Gitaigo — empolgação, ansiedade boa"
+        },
+        {
+          "jp": "ドキドキ",
+          "romaji": "dokidoki",
+          "pt": "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+        },
+        {
+          "jp": "ペラペラ",
+          "romaji": "perapera",
+          "pt": "Gitaigo — falar um idioma fluentemente"
+        },
+        {
+          "jp": "ピカピカ",
+          "romaji": "pikapika",
+          "pt": "Gitaigo — brilhando, limpo, novinho"
+        },
+        {
+          "jp": "ゆっくり",
+          "romaji": "yukkuri",
+          "pt": "Gitaigo — devagar, com calma"
+        },
+        {
+          "jp": "ぎりぎり",
+          "romaji": "girigiri",
+          "pt": "Gitaigo — por um triz, no limite do tempo"
+        }
+      ]
+    },
+    {
+      "id": "aula-71-sec-0",
+      "kind": "tabela",
+      "title": "Onomatopeias Essenciais para o Dia a Dia",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Onomatopeia",
+            "Romaji",
+            "Tipo e Significado"
+          ],
+          "rows": [
+            [
+              "ワクワク",
+              "wakuwaku",
+              "Gitaigo — empolgação, ansiedade boa"
+            ],
+            [
+              "ドキドキ",
+              "dokidoki",
+              "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+            ],
+            [
+              "ペラペラ",
+              "perapera",
+              "Gitaigo — falar um idioma fluentemente"
+            ],
+            [
+              "ピカピカ",
+              "pikapika",
+              "Gitaigo — brilhando, limpo, novinho"
+            ],
+            [
+              "ゆっくり",
+              "yukkuri",
+              "Gitaigo — devagar, com calma"
+            ],
+            [
+              "ぎりぎり",
+              "girigiri",
+              "Gitaigo — por um triz, no limite do tempo"
+            ],
+            [
+              "もちもち",
+              "mochimochi",
+              "Gitaigo — textura macia e elástica (como mochi ou pão)"
+            ],
+            [
+              "ぺこぺこ",
+              "pekopeko",
+              "Gitaigo — morrendo de fome (estômago vazio)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-71-sec-1",
+      "kind": "vocabulario",
+      "title": "Exemplos em Frases Reais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "明日の旅行がワクワクします (ashita no ryokou ga wakuwaku shimasu) = estou muito animado com a viagem de amanhã",
+            "面接の前でドキドキしています (mensetsu no mae de dokidoki shite imasu) = estou nervoso antes da entrevista",
+            "お腹がぺこぺこです (onaka ga pekopeko desu) = estou morrendo de fome",
+            "終電にぎりぎり間に合いました (shuuden ni girigiri ma ni aimashita) = cheguei por um triz para o último trem",
+            "日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) = quero falar japonês fluentemente",
+            "間に合う (ma ni au) = chegar a tempo",
+            "終電 (shuuden) = último trem da noite"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "明日の旅行がワクワクします",
+          "romaji": "ashita no ryokou ga wakuwaku shimasu",
+          "pt": "estou muito animado com a viagem de amanhã"
+        },
+        {
+          "jp": "面接の前でドキドキしています",
+          "romaji": "mensetsu no mae de dokidoki shite imasu",
+          "pt": "estou nervoso antes da entrevista"
+        },
+        {
+          "jp": "お腹がぺこぺこです",
+          "romaji": "onaka ga pekopeko desu",
+          "pt": "estou morrendo de fome"
+        },
+        {
+          "jp": "終電にぎりぎり間に合いました",
+          "romaji": "shuuden ni girigiri ma ni aimashita",
+          "pt": "cheguei por um triz para o último trem"
+        },
+        {
+          "jp": "日本語がペラペラになりたいです",
+          "romaji": "nihongo ga perapera ni naritai desu",
+          "pt": "quero falar japonês fluentemente"
+        },
+        {
+          "jp": "間に合う",
+          "romaji": "ma ni au",
+          "pt": "chegar a tempo"
+        },
+        {
+          "jp": "終電",
+          "romaji": "shuuden",
+          "pt": "último trem da noite"
+        }
+      ]
+    },
+    {
+      "id": "aula-71-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Textura Importa na Culinária Japonesa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, restaurantes e embalagens de konbini descrevem a comida usando texturas sonoras: sakusaku (crocante e leve), torotoro (derretendo na boca) e fuwafuwa (fofo como nuvem). Aprender essas palavras transforma até a leitura de um cardápio."
+        }
+      ]
+    },
+    {
+      "id": "aula-71-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l71-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "もちもち",
+        "promptRomaji": "mochimochi",
+        "options": [
+          "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)",
+          "cheguei por um triz para o último trem",
+          "Gitaigo — textura macia e elástica (como mochi ou pão)",
+          "Gitaigo — falar um idioma fluentemente"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! もちもち (mochimochi) corresponde a \"Gitaigo — textura macia e elástica (como mochi ou pão)\".",
+        "feedbackWrong": "Quase! もちもち (mochimochi) significa \"Gitaigo — textura macia e elástica (como mochi ou pão)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-71-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l71-q2",
+        "question": "Como se escreve em japonês: \"estou morrendo de fome\"?",
+        "options": [
+          "終電にぎりぎり間に合いました",
+          "ピカピカ",
+          "明日の旅行がワクワクします",
+          "お腹がぺこぺこです"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"estou morrendo de fome\" se escreve お腹がぺこぺこです (onaka ga pekopeko desu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"estou morrendo de fome\" é お腹がぺこぺこです (onaka ga pekopeko desu)."
+      }
+    },
+    {
+      "id": "aula-71-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l71-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "ワクワク",
+        "options": [
+          "pekopeko",
+          "dokidoki",
+          "wakuwaku",
+          "pikapika"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! ワクワク se lê \"wakuwaku\" (Gitaigo — empolgação, ansiedade boa).",
+        "feedbackWrong": "Atenção à leitura: ワクワク se pronuncia \"wakuwaku\" (Gitaigo — empolgação, ansiedade boa)."
+      }
+    },
+    {
+      "id": "aula-71-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l71-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "日本語がペラペラになりたいです",
+        "promptRomaji": "nihongo ga perapera ni naritai desu",
+        "options": [
+          "Gitaigo — morrendo de fome (estômago vazio)",
+          "estou nervoso antes da entrevista",
+          "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)",
+          "quero falar japonês fluentemente"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) corresponde a \"quero falar japonês fluentemente\".",
+        "feedbackWrong": "Quase! 日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) significa \"quero falar japonês fluentemente\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-71-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 71 e adicionou 15 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ワクワク",
+          "romaji": "wakuwaku",
+          "pt": "Gitaigo — empolgação, ansiedade boa"
+        },
+        {
+          "jp": "ドキドキ",
+          "romaji": "dokidoki",
+          "pt": "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+        },
+        {
+          "jp": "ペラペラ",
+          "romaji": "perapera",
+          "pt": "Gitaigo — falar um idioma fluentemente"
+        },
+        {
+          "jp": "ピカピカ",
+          "romaji": "pikapika",
+          "pt": "Gitaigo — brilhando, limpo, novinho"
+        },
+        {
+          "jp": "ゆっくり",
+          "romaji": "yukkuri",
+          "pt": "Gitaigo — devagar, com calma"
+        },
+        {
+          "jp": "ぎりぎり",
+          "romaji": "girigiri",
+          "pt": "Gitaigo — por um triz, no limite do tempo"
+        },
+        {
+          "jp": "もちもち",
+          "romaji": "mochimochi",
+          "pt": "Gitaigo — textura macia e elástica (como mochi ou pão)"
+        },
+        {
+          "jp": "ぺこぺこ",
+          "romaji": "pekopeko",
+          "pt": "Gitaigo — morrendo de fome (estômago vazio)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Onomatopeias Essenciais para o Dia a Dia",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Onomatopeia",
+            "Romaji",
+            "Tipo e Significado"
+          ],
+          "rows": [
+            [
+              "ワクワク",
+              "wakuwaku",
+              "Gitaigo — empolgação, ansiedade boa"
+            ],
+            [
+              "ドキドキ",
+              "dokidoki",
+              "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+            ],
+            [
+              "ペラペラ",
+              "perapera",
+              "Gitaigo — falar um idioma fluentemente"
+            ],
+            [
+              "ピカピカ",
+              "pikapika",
+              "Gitaigo — brilhando, limpo, novinho"
+            ],
+            [
+              "ゆっくり",
+              "yukkuri",
+              "Gitaigo — devagar, com calma"
+            ],
+            [
+              "ぎりぎり",
+              "girigiri",
+              "Gitaigo — por um triz, no limite do tempo"
+            ],
+            [
+              "もちもち",
+              "mochimochi",
+              "Gitaigo — textura macia e elástica (como mochi ou pão)"
+            ],
+            [
+              "ぺこぺこ",
+              "pekopeko",
+              "Gitaigo — morrendo de fome (estômago vazio)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exemplos em Frases Reais",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "明日の旅行がワクワクします (ashita no ryokou ga wakuwaku shimasu) = estou muito animado com a viagem de amanhã",
+            "面接の前でドキドキしています (mensetsu no mae de dokidoki shite imasu) = estou nervoso antes da entrevista",
+            "お腹がぺこぺこです (onaka ga pekopeko desu) = estou morrendo de fome",
+            "終電にぎりぎり間に合いました (shuuden ni girigiri ma ni aimashita) = cheguei por um triz para o último trem",
+            "日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) = quero falar japonês fluentemente",
+            "間に合う (ma ni au) = chegar a tempo",
+            "終電 (shuuden) = último trem da noite"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Textura Importa na Culinária Japonesa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No Japão, restaurantes e embalagens de konbini descrevem a comida usando texturas sonoras: sakusaku (crocante e leve), torotoro (derretendo na boca) e fuwafuwa (fofo como nuvem). Aprender essas palavras transforma até a leitura de um cardápio."
+        }
+      ]
+    }
+  ]
+}

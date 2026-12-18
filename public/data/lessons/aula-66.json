@@ -1,0 +1,393 @@
+{
+  "id": 66,
+  "slug": "aula-66",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Arrependimento, Conclusão e Preparação (〜てしまう, 〜てみる e 〜ておく)",
+  "summary": "Estas três combinações com a Forma Te adicionam nuance emocional e intencionalidade essenciais para a fluência no nível N3.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "パスポートを忘れてしまいました",
+      "romaji": "te shimau",
+      "pt": "Conclusão total ou arrependimento/acidente"
+    },
+    {
+      "jp": "食べてみます",
+      "romaji": "te miru",
+      "pt": "Experimentar / tentar fazer para ver como é"
+    },
+    {
+      "jp": "予約しておきます",
+      "romaji": "te oku",
+      "pt": "Preparar algo com antecedência"
+    },
+    {
+      "jp": "宿題を全部やってしまいました",
+      "romaji": "shukudai o zenbu yatte shimaimashita",
+      "pt": "terminei toda a lição de casa"
+    },
+    {
+      "jp": "電車に乗り遅れてしまいました",
+      "romaji": "densha ni noriokurete shimaimashita",
+      "pt": "acabei perdendo o trem"
+    },
+    {
+      "jp": "この服を着てみてもいいですか",
+      "romaji": "kono fuku o kite mite mo ii desu ka",
+      "pt": "posso experimentar esta roupa?"
+    },
+    {
+      "jp": "地図を調べておきました",
+      "romaji": "chizu o shirabete okimashita",
+      "pt": "deixei o mapa verificado antes"
+    },
+    {
+      "jp": "乗り遅れる",
+      "romaji": "noriokureru",
+      "pt": "perder um transporte / atrasar-se para embarcar"
+    },
+    {
+      "jp": "試す",
+      "romaji": "tamesu",
+      "pt": "testar / experimentar"
+    },
+    {
+      "jp": "メモする",
+      "romaji": "memo suru",
+      "pt": "anotar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-66-s0",
+      "kind": "abertura",
+      "title": "Arrependimento, Conclusão e Preparação (〜てしまう, 〜てみる e 〜ておく)",
+      "lead": "Estas três combinações com a Forma Te adicionam nuance emocional e intencionalidade essenciais para a fluência no nível N3.",
+      "previewItems": [
+        {
+          "jp": "パスポートを忘れてしまいました",
+          "romaji": "te shimau",
+          "pt": "Conclusão total ou arrependimento/acidente"
+        },
+        {
+          "jp": "食べてみます",
+          "romaji": "te miru",
+          "pt": "Experimentar / tentar fazer para ver como é"
+        },
+        {
+          "jp": "予約しておきます",
+          "romaji": "te oku",
+          "pt": "Preparar algo com antecedência"
+        },
+        {
+          "jp": "宿題を全部やってしまいました",
+          "romaji": "shukudai o zenbu yatte shimaimashita",
+          "pt": "terminei toda a lição de casa"
+        },
+        {
+          "jp": "電車に乗り遅れてしまいました",
+          "romaji": "densha ni noriokurete shimaimashita",
+          "pt": "acabei perdendo o trem"
+        },
+        {
+          "jp": "この服を着てみてもいいですか",
+          "romaji": "kono fuku o kite mite mo ii desu ka",
+          "pt": "posso experimentar esta roupa?"
+        }
+      ]
+    },
+    {
+      "id": "aula-66-sec-0",
+      "kind": "tabela",
+      "title": "Comparando as Três Nuances",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Romaji",
+            "Nuance Principal",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "〜てしまう",
+              "te shimau",
+              "Conclusão total ou arrependimento/acidente",
+              "パスポートを忘れてしまいました (esqueci o passaporte)"
+            ],
+            [
+              "〜てみる",
+              "te miru",
+              "Experimentar / tentar fazer para ver como é",
+              "食べてみます (vou provar)"
+            ],
+            [
+              "〜ておく",
+              "te oku",
+              "Preparar algo com antecedência",
+              "予約しておきます (vou deixar reservado)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-66-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "宿題を全部やってしまいました (shukudai o zenbu yatte shimaimashita) = terminei toda a lição de casa",
+            "電車に乗り遅れてしまいました (densha ni noriokurete shimaimashita) = acabei perdendo o trem",
+            "この服を着てみてもいいですか (kono fuku o kite mite mo ii desu ka) = posso experimentar esta roupa?",
+            "地図を調べておきました (chizu o shirabete okimashita) = deixei o mapa verificado antes",
+            "乗り遅れる (noriokureru) = perder um transporte / atrasar-se para embarcar",
+            "試す (tamesu) = testar / experimentar",
+            "メモする (memo suru) = anotar"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "宿題を全部やってしまいました",
+          "romaji": "shukudai o zenbu yatte shimaimashita",
+          "pt": "terminei toda a lição de casa"
+        },
+        {
+          "jp": "電車に乗り遅れてしまいました",
+          "romaji": "densha ni noriokurete shimaimashita",
+          "pt": "acabei perdendo o trem"
+        },
+        {
+          "jp": "この服を着てみてもいいですか",
+          "romaji": "kono fuku o kite mite mo ii desu ka",
+          "pt": "posso experimentar esta roupa?"
+        },
+        {
+          "jp": "地図を調べておきました",
+          "romaji": "chizu o shirabete okimashita",
+          "pt": "deixei o mapa verificado antes"
+        },
+        {
+          "jp": "乗り遅れる",
+          "romaji": "noriokureru",
+          "pt": "perder um transporte / atrasar-se para embarcar"
+        },
+        {
+          "jp": "試す",
+          "romaji": "tamesu",
+          "pt": "testar / experimentar"
+        },
+        {
+          "jp": "メモする",
+          "romaji": "memo suru",
+          "pt": "anotar"
+        }
+      ]
+    },
+    {
+      "id": "aula-66-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Experimentando em Lojas no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em lojas de roupas no Japão, dizer 「着てみてもいいですか」(Posso experimentar?) ou usar a palavra shichaku (試着 = prova de roupa) abre imediatamente o caminho para o provador (shichakushitsu). Repare que você deve tirar os sapatos antes de entrar no provador com carpete."
+        }
+      ]
+    },
+    {
+      "id": "aula-66-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l66-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "予約しておきます",
+        "promptRomaji": "te oku",
+        "options": [
+          "terminei toda a lição de casa",
+          "Preparar algo com antecedência",
+          "Conclusão total ou arrependimento/acidente",
+          "Experimentar / tentar fazer para ver como é"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 予約しておきます (te oku) corresponde a \"Preparar algo com antecedência\".",
+        "feedbackWrong": "Quase! 予約しておきます (te oku) significa \"Preparar algo com antecedência\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-66-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l66-q2",
+        "question": "Como se escreve em japonês: \"posso experimentar esta roupa?\"?",
+        "options": [
+          "この服を着てみてもいいですか",
+          "パスポートを忘れてしまいました",
+          "食べてみます",
+          "地図を調べておきました"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"posso experimentar esta roupa?\" se escreve この服を着てみてもいいですか (kono fuku o kite mite mo ii desu ka).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"posso experimentar esta roupa?\" é この服を着てみてもいいですか (kono fuku o kite mite mo ii desu ka)."
+      }
+    },
+    {
+      "id": "aula-66-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l66-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "電車に乗り遅れてしまいました",
+        "options": [
+          "noriokureru",
+          "kono fuku o kite mite mo ii desu ka",
+          "memo suru",
+          "densha ni noriokurete shimaimashita"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 電車に乗り遅れてしまいました se lê \"densha ni noriokurete shimaimashita\" (acabei perdendo o trem).",
+        "feedbackWrong": "Atenção à leitura: 電車に乗り遅れてしまいました se pronuncia \"densha ni noriokurete shimaimashita\" (acabei perdendo o trem)."
+      }
+    },
+    {
+      "id": "aula-66-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l66-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "試す",
+        "promptRomaji": "tamesu",
+        "options": [
+          "terminei toda a lição de casa",
+          "anotar",
+          "testar / experimentar",
+          "posso experimentar esta roupa?"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 試す (tamesu) corresponde a \"testar / experimentar\".",
+        "feedbackWrong": "Quase! 試す (tamesu) significa \"testar / experimentar\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-66-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 66 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "パスポートを忘れてしまいました",
+          "romaji": "te shimau",
+          "pt": "Conclusão total ou arrependimento/acidente"
+        },
+        {
+          "jp": "食べてみます",
+          "romaji": "te miru",
+          "pt": "Experimentar / tentar fazer para ver como é"
+        },
+        {
+          "jp": "予約しておきます",
+          "romaji": "te oku",
+          "pt": "Preparar algo com antecedência"
+        },
+        {
+          "jp": "宿題を全部やってしまいました",
+          "romaji": "shukudai o zenbu yatte shimaimashita",
+          "pt": "terminei toda a lição de casa"
+        },
+        {
+          "jp": "電車に乗り遅れてしまいました",
+          "romaji": "densha ni noriokurete shimaimashita",
+          "pt": "acabei perdendo o trem"
+        },
+        {
+          "jp": "この服を着てみてもいいですか",
+          "romaji": "kono fuku o kite mite mo ii desu ka",
+          "pt": "posso experimentar esta roupa?"
+        },
+        {
+          "jp": "地図を調べておきました",
+          "romaji": "chizu o shirabete okimashita",
+          "pt": "deixei o mapa verificado antes"
+        },
+        {
+          "jp": "乗り遅れる",
+          "romaji": "noriokureru",
+          "pt": "perder um transporte / atrasar-se para embarcar"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Comparando as Três Nuances",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Estrutura",
+            "Romaji",
+            "Nuance Principal",
+            "Exemplo"
+          ],
+          "rows": [
+            [
+              "〜てしまう",
+              "te shimau",
+              "Conclusão total ou arrependimento/acidente",
+              "パスポートを忘れてしまいました (esqueci o passaporte)"
+            ],
+            [
+              "〜てみる",
+              "te miru",
+              "Experimentar / tentar fazer para ver como é",
+              "食べてみます (vou provar)"
+            ],
+            [
+              "〜ておく",
+              "te oku",
+              "Preparar algo com antecedência",
+              "予約しておきます (vou deixar reservado)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases do Cotidiano",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "宿題を全部やってしまいました (shukudai o zenbu yatte shimaimashita) = terminei toda a lição de casa",
+            "電車に乗り遅れてしまいました (densha ni noriokurete shimaimashita) = acabei perdendo o trem",
+            "この服を着てみてもいいですか (kono fuku o kite mite mo ii desu ka) = posso experimentar esta roupa?",
+            "地図を調べておきました (chizu o shirabete okimashita) = deixei o mapa verificado antes",
+            "乗り遅れる (noriokureru) = perder um transporte / atrasar-se para embarcar",
+            "試す (tamesu) = testar / experimentar",
+            "メモする (memo suru) = anotar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Experimentando em Lojas no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em lojas de roupas no Japão, dizer 「着てみてもいいですか」(Posso experimentar?) ou usar a palavra shichaku (試着 = prova de roupa) abre imediatamente o caminho para o provador (shichakushitsu). Repare que você deve tirar os sapatos antes de entrar no provador com carpete."
+        }
+      ]
+    }
+  ]
+}

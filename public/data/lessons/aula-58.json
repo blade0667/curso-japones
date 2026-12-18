@@ -1,0 +1,447 @@
+{
+  "id": 58,
+  "slug": "aula-58",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Voz Passiva (受身形 — 〜られる) e Expressando Impacto",
+  "summary": "A voz passiva em japonês vai além do português: além de descrever o que foi feito com algo ou alguém, ela expressa incômodo ou impacto emocional quando uma ação alheia afeta você…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "書く → 書かれる",
+      "romaji": "kakareru",
+      "pt": "ser escrito"
+    },
+    {
+      "jp": "使う → 使われる",
+      "romaji": "tsukawareru",
+      "pt": "ser usado"
+    },
+    {
+      "jp": "食べる → 食べられる",
+      "romaji": "taberareru",
+      "pt": "ser comido"
+    },
+    {
+      "jp": "する → される",
+      "romaji": "sareru",
+      "pt": "ser feito"
+    },
+    {
+      "jp": "来る → 来られる",
+      "romaji": "korareru",
+      "pt": "ser visitado"
+    },
+    {
+      "jp": "先生にほめられました",
+      "romaji": "sensei ni homeraremashita",
+      "pt": "fui elogiado pelo professor"
+    },
+    {
+      "jp": "母にしかられました",
+      "romaji": "haha ni shikararemashita",
+      "pt": "levei bronca da minha mãe"
+    },
+    {
+      "jp": "犬にかまれました",
+      "romaji": "inu ni kamaremashita",
+      "pt": "fui mordido por um cachorro"
+    },
+    {
+      "jp": "雨に降られました",
+      "romaji": "ame ni furaremashita",
+      "pt": "peguei chuva (fui atingido pela chuva)"
+    },
+    {
+      "jp": "足を踏まれました",
+      "romaji": "ashi o fumaremashita",
+      "pt": "pisaram no meu pé"
+    },
+    {
+      "jp": "財布を盗まれました",
+      "romaji": "saifu o nusumaremashita",
+      "pt": "roubaram minha carteira"
+    },
+    {
+      "jp": "ほめる",
+      "romaji": "homeru",
+      "pt": "elogiar"
+    },
+    {
+      "jp": "しかる",
+      "romaji": "shikaru",
+      "pt": "dar bronca / repreender"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-58-s0",
+      "kind": "abertura",
+      "title": "Voz Passiva (受身形 — 〜られる) e Expressando Impacto",
+      "lead": "A voz passiva em japonês vai além do português: além de descrever o que foi feito com algo ou alguém, ela expressa incômodo ou impacto emocional quando uma ação alheia afeta você (a famosa passiva de adversidade).",
+      "previewItems": [
+        {
+          "jp": "書く → 書かれる",
+          "romaji": "kakareru",
+          "pt": "ser escrito"
+        },
+        {
+          "jp": "使う → 使われる",
+          "romaji": "tsukawareru",
+          "pt": "ser usado"
+        },
+        {
+          "jp": "食べる → 食べられる",
+          "romaji": "taberareru",
+          "pt": "ser comido"
+        },
+        {
+          "jp": "する → される",
+          "romaji": "sareru",
+          "pt": "ser feito"
+        },
+        {
+          "jp": "来る → 来られる",
+          "romaji": "korareru",
+          "pt": "ser visitado"
+        },
+        {
+          "jp": "先生にほめられました",
+          "romaji": "sensei ni homeraremashita",
+          "pt": "fui elogiado pelo professor"
+        }
+      ]
+    },
+    {
+      "id": "aula-58-sec-0",
+      "kind": "tabela",
+      "title": "Regras de Conjugação da Voz Passiva",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Regra",
+            "Exemplo (Dicionário → Passiva)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Grupo 1 (Godan)",
+              "Troca final u pela coluna a + れる",
+              "書く → 書かれる (kakareru)",
+              "ser escrito"
+            ],
+            [
+              "Grupo 1 (final う)",
+              "Troca う por われる",
+              "使う → 使われる (tsukawareru)",
+              "ser usado"
+            ],
+            [
+              "Grupo 2 (Ichidan)",
+              "Remove る + られる",
+              "食べる → 食べられる (taberareru)",
+              "ser comido"
+            ],
+            [
+              "Grupo 3 (する)",
+              "Irregular",
+              "する → される (sareru)",
+              "ser feito"
+            ],
+            [
+              "Grupo 3 (来る)",
+              "Irregular",
+              "来る → 来られる (korareru)",
+              "ser visitado"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Todo verbo na voz passiva passa a conjugar-se como um verbo do Grupo 2 (〜られます, 〜られました, 〜られない). O agente da ação é marcado por に."
+        }
+      ]
+    },
+    {
+      "id": "aula-58-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Frases com Passiva de Adversidade",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "先生にほめられました (sensei ni homeraremashita) = fui elogiado pelo professor",
+            "母にしかられました (haha ni shikararemashita) = levei bronca da minha mãe",
+            "犬にかまれました (inu ni kamaremashita) = fui mordido por um cachorro",
+            "雨に降られました (ame ni furaremashita) = peguei chuva (fui atingido pela chuva)",
+            "足を踏まれました (ashi o fumaremashita) = pisaram no meu pé",
+            "財布を盗まれました (saifu o nusumaremashita) = roubaram minha carteira",
+            "ほめる (homeru) = elogiar",
+            "しかる (shikaru) = dar bronca / repreender"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "先生にほめられました",
+          "romaji": "sensei ni homeraremashita",
+          "pt": "fui elogiado pelo professor"
+        },
+        {
+          "jp": "母にしかられました",
+          "romaji": "haha ni shikararemashita",
+          "pt": "levei bronca da minha mãe"
+        },
+        {
+          "jp": "犬にかまれました",
+          "romaji": "inu ni kamaremashita",
+          "pt": "fui mordido por um cachorro"
+        },
+        {
+          "jp": "雨に降られました",
+          "romaji": "ame ni furaremashita",
+          "pt": "peguei chuva (fui atingido pela chuva)"
+        },
+        {
+          "jp": "足を踏まれました",
+          "romaji": "ashi o fumaremashita",
+          "pt": "pisaram no meu pé"
+        },
+        {
+          "jp": "財布を盗まれました",
+          "romaji": "saifu o nusumaremashita",
+          "pt": "roubaram minha carteira"
+        },
+        {
+          "jp": "ほめる",
+          "romaji": "homeru",
+          "pt": "elogiar"
+        },
+        {
+          "jp": "しかる",
+          "romaji": "shikaru",
+          "pt": "dar bronca / repreender"
+        }
+      ]
+    },
+    {
+      "id": "aula-58-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Por que a Passiva é Tão Comum em Notícias e Avisos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, a passiva de adversidade mostra o ponto de vista de quem sofreu o efeito, sem precisar colocar o causador como foco principal. Já em notícias e avisos históricos, diz-se 「このお寺は500年前に建てられました」 (Este templo foi construído há 500 anos) para manter o foco no objeto ou monumento."
+        }
+      ]
+    },
+    {
+      "id": "aula-58-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l58-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "しかる",
+        "promptRomaji": "shikaru",
+        "options": [
+          "roubaram minha carteira",
+          "levei bronca da minha mãe",
+          "dar bronca / repreender",
+          "fui elogiado pelo professor"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! しかる (shikaru) corresponde a \"dar bronca / repreender\".",
+        "feedbackWrong": "Quase! しかる (shikaru) significa \"dar bronca / repreender\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-58-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l58-q2",
+        "question": "Como se escreve em japonês: \"ser feito\"?",
+        "options": [
+          "食べる → 食べられる",
+          "書く → 書かれる",
+          "する → される",
+          "母にしかられました"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"ser feito\" se escreve する → される (sareru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"ser feito\" é する → される (sareru)."
+      }
+    },
+    {
+      "id": "aula-58-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l58-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "食べる → 食べられる",
+        "options": [
+          "shikaru",
+          "korareru",
+          "tsukawareru",
+          "taberareru"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 食べる → 食べられる se lê \"taberareru\" (ser comido).",
+        "feedbackWrong": "Atenção à leitura: 食べる → 食べられる se pronuncia \"taberareru\" (ser comido)."
+      }
+    },
+    {
+      "id": "aula-58-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l58-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "犬にかまれました",
+        "promptRomaji": "inu ni kamaremashita",
+        "options": [
+          "fui mordido por um cachorro",
+          "pisaram no meu pé",
+          "ser feito",
+          "ser visitado"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 犬にかまれました (inu ni kamaremashita) corresponde a \"fui mordido por um cachorro\".",
+        "feedbackWrong": "Quase! 犬にかまれました (inu ni kamaremashita) significa \"fui mordido por um cachorro\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-58-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 58 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "書く → 書かれる",
+          "romaji": "kakareru",
+          "pt": "ser escrito"
+        },
+        {
+          "jp": "使う → 使われる",
+          "romaji": "tsukawareru",
+          "pt": "ser usado"
+        },
+        {
+          "jp": "食べる → 食べられる",
+          "romaji": "taberareru",
+          "pt": "ser comido"
+        },
+        {
+          "jp": "する → される",
+          "romaji": "sareru",
+          "pt": "ser feito"
+        },
+        {
+          "jp": "来る → 来られる",
+          "romaji": "korareru",
+          "pt": "ser visitado"
+        },
+        {
+          "jp": "先生にほめられました",
+          "romaji": "sensei ni homeraremashita",
+          "pt": "fui elogiado pelo professor"
+        },
+        {
+          "jp": "母にしかられました",
+          "romaji": "haha ni shikararemashita",
+          "pt": "levei bronca da minha mãe"
+        },
+        {
+          "jp": "犬にかまれました",
+          "romaji": "inu ni kamaremashita",
+          "pt": "fui mordido por um cachorro"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Regras de Conjugação da Voz Passiva",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Grupo Verbal",
+            "Regra",
+            "Exemplo (Dicionário → Passiva)",
+            "Tradução"
+          ],
+          "rows": [
+            [
+              "Grupo 1 (Godan)",
+              "Troca final u pela coluna a + れる",
+              "書く → 書かれる (kakareru)",
+              "ser escrito"
+            ],
+            [
+              "Grupo 1 (final う)",
+              "Troca う por われる",
+              "使う → 使われる (tsukawareru)",
+              "ser usado"
+            ],
+            [
+              "Grupo 2 (Ichidan)",
+              "Remove る + られる",
+              "食べる → 食べられる (taberareru)",
+              "ser comido"
+            ],
+            [
+              "Grupo 3 (する)",
+              "Irregular",
+              "する → される (sareru)",
+              "ser feito"
+            ],
+            [
+              "Grupo 3 (来る)",
+              "Irregular",
+              "来る → 来られる (korareru)",
+              "ser visitado"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Todo verbo na voz passiva passa a conjugar-se como um verbo do Grupo 2 (〜られます, 〜られました, 〜られない). O agente da ação é marcado por に."
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Frases com Passiva de Adversidade",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "先生にほめられました (sensei ni homeraremashita) = fui elogiado pelo professor",
+            "母にしかられました (haha ni shikararemashita) = levei bronca da minha mãe",
+            "犬にかまれました (inu ni kamaremashita) = fui mordido por um cachorro",
+            "雨に降られました (ame ni furaremashita) = peguei chuva (fui atingido pela chuva)",
+            "足を踏まれました (ashi o fumaremashita) = pisaram no meu pé",
+            "財布を盗まれました (saifu o nusumaremashita) = roubaram minha carteira",
+            "ほめる (homeru) = elogiar",
+            "しかる (shikaru) = dar bronca / repreender"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Por que a Passiva é Tão Comum em Notícias e Avisos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em japonês, a passiva de adversidade mostra o ponto de vista de quem sofreu o efeito, sem precisar colocar o causador como foco principal. Já em notícias e avisos históricos, diz-se 「このお寺は500年前に建てられました」 (Este templo foi construído há 500 anos) para manter o foco no objeto ou monumento."
+        }
+      ]
+    }
+  ]
+}

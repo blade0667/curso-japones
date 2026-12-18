@@ -1,0 +1,379 @@
+{
+  "id": 75,
+  "slug": "aula-75",
+  "moduleId": 11,
+  "moduleTitle": "Keigo e Japonês Profissional (N2)",
+  "jlpt": "N2",
+  "title": "Japonês Corporativo: Reuniões, E-mails e Horenso (報連相)",
+  "summary": "Além do Keigo, trabalhar ou colaborar com equipes japonesas exige conhecer as expressões fixas de e-mail, abertura de reuniões e a cultura do Horenso.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "お疲れ様です",
+      "romaji": "otsukaresama desu",
+      "pt": "Cumprimento padrão entre colegas no trabalho"
+    },
+    {
+      "jp": "お世話になっております",
+      "romaji": "osewa ni natte orimasu",
+      "pt": "Abertura clássica de e-mails e ligações comerciais"
+    },
+    {
+      "jp": "よろしくお願いいたします",
+      "romaji": "yoroshiku onegai itashimasu",
+      "pt": "Encerramento formal de e-mails e pedidos"
+    },
+    {
+      "jp": "申し訳ございません",
+      "romaji": "moushiwake gozaimasen",
+      "pt": "Pedido formal de desculpas em negócios"
+    },
+    {
+      "jp": "承知いたしました",
+      "romaji": "shouchi itashimashita",
+      "pt": "Confirmação formal (\"entendido, providenciarei\")"
+    },
+    {
+      "jp": "ご確認のほどよろしくお願いいたします",
+      "romaji": "gokakunin no hodo yoroshiku onegai itashimasu",
+      "pt": "Pedido educado para que o destinatário confira um anexo ou proposta"
+    },
+    {
+      "jp": "報告",
+      "romaji": "houkoku",
+      "pt": "reportar / informar o andamento e o resultado de uma tarefa"
+    },
+    {
+      "jp": "連絡",
+      "romaji": "renraku",
+      "pt": "comunicar fatos relevantes e atualizações sem juízo de valor"
+    },
+    {
+      "jp": "相談",
+      "romaji": "soudan",
+      "pt": "consultar o superior ou equipe antes que um pequeno problema cresça"
+    },
+    {
+      "jp": "議題",
+      "romaji": "gidai",
+      "pt": "pauta de reunião"
+    },
+    {
+      "jp": "締切",
+      "romaji": "shimekiri",
+      "pt": "prazo final / deadline"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-75-s0",
+      "kind": "abertura",
+      "title": "Japonês Corporativo: Reuniões, E-mails e Horenso (報連相)",
+      "lead": "Além do Keigo, trabalhar ou colaborar com equipes japonesas exige conhecer as expressões fixas de e-mail, abertura de reuniões e a cultura do Horenso.",
+      "previewItems": [
+        {
+          "jp": "お疲れ様です",
+          "romaji": "otsukaresama desu",
+          "pt": "Cumprimento padrão entre colegas no trabalho"
+        },
+        {
+          "jp": "お世話になっております",
+          "romaji": "osewa ni natte orimasu",
+          "pt": "Abertura clássica de e-mails e ligações comerciais"
+        },
+        {
+          "jp": "よろしくお願いいたします",
+          "romaji": "yoroshiku onegai itashimasu",
+          "pt": "Encerramento formal de e-mails e pedidos"
+        },
+        {
+          "jp": "申し訳ございません",
+          "romaji": "moushiwake gozaimasen",
+          "pt": "Pedido formal de desculpas em negócios"
+        },
+        {
+          "jp": "承知いたしました",
+          "romaji": "shouchi itashimashita",
+          "pt": "Confirmação formal (\"entendido, providenciarei\")"
+        },
+        {
+          "jp": "ご確認のほどよろしくお願いいたします",
+          "romaji": "gokakunin no hodo yoroshiku onegai itashimasu",
+          "pt": "Pedido educado para que o destinatário confira um anexo ou proposta"
+        }
+      ]
+    },
+    {
+      "id": "aula-75-sec-0",
+      "kind": "tabela",
+      "title": "Expressões Fixas do Ambiente Profissional",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Quando Usar"
+          ],
+          "rows": [
+            [
+              "お疲れ様です",
+              "otsukaresama desu",
+              "Cumprimento padrão entre colegas no trabalho"
+            ],
+            [
+              "お世話になっております",
+              "osewa ni natte orimasu",
+              "Abertura clássica de e-mails e ligações comerciais"
+            ],
+            [
+              "よろしくお願いいたします",
+              "yoroshiku onegai itashimasu",
+              "Encerramento formal de e-mails e pedidos"
+            ],
+            [
+              "申し訳ございません",
+              "moushiwake gozaimasen",
+              "Pedido formal de desculpas em negócios"
+            ],
+            [
+              "承知いたしました",
+              "shouchi itashimashita",
+              "Confirmação formal (\"entendido, providenciarei\")"
+            ],
+            [
+              "ご確認のほどよろしくお願いいたします",
+              "gokakunin no hodo yoroshiku onegai itashimasu",
+              "Pedido educado para que o destinatário confira um anexo ou proposta"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-75-sec-1",
+      "kind": "cultura",
+      "title": "A Cultura do Horenso (報・連・相)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "報告 (houkoku) = reportar / informar o andamento e o resultado de uma tarefa",
+            "連絡 (renraku) = comunicar fatos relevantes e atualizações sem juízo de valor",
+            "相談 (soudan) = consultar o superior ou equipe antes que um pequeno problema cresça",
+            "議題 (gidai) = pauta de reunião",
+            "締切 (shimekiri) = prazo final / deadline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-75-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Por que Más Notícias Vêm Primeiro no Horenso",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nas empresas japonesas, informar rapidamente um atraso ou risco (相談 / 報告) é visto como sinal de maturidade e respeito à equipe — nunca como fraqueza. Esconder um problema até o prazo final é o que realmente quebra a confiança profissional."
+        }
+      ]
+    },
+    {
+      "id": "aula-75-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l75-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "お疲れ様です",
+        "promptRomaji": "otsukaresama desu",
+        "options": [
+          "pauta de reunião",
+          "comunicar fatos relevantes e atualizações sem juízo de valor",
+          "Cumprimento padrão entre colegas no trabalho",
+          "Pedido educado para que o destinatário confira um anexo ou proposta"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! お疲れ様です (otsukaresama desu) corresponde a \"Cumprimento padrão entre colegas no trabalho\".",
+        "feedbackWrong": "Quase! お疲れ様です (otsukaresama desu) significa \"Cumprimento padrão entre colegas no trabalho\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-75-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l75-q2",
+        "question": "Como se escreve em japonês: \"Encerramento formal de e-mails e pedidos\"?",
+        "options": [
+          "お世話になっております",
+          "報告",
+          "ご確認のほどよろしくお願いいたします",
+          "よろしくお願いいたします"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Encerramento formal de e-mails e pedidos\" se escreve よろしくお願いいたします (yoroshiku onegai itashimasu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Encerramento formal de e-mails e pedidos\" é よろしくお願いいたします (yoroshiku onegai itashimasu)."
+      }
+    },
+    {
+      "id": "aula-75-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l75-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "締切",
+        "options": [
+          "shimekiri",
+          "moushiwake gozaimasen",
+          "yoroshiku onegai itashimasu",
+          "otsukaresama desu"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 締切 se lê \"shimekiri\" (prazo final / deadline).",
+        "feedbackWrong": "Atenção à leitura: 締切 se pronuncia \"shimekiri\" (prazo final / deadline)."
+      }
+    },
+    {
+      "id": "aula-75-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l75-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "議題",
+        "promptRomaji": "gidai",
+        "options": [
+          "Pedido formal de desculpas em negócios",
+          "Abertura clássica de e-mails e ligações comerciais",
+          "Encerramento formal de e-mails e pedidos",
+          "pauta de reunião"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 議題 (gidai) corresponde a \"pauta de reunião\".",
+        "feedbackWrong": "Quase! 議題 (gidai) significa \"pauta de reunião\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-75-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 75 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "お疲れ様です",
+          "romaji": "otsukaresama desu",
+          "pt": "Cumprimento padrão entre colegas no trabalho"
+        },
+        {
+          "jp": "お世話になっております",
+          "romaji": "osewa ni natte orimasu",
+          "pt": "Abertura clássica de e-mails e ligações comerciais"
+        },
+        {
+          "jp": "よろしくお願いいたします",
+          "romaji": "yoroshiku onegai itashimasu",
+          "pt": "Encerramento formal de e-mails e pedidos"
+        },
+        {
+          "jp": "申し訳ございません",
+          "romaji": "moushiwake gozaimasen",
+          "pt": "Pedido formal de desculpas em negócios"
+        },
+        {
+          "jp": "承知いたしました",
+          "romaji": "shouchi itashimashita",
+          "pt": "Confirmação formal (\"entendido, providenciarei\")"
+        },
+        {
+          "jp": "ご確認のほどよろしくお願いいたします",
+          "romaji": "gokakunin no hodo yoroshiku onegai itashimasu",
+          "pt": "Pedido educado para que o destinatário confira um anexo ou proposta"
+        },
+        {
+          "jp": "報告",
+          "romaji": "houkoku",
+          "pt": "reportar / informar o andamento e o resultado de uma tarefa"
+        },
+        {
+          "jp": "連絡",
+          "romaji": "renraku",
+          "pt": "comunicar fatos relevantes e atualizações sem juízo de valor"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Expressões Fixas do Ambiente Profissional",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Quando Usar"
+          ],
+          "rows": [
+            [
+              "お疲れ様です",
+              "otsukaresama desu",
+              "Cumprimento padrão entre colegas no trabalho"
+            ],
+            [
+              "お世話になっております",
+              "osewa ni natte orimasu",
+              "Abertura clássica de e-mails e ligações comerciais"
+            ],
+            [
+              "よろしくお願いいたします",
+              "yoroshiku onegai itashimasu",
+              "Encerramento formal de e-mails e pedidos"
+            ],
+            [
+              "申し訳ございません",
+              "moushiwake gozaimasen",
+              "Pedido formal de desculpas em negócios"
+            ],
+            [
+              "承知いたしました",
+              "shouchi itashimashita",
+              "Confirmação formal (\"entendido, providenciarei\")"
+            ],
+            [
+              "ご確認のほどよろしくお願いいたします",
+              "gokakunin no hodo yoroshiku onegai itashimasu",
+              "Pedido educado para que o destinatário confira um anexo ou proposta"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Cultura do Horenso (報・連・相)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "報告 (houkoku) = reportar / informar o andamento e o resultado de uma tarefa",
+            "連絡 (renraku) = comunicar fatos relevantes e atualizações sem juízo de valor",
+            "相談 (soudan) = consultar o superior ou equipe antes que um pequeno problema cresça",
+            "議題 (gidai) = pauta de reunião",
+            "締切 (shimekiri) = prazo final / deadline"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Por que Más Notícias Vêm Primeiro no Horenso",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nas empresas japonesas, informar rapidamente um atraso ou risco (相談 / 報告) é visto como sinal de maturidade e respeito à equipe — nunca como fraqueza. Esconder um problema até o prazo final é o que realmente quebra a confiança profissional."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": 76,
+  "slug": "aula-76",
+  "moduleId": 11,
+  "moduleTitle": "Keigo e Japonês Profissional (N2)",
+  "jlpt": "N2",
+  "title": "Estruturas Formais e Argumentativas do N2 (〜にとって, 〜に対して, 〜によって, 〜にもかかわらず)",
+  "summary": "Para ler artigos, ensaios e apresentar argumentos precisos em japonês avançado, estas quatro locuções relacionais são pilares do JLPT N2.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜にとって",
+      "romaji": "ni totte",
+      "pt": "Para / do ponto de vista de (avaliação subjetiva)"
+    },
+    {
+      "jp": "〜に対して",
+      "romaji": "ni taishite",
+      "pt": "Em relação a / em contraste com / dirigido a"
+    },
+    {
+      "jp": "〜によって",
+      "romaji": "ni yotte",
+      "pt": "Por meio de / devido a / dependendo de"
+    },
+    {
+      "jp": "〜にもかかわらず",
+      "romaji": "ni mo kakawarazu",
+      "pt": "Apesar de / não obstante (registro formal)"
+    },
+    {
+      "jp": "私にとって、日本語の勉強は楽しいです",
+      "romaji": "watashi ni totte, nihongo no benkyou wa tanoshii desu",
+      "pt": "para mim, estudar japonês é prazeroso"
+    },
+    {
+      "jp": "お客様に対して、丁寧な言葉を使います",
+      "romaji": "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
+      "pt": "usamos linguagem educada em relação aos clientes"
+    },
+    {
+      "jp": "文化によって、マナーが違います",
+      "romaji": "bunka ni yotte, manaa ga chigaimasu",
+      "pt": "dependendo da cultura, a etiqueta varia"
+    },
+    {
+      "jp": "この橋は地震によって壊れました",
+      "romaji": "kono hashi wa jishin ni yotte kowaremashita",
+      "pt": "esta ponte foi destruída por um terremoto"
+    },
+    {
+      "jp": "台風にもかかわらず、イベントは開催されました",
+      "romaji": "taifuu ni mo kakawarazu, ibento wa kaisai saremashita",
+      "pt": "apesar do tufão, o evento foi realizado"
+    },
+    {
+      "jp": "開催する",
+      "romaji": "kaisai suru",
+      "pt": "realizar / sediar um evento"
+    },
+    {
+      "jp": "地震",
+      "romaji": "jishin",
+      "pt": "terremoto"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-76-s0",
+      "kind": "abertura",
+      "title": "Estruturas Formais e Argumentativas do N2 (〜にとって, 〜に対して, 〜によって, 〜にもかかわらず)",
+      "lead": "Para ler artigos, ensaios e apresentar argumentos precisos em japonês avançado, estas quatro locuções relacionais são pilares do JLPT N2.",
+      "previewItems": [
+        {
+          "jp": "〜にとって",
+          "romaji": "ni totte",
+          "pt": "Para / do ponto de vista de (avaliação subjetiva)"
+        },
+        {
+          "jp": "〜に対して",
+          "romaji": "ni taishite",
+          "pt": "Em relação a / em contraste com / dirigido a"
+        },
+        {
+          "jp": "〜によって",
+          "romaji": "ni yotte",
+          "pt": "Por meio de / devido a / dependendo de"
+        },
+        {
+          "jp": "〜にもかかわらず",
+          "romaji": "ni mo kakawarazu",
+          "pt": "Apesar de / não obstante (registro formal)"
+        },
+        {
+          "jp": "私にとって、日本語の勉強は楽しいです",
+          "romaji": "watashi ni totte, nihongo no benkyou wa tanoshii desu",
+          "pt": "para mim, estudar japonês é prazeroso"
+        },
+        {
+          "jp": "お客様に対して、丁寧な言葉を使います",
+          "romaji": "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
+          "pt": "usamos linguagem educada em relação aos clientes"
+        }
+      ]
+    },
+    {
+      "id": "aula-76-sec-0",
+      "kind": "tabela",
+      "title": "Tabela de Locuções Formais N2",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "〜にとって",
+              "ni totte",
+              "Para / do ponto de vista de (avaliação subjetiva)"
+            ],
+            [
+              "〜に対して",
+              "ni taishite",
+              "Em relação a / em contraste com / dirigido a"
+            ],
+            [
+              "〜によって",
+              "ni yotte",
+              "Por meio de / devido a / dependendo de"
+            ],
+            [
+              "〜にもかかわらず",
+              "ni mo kakawarazu",
+              "Apesar de / não obstante (registro formal)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-76-sec-1",
+      "kind": "conceito",
+      "title": "Exemplos Argumentativos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "私にとって、日本語の勉強は楽しいです (watashi ni totte, nihongo no benkyou wa tanoshii desu) = para mim, estudar japonês é prazeroso",
+            "お客様に対して、丁寧な言葉を使います (okyakusama ni taishite, teinei na kotoba o tsukaimasu) = usamos linguagem educada em relação aos clientes",
+            "文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) = dependendo da cultura, a etiqueta varia",
+            "この橋は地震によって壊れました (kono hashi wa jishin ni yotte kowaremashita) = esta ponte foi destruída por um terremoto",
+            "台風にもかかわらず、イベントは開催されました (taifuu ni mo kakawarazu, ibento wa kaisai saremashita) = apesar do tufão, o evento foi realizado",
+            "開催する (kaisai suru) = realizar / sediar um evento",
+            "地震 (jishin) = terremoto"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-76-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Escolhendo o Registro Certo na Escrita",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No nível N2, você começa a alternar claramente entre sinônimos do dia a dia e sinônimos formais: のに vira にもかかわらず; から vira そのため; について expande para に関して. Dominar essa troca é o que separa o japonês conversacional do japonês acadêmico e profissional."
+        }
+      ]
+    },
+    {
+      "id": "aula-76-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l76-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "台風にもかかわらず、イベントは開催されました",
+        "promptRomaji": "taifuu ni mo kakawarazu, ibento wa kaisai saremashita",
+        "options": [
+          "Em relação a / em contraste com / dirigido a",
+          "Apesar de / não obstante (registro formal)",
+          "Por meio de / devido a / dependendo de",
+          "apesar do tufão, o evento foi realizado"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 台風にもかかわらず、イベントは開催されました (taifuu ni mo kakawarazu, ibento wa kaisai saremashita) corresponde a \"apesar do tufão, o evento foi realizado\".",
+        "feedbackWrong": "Quase! 台風にもかかわらず、イベントは開催されました (taifuu ni mo kakawarazu, ibento wa kaisai saremashita) significa \"apesar do tufão, o evento foi realizado\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-76-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l76-q2",
+        "question": "Como se escreve em japonês: \"para mim, estudar japonês é prazeroso\"?",
+        "options": [
+          "この橋は地震によって壊れました",
+          "〜にとって",
+          "私にとって、日本語の勉強は楽しいです",
+          "お客様に対して、丁寧な言葉を使います"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"para mim, estudar japonês é prazeroso\" se escreve 私にとって、日本語の勉強は楽しいです (watashi ni totte, nihongo no benkyou wa tanoshii desu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"para mim, estudar japonês é prazeroso\" é 私にとって、日本語の勉強は楽しいです (watashi ni totte, nihongo no benkyou wa tanoshii desu)."
+      }
+    },
+    {
+      "id": "aula-76-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l76-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "お客様に対して、丁寧な言葉を使います",
+        "options": [
+          "kaisai suru",
+          "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
+          "ni mo kakawarazu",
+          "bunka ni yotte, manaa ga chigaimasu"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! お客様に対して、丁寧な言葉を使います se lê \"okyakusama ni taishite, teinei na kotoba o tsukaimasu\" (usamos linguagem educada em relação aos clientes).",
+        "feedbackWrong": "Atenção à leitura: お客様に対して、丁寧な言葉を使います se pronuncia \"okyakusama ni taishite, teinei na kotoba o tsukaimasu\" (usamos linguagem educada em relação aos clientes)."
+      }
+    },
+    {
+      "id": "aula-76-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l76-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "文化によって、マナーが違います",
+        "promptRomaji": "bunka ni yotte, manaa ga chigaimasu",
+        "options": [
+          "Por meio de / devido a / dependendo de",
+          "Para / do ponto de vista de (avaliação subjetiva)",
+          "dependendo da cultura, a etiqueta varia",
+          "para mim, estudar japonês é prazeroso"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) corresponde a \"dependendo da cultura, a etiqueta varia\".",
+        "feedbackWrong": "Quase! 文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) significa \"dependendo da cultura, a etiqueta varia\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-76-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 76 e adicionou 11 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜にとって",
+          "romaji": "ni totte",
+          "pt": "Para / do ponto de vista de (avaliação subjetiva)"
+        },
+        {
+          "jp": "〜に対して",
+          "romaji": "ni taishite",
+          "pt": "Em relação a / em contraste com / dirigido a"
+        },
+        {
+          "jp": "〜によって",
+          "romaji": "ni yotte",
+          "pt": "Por meio de / devido a / dependendo de"
+        },
+        {
+          "jp": "〜にもかかわらず",
+          "romaji": "ni mo kakawarazu",
+          "pt": "Apesar de / não obstante (registro formal)"
+        },
+        {
+          "jp": "私にとって、日本語の勉強は楽しいです",
+          "romaji": "watashi ni totte, nihongo no benkyou wa tanoshii desu",
+          "pt": "para mim, estudar japonês é prazeroso"
+        },
+        {
+          "jp": "お客様に対して、丁寧な言葉を使います",
+          "romaji": "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
+          "pt": "usamos linguagem educada em relação aos clientes"
+        },
+        {
+          "jp": "文化によって、マナーが違います",
+          "romaji": "bunka ni yotte, manaa ga chigaimasu",
+          "pt": "dependendo da cultura, a etiqueta varia"
+        },
+        {
+          "jp": "この橋は地震によって壊れました",
+          "romaji": "kono hashi wa jishin ni yotte kowaremashita",
+          "pt": "esta ponte foi destruída por um terremoto"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Tabela de Locuções Formais N2",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso"
+          ],
+          "rows": [
+            [
+              "〜にとって",
+              "ni totte",
+              "Para / do ponto de vista de (avaliação subjetiva)"
+            ],
+            [
+              "〜に対して",
+              "ni taishite",
+              "Em relação a / em contraste com / dirigido a"
+            ],
+            [
+              "〜によって",
+              "ni yotte",
+              "Por meio de / devido a / dependendo de"
+            ],
+            [
+              "〜にもかかわらず",
+              "ni mo kakawarazu",
+              "Apesar de / não obstante (registro formal)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exemplos Argumentativos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "私にとって、日本語の勉強は楽しいです (watashi ni totte, nihongo no benkyou wa tanoshii desu) = para mim, estudar japonês é prazeroso",
+            "お客様に対して、丁寧な言葉を使います (okyakusama ni taishite, teinei na kotoba o tsukaimasu) = usamos linguagem educada em relação aos clientes",
+            "文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) = dependendo da cultura, a etiqueta varia",
+            "この橋は地震によって壊れました (kono hashi wa jishin ni yotte kowaremashita) = esta ponte foi destruída por um terremoto",
+            "台風にもかかわらず、イベントは開催されました (taifuu ni mo kakawarazu, ibento wa kaisai saremashita) = apesar do tufão, o evento foi realizado",
+            "開催する (kaisai suru) = realizar / sediar um evento",
+            "地震 (jishin) = terremoto"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Escolhendo o Registro Certo na Escrita",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No nível N2, você começa a alternar claramente entre sinônimos do dia a dia e sinônimos formais: のに vira にもかかわらず; から vira そのため; について expande para に関して. Dominar essa troca é o que separa o japonês conversacional do japonês acadêmico e profissional."
+        }
+      ]
+    }
+  ]
+}

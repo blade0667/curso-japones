@@ -3,13 +3,25 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const MANIFEST_PATH = path.join(ROOT, 'content', 'drive-manifest.json');
+const AUTHORED_MANIFEST_PATH = path.join(ROOT, 'content', 'authored-manifest.json');
 const RAW_DIR = path.join(ROOT, 'content', 'raw');
+const AUTHORED_DIR = path.join(ROOT, 'content', 'authored');
 const OUT_DATA_DIR = path.join(ROOT, 'public', 'data');
 const OUT_LESSONS_DIR = path.join(OUT_DATA_DIR, 'lessons');
 
 fs.mkdirSync(OUT_LESSONS_DIR, { recursive: true });
 
-const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+const driveManifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')).map((l) => ({
+  ...l,
+  sourceDir: RAW_DIR,
+}));
+const authoredManifest = fs.existsSync(AUTHORED_MANIFEST_PATH)
+  ? JSON.parse(fs.readFileSync(AUTHORED_MANIFEST_PATH, 'utf8')).map((l) => ({
+      ...l,
+      sourceDir: AUTHORED_DIR,
+    }))
+  : [];
+const manifest = [...driveManifest, ...authoredManifest].sort((a, b) => a.id - b.id);
 
 const MODULE_META = {
   1: { title: 'Sistemas de Escrita e Fonética', jlpt: 'N5' },
@@ -20,6 +32,10 @@ const MODULE_META = {
   6: { title: 'Adjetivos, Desejos e Expressões', jlpt: 'N5' },
   7: { title: 'Kanjis do N5 e Consolidação', jlpt: 'N5' },
   8: { title: 'Formas Verbais Avançadas (N4)', jlpt: 'N4' },
+  9: { title: 'Kanjis do N4 e Imersão Cultural', jlpt: 'N4' },
+  10: { title: 'Intermediário e Conversação Fluida (N3)', jlpt: 'N3' },
+  11: { title: 'Keigo e Japonês Profissional (N2)', jlpt: 'N2' },
+  12: { title: 'Nuances, Provérbios e Fluência Total (N1)', jlpt: 'N1' },
 };
 
 const HAS_JP_RE = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff]/;
@@ -368,7 +384,7 @@ const allVocabPool = [];
 
 for (const entry of manifest) {
   const num = String(entry.id).padStart(2, '0');
-  const rawPath = path.join(RAW_DIR, `aula-${num}.md`);
+  const rawPath = path.join(entry.sourceDir, `aula-${num}.md`);
   if (!fs.existsSync(rawPath)) {
     throw new Error(`Arquivo ausente: ${rawPath}`);
   }
@@ -457,10 +473,11 @@ for (const entry of manifest) {
   });
 }
 
-// Second pass: compile lessons into guided steps, index, flashcards, and kanji-n5
+// Second pass: compile lessons into guided steps, index, flashcards, and kanji
 const lessonsIndex = [];
 const allFlashcards = [];
 const kanjiN5Map = new Map();
+const kanjiN4Map = new Map();
 const modulesMap = new Map();
 
 for (const item of parsedRaw) {
@@ -479,24 +496,27 @@ for (const item of parsedRaw) {
   }
   modulesMap.get(entry.moduleId).lessonIds.push(entry.id);
 
-  // Extract single kanji from Module 7 subheadings AND tables
-  if (entry.moduleId === 7) {
+  // Extract single kanji from Module 7 (N5) and Module 9 (N4)
+  if (entry.moduleId === 7 || entry.moduleId === 9) {
+    const targetMap = entry.moduleId === 7 ? kanjiN5Map : kanjiN4Map;
+    const kanjiJlpt = entry.moduleId === 7 ? 'N5' : 'N4';
     for (const sec of rawSections) {
       let currentKj = null;
       for (const b of sec.blocks) {
         if (b.type === 'subheading' && b.text) {
           const m = b.text.match(/^([\u4e00-\u9fff])\s*\(([^)]+)\)/);
-          if (m && !kanjiN5Map.has(m[1])) {
+          if (m && !targetMap.has(m[1])) {
             currentKj = {
               char: m[1],
               meaning: m[2].trim(),
               readings: '',
               examples: '',
               lessonId: entry.id,
+              jlpt: kanjiJlpt,
             };
-            kanjiN5Map.set(m[1], currentKj);
+            targetMap.set(m[1], currentKj);
           } else if (m) {
-            currentKj = kanjiN5Map.get(m[1]);
+            currentKj = targetMap.get(m[1]);
           } else {
             currentKj = null;
           }
@@ -522,13 +542,15 @@ for (const item of parsedRaw) {
           for (const row of b.rows) {
             const c0 = (row[0] || '').trim();
             const kanjiMatch = c0.match(/[\u4e00-\u9fff]/);
-            if (kanjiMatch && c0.length <= 4 && !kanjiN5Map.has(kanjiMatch[0])) {
-              kanjiN5Map.set(kanjiMatch[0], {
+            const maxLen = entry.moduleId === 9 ? 1 : 4;
+            if (kanjiMatch && c0.length <= maxLen && !targetMap.has(kanjiMatch[0])) {
+              targetMap.set(kanjiMatch[0], {
                 char: kanjiMatch[0],
                 meaning: row[1] || '',
                 readings: row[2] || '',
                 examples: row[3] || row[2] || '',
                 lessonId: entry.id,
+                jlpt: kanjiJlpt,
               });
             }
           }
@@ -717,6 +739,11 @@ fs.writeFileSync(
   JSON.stringify(Array.from(kanjiN5Map.values()), null, 2),
   'utf8'
 );
+fs.writeFileSync(
+  path.join(OUT_DATA_DIR, 'kanji-n4.json'),
+  JSON.stringify(Array.from(kanjiN4Map.values()), null, 2),
+  'utf8'
+);
 
 const minQuizzes = Math.min(...lessonsIndex.map((l) => l.quizCount));
 console.log(`Compilação concluída!`);
@@ -724,3 +751,4 @@ console.log(`- Aulas: ${lessonsIndex.length} (mín. ${minQuizzes} quizzes por au
 console.log(`- Módulos: ${courseIndex.modules.length}`);
 console.log(`- Flashcards extraídos: ${allFlashcards.length}`);
 console.log(`- Kanjis N5 extraídos: ${kanjiN5Map.size}`);
+console.log(`- Kanjis N4 extraídos: ${kanjiN4Map.size}`);

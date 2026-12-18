@@ -1,0 +1,386 @@
+{
+  "id": 64,
+  "slug": "aula-64",
+  "moduleId": 9,
+  "moduleTitle": "Kanjis do N4 e Imersão Cultural",
+  "jlpt": "N4",
+  "title": "Etiqueta de Ryokan (旅館), Onsen (温泉) e Revisão Geral N4",
+  "summary": "Encerramos o nível N4 unindo revisão gramatical e um guia real de hospedagem tradicional japonesa: como se portar em um ryokan (hospedaria tradicional) e em um onsen (banho termal…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "旅館",
+      "romaji": "ryokan",
+      "pt": "Hospedaria tradicional japonesa com tatame e futon"
+    },
+    {
+      "jp": "浴衣",
+      "romaji": "yukata",
+      "pt": "Quimono leve de algodão usado dentro do ryokan"
+    },
+    {
+      "jp": "露天風呂",
+      "romaji": "rotenburo",
+      "pt": "Banho termal ao ar livre"
+    },
+    {
+      "jp": "懐石料理",
+      "romaji": "kaiseki ryouri",
+      "pt": "Jantar tradicional em vários pratos sazonais"
+    },
+    {
+      "jp": "布団",
+      "romaji": "futon",
+      "pt": "Colchão e edredom estendidos sobre o tatame"
+    },
+    {
+      "jp": "脱衣所",
+      "romaji": "datsuijo",
+      "pt": "Vestiário antes de entrar na água termal"
+    },
+    {
+      "jp": "Forma Te e encadeamento",
+      "romaji": "て形",
+      "pt": "ligar ações, pedidos (〜てください), permissões (〜てもいいですか) e proibições (〜てはいけません)"
+    },
+    {
+      "jp": "Forma Nai e obrigações",
+      "romaji": "ない形",
+      "pt": "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)"
+    },
+    {
+      "jp": "Forma Dicionário e Potencial",
+      "romaji": "辞書形 / 可能形",
+      "pt": "habilidades (〜ことができます e 〜られます)"
+    },
+    {
+      "jp": "Forma Ta e experiências",
+      "romaji": "た形",
+      "pt": "passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)"
+    },
+    {
+      "jp": "Dar e receber favores",
+      "romaji": "てあげる / てくれる / てもらう",
+      "pt": "direcionalidade da gentileza no idioma"
+    },
+    {
+      "jp": "Passiva e Causativa",
+      "romaji": "られる / させる",
+      "pt": "impacto sofrido, permissão e delegação"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-64-s0",
+      "kind": "abertura",
+      "title": "Etiqueta de Ryokan (旅館), Onsen (温泉) e Revisão Geral N4",
+      "lead": "Encerramos o nível N4 unindo revisão gramatical e um guia real de hospedagem tradicional japonesa: como se portar em um ryokan (hospedaria tradicional) e em um onsen (banho termal).",
+      "previewItems": [
+        {
+          "jp": "旅館",
+          "romaji": "ryokan",
+          "pt": "Hospedaria tradicional japonesa com tatame e futon"
+        },
+        {
+          "jp": "浴衣",
+          "romaji": "yukata",
+          "pt": "Quimono leve de algodão usado dentro do ryokan"
+        },
+        {
+          "jp": "露天風呂",
+          "romaji": "rotenburo",
+          "pt": "Banho termal ao ar livre"
+        },
+        {
+          "jp": "懐石料理",
+          "romaji": "kaiseki ryouri",
+          "pt": "Jantar tradicional em vários pratos sazonais"
+        },
+        {
+          "jp": "布団",
+          "romaji": "futon",
+          "pt": "Colchão e edredom estendidos sobre o tatame"
+        },
+        {
+          "jp": "脱衣所",
+          "romaji": "datsuijo",
+          "pt": "Vestiário antes de entrar na água termal"
+        }
+      ]
+    },
+    {
+      "id": "aula-64-sec-0",
+      "kind": "tabela",
+      "title": "Vocabulário Essencial de Ryokan e Onsen",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado / Uso"
+          ],
+          "rows": [
+            [
+              "旅館",
+              "ryokan",
+              "Hospedaria tradicional japonesa com tatame e futon"
+            ],
+            [
+              "浴衣",
+              "yukata",
+              "Quimono leve de algodão usado dentro do ryokan"
+            ],
+            [
+              "露天風呂",
+              "rotenburo",
+              "Banho termal ao ar livre"
+            ],
+            [
+              "懐石料理",
+              "kaiseki ryouri",
+              "Jantar tradicional em vários pratos sazonais"
+            ],
+            [
+              "布団",
+              "futon",
+              "Colchão e edredom estendidos sobre o tatame"
+            ],
+            [
+              "脱衣所",
+              "datsuijo",
+              "Vestiário antes de entrar na água termal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-64-sec-1",
+      "kind": "conceito",
+      "title": "Revisão Rápida das Regras de Ouro do N4",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Forma Te e encadeamento (て形) = ligar ações, pedidos (〜てください), permissões (〜てもいいですか) e proibições (〜てはいけません)",
+            "Forma Nai e obrigações (ない形) = pedidos negativos (〜ないでください) e obrigação (〜なければなりません)",
+            "Forma Dicionário e Potencial (辞書形 / 可能形) = habilidades (〜ことができます e 〜られます)",
+            "Forma Ta e experiências (た形) = passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)",
+            "Dar e receber favores (てあげる / てくれる / てもらう) = direcionalidade da gentileza no idioma",
+            "Passiva e Causativa (られる / させる) = impacto sofrido, permissão e delegação"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-64-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Vestindo o Yukata do Jeito Certo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regra fundamental ao vestir um yukata ou quimono: cruze sempre o lado esquerdo por cima do lado direito (visto por você). Cruzar o lado direito por cima do esquerdo é reservado exclusivamente para rituais fúnebres no Japão. Nos banhos termais, lave bem o corpo antes de entrar na água, não mergulhe a toalha pequena (tenugui) e mantenha a voz baixa para preservar a atmosfera de descanso."
+        }
+      ]
+    },
+    {
+      "id": "aula-64-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l64-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "懐石料理",
+        "promptRomaji": "kaiseki ryouri",
+        "options": [
+          "Colchão e edredom estendidos sobre o tatame",
+          "Hospedaria tradicional japonesa com tatame e futon",
+          "habilidades (〜ことができます e 〜られます)",
+          "Jantar tradicional em vários pratos sazonais"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 懐石料理 (kaiseki ryouri) corresponde a \"Jantar tradicional em vários pratos sazonais\".",
+        "feedbackWrong": "Quase! 懐石料理 (kaiseki ryouri) significa \"Jantar tradicional em vários pratos sazonais\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-64-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l64-q2",
+        "question": "Como se escreve em japonês: \"Hospedaria tradicional japonesa com tatame e futon\"?",
+        "options": [
+          "脱衣所",
+          "布団",
+          "旅館",
+          "Forma Dicionário e Potencial"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Hospedaria tradicional japonesa com tatame e futon\" se escreve 旅館 (ryokan).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Hospedaria tradicional japonesa com tatame e futon\" é 旅館 (ryokan)."
+      }
+    },
+    {
+      "id": "aula-64-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l64-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "浴衣",
+        "options": [
+          "datsuijo",
+          "rotenburo",
+          "yukata",
+          "futon"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 浴衣 se lê \"yukata\" (Quimono leve de algodão usado dentro do ryokan).",
+        "feedbackWrong": "Atenção à leitura: 浴衣 se pronuncia \"yukata\" (Quimono leve de algodão usado dentro do ryokan)."
+      }
+    },
+    {
+      "id": "aula-64-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l64-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "Forma Ta e experiências",
+        "promptRomaji": "た形",
+        "options": [
+          "passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)",
+          "Banho termal ao ar livre",
+          "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)",
+          "Hospedaria tradicional japonesa com tatame e futon"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! Forma Ta e experiências (た形) corresponde a \"passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)\".",
+        "feedbackWrong": "Quase! Forma Ta e experiências (た形) significa \"passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-64-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 64 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "旅館",
+          "romaji": "ryokan",
+          "pt": "Hospedaria tradicional japonesa com tatame e futon"
+        },
+        {
+          "jp": "浴衣",
+          "romaji": "yukata",
+          "pt": "Quimono leve de algodão usado dentro do ryokan"
+        },
+        {
+          "jp": "露天風呂",
+          "romaji": "rotenburo",
+          "pt": "Banho termal ao ar livre"
+        },
+        {
+          "jp": "懐石料理",
+          "romaji": "kaiseki ryouri",
+          "pt": "Jantar tradicional em vários pratos sazonais"
+        },
+        {
+          "jp": "布団",
+          "romaji": "futon",
+          "pt": "Colchão e edredom estendidos sobre o tatame"
+        },
+        {
+          "jp": "脱衣所",
+          "romaji": "datsuijo",
+          "pt": "Vestiário antes de entrar na água termal"
+        },
+        {
+          "jp": "Forma Te e encadeamento",
+          "romaji": "て形",
+          "pt": "ligar ações, pedidos (〜てください), permissões (〜てもいいですか) e proibições (〜てはいけません)"
+        },
+        {
+          "jp": "Forma Nai e obrigações",
+          "romaji": "ない形",
+          "pt": "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Vocabulário Essencial de Ryokan e Onsen",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado / Uso"
+          ],
+          "rows": [
+            [
+              "旅館",
+              "ryokan",
+              "Hospedaria tradicional japonesa com tatame e futon"
+            ],
+            [
+              "浴衣",
+              "yukata",
+              "Quimono leve de algodão usado dentro do ryokan"
+            ],
+            [
+              "露天風呂",
+              "rotenburo",
+              "Banho termal ao ar livre"
+            ],
+            [
+              "懐石料理",
+              "kaiseki ryouri",
+              "Jantar tradicional em vários pratos sazonais"
+            ],
+            [
+              "布団",
+              "futon",
+              "Colchão e edredom estendidos sobre o tatame"
+            ],
+            [
+              "脱衣所",
+              "datsuijo",
+              "Vestiário antes de entrar na água termal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Revisão Rápida das Regras de Ouro do N4",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Forma Te e encadeamento (て形) = ligar ações, pedidos (〜てください), permissões (〜てもいいですか) e proibições (〜てはいけません)",
+            "Forma Nai e obrigações (ない形) = pedidos negativos (〜ないでください) e obrigação (〜なければなりません)",
+            "Forma Dicionário e Potencial (辞書形 / 可能形) = habilidades (〜ことができます e 〜られます)",
+            "Forma Ta e experiências (た形) = passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)",
+            "Dar e receber favores (てあげる / てくれる / てもらう) = direcionalidade da gentileza no idioma",
+            "Passiva e Causativa (られる / させる) = impacto sofrido, permissão e delegação"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Vestindo o Yukata do Jeito Certo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regra fundamental ao vestir um yukata ou quimono: cruze sempre o lado esquerdo por cima do lado direito (visto por você). Cruzar o lado direito por cima do esquerdo é reservado exclusivamente para rituais fúnebres no Japão. Nos banhos termais, lave bem o corpo antes de entrar na água, não mergulhe a toalha pequena (tenugui) e mantenha a voz baixa para preservar a atmosfera de descanso."
+        }
+      ]
+    }
+  ]
+}

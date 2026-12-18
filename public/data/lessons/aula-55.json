@@ -1,0 +1,495 @@
+{
+  "id": 55,
+  "slug": "aula-55",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Conectores Temporais (〜前に, 〜あとで e 〜とき)",
+  "summary": "Dominar a ordem exata dos acontecimentos torna sua narrativa natural em qualquer conversa. Hoje você aprende as três estruturas temporais centrais do JLPT N4: antes de, depois de…",
+  "estimatedMinutes": 14,
+  "vocab": [
+    {
+      "jp": "〜前に",
+      "romaji": "mae ni",
+      "pt": "Antes de fazer algo"
+    },
+    {
+      "jp": "〜あとで",
+      "romaji": "ato de",
+      "pt": "Depois de fazer algo"
+    },
+    {
+      "jp": "〜とき",
+      "romaji": "toki",
+      "pt": "Quando / na hora em que"
+    },
+    {
+      "jp": "日本へ行くとき、お土産を買います",
+      "romaji": "Nihon e iku toki, omiyage o kaimasu",
+      "pt": "Quando for para o Japão (antes de chegar), compro lembranças."
+    },
+    {
+      "jp": "日本へ行ったとき、お土産を買いました",
+      "romaji": "Nihon e itta toki, omiyage o kaimashita",
+      "pt": "Quando fui ao Japão (já estando lá), comprei lembranças."
+    },
+    {
+      "jp": "寝る前に、歯を磨きます",
+      "romaji": "Neru mae ni, ha o migakimasu",
+      "pt": "Antes de dormir, escovo os dentes."
+    },
+    {
+      "jp": "ご飯を食べたあとで、散歩します",
+      "romaji": "Gohan o tabeta ato de, sanpo shimasu",
+      "pt": "Depois de comer, faço uma caminhada."
+    },
+    {
+      "jp": "食事の前に、手を洗います",
+      "romaji": "Shokuji no mae ni, te o araimasu",
+      "pt": "Antes da refeição, lavo as mãos."
+    },
+    {
+      "jp": "授業のあとで、図書館へ行きます",
+      "romaji": "Jugyou no ato de, toshokan e ikimasu",
+      "pt": "Depois da aula, vou à biblioteca."
+    },
+    {
+      "jp": "歯を磨く",
+      "romaji": "ha o migaku",
+      "pt": "escovar os dentes"
+    },
+    {
+      "jp": "手を洗う",
+      "romaji": "te o arau",
+      "pt": "lavar as mãos"
+    },
+    {
+      "jp": "散歩する",
+      "romaji": "sanpo suru",
+      "pt": "caminhar / dar um passeio"
+    },
+    {
+      "jp": "授業",
+      "romaji": "jugyou",
+      "pt": "aula"
+    },
+    {
+      "jp": "図書館",
+      "romaji": "toshokan",
+      "pt": "biblioteca"
+    },
+    {
+      "jp": "食事",
+      "romaji": "shokuji",
+      "pt": "refeição"
+    },
+    {
+      "jp": "映画を見る前に、何か食べませんか。",
+      "romaji": "Eiga o miru mae ni, nanika tabemasen ka.",
+      "pt": "Antes de assistir ao filme, não quer comer alguma coisa?"
+    },
+    {
+      "jp": "いいですね。映画のあとで、カフェへ行きましょう。",
+      "romaji": "Ii desu ne. Eiga no ato de, kafe e ikimashou.",
+      "pt": "Ótima ideia. Depois do filme, vamos a um café."
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-55-s0",
+      "kind": "abertura",
+      "title": "Conectores Temporais (〜前に, 〜あとで e 〜とき)",
+      "lead": "Dominar a ordem exata dos acontecimentos torna sua narrativa natural em qualquer conversa. Hoje você aprende as três estruturas temporais centrais do JLPT N4: antes de, depois de e quando.",
+      "previewItems": [
+        {
+          "jp": "〜前に",
+          "romaji": "mae ni",
+          "pt": "Antes de fazer algo"
+        },
+        {
+          "jp": "〜あとで",
+          "romaji": "ato de",
+          "pt": "Depois de fazer algo"
+        },
+        {
+          "jp": "〜とき",
+          "romaji": "toki",
+          "pt": "Quando / na hora em que"
+        },
+        {
+          "jp": "日本へ行くとき、お土産を買います",
+          "romaji": "Nihon e iku toki, omiyage o kaimasu",
+          "pt": "Quando for para o Japão (antes de chegar), compro lembranças."
+        },
+        {
+          "jp": "日本へ行ったとき、お土産を買いました",
+          "romaji": "Nihon e itta toki, omiyage o kaimashita",
+          "pt": "Quando fui ao Japão (já estando lá), comprei lembranças."
+        },
+        {
+          "jp": "寝る前に、歯を磨きます",
+          "romaji": "Neru mae ni, ha o migakimasu",
+          "pt": "Antes de dormir, escovo os dentes."
+        }
+      ]
+    },
+    {
+      "id": "aula-55-sec-0",
+      "kind": "tabela",
+      "title": "Comparando as Três Estruturas Temporais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Forma de Ligação"
+          ],
+          "rows": [
+            [
+              "〜前に",
+              "mae ni",
+              "Antes de fazer algo",
+              "Verbo na Forma Dicionário ou Substantivo + の + 前に"
+            ],
+            [
+              "〜あとで",
+              "ato de",
+              "Depois de fazer algo",
+              "Verbo na Forma Ta ou Substantivo + の + あとで"
+            ],
+            [
+              "〜とき",
+              "toki",
+              "Quando / na hora em que",
+              "Dicionário (antes da ação) ou Forma Ta (após a ação), Adjetivo ou Substantivo + の"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção ao tempo verbal: em 〜前に, o verbo que precede 前に fica sempre na Forma Dicionário, mesmo que a frase principal esteja no passado. Já em 〜あとで, o verbo que precede あとで fica sempre na Forma Ta."
+        }
+      ]
+    },
+    {
+      "id": "aula-55-sec-1",
+      "kind": "conceito",
+      "title": "A Diferença Sutil em 〜とき (Dicionário vs. Forma Ta)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "日本へ行くとき、お土産を買います (Nihon e iku toki, omiyage o kaimasu) = Quando for para o Japão (antes de chegar), compro lembranças.",
+            "日本へ行ったとき、お土産を買いました (Nihon e itta toki, omiyage o kaimashita) = Quando fui ao Japão (já estando lá), comprei lembranças.",
+            "寝る前に、歯を磨きます (Neru mae ni, ha o migakimasu) = Antes de dormir, escovo os dentes.",
+            "ご飯を食べたあとで、散歩します (Gohan o tabeta ato de, sanpo shimasu) = Depois de comer, faço uma caminhada.",
+            "食事の前に、手を洗います (Shokuji no mae ni, te o araimasu) = Antes da refeição, lavo as mãos.",
+            "授業のあとで、図書館へ行きます (Jugyou no ato de, toshokan e ikimasu) = Depois da aula, vou à biblioteca."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-55-sec-2",
+      "kind": "vocabulario",
+      "title": "Vocabulário Prático e Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "歯を磨く (ha o migaku) = escovar os dentes",
+            "手を洗う (te o arau) = lavar as mãos",
+            "散歩する (sanpo suru) = caminhar / dar um passeio",
+            "授業 (jugyou) = aula",
+            "図書館 (toshokan) = biblioteca",
+            "食事 (shokuji) = refeição"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real"
+        },
+        {
+          "type": "list",
+          "items": [
+            "映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) = Antes de assistir ao filme, não quer comer alguma coisa?",
+            "いいですね。映画のあとで、カフェへ行きましょう。 (Ii desu ne. Eiga no ato de, kafe e ikimashou.) = Ótima ideia. Depois do filme, vamos a um café."
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "歯を磨く",
+          "romaji": "ha o migaku",
+          "pt": "escovar os dentes"
+        },
+        {
+          "jp": "手を洗う",
+          "romaji": "te o arau",
+          "pt": "lavar as mãos"
+        },
+        {
+          "jp": "散歩する",
+          "romaji": "sanpo suru",
+          "pt": "caminhar / dar um passeio"
+        },
+        {
+          "jp": "授業",
+          "romaji": "jugyou",
+          "pt": "aula"
+        },
+        {
+          "jp": "図書館",
+          "romaji": "toshokan",
+          "pt": "biblioteca"
+        },
+        {
+          "jp": "食事",
+          "romaji": "shokuji",
+          "pt": "refeição"
+        },
+        {
+          "jp": "映画を見る前に、何か食べませんか。",
+          "romaji": "Eiga o miru mae ni, nanika tabemasen ka.",
+          "pt": "Antes de assistir ao filme, não quer comer alguma coisa?"
+        },
+        {
+          "jp": "いいですね。映画のあとで、カフェへ行きましょう。",
+          "romaji": "Ii desu ne. Eiga no ato de, kafe e ikimashou.",
+          "pt": "Ótima ideia. Depois do filme, vamos a um café."
+        }
+      ]
+    },
+    {
+      "id": "aula-55-sec-3",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Saudação de Despedida e a Hora Certa no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No cotidiano japonês, expressões temporais reforçam o cuidado com o outro: ao sair de uma loja ou restaurante, ouvir 「お帰りの前に、忘れ物はありませんか」(Antes de ir embora, não esqueceu nada?) é habitual. Da mesma forma, em reuniões ou visitas, confirmar o horário antes e depois de cada etapa evita mal-entendidos e transmite confiabilidade."
+        }
+      ]
+    },
+    {
+      "id": "aula-55-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l55-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜とき",
+        "promptRomaji": "toki",
+        "options": [
+          "Quando / na hora em que",
+          "Antes de fazer algo",
+          "caminhar / dar um passeio",
+          "Antes de dormir, escovo os dentes."
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜とき (toki) corresponde a \"Quando / na hora em que\".",
+        "feedbackWrong": "Quase! 〜とき (toki) significa \"Quando / na hora em que\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-55-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l55-q2",
+        "question": "Como se escreve em japonês: \"refeição\"?",
+        "options": [
+          "手を洗う",
+          "〜あとで",
+          "映画を見る前に、何か食べませんか。",
+          "食事"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"refeição\" se escreve 食事 (shokuji).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"refeição\" é 食事 (shokuji)."
+      }
+    },
+    {
+      "id": "aula-55-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l55-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜前に",
+        "options": [
+          "Nihon e iku toki, omiyage o kaimasu",
+          "Neru mae ni, ha o migakimasu",
+          "mae ni",
+          "Eiga o miru mae ni, nanika tabemasen ka."
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 〜前に se lê \"mae ni\" (Antes de fazer algo).",
+        "feedbackWrong": "Atenção à leitura: 〜前に se pronuncia \"mae ni\" (Antes de fazer algo)."
+      }
+    },
+    {
+      "id": "aula-55-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l55-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "映画を見る前に、何か食べませんか。",
+        "promptRomaji": "Eiga o miru mae ni, nanika tabemasen ka.",
+        "options": [
+          "Antes de fazer algo",
+          "Quando for para o Japão (antes de chegar), compro lembranças.",
+          "refeição",
+          "Antes de assistir ao filme, não quer comer alguma coisa?"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) corresponde a \"Antes de assistir ao filme, não quer comer alguma coisa?\".",
+        "feedbackWrong": "Quase! 映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) significa \"Antes de assistir ao filme, não quer comer alguma coisa?\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-55-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 55 e adicionou 17 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜前に",
+          "romaji": "mae ni",
+          "pt": "Antes de fazer algo"
+        },
+        {
+          "jp": "〜あとで",
+          "romaji": "ato de",
+          "pt": "Depois de fazer algo"
+        },
+        {
+          "jp": "〜とき",
+          "romaji": "toki",
+          "pt": "Quando / na hora em que"
+        },
+        {
+          "jp": "日本へ行くとき、お土産を買います",
+          "romaji": "Nihon e iku toki, omiyage o kaimasu",
+          "pt": "Quando for para o Japão (antes de chegar), compro lembranças."
+        },
+        {
+          "jp": "日本へ行ったとき、お土産を買いました",
+          "romaji": "Nihon e itta toki, omiyage o kaimashita",
+          "pt": "Quando fui ao Japão (já estando lá), comprei lembranças."
+        },
+        {
+          "jp": "寝る前に、歯を磨きます",
+          "romaji": "Neru mae ni, ha o migakimasu",
+          "pt": "Antes de dormir, escovo os dentes."
+        },
+        {
+          "jp": "ご飯を食べたあとで、散歩します",
+          "romaji": "Gohan o tabeta ato de, sanpo shimasu",
+          "pt": "Depois de comer, faço uma caminhada."
+        },
+        {
+          "jp": "食事の前に、手を洗います",
+          "romaji": "Shokuji no mae ni, te o araimasu",
+          "pt": "Antes da refeição, lavo as mãos."
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Comparando as Três Estruturas Temporais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Tradução e Uso",
+            "Forma de Ligação"
+          ],
+          "rows": [
+            [
+              "〜前に",
+              "mae ni",
+              "Antes de fazer algo",
+              "Verbo na Forma Dicionário ou Substantivo + の + 前に"
+            ],
+            [
+              "〜あとで",
+              "ato de",
+              "Depois de fazer algo",
+              "Verbo na Forma Ta ou Substantivo + の + あとで"
+            ],
+            [
+              "〜とき",
+              "toki",
+              "Quando / na hora em que",
+              "Dicionário (antes da ação) ou Forma Ta (após a ação), Adjetivo ou Substantivo + の"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Atenção ao tempo verbal: em 〜前に, o verbo que precede 前に fica sempre na Forma Dicionário, mesmo que a frase principal esteja no passado. Já em 〜あとで, o verbo que precede あとで fica sempre na Forma Ta."
+        }
+      ]
+    },
+    {
+      "title": "A Diferença Sutil em 〜とき (Dicionário vs. Forma Ta)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "日本へ行くとき、お土産を買います (Nihon e iku toki, omiyage o kaimasu) = Quando for para o Japão (antes de chegar), compro lembranças.",
+            "日本へ行ったとき、お土産を買いました (Nihon e itta toki, omiyage o kaimashita) = Quando fui ao Japão (já estando lá), comprei lembranças.",
+            "寝る前に、歯を磨きます (Neru mae ni, ha o migakimasu) = Antes de dormir, escovo os dentes.",
+            "ご飯を食べたあとで、散歩します (Gohan o tabeta ato de, sanpo shimasu) = Depois de comer, faço uma caminhada.",
+            "食事の前に、手を洗います (Shokuji no mae ni, te o araimasu) = Antes da refeição, lavo as mãos.",
+            "授業のあとで、図書館へ行きます (Jugyou no ato de, toshokan e ikimasu) = Depois da aula, vou à biblioteca."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Prático e Diálogo",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "歯を磨く (ha o migaku) = escovar os dentes",
+            "手を洗う (te o arau) = lavar as mãos",
+            "散歩する (sanpo suru) = caminhar / dar um passeio",
+            "授業 (jugyou) = aula",
+            "図書館 (toshokan) = biblioteca",
+            "食事 (shokuji) = refeição"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Diálogo Real"
+        },
+        {
+          "type": "list",
+          "items": [
+            "映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) = Antes de assistir ao filme, não quer comer alguma coisa?",
+            "いいですね。映画のあとで、カフェへ行きましょう。 (Ii desu ne. Eiga no ato de, kafe e ikimashou.) = Ótima ideia. Depois do filme, vamos a um café."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Saudação de Despedida e a Hora Certa no Japão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No cotidiano japonês, expressões temporais reforçam o cuidado com o outro: ao sair de uma loja ou restaurante, ouvir 「お帰りの前に、忘れ物はありませんか」(Antes de ir embora, não esqueceu nada?) é habitual. Da mesma forma, em reuniões ou visitas, confirmar o horário antes e depois de cada etapa evita mal-entendidos e transmite confiabilidade."
+        }
+      ]
+    }
+  ]
+}

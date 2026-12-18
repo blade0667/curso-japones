@@ -1,0 +1,395 @@
+{
+  "id": 74,
+  "slug": "aula-74",
+  "moduleId": 11,
+  "moduleTitle": "Keigo e Japonês Profissional (N2)",
+  "jlpt": "N2",
+  "title": "Verbos Especiais de Sonkeigo e Kenjougo (いらっしゃる, おっしゃる, まいる, いたす, いただく)",
+  "summary": "No Keigo do dia a dia profissional, alguns verbos fundamentais não seguem a regra regular — eles têm formas totalmente próprias que você precisa reconhecer instantaneamente.",
+  "estimatedMinutes": 11,
+  "vocab": [
+    {
+      "jp": "行く / 来る / いる",
+      "pt": "ir / vir / estar"
+    },
+    {
+      "jp": "言う",
+      "pt": "dizer / chamar-se"
+    },
+    {
+      "jp": "する",
+      "pt": "fazer"
+    },
+    {
+      "jp": "食べる / 飲む",
+      "pt": "comer / beber"
+    },
+    {
+      "jp": "見る",
+      "pt": "ver / olhar"
+    },
+    {
+      "jp": "知っている",
+      "pt": "saber / conhecer"
+    },
+    {
+      "jp": "いらっしゃいませ",
+      "romaji": "irasshaimase",
+      "pt": "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+    },
+    {
+      "jp": "山本と申します",
+      "romaji": "Yamamoto to moushimasu",
+      "pt": "chamo-me Yamamoto (humilde)"
+    },
+    {
+      "jp": "少々お待ちくださいませ",
+      "romaji": "shoushou omachi kudasaimase",
+      "pt": "por favor, aguarde um instante"
+    },
+    {
+      "jp": "かしこまりました",
+      "romaji": "kashikomarimashita",
+      "pt": "perfeitamente, compreendido (Keigo formal de \"entendido\")"
+    },
+    {
+      "jp": "どうぞお召し上がりください",
+      "romaji": "douzo omeshiagari kudasai",
+      "pt": "por favor, sirva-se"
+    },
+    {
+      "jp": "資料を拝見しました",
+      "romaji": "shiryou o haiken shimashita",
+      "pt": "li/examinei o material com respeito"
+    }
+  ],
+  "quizCount": 3,
+  "steps": [
+    {
+      "id": "aula-74-s0",
+      "kind": "abertura",
+      "title": "Verbos Especiais de Sonkeigo e Kenjougo (いらっしゃる, おっしゃる, まいる, いたす, いただく)",
+      "lead": "No Keigo do dia a dia profissional, alguns verbos fundamentais não seguem a regra regular — eles têm formas totalmente próprias que você precisa reconhecer instantaneamente.",
+      "previewItems": [
+        {
+          "jp": "行く / 来る / いる",
+          "pt": "ir / vir / estar"
+        },
+        {
+          "jp": "言う",
+          "pt": "dizer / chamar-se"
+        },
+        {
+          "jp": "する",
+          "pt": "fazer"
+        },
+        {
+          "jp": "食べる / 飲む",
+          "pt": "comer / beber"
+        },
+        {
+          "jp": "見る",
+          "pt": "ver / olhar"
+        },
+        {
+          "jp": "知っている",
+          "pt": "saber / conhecer"
+        }
+      ]
+    },
+    {
+      "id": "aula-74-sec-0",
+      "kind": "tabela",
+      "title": "Tabela de Verbos Especiais do Keigo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo Neutro",
+            "Sonkeigo (Ação do Outro)",
+            "Kenjougo (Minha Ação)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "行く / 来る / いる",
+              "いらっしゃる (irassharu)",
+              "参る / おる (mairu / oru)",
+              "ir / vir / estar"
+            ],
+            [
+              "言う",
+              "おっしゃる (ossharu)",
+              "申す (mousu)",
+              "dizer / chamar-se"
+            ],
+            [
+              "する",
+              "なさる (nasaru)",
+              "いたす (itasu)",
+              "fazer"
+            ],
+            [
+              "食べる / 飲む",
+              "召し上がる (meshiagaru)",
+              "いただく (itadaku)",
+              "comer / beber"
+            ],
+            [
+              "見る",
+              "ご覧になる (goran ni naru)",
+              "拝見する (haiken suru)",
+              "ver / olhar"
+            ],
+            [
+              "知っている",
+              "ご存じだ (gozonji da)",
+              "存じる (zonjiru)",
+              "saber / conhecer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-74-sec-1",
+      "kind": "vocabulario",
+      "title": "Frases Reais de Atendimento e Negócios",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いらっしゃいませ (irasshaimase) = seja muito bem-vindo (literalmente \"que honra que o senhor veio\")",
+            "山本と申します (Yamamoto to moushimasu) = chamo-me Yamamoto (humilde)",
+            "少々お待ちくださいませ (shoushou omachi kudasaimase) = por favor, aguarde um instante",
+            "かしこまりました (kashikomarimashita) = perfeitamente, compreendido (Keigo formal de \"entendido\")",
+            "どうぞお召し上がりください (douzo omeshiagari kudasai) = por favor, sirva-se",
+            "資料を拝見しました (shiryou o haiken shimashita) = li/examinei o material com respeito"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "いらっしゃいませ",
+          "romaji": "irasshaimase",
+          "pt": "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+        },
+        {
+          "jp": "山本と申します",
+          "romaji": "Yamamoto to moushimasu",
+          "pt": "chamo-me Yamamoto (humilde)"
+        },
+        {
+          "jp": "少々お待ちくださいませ",
+          "romaji": "shoushou omachi kudasaimase",
+          "pt": "por favor, aguarde um instante"
+        },
+        {
+          "jp": "かしこまりました",
+          "romaji": "kashikomarimashita",
+          "pt": "perfeitamente, compreendido (Keigo formal de \"entendido\")"
+        },
+        {
+          "jp": "どうぞお召し上がりください",
+          "romaji": "douzo omeshiagari kudasai",
+          "pt": "por favor, sirva-se"
+        },
+        {
+          "jp": "資料を拝見しました",
+          "romaji": "shiryou o haiken shimashita",
+          "pt": "li/examinei o material com respeito"
+        }
+      ]
+    },
+    {
+      "id": "aula-74-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Origem de いただきます",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A frase tradicional antes de comer, いただきます (itadakimasu), é a forma humilde (Kenjougo) do verbo \"receber\". Ela expressa gratidão humilde à vida dos ingredientes, a quem cultivou o alimento e a quem preparou a refeição."
+        }
+      ]
+    },
+    {
+      "id": "aula-74-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 3",
+      "quiz": {
+        "id": "l74-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "どうぞお召し上がりください",
+        "promptRomaji": "douzo omeshiagari kudasai",
+        "options": [
+          "ver / olhar",
+          "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")",
+          "por favor, sirva-se",
+          "fazer"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! どうぞお召し上がりください (douzo omeshiagari kudasai) corresponde a \"por favor, sirva-se\".",
+        "feedbackWrong": "Quase! どうぞお召し上がりください (douzo omeshiagari kudasai) significa \"por favor, sirva-se\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-74-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 3",
+      "quiz": {
+        "id": "l74-q2",
+        "question": "Como se escreve em japonês: \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\"?",
+        "options": [
+          "いらっしゃいませ",
+          "言う",
+          "少々お待ちくださいませ",
+          "する"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\" se escreve いらっしゃいませ (irasshaimase).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\" é いらっしゃいませ (irasshaimase)."
+      }
+    },
+    {
+      "id": "aula-74-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 3",
+      "quiz": {
+        "id": "l74-q3",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "いらっしゃいませ",
+        "promptRomaji": "irasshaimase",
+        "options": [
+          "li/examinei o material com respeito",
+          "perfeitamente, compreendido (Keigo formal de \"entendido\")",
+          "ver / olhar",
+          "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! いらっしゃいませ (irasshaimase) corresponde a \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\".",
+        "feedbackWrong": "Quase! いらっしゃいませ (irasshaimase) significa \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-74-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 74 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "行く / 来る / いる",
+          "pt": "ir / vir / estar"
+        },
+        {
+          "jp": "言う",
+          "pt": "dizer / chamar-se"
+        },
+        {
+          "jp": "する",
+          "pt": "fazer"
+        },
+        {
+          "jp": "食べる / 飲む",
+          "pt": "comer / beber"
+        },
+        {
+          "jp": "見る",
+          "pt": "ver / olhar"
+        },
+        {
+          "jp": "知っている",
+          "pt": "saber / conhecer"
+        },
+        {
+          "jp": "いらっしゃいませ",
+          "romaji": "irasshaimase",
+          "pt": "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+        },
+        {
+          "jp": "山本と申します",
+          "romaji": "Yamamoto to moushimasu",
+          "pt": "chamo-me Yamamoto (humilde)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Tabela de Verbos Especiais do Keigo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verbo Neutro",
+            "Sonkeigo (Ação do Outro)",
+            "Kenjougo (Minha Ação)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "行く / 来る / いる",
+              "いらっしゃる (irassharu)",
+              "参る / おる (mairu / oru)",
+              "ir / vir / estar"
+            ],
+            [
+              "言う",
+              "おっしゃる (ossharu)",
+              "申す (mousu)",
+              "dizer / chamar-se"
+            ],
+            [
+              "する",
+              "なさる (nasaru)",
+              "いたす (itasu)",
+              "fazer"
+            ],
+            [
+              "食べる / 飲む",
+              "召し上がる (meshiagaru)",
+              "いただく (itadaku)",
+              "comer / beber"
+            ],
+            [
+              "見る",
+              "ご覧になる (goran ni naru)",
+              "拝見する (haiken suru)",
+              "ver / olhar"
+            ],
+            [
+              "知っている",
+              "ご存じだ (gozonji da)",
+              "存じる (zonjiru)",
+              "saber / conhecer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Frases Reais de Atendimento e Negócios",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "いらっしゃいませ (irasshaimase) = seja muito bem-vindo (literalmente \"que honra que o senhor veio\")",
+            "山本と申します (Yamamoto to moushimasu) = chamo-me Yamamoto (humilde)",
+            "少々お待ちくださいませ (shoushou omachi kudasaimase) = por favor, aguarde um instante",
+            "かしこまりました (kashikomarimashita) = perfeitamente, compreendido (Keigo formal de \"entendido\")",
+            "どうぞお召し上がりください (douzo omeshiagari kudasai) = por favor, sirva-se",
+            "資料を拝見しました (shiryou o haiken shimashita) = li/examinei o material com respeito"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Origem de いただきます",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A frase tradicional antes de comer, いただきます (itadakimasu), é a forma humilde (Kenjougo) do verbo \"receber\". Ela expressa gratidão humilde à vida dos ingredientes, a quem cultivou o alimento e a quem preparou a refeição."
+        }
+      ]
+    }
+  ]
+}

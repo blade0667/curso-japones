@@ -1,0 +1,356 @@
+{
+  "id": 77,
+  "slug": "aula-77",
+  "moduleId": 12,
+  "moduleTitle": "Nuances, Provérbios e Fluência Total (N1)",
+  "jlpt": "N1",
+  "title": "Gramática Literária e Jornalística do N1 (〜ざるを得ない, 〜を余儀なくされる, 〜にほかならない, 〜ならでは)",
+  "summary": "Chegamos ao Módulo 12 (JLPT N1). Aqui o objetivo não é apenas entender o que está escrito, mas perceber o peso retórico, literário e jornalístico das construções avançadas.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜ざるを得ない",
+      "romaji": "zaru o enai",
+      "pt": "Não ter outra escolha senão / ver-se obrigado a"
+    },
+    {
+      "jp": "〜を余儀なくされる",
+      "romaji": "o yoginaku sareru",
+      "pt": "Ser forçado pelas circunstâncias a"
+    },
+    {
+      "jp": "〜にほかならない",
+      "romaji": "ni hoka naranai",
+      "pt": "Não ser nada menos que / trata-se precisamente de"
+    },
+    {
+      "jp": "〜ならでは",
+      "romaji": "nara dewa",
+      "pt": "Exclusivo de / algo que só é possível em"
+    },
+    {
+      "jp": "悪天候のため、試合を中止せざるを得ない",
+      "romaji": "akutenkou no tame, shiai o chuushi sezaru o enai",
+      "pt": "devido ao mau tempo, somos forçados a cancelar a partida"
+    },
+    {
+      "jp": "景気悪化により、計画の変更を余儀なくされた",
+      "romaji": "keiki akka ni yori, keikaku no henkou o yoginaku sareta",
+      "pt": "devido à piora econômica, foi inevitável alterar o plano"
+    },
+    {
+      "jp": "成功したのは、彼の努力にほかならない",
+      "romaji": "seikou shita no wa, kare no doryoku ni hoka naranai",
+      "pt": "o sucesso deve-se exclusivamente ao esforço dele"
+    },
+    {
+      "jp": "これは京都ならではの伝統的な味です",
+      "romaji": "kore wa Kyouto nara dewa no dentouteki na aji desu",
+      "pt": "este é um sabor tradicional único de Kyoto"
+    },
+    {
+      "jp": "悪天候",
+      "romaji": "akutenkou",
+      "pt": "mau tempo (termo jornalístico)"
+    },
+    {
+      "jp": "伝統的",
+      "romaji": "dentouteki",
+      "pt": "tradicional"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-77-s0",
+      "kind": "abertura",
+      "title": "Gramática Literária e Jornalística do N1 (〜ざるを得ない, 〜を余儀なくされる, 〜にほかならない, 〜ならでは)",
+      "lead": "Chegamos ao Módulo 12 (JLPT N1). Aqui o objetivo não é apenas entender o que está escrito, mas perceber o peso retórico, literário e jornalístico das construções avançadas.",
+      "previewItems": [
+        {
+          "jp": "〜ざるを得ない",
+          "romaji": "zaru o enai",
+          "pt": "Não ter outra escolha senão / ver-se obrigado a"
+        },
+        {
+          "jp": "〜を余儀なくされる",
+          "romaji": "o yoginaku sareru",
+          "pt": "Ser forçado pelas circunstâncias a"
+        },
+        {
+          "jp": "〜にほかならない",
+          "romaji": "ni hoka naranai",
+          "pt": "Não ser nada menos que / trata-se precisamente de"
+        },
+        {
+          "jp": "〜ならでは",
+          "romaji": "nara dewa",
+          "pt": "Exclusivo de / algo que só é possível em"
+        },
+        {
+          "jp": "悪天候のため、試合を中止せざるを得ない",
+          "romaji": "akutenkou no tame, shiai o chuushi sezaru o enai",
+          "pt": "devido ao mau tempo, somos forçados a cancelar a partida"
+        },
+        {
+          "jp": "景気悪化により、計画の変更を余儀なくされた",
+          "romaji": "keiki akka ni yori, keikaku no henkou o yoginaku sareta",
+          "pt": "devido à piora econômica, foi inevitável alterar o plano"
+        }
+      ]
+    },
+    {
+      "id": "aula-77-sec-0",
+      "kind": "tabela",
+      "title": "Estruturas Clássicas do N1",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado e Nuance"
+          ],
+          "rows": [
+            [
+              "〜ざるを得ない",
+              "zaru o enai",
+              "Não ter outra escolha senão / ver-se obrigado a"
+            ],
+            [
+              "〜を余儀なくされる",
+              "o yoginaku sareru",
+              "Ser forçado pelas circunstâncias a"
+            ],
+            [
+              "〜にほかならない",
+              "ni hoka naranai",
+              "Não ser nada menos que / trata-se precisamente de"
+            ],
+            [
+              "〜ならでは",
+              "nara dewa",
+              "Exclusivo de / algo que só é possível em"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-77-sec-1",
+      "kind": "conceito",
+      "title": "Exemplos em Estilo Editorial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "悪天候のため、試合を中止せざるを得ない (akutenkou no tame, shiai o chuushi sezaru o enai) = devido ao mau tempo, somos forçados a cancelar a partida",
+            "景気悪化により、計画の変更を余儀なくされた (keiki akka ni yori, keikaku no henkou o yoginaku sareta) = devido à piora econômica, foi inevitável alterar o plano",
+            "成功したのは、彼の努力にほかならない (seikou shita no wa, kare no doryoku ni hoka naranai) = o sucesso deve-se exclusivamente ao esforço dele",
+            "これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) = este é um sabor tradicional único de Kyoto",
+            "悪天候 (akutenkou) = mau tempo (termo jornalístico)",
+            "伝統的 (dentouteki) = tradicional"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-77-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Marca do Japonês Clássico (Kogo) no N1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Expressões como 〜ざるを得ない preservam um resquício do japonês clássico (ざる era a negação literária antiga). Ao reconhecê-las em livros, editoriais e discursos formais, você nota como a língua moderna ainda carrega séculos de herança literária."
+        }
+      ]
+    },
+    {
+      "id": "aula-77-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l77-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜を余儀なくされる",
+        "promptRomaji": "o yoginaku sareru",
+        "options": [
+          "Ser forçado pelas circunstâncias a",
+          "devido ao mau tempo, somos forçados a cancelar a partida",
+          "tradicional",
+          "mau tempo (termo jornalístico)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜を余儀なくされる (o yoginaku sareru) corresponde a \"Ser forçado pelas circunstâncias a\".",
+        "feedbackWrong": "Quase! 〜を余儀なくされる (o yoginaku sareru) significa \"Ser forçado pelas circunstâncias a\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-77-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l77-q2",
+        "question": "Como se escreve em japonês: \"devido à piora econômica, foi inevitável alterar o plano\"?",
+        "options": [
+          "これは京都ならではの伝統的な味です",
+          "伝統的",
+          "景気悪化により、計画の変更を余儀なくされた",
+          "〜ならでは"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"devido à piora econômica, foi inevitável alterar o plano\" se escreve 景気悪化により、計画の変更を余儀なくされた (keiki akka ni yori, keikaku no henkou o yoginaku sareta).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"devido à piora econômica, foi inevitável alterar o plano\" é 景気悪化により、計画の変更を余儀なくされた (keiki akka ni yori, keikaku no henkou o yoginaku sareta)."
+      }
+    },
+    {
+      "id": "aula-77-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l77-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜ざるを得ない",
+        "options": [
+          "zaru o enai",
+          "ni hoka naranai",
+          "seikou shita no wa, kare no doryoku ni hoka naranai",
+          "akutenkou no tame, shiai o chuushi sezaru o enai"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 〜ざるを得ない se lê \"zaru o enai\" (Não ter outra escolha senão / ver-se obrigado a).",
+        "feedbackWrong": "Atenção à leitura: 〜ざるを得ない se pronuncia \"zaru o enai\" (Não ter outra escolha senão / ver-se obrigado a)."
+      }
+    },
+    {
+      "id": "aula-77-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l77-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "これは京都ならではの伝統的な味です",
+        "promptRomaji": "kore wa Kyouto nara dewa no dentouteki na aji desu",
+        "options": [
+          "devido ao mau tempo, somos forçados a cancelar a partida",
+          "este é um sabor tradicional único de Kyoto",
+          "Não ser nada menos que / trata-se precisamente de",
+          "Ser forçado pelas circunstâncias a"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) corresponde a \"este é um sabor tradicional único de Kyoto\".",
+        "feedbackWrong": "Quase! これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) significa \"este é um sabor tradicional único de Kyoto\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-77-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 77 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜ざるを得ない",
+          "romaji": "zaru o enai",
+          "pt": "Não ter outra escolha senão / ver-se obrigado a"
+        },
+        {
+          "jp": "〜を余儀なくされる",
+          "romaji": "o yoginaku sareru",
+          "pt": "Ser forçado pelas circunstâncias a"
+        },
+        {
+          "jp": "〜にほかならない",
+          "romaji": "ni hoka naranai",
+          "pt": "Não ser nada menos que / trata-se precisamente de"
+        },
+        {
+          "jp": "〜ならでは",
+          "romaji": "nara dewa",
+          "pt": "Exclusivo de / algo que só é possível em"
+        },
+        {
+          "jp": "悪天候のため、試合を中止せざるを得ない",
+          "romaji": "akutenkou no tame, shiai o chuushi sezaru o enai",
+          "pt": "devido ao mau tempo, somos forçados a cancelar a partida"
+        },
+        {
+          "jp": "景気悪化により、計画の変更を余儀なくされた",
+          "romaji": "keiki akka ni yori, keikaku no henkou o yoginaku sareta",
+          "pt": "devido à piora econômica, foi inevitável alterar o plano"
+        },
+        {
+          "jp": "成功したのは、彼の努力にほかならない",
+          "romaji": "seikou shita no wa, kare no doryoku ni hoka naranai",
+          "pt": "o sucesso deve-se exclusivamente ao esforço dele"
+        },
+        {
+          "jp": "これは京都ならではの伝統的な味です",
+          "romaji": "kore wa Kyouto nara dewa no dentouteki na aji desu",
+          "pt": "este é um sabor tradicional único de Kyoto"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Estruturas Clássicas do N1",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado e Nuance"
+          ],
+          "rows": [
+            [
+              "〜ざるを得ない",
+              "zaru o enai",
+              "Não ter outra escolha senão / ver-se obrigado a"
+            ],
+            [
+              "〜を余儀なくされる",
+              "o yoginaku sareru",
+              "Ser forçado pelas circunstâncias a"
+            ],
+            [
+              "〜にほかならない",
+              "ni hoka naranai",
+              "Não ser nada menos que / trata-se precisamente de"
+            ],
+            [
+              "〜ならでは",
+              "nara dewa",
+              "Exclusivo de / algo que só é possível em"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exemplos em Estilo Editorial",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "悪天候のため、試合を中止せざるを得ない (akutenkou no tame, shiai o chuushi sezaru o enai) = devido ao mau tempo, somos forçados a cancelar a partida",
+            "景気悪化により、計画の変更を余儀なくされた (keiki akka ni yori, keikaku no henkou o yoginaku sareta) = devido à piora econômica, foi inevitável alterar o plano",
+            "成功したのは、彼の努力にほかならない (seikou shita no wa, kare no doryoku ni hoka naranai) = o sucesso deve-se exclusivamente ao esforço dele",
+            "これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) = este é um sabor tradicional único de Kyoto",
+            "悪天候 (akutenkou) = mau tempo (termo jornalístico)",
+            "伝統的 (dentouteki) = tradicional"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Marca do Japonês Clássico (Kogo) no N1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Expressões como 〜ざるを得ない preservam um resquício do japonês clássico (ざる era a negação literária antiga). Ao reconhecê-las em livros, editoriais e discursos formais, você nota como a língua moderna ainda carrega séculos de herança literária."
+        }
+      ]
+    }
+  ]
+}

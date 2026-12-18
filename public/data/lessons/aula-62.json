@@ -1,0 +1,454 @@
+{
+  "id": 62,
+  "slug": "aula-62",
+  "moduleId": 9,
+  "moduleTitle": "Kanjis do N4 e Imersão Cultural",
+  "jlpt": "N4",
+  "title": "Kanjis do N4 — Pensamento, Comunicação e Estudo (思, 考, 知, 教, 習, 勉, 強, 質)",
+  "summary": "Estes 8 Kanjis aparecem diariamente em sala de aula, reuniões, livros e conversas sobre opiniões e aprendizado.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "思",
+      "romaji": "SHI / omo-u",
+      "pt": "Pensar / achar (sentimento)"
+    },
+    {
+      "jp": "考",
+      "romaji": "KOU / kanga-eru",
+      "pt": "Refletir / considerar"
+    },
+    {
+      "jp": "知",
+      "romaji": "CHI / shi-ru",
+      "pt": "Saber / conhecer"
+    },
+    {
+      "jp": "教",
+      "romaji": "KYOU / oshi-eru",
+      "pt": "Ensinar / instruir"
+    },
+    {
+      "jp": "習",
+      "romaji": "SHUU / nara-u",
+      "pt": "Aprender / praticar"
+    },
+    {
+      "jp": "勉",
+      "romaji": "BEN / tsuto-meru",
+      "pt": "Esforço / diligência"
+    },
+    {
+      "jp": "強",
+      "romaji": "KYOU, GOU / tsuyo-i",
+      "pt": "Forte / intenso"
+    },
+    {
+      "jp": "質",
+      "romaji": "SHITSU / —",
+      "pt": "Qualidade / pergunta"
+    },
+    {
+      "jp": "思い出",
+      "romaji": "omoide",
+      "pt": "lembrança afetiva"
+    },
+    {
+      "jp": "よく考えます",
+      "romaji": "yoku kangaemasu",
+      "pt": "vou pensar com cuidado"
+    },
+    {
+      "jp": "漢字を習います",
+      "romaji": "kanji o naraimasu",
+      "pt": "aprendo kanji"
+    },
+    {
+      "jp": "質問があります",
+      "romaji": "shitsumon ga arimasu",
+      "pt": "tenho uma pergunta"
+    },
+    {
+      "jp": "復習と予習",
+      "romaji": "fukushuu to yoshuu",
+      "pt": "revisão e preparação prévia"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-62-s0",
+      "kind": "abertura",
+      "title": "Kanjis do N4 — Pensamento, Comunicação e Estudo (思, 考, 知, 教, 習, 勉, 強, 質)",
+      "lead": "Estes 8 Kanjis aparecem diariamente em sala de aula, reuniões, livros e conversas sobre opiniões e aprendizado.",
+      "previewItems": [
+        {
+          "jp": "思",
+          "romaji": "SHI / omo-u",
+          "pt": "Pensar / achar (sentimento)"
+        },
+        {
+          "jp": "考",
+          "romaji": "KOU / kanga-eru",
+          "pt": "Refletir / considerar"
+        },
+        {
+          "jp": "知",
+          "romaji": "CHI / shi-ru",
+          "pt": "Saber / conhecer"
+        },
+        {
+          "jp": "教",
+          "romaji": "KYOU / oshi-eru",
+          "pt": "Ensinar / instruir"
+        },
+        {
+          "jp": "習",
+          "romaji": "SHUU / nara-u",
+          "pt": "Aprender / praticar"
+        },
+        {
+          "jp": "勉",
+          "romaji": "BEN / tsuto-meru",
+          "pt": "Esforço / diligência"
+        }
+      ]
+    },
+    {
+      "id": "aula-62-sec-0",
+      "kind": "tabela",
+      "title": "Os 8 Kanjis de Pensamento e Estudo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "思",
+              "Pensar / achar (sentimento)",
+              "SHI / omo-u",
+              "思う (omou = achar), 思い出 (omoide = lembrança)"
+            ],
+            [
+              "考",
+              "Refletir / considerar",
+              "KOU / kanga-eru",
+              "考える (kangaeru = pensar/refletir), 考え (kangae = ideia)"
+            ],
+            [
+              "知",
+              "Saber / conhecer",
+              "CHI / shi-ru",
+              "知る (shiru = saber), 知識 (chishiki = conhecimento)"
+            ],
+            [
+              "教",
+              "Ensinar / instruir",
+              "KYOU / oshi-eru",
+              "教える (oshieru = ensinar), 教室 (kyoushitsu = sala de aula)"
+            ],
+            [
+              "習",
+              "Aprender / praticar",
+              "SHUU / nara-u",
+              "習う (narau = aprender), 復習 (fukushuu = revisão)"
+            ],
+            [
+              "勉",
+              "Esforço / diligência",
+              "BEN / tsuto-meru",
+              "勉強 (benkyou = estudo), 勉強会 (benkyoukai = grupo de estudo)"
+            ],
+            [
+              "強",
+              "Forte / intenso",
+              "KYOU, GOU / tsuyo-i",
+              "強い (tsuyoi = forte), 勉強する (benkyou suru = estudar)"
+            ],
+            [
+              "質",
+              "Qualidade / pergunta",
+              "SHITSU / —",
+              "質問 (shitsumon = pergunta), 品質 (hinshitsu = qualidade)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-62-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "思い出 (omoide) = lembrança afetiva",
+            "よく考えます (yoku kangaemasu) = vou pensar com cuidado",
+            "漢字を習います (kanji o naraimasu) = aprendo kanji",
+            "質問があります (shitsumon ga arimasu) = tenho uma pergunta",
+            "復習と予習 (fukushuu to yoshuu) = revisão e preparação prévia"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "思い出",
+          "romaji": "omoide",
+          "pt": "lembrança afetiva"
+        },
+        {
+          "jp": "よく考えます",
+          "romaji": "yoku kangaemasu",
+          "pt": "vou pensar com cuidado"
+        },
+        {
+          "jp": "漢字を習います",
+          "romaji": "kanji o naraimasu",
+          "pt": "aprendo kanji"
+        },
+        {
+          "jp": "質問があります",
+          "romaji": "shitsumon ga arimasu",
+          "pt": "tenho uma pergunta"
+        },
+        {
+          "jp": "復習と予習",
+          "romaji": "fukushuu to yoshuu",
+          "pt": "revisão e preparação prévia"
+        }
+      ]
+    },
+    {
+      "id": "aula-62-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Diferença Entre 思う e 考える",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use 思う (omou) para opiniões espontâneas, impressões e sentimentos (「おいしいと思います」). Use 考える (kangaeru) quando há análise, planejamento ou reflexão racional (「将来のことを考えます」). Essa distinção deixa seu japonês imediatamente mais preciso."
+        }
+      ]
+    },
+    {
+      "id": "aula-62-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l62-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "漢字を習います",
+        "promptRomaji": "kanji o naraimasu",
+        "options": [
+          "Refletir / considerar",
+          "aprendo kanji",
+          "Saber / conhecer",
+          "Ensinar / instruir"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 漢字を習います (kanji o naraimasu) corresponde a \"aprendo kanji\".",
+        "feedbackWrong": "Quase! 漢字を習います (kanji o naraimasu) significa \"aprendo kanji\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-62-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l62-q2",
+        "question": "Como se escreve em japonês: \"Ensinar / instruir\"?",
+        "options": [
+          "教",
+          "知",
+          "質",
+          "勉"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Ensinar / instruir\" se escreve 教 (KYOU / oshi-eru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Ensinar / instruir\" é 教 (KYOU / oshi-eru)."
+      }
+    },
+    {
+      "id": "aula-62-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l62-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "考",
+        "options": [
+          "SHUU / nara-u",
+          "fukushuu to yoshuu",
+          "kanji o naraimasu",
+          "KOU / kanga-eru"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 考 se lê \"KOU / kanga-eru\" (Refletir / considerar).",
+        "feedbackWrong": "Atenção à leitura: 考 se pronuncia \"KOU / kanga-eru\" (Refletir / considerar)."
+      }
+    },
+    {
+      "id": "aula-62-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l62-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "思い出",
+        "promptRomaji": "omoide",
+        "options": [
+          "vou pensar com cuidado",
+          "Aprender / praticar",
+          "lembrança afetiva",
+          "Pensar / achar (sentimento)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! 思い出 (omoide) corresponde a \"lembrança afetiva\".",
+        "feedbackWrong": "Quase! 思い出 (omoide) significa \"lembrança afetiva\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-62-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 62 e adicionou 13 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "思",
+          "romaji": "SHI / omo-u",
+          "pt": "Pensar / achar (sentimento)"
+        },
+        {
+          "jp": "考",
+          "romaji": "KOU / kanga-eru",
+          "pt": "Refletir / considerar"
+        },
+        {
+          "jp": "知",
+          "romaji": "CHI / shi-ru",
+          "pt": "Saber / conhecer"
+        },
+        {
+          "jp": "教",
+          "romaji": "KYOU / oshi-eru",
+          "pt": "Ensinar / instruir"
+        },
+        {
+          "jp": "習",
+          "romaji": "SHUU / nara-u",
+          "pt": "Aprender / praticar"
+        },
+        {
+          "jp": "勉",
+          "romaji": "BEN / tsuto-meru",
+          "pt": "Esforço / diligência"
+        },
+        {
+          "jp": "強",
+          "romaji": "KYOU, GOU / tsuyo-i",
+          "pt": "Forte / intenso"
+        },
+        {
+          "jp": "質",
+          "romaji": "SHITSU / —",
+          "pt": "Qualidade / pergunta"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 8 Kanjis de Pensamento e Estudo",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "思",
+              "Pensar / achar (sentimento)",
+              "SHI / omo-u",
+              "思う (omou = achar), 思い出 (omoide = lembrança)"
+            ],
+            [
+              "考",
+              "Refletir / considerar",
+              "KOU / kanga-eru",
+              "考える (kangaeru = pensar/refletir), 考え (kangae = ideia)"
+            ],
+            [
+              "知",
+              "Saber / conhecer",
+              "CHI / shi-ru",
+              "知る (shiru = saber), 知識 (chishiki = conhecimento)"
+            ],
+            [
+              "教",
+              "Ensinar / instruir",
+              "KYOU / oshi-eru",
+              "教える (oshieru = ensinar), 教室 (kyoushitsu = sala de aula)"
+            ],
+            [
+              "習",
+              "Aprender / praticar",
+              "SHUU / nara-u",
+              "習う (narau = aprender), 復習 (fukushuu = revisão)"
+            ],
+            [
+              "勉",
+              "Esforço / diligência",
+              "BEN / tsuto-meru",
+              "勉強 (benkyou = estudo), 勉強会 (benkyoukai = grupo de estudo)"
+            ],
+            [
+              "強",
+              "Forte / intenso",
+              "KYOU, GOU / tsuyo-i",
+              "強い (tsuyoi = forte), 勉強する (benkyou suru = estudar)"
+            ],
+            [
+              "質",
+              "Qualidade / pergunta",
+              "SHITSU / —",
+              "質問 (shitsumon = pergunta), 品質 (hinshitsu = qualidade)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "思い出 (omoide) = lembrança afetiva",
+            "よく考えます (yoku kangaemasu) = vou pensar com cuidado",
+            "漢字を習います (kanji o naraimasu) = aprendo kanji",
+            "質問があります (shitsumon ga arimasu) = tenho uma pergunta",
+            "復習と予習 (fukushuu to yoshuu) = revisão e preparação prévia"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Diferença Entre 思う e 考える",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use 思う (omou) para opiniões espontâneas, impressões e sentimentos (「おいしいと思います」). Use 考える (kangaeru) quando há análise, planejamento ou reflexão racional (「将来のことを考えます」). Essa distinção deixa seu japonês imediatamente mais preciso."
+        }
+      ]
+    }
+  ]
+}

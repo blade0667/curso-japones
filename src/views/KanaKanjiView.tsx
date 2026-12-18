@@ -29,6 +29,7 @@ export function KanaKanjiView({
   onOpenLesson,
 }: KanaKanjiViewProps) {
   const [tab, setTab] = useState<TabMode>('hiragana');
+  const [kanjiFilter, setKanjiFilter] = useState<'ALL' | 'N5' | 'N4'>('ALL');
   const [selected, setSelected] = useState<{
     char: string;
     label: string;
@@ -201,7 +202,7 @@ export function KanaKanjiView({
   return (
     <main className="page-container">
       <div style={{ marginBottom: 22 }}>
-        <h1 className="trail-title">Kana e Kanjis N5</h1>
+        <h1 className="trail-title">Kana e Kanjis (N5 e N4)</h1>
         <p className="trail-lead">
           Clique em qualquer caractere para ouvir a pronúncia e praticar o traçado no quadro de caligrafia.
         </p>
@@ -234,7 +235,7 @@ export function KanaKanjiView({
             className={tab === 'kanji' ? 'active' : ''}
             onClick={() => setTab('kanji')}
           >
-            Kanjis N5 ({kanjiList.length})
+            Kanjis ({kanjiList.length})
           </button>
           <button
             type="button"
@@ -405,21 +406,50 @@ export function KanaKanjiView({
             )}
 
             {tab === 'kanji' && (
-              <div className="kanji-grid">
-                {kanjiList.map((k) => (
-                  <button
-                    key={k.char}
-                    type="button"
-                    className={`kanji-cell ${selected.char === k.char ? 'active' : ''}`}
-                    onClick={() => selectKanji(k)}
-                  >
-                    <span className="char">{k.char}</span>
-                    <span className="meaning">
-                      {k.meaning.length > 22 ? k.meaning.slice(0, 21) + '…' : k.meaning}
-                    </span>
-                  </button>
-                ))}
-              </div>
+              <>
+                <div style={{ marginBottom: 14 }}>
+                  <div className="segmented" role="tablist" aria-label="Filtrar kanjis por nível">
+                    <button
+                      type="button"
+                      className={kanjiFilter === 'ALL' ? 'active' : ''}
+                      onClick={() => setKanjiFilter('ALL')}
+                    >
+                      Todos ({kanjiList.length})
+                    </button>
+                    <button
+                      type="button"
+                      className={kanjiFilter === 'N5' ? 'active' : ''}
+                      onClick={() => setKanjiFilter('N5')}
+                    >
+                      N5 ({kanjiList.filter((k) => (k.jlpt || 'N5') === 'N5').length})
+                    </button>
+                    <button
+                      type="button"
+                      className={kanjiFilter === 'N4' ? 'active' : ''}
+                      onClick={() => setKanjiFilter('N4')}
+                    >
+                      N4 ({kanjiList.filter((k) => k.jlpt === 'N4').length})
+                    </button>
+                  </div>
+                </div>
+                <div className="kanji-grid">
+                  {kanjiList
+                    .filter((k) => kanjiFilter === 'ALL' || (k.jlpt || 'N5') === kanjiFilter)
+                    .map((k) => (
+                      <button
+                        key={k.char}
+                        type="button"
+                        className={`kanji-cell ${selected.char === k.char ? 'active' : ''}`}
+                        onClick={() => selectKanji(k)}
+                      >
+                        <span className="char">{k.char}</span>
+                        <span className="meaning">
+                          {k.meaning.length > 22 ? k.meaning.slice(0, 21) + '…' : k.meaning}
+                        </span>
+                      </button>
+                    ))}
+                </div>
+              </>
             )}
           </div>
 

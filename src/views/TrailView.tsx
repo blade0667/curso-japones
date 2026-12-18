@@ -9,7 +9,7 @@ interface TrailViewProps {
   onOpenLesson: (lessonId: number) => void;
 }
 
-type LevelFilter = 'ALL' | 'N5' | 'N4';
+type LevelFilter = 'ALL' | 'N5' | 'N4' | 'N3' | 'N2N1';
 
 export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProps) {
   const [query, setQuery] = useState('');
@@ -22,8 +22,13 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
 
   const n5Lessons = courseIndex.lessons.filter((l) => l.jlpt === 'N5');
   const n4Lessons = courseIndex.lessons.filter((l) => l.jlpt === 'N4');
+  const n3Lessons = courseIndex.lessons.filter((l) => l.jlpt === 'N3');
+  const advLessons = courseIndex.lessons.filter((l) => l.jlpt === 'N2' || l.jlpt === 'N1');
   const n5Done = n5Lessons.filter((l) => Boolean(progress.completedLessons[l.id])).length;
   const n4Done = n4Lessons.filter((l) => Boolean(progress.completedLessons[l.id])).length;
+  const advDone =
+    n3Lessons.filter((l) => Boolean(progress.completedLessons[l.id])).length +
+    advLessons.filter((l) => Boolean(progress.completedLessons[l.id])).length;
 
   const nextLesson: LessonIndexItem = useMemo(() => {
     const firstIncomplete = courseIndex.lessons.find((l) => !progress.completedLessons[l.id]);
@@ -35,10 +40,16 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
     !progress.completedLessons[nextLesson.id] &&
     (progress.lessonLastStep[nextLesson.id] || 0) > 0;
 
+  const matchesLevel = (jlpt: string) => {
+    if (levelFilter === 'ALL') return true;
+    if (levelFilter === 'N2N1') return jlpt === 'N2' || jlpt === 'N1';
+    return jlpt === levelFilter;
+  };
+
   const filteredModules = useMemo(() => {
     const q = query.trim().toLowerCase();
     return courseIndex.modules
-      .filter((mod) => levelFilter === 'ALL' || mod.jlpt === levelFilter)
+      .filter((mod) => matchesLevel(mod.jlpt))
       .map((mod) => {
         const lessons = courseIndex.lessons.filter((l) => {
           if (l.moduleId !== mod.id) return false;
@@ -59,9 +70,9 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
     <main className="page-container">
       <section className="trail-summary" aria-label="Resumo do curso">
         <div>
-          <h1 className="trail-title">Do zero ao N4, uma tela por vez</h1>
+          <h1 className="trail-title">Do zero à fluência, uma tela por vez</h1>
           <p className="trail-lead">
-            54 aulas estruturadas em 8 módulos com áudio em japonês, leitura guiada, quizzes com explicação e revisão por flashcards.
+            {totalLessons} aulas estruturadas em {courseIndex.modules.length} módulos do N5 ao N1 com áudio em japonês, leitura guiada, quizzes com explicação e flashcards.
           </p>
 
           <div className="trail-stats">
@@ -75,19 +86,25 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
               <span className="stat-value">
                 {n5Done}/{n5Lessons.length}
               </span>
-              <span className="stat-label">N5 Fundamentos</span>
+              <span className="stat-label">N5</span>
             </div>
             <div className="stat-item">
               <span className="stat-value">
                 {n4Done}/{n4Lessons.length}
               </span>
-              <span className="stat-label">N4 Intermediário</span>
+              <span className="stat-label">N4</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">
+                {advDone}/{n3Lessons.length + advLessons.length}
+              </span>
+              <span className="stat-label">N3–N1</span>
             </div>
             <div className="stat-item">
               <span className="stat-value">
                 {streak} {streak === 1 ? 'dia' : 'dias'}
               </span>
-              <span className="stat-label">Sequência de estudo</span>
+              <span className="stat-label">Sequência</span>
             </div>
           </div>
 
@@ -123,7 +140,7 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
       </section>
 
       <div className="trail-toolbar">
-        <div className="segmented" role="tablist" aria-label="Filtrar por nível JLPT">
+        <div className="segmented" role="tablist" aria-label="Filtrar por nível JLPT" style={{ flexWrap: 'wrap' }}>
           <button
             type="button"
             role="tab"
@@ -131,7 +148,7 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
             className={levelFilter === 'ALL' ? 'active' : ''}
             onClick={() => setLevelFilter('ALL')}
           >
-            Todos (54)
+            Todos ({totalLessons})
           </button>
           <button
             type="button"
@@ -150,6 +167,24 @@ export function TrailView({ courseIndex, progress, onOpenLesson }: TrailViewProp
             onClick={() => setLevelFilter('N4')}
           >
             N4 ({n4Lessons.length})
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={levelFilter === 'N3'}
+            className={levelFilter === 'N3' ? 'active' : ''}
+            onClick={() => setLevelFilter('N3')}
+          >
+            N3 ({n3Lessons.length})
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={levelFilter === 'N2N1'}
+            className={levelFilter === 'N2N1' ? 'active' : ''}
+            onClick={() => setLevelFilter('N2N1')}
+          >
+            N2–N1 ({advLessons.length})
           </button>
         </div>
 

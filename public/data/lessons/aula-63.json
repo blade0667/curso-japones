@@ -1,0 +1,466 @@
+{
+  "id": 63,
+  "slug": "aula-63",
+  "moduleId": 9,
+  "moduleTitle": "Kanjis do N4 e Imersão Cultural",
+  "jlpt": "N4",
+  "title": "Kanjis do N4 — Cotidiano, Casa e Trabalho (住, 働, 使, 作, 売, 買, 貸, 借)",
+  "summary": "Hoje fechamos o bloco de Kanjis N4 com 8 caracteres indispensáveis para falar sobre moradia, trabalho, compras e empréstimos.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "住",
+      "romaji": "JUU / su-mu",
+      "pt": "Morar / residir"
+    },
+    {
+      "jp": "働",
+      "romaji": "DOU / hatara-ku",
+      "pt": "Trabalhar"
+    },
+    {
+      "jp": "使",
+      "romaji": "SHI / tsuka-u",
+      "pt": "Usar"
+    },
+    {
+      "jp": "作",
+      "romaji": "SAKU, SA / tsuku-ru",
+      "pt": "Fazer / produzir"
+    },
+    {
+      "jp": "売",
+      "romaji": "BAI / u-ru",
+      "pt": "Vender"
+    },
+    {
+      "jp": "買",
+      "romaji": "BAI / ka-u",
+      "pt": "Comprar"
+    },
+    {
+      "jp": "貸",
+      "romaji": "TAI / ka-su",
+      "pt": "Emprestar (para alguém)"
+    },
+    {
+      "jp": "借",
+      "romaji": "SHAKU / ka-riru",
+      "pt": "Pegar emprestado"
+    },
+    {
+      "jp": "住所を書く",
+      "romaji": "juusho o kaku",
+      "pt": "escrever o endereço"
+    },
+    {
+      "jp": "会社で働く",
+      "romaji": "kaisha de hataraku",
+      "pt": "trabalhar em uma empresa"
+    },
+    {
+      "jp": "料理を作る",
+      "romaji": "ryouri o tsukuru",
+      "pt": "preparar comida"
+    },
+    {
+      "jp": "売り場を探す",
+      "romaji": "uriba o sagasu",
+      "pt": "procurar o setor de vendas"
+    },
+    {
+      "jp": "本を貸す",
+      "romaji": "hon o kasu",
+      "pt": "emprestar um livro"
+    },
+    {
+      "jp": "傘を借りる",
+      "romaji": "kasa o kariru",
+      "pt": "pegar um guarda-chuva emprestado"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-63-s0",
+      "kind": "abertura",
+      "title": "Kanjis do N4 — Cotidiano, Casa e Trabalho (住, 働, 使, 作, 売, 買, 貸, 借)",
+      "lead": "Hoje fechamos o bloco de Kanjis N4 com 8 caracteres indispensáveis para falar sobre moradia, trabalho, compras e empréstimos.",
+      "previewItems": [
+        {
+          "jp": "住",
+          "romaji": "JUU / su-mu",
+          "pt": "Morar / residir"
+        },
+        {
+          "jp": "働",
+          "romaji": "DOU / hatara-ku",
+          "pt": "Trabalhar"
+        },
+        {
+          "jp": "使",
+          "romaji": "SHI / tsuka-u",
+          "pt": "Usar"
+        },
+        {
+          "jp": "作",
+          "romaji": "SAKU, SA / tsuku-ru",
+          "pt": "Fazer / produzir"
+        },
+        {
+          "jp": "売",
+          "romaji": "BAI / u-ru",
+          "pt": "Vender"
+        },
+        {
+          "jp": "買",
+          "romaji": "BAI / ka-u",
+          "pt": "Comprar"
+        }
+      ]
+    },
+    {
+      "id": "aula-63-sec-0",
+      "kind": "tabela",
+      "title": "Os 8 Kanjis do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "住",
+              "Morar / residir",
+              "JUU / su-mu",
+              "住む (sumu = morar), 住所 (juusho = endereço)"
+            ],
+            [
+              "働",
+              "Trabalhar",
+              "DOU / hatara-ku",
+              "働く (hataraku = trabalhar), 労働 (roudou = trabalho)"
+            ],
+            [
+              "使",
+              "Usar",
+              "SHI / tsuka-u",
+              "使う (tsukau = usar), 使用 (shiyou = uso)"
+            ],
+            [
+              "作",
+              "Fazer / produzir",
+              "SAKU, SA / tsuku-ru",
+              "作る (tsukuru = fazer), 作文 (sakubun = redação)"
+            ],
+            [
+              "売",
+              "Vender",
+              "BAI / u-ru",
+              "売る (uru = vender), 売り場 (uriba = setor de vendas)"
+            ],
+            [
+              "買",
+              "Comprar",
+              "BAI / ka-u",
+              "買う (kau = comprar), 買い物 (kaimono = compras)"
+            ],
+            [
+              "貸",
+              "Emprestar (para alguém)",
+              "TAI / ka-su",
+              "貸す (kasu = emprestar), 貸し出し (kashidashi = empréstimo)"
+            ],
+            [
+              "借",
+              "Pegar emprestado",
+              "SHAKU / ka-riru",
+              "借りる (kariru = pegar emprestado), 借金 (shakkin = dívida)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-63-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "住所を書く (juusho o kaku) = escrever o endereço",
+            "会社で働く (kaisha de hataraku) = trabalhar em uma empresa",
+            "料理を作る (ryouri o tsukuru) = preparar comida",
+            "売り場を探す (uriba o sagasu) = procurar o setor de vendas",
+            "本を貸す (hon o kasu) = emprestar um livro",
+            "傘を借りる (kasa o kariru) = pegar um guarda-chuva emprestado"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "住所を書く",
+          "romaji": "juusho o kaku",
+          "pt": "escrever o endereço"
+        },
+        {
+          "jp": "会社で働く",
+          "romaji": "kaisha de hataraku",
+          "pt": "trabalhar em uma empresa"
+        },
+        {
+          "jp": "料理を作る",
+          "romaji": "ryouri o tsukuru",
+          "pt": "preparar comida"
+        },
+        {
+          "jp": "売り場を探す",
+          "romaji": "uriba o sagasu",
+          "pt": "procurar o setor de vendas"
+        },
+        {
+          "jp": "本を貸す",
+          "romaji": "hon o kasu",
+          "pt": "emprestar um livro"
+        },
+        {
+          "jp": "傘を借りる",
+          "romaji": "kasa o kariru",
+          "pt": "pegar um guarda-chuva emprestado"
+        }
+      ]
+    },
+    {
+      "id": "aula-63-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: O Par 貸す vs. 借りる em Bibliotecas e Hotéis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em bibliotecas, museus e recepções de hotéis japoneses, o balcão de empréstimo de áudio-guias ou guarda-chuvas traz 貸し出し (kashidashi = empréstimo cedido por eles). Já quando você pede algo emprestado, usa sempre 借りる (kariru): 「ペンを借りてもいいですか」."
+        }
+      ]
+    },
+    {
+      "id": "aula-63-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l63-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "売り場を探す",
+        "promptRomaji": "uriba o sagasu",
+        "options": [
+          "procurar o setor de vendas",
+          "Usar",
+          "Fazer / produzir",
+          "pegar um guarda-chuva emprestado"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 売り場を探す (uriba o sagasu) corresponde a \"procurar o setor de vendas\".",
+        "feedbackWrong": "Quase! 売り場を探す (uriba o sagasu) significa \"procurar o setor de vendas\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-63-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l63-q2",
+        "question": "Como se escreve em japonês: \"Fazer / produzir\"?",
+        "options": [
+          "住",
+          "買",
+          "売り場を探す",
+          "作"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"Fazer / produzir\" se escreve 作 (SAKU, SA / tsuku-ru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Fazer / produzir\" é 作 (SAKU, SA / tsuku-ru)."
+      }
+    },
+    {
+      "id": "aula-63-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l63-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "買",
+        "options": [
+          "BAI / ka-u",
+          "kasa o kariru",
+          "JUU / su-mu",
+          "ryouri o tsukuru"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 買 se lê \"BAI / ka-u\" (Comprar).",
+        "feedbackWrong": "Atenção à leitura: 買 se pronuncia \"BAI / ka-u\" (Comprar)."
+      }
+    },
+    {
+      "id": "aula-63-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l63-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "傘を借りる",
+        "promptRomaji": "kasa o kariru",
+        "options": [
+          "Usar",
+          "Emprestar (para alguém)",
+          "preparar comida",
+          "pegar um guarda-chuva emprestado"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 傘を借りる (kasa o kariru) corresponde a \"pegar um guarda-chuva emprestado\".",
+        "feedbackWrong": "Quase! 傘を借りる (kasa o kariru) significa \"pegar um guarda-chuva emprestado\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-63-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 63 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "住",
+          "romaji": "JUU / su-mu",
+          "pt": "Morar / residir"
+        },
+        {
+          "jp": "働",
+          "romaji": "DOU / hatara-ku",
+          "pt": "Trabalhar"
+        },
+        {
+          "jp": "使",
+          "romaji": "SHI / tsuka-u",
+          "pt": "Usar"
+        },
+        {
+          "jp": "作",
+          "romaji": "SAKU, SA / tsuku-ru",
+          "pt": "Fazer / produzir"
+        },
+        {
+          "jp": "売",
+          "romaji": "BAI / u-ru",
+          "pt": "Vender"
+        },
+        {
+          "jp": "買",
+          "romaji": "BAI / ka-u",
+          "pt": "Comprar"
+        },
+        {
+          "jp": "貸",
+          "romaji": "TAI / ka-su",
+          "pt": "Emprestar (para alguém)"
+        },
+        {
+          "jp": "借",
+          "romaji": "SHAKU / ka-riru",
+          "pt": "Pegar emprestado"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Os 8 Kanjis do Cotidiano",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Kanji",
+            "Significado",
+            "Leituras (On / Kun)",
+            "Exemplos"
+          ],
+          "rows": [
+            [
+              "住",
+              "Morar / residir",
+              "JUU / su-mu",
+              "住む (sumu = morar), 住所 (juusho = endereço)"
+            ],
+            [
+              "働",
+              "Trabalhar",
+              "DOU / hatara-ku",
+              "働く (hataraku = trabalhar), 労働 (roudou = trabalho)"
+            ],
+            [
+              "使",
+              "Usar",
+              "SHI / tsuka-u",
+              "使う (tsukau = usar), 使用 (shiyou = uso)"
+            ],
+            [
+              "作",
+              "Fazer / produzir",
+              "SAKU, SA / tsuku-ru",
+              "作る (tsukuru = fazer), 作文 (sakubun = redação)"
+            ],
+            [
+              "売",
+              "Vender",
+              "BAI / u-ru",
+              "売る (uru = vender), 売り場 (uriba = setor de vendas)"
+            ],
+            [
+              "買",
+              "Comprar",
+              "BAI / ka-u",
+              "買う (kau = comprar), 買い物 (kaimono = compras)"
+            ],
+            [
+              "貸",
+              "Emprestar (para alguém)",
+              "TAI / ka-su",
+              "貸す (kasu = emprestar), 貸し出し (kashidashi = empréstimo)"
+            ],
+            [
+              "借",
+              "Pegar emprestado",
+              "SHAKU / ka-riru",
+              "借りる (kariru = pegar emprestado), 借金 (shakkin = dívida)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário Combinado",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "住所を書く (juusho o kaku) = escrever o endereço",
+            "会社で働く (kaisha de hataraku) = trabalhar em uma empresa",
+            "料理を作る (ryouri o tsukuru) = preparar comida",
+            "売り場を探す (uriba o sagasu) = procurar o setor de vendas",
+            "本を貸す (hon o kasu) = emprestar um livro",
+            "傘を借りる (kasa o kariru) = pegar um guarda-chuva emprestado"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: O Par 貸す vs. 借りる em Bibliotecas e Hotéis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Em bibliotecas, museus e recepções de hotéis japoneses, o balcão de empréstimo de áudio-guias ou guarda-chuvas traz 貸し出し (kashidashi = empréstimo cedido por eles). Já quando você pede algo emprestado, usa sempre 借りる (kariru): 「ペンを借りてもいいですか」."
+        }
+      ]
+    }
+  ]
+}

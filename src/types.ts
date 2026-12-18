@@ -1,9 +1,11 @@
 export type RouteView = 'trilha' | 'aula' | 'kana' | 'flashcards' | 'progresso';
 
+export type JlptLevel = 'N5' | 'N4' | 'N3' | 'N2' | 'N1';
+
 export interface CourseModule {
   id: number;
   title: string;
-  jlpt: 'N5' | 'N4';
+  jlpt: JlptLevel;
   lessonIds: number[];
 }
 
@@ -12,7 +14,7 @@ export interface LessonIndexItem {
   slug: string;
   moduleId: number;
   moduleTitle: string;
-  jlpt: 'N5' | 'N4';
+  jlpt: JlptLevel;
   title: string;
   summary: string;
   estimatedMinutes: number;
@@ -75,7 +77,7 @@ export interface LessonData {
   slug: string;
   moduleId: number;
   moduleTitle: string;
-  jlpt: 'N5' | 'N4';
+  jlpt: JlptLevel;
   title: string;
   summary: string;
   estimatedMinutes: number;
@@ -101,6 +103,7 @@ export interface KanjiItem {
   readings: string;
   examples: string;
   lessonId: number;
+  jlpt?: 'N5' | 'N4';
 }
 
 export interface SrsCardState {

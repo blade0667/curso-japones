@@ -1,0 +1,426 @@
+{
+  "id": 57,
+  "slug": "aula-57",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Condicionais Completas (〜ば, 〜と e Comparação com 〜たら e 〜なら)",
+  "summary": "Você já conhece 〜たら e 〜なら da Aula 52. Hoje fechamos o quarteto de condicionais do japonês com 〜ば e 〜と, aprendendo exatamente qual escolher em cada situação.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜と",
+      "romaji": "to",
+      "pt": "Sempre que / assim que"
+    },
+    {
+      "jp": "〜ば",
+      "romaji": "ba",
+      "pt": "Se (hipótese lógica)"
+    },
+    {
+      "jp": "〜たら",
+      "romaji": "tara",
+      "pt": "Se / quando (sequência real)"
+    },
+    {
+      "jp": "〜なら",
+      "romaji": "nara",
+      "pt": "Se for o caso de / quanto a"
+    },
+    {
+      "jp": "書く → 書けば",
+      "romaji": "kaku → kakeba",
+      "pt": "se escrever (Grupo 1: troca u por e + ば)"
+    },
+    {
+      "jp": "食べる → 食べれば",
+      "romaji": "taberu → tabereba",
+      "pt": "se comer (Grupo 2: troca る por れば)"
+    },
+    {
+      "jp": "する → すれば",
+      "romaji": "suru → sureba",
+      "pt": "se fizer (Grupo 3 irregular)"
+    },
+    {
+      "jp": "来る → 来れば",
+      "romaji": "kuru → kureba",
+      "pt": "se vier (Grupo 3 irregular)"
+    },
+    {
+      "jp": "安い → 安ければ",
+      "romaji": "yasui → yasukereba",
+      "pt": "se for barato (Adjetivo-I: troca い por ければ)"
+    },
+    {
+      "jp": "いい → よければ",
+      "romaji": "ii → yokereba",
+      "pt": "se estiver bom / se não se importar"
+    },
+    {
+      "jp": "ボタンを押すと、切符が出ます",
+      "romaji": "botan o osu to, kippu ga demasu",
+      "pt": "ao apertar o botão, o bilhete sai"
+    },
+    {
+      "jp": "春になると、桜が咲きます",
+      "romaji": "haru ni naru to, sakura ga sakimasu",
+      "pt": "quando chega a primavera, as cerejeiras florescem"
+    },
+    {
+      "jp": "押す",
+      "romaji": "osu",
+      "pt": "apertar / empurrar"
+    },
+    {
+      "jp": "切符",
+      "romaji": "kippu",
+      "pt": "bilhete / passagem"
+    },
+    {
+      "jp": "桜が咲く",
+      "romaji": "sakura ga saku",
+      "pt": "as cerejeiras florescem"
+    },
+    {
+      "jp": "まっすぐ行く",
+      "romaji": "massugu iku",
+      "pt": "seguir em frente"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-57-s0",
+      "kind": "abertura",
+      "title": "Condicionais Completas (〜ば, 〜と e Comparação com 〜たら e 〜なら)",
+      "lead": "Você já conhece 〜たら e 〜なら da Aula 52. Hoje fechamos o quarteto de condicionais do japonês com 〜ば e 〜と, aprendendo exatamente qual escolher em cada situação.",
+      "previewItems": [
+        {
+          "jp": "〜と",
+          "romaji": "to",
+          "pt": "Sempre que / assim que"
+        },
+        {
+          "jp": "〜ば",
+          "romaji": "ba",
+          "pt": "Se (hipótese lógica)"
+        },
+        {
+          "jp": "〜たら",
+          "romaji": "tara",
+          "pt": "Se / quando (sequência real)"
+        },
+        {
+          "jp": "〜なら",
+          "romaji": "nara",
+          "pt": "Se for o caso de / quanto a"
+        },
+        {
+          "jp": "書く → 書けば",
+          "romaji": "kaku → kakeba",
+          "pt": "se escrever (Grupo 1: troca u por e + ば)"
+        },
+        {
+          "jp": "食べる → 食べれば",
+          "romaji": "taberu → tabereba",
+          "pt": "se comer (Grupo 2: troca る por れば)"
+        }
+      ]
+    },
+    {
+      "id": "aula-57-sec-0",
+      "kind": "tabela",
+      "title": "O Quarteto de Condicionais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Condicional",
+            "Romaji",
+            "Tradução e Uso",
+            "Quando Preferir"
+          ],
+          "rows": [
+            [
+              "〜と",
+              "to",
+              "Sempre que / assim que",
+              "Leis naturais, botões/máquinas, direções e consequências automáticas"
+            ],
+            [
+              "〜ば",
+              "ba",
+              "Se (hipótese lógica)",
+              "Condições gerais, conselhos, provérbios e causa-efeito lógico"
+            ],
+            [
+              "〜たら",
+              "tara",
+              "Se / quando (sequência real)",
+              "Situações específicas do dia a dia, pedidos e convites após algo acontecer"
+            ],
+            [
+              "〜なら",
+              "nara",
+              "Se for o caso de / quanto a",
+              "Retomar o tema que a outra pessoa trouxe e dar uma recomendação"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-57-sec-1",
+      "kind": "conceito",
+      "title": "Como Conjugar a Forma 〜ば",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "書く → 書けば (kaku → kakeba) = se escrever (Grupo 1: troca u por e + ば)",
+            "食べる → 食べれば (taberu → tabereba) = se comer (Grupo 2: troca る por れば)",
+            "する → すれば (suru → sureba) = se fizer (Grupo 3 irregular)",
+            "来る → 来れば (kuru → kureba) = se vier (Grupo 3 irregular)",
+            "安い → 安ければ (yasui → yasukereba) = se for barato (Adjetivo-I: troca い por ければ)",
+            "いい → よければ (ii → yokereba) = se estiver bom / se não se importar",
+            "ボタンを押すと、切符が出ます (botan o osu to, kippu ga demasu) = ao apertar o botão, o bilhete sai",
+            "春になると、桜が咲きます (haru ni naru to, sakura ga sakimasu) = quando chega a primavera, as cerejeiras florescem"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-57-sec-2",
+      "kind": "cultura",
+      "title": "Vocabulário e Pílula Cultural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "押す (osu) = apertar / empurrar",
+            "切符 (kippu) = bilhete / passagem",
+            "桜が咲く (sakura ga saku) = as cerejeiras florescem",
+            "まっすぐ行く (massugu iku) = seguir em frente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Pílula Cultural: Indicando Caminhos com 〜と"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao pedir informação em uma estação japonesa, quase toda explicação começa com 〜と: 「まっすぐ行くと、右にあります」 (Se você seguir em frente, vai ver à direita). Como o resultado espacial é automático, 〜と é a escolha mais natural."
+        }
+      ]
+    },
+    {
+      "id": "aula-57-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l57-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ボタンを押すと、切符が出ます",
+        "promptRomaji": "botan o osu to, kippu ga demasu",
+        "options": [
+          "Se for o caso de / quanto a",
+          "se fizer (Grupo 3 irregular)",
+          "ao apertar o botão, o bilhete sai",
+          "Se / quando (sequência real)"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Correto! ボタンを押すと、切符が出ます (botan o osu to, kippu ga demasu) corresponde a \"ao apertar o botão, o bilhete sai\".",
+        "feedbackWrong": "Quase! ボタンを押すと、切符が出ます (botan o osu to, kippu ga demasu) significa \"ao apertar o botão, o bilhete sai\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-57-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l57-q2",
+        "question": "Como se escreve em japonês: \"Se / quando (sequência real)\"?",
+        "options": [
+          "〜と",
+          "食べる → 食べれば",
+          "〜たら",
+          "まっすぐ行く"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"Se / quando (sequência real)\" se escreve 〜たら (tara).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Se / quando (sequência real)\" é 〜たら (tara)."
+      }
+    },
+    {
+      "id": "aula-57-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l57-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜なら",
+        "options": [
+          "sakura ga saku",
+          "taberu → tabereba",
+          "nara",
+          "massugu iku"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Isso mesmo! 〜なら se lê \"nara\" (Se for o caso de / quanto a).",
+        "feedbackWrong": "Atenção à leitura: 〜なら se pronuncia \"nara\" (Se for o caso de / quanto a)."
+      }
+    },
+    {
+      "id": "aula-57-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l57-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "安い → 安ければ",
+        "promptRomaji": "yasui → yasukereba",
+        "options": [
+          "se estiver bom / se não se importar",
+          "se for barato (Adjetivo-I: troca い por ければ)",
+          "se vier (Grupo 3 irregular)",
+          "Se / quando (sequência real)"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 安い → 安ければ (yasui → yasukereba) corresponde a \"se for barato (Adjetivo-I: troca い por ければ)\".",
+        "feedbackWrong": "Quase! 安い → 安ければ (yasui → yasukereba) significa \"se for barato (Adjetivo-I: troca い por ければ)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-57-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 57 e adicionou 16 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜と",
+          "romaji": "to",
+          "pt": "Sempre que / assim que"
+        },
+        {
+          "jp": "〜ば",
+          "romaji": "ba",
+          "pt": "Se (hipótese lógica)"
+        },
+        {
+          "jp": "〜たら",
+          "romaji": "tara",
+          "pt": "Se / quando (sequência real)"
+        },
+        {
+          "jp": "〜なら",
+          "romaji": "nara",
+          "pt": "Se for o caso de / quanto a"
+        },
+        {
+          "jp": "書く → 書けば",
+          "romaji": "kaku → kakeba",
+          "pt": "se escrever (Grupo 1: troca u por e + ば)"
+        },
+        {
+          "jp": "食べる → 食べれば",
+          "romaji": "taberu → tabereba",
+          "pt": "se comer (Grupo 2: troca る por れば)"
+        },
+        {
+          "jp": "する → すれば",
+          "romaji": "suru → sureba",
+          "pt": "se fizer (Grupo 3 irregular)"
+        },
+        {
+          "jp": "来る → 来れば",
+          "romaji": "kuru → kureba",
+          "pt": "se vier (Grupo 3 irregular)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "O Quarteto de Condicionais",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Condicional",
+            "Romaji",
+            "Tradução e Uso",
+            "Quando Preferir"
+          ],
+          "rows": [
+            [
+              "〜と",
+              "to",
+              "Sempre que / assim que",
+              "Leis naturais, botões/máquinas, direções e consequências automáticas"
+            ],
+            [
+              "〜ば",
+              "ba",
+              "Se (hipótese lógica)",
+              "Condições gerais, conselhos, provérbios e causa-efeito lógico"
+            ],
+            [
+              "〜たら",
+              "tara",
+              "Se / quando (sequência real)",
+              "Situações específicas do dia a dia, pedidos e convites após algo acontecer"
+            ],
+            [
+              "〜なら",
+              "nara",
+              "Se for o caso de / quanto a",
+              "Retomar o tema que a outra pessoa trouxe e dar uma recomendação"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Como Conjugar a Forma 〜ば",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "書く → 書けば (kaku → kakeba) = se escrever (Grupo 1: troca u por e + ば)",
+            "食べる → 食べれば (taberu → tabereba) = se comer (Grupo 2: troca る por れば)",
+            "する → すれば (suru → sureba) = se fizer (Grupo 3 irregular)",
+            "来る → 来れば (kuru → kureba) = se vier (Grupo 3 irregular)",
+            "安い → 安ければ (yasui → yasukereba) = se for barato (Adjetivo-I: troca い por ければ)",
+            "いい → よければ (ii → yokereba) = se estiver bom / se não se importar",
+            "ボタンを押すと、切符が出ます (botan o osu to, kippu ga demasu) = ao apertar o botão, o bilhete sai",
+            "春になると、桜が咲きます (haru ni naru to, sakura ga sakimasu) = quando chega a primavera, as cerejeiras florescem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Pílula Cultural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "押す (osu) = apertar / empurrar",
+            "切符 (kippu) = bilhete / passagem",
+            "桜が咲く (sakura ga saku) = as cerejeiras florescem",
+            "まっすぐ行く (massugu iku) = seguir em frente"
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Pílula Cultural: Indicando Caminhos com 〜と"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao pedir informação em uma estação japonesa, quase toda explicação começa com 〜と: 「まっすぐ行くと、右にあります」 (Se você seguir em frente, vai ver à direita). Como o resultado espacial é automático, 〜と é a escolha mais natural."
+        }
+      ]
+    }
+  ]
+}

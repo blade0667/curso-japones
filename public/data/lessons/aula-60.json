@@ -1,0 +1,414 @@
+{
+  "id": 60,
+  "slug": "aula-60",
+  "moduleId": 8,
+  "moduleTitle": "Formas Verbais Avançadas (N4)",
+  "jlpt": "N4",
+  "title": "Verbos Transitivos vs. Intransitivos (他動詞 vs 自動詞) e Estados Resultantes (〜てある e 〜ておく)",
+  "summary": "Chegamos ao fechamento da gramática do N4. Entender pares de verbos transitivos e intransitivos, junto com 〜てある e 〜ておく, desbloqueia precisão total para descrever ambientes e prepa…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "ドアを開ける",
+      "romaji": "akeru",
+      "pt": "abrir / estar abrindo"
+    },
+    {
+      "jp": "ドアを閉める",
+      "romaji": "shimeru",
+      "pt": "fechar / estar fechando"
+    },
+    {
+      "jp": "電気をつける",
+      "romaji": "tsukeru",
+      "pt": "acender / acender-se"
+    },
+    {
+      "jp": "電気を消す",
+      "romaji": "kesu",
+      "pt": "apagar / apagar-se"
+    },
+    {
+      "jp": "窓を閉める",
+      "romaji": "shimeru",
+      "pt": "fechar a janela"
+    },
+    {
+      "jp": "準備を始める",
+      "romaji": "hajimeru",
+      "pt": "começar / iniciar-se"
+    },
+    {
+      "jp": "窓が開いています",
+      "romaji": "mado ga aite imasu",
+      "pt": "a janela está aberta (constatação neutra, verbo intransitivo)"
+    },
+    {
+      "jp": "窓が開けてあります",
+      "romaji": "mado ga akete arimasu",
+      "pt": "a janela foi deixada aberta de propósito (verbo transitivo + てある)"
+    },
+    {
+      "jp": "ホテルを予約しておきます",
+      "romaji": "hoteru o yoyaku shite okimasu",
+      "pt": "vou reservar o hotel com antecedência (preparativo)"
+    },
+    {
+      "jp": "テーブルに花がかざってあります",
+      "romaji": "teeburu ni hana ga kazatte arimasu",
+      "pt": "há flores enfeitando a mesa"
+    },
+    {
+      "jp": "資料を読んでおきます",
+      "romaji": "shiryou o yonde okimasu",
+      "pt": "vou deixar o material lido antes"
+    },
+    {
+      "jp": "予約する",
+      "romaji": "yoyaku suru",
+      "pt": "reservar"
+    },
+    {
+      "jp": "かざる",
+      "romaji": "kazaru",
+      "pt": "decorar / enfeitar"
+    },
+    {
+      "jp": "片付ける",
+      "romaji": "katazukeru",
+      "pt": "arrumar / guardar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-60-s0",
+      "kind": "abertura",
+      "title": "Verbos Transitivos vs. Intransitivos (他動詞 vs 自動詞) e Estados Resultantes (〜てある e 〜ておく)",
+      "lead": "Chegamos ao fechamento da gramática do N4. Entender pares de verbos transitivos e intransitivos, junto com 〜てある e 〜ておく, desbloqueia precisão total para descrever ambientes e preparativos.",
+      "previewItems": [
+        {
+          "jp": "ドアを開ける",
+          "romaji": "akeru",
+          "pt": "abrir / estar abrindo"
+        },
+        {
+          "jp": "ドアを閉める",
+          "romaji": "shimeru",
+          "pt": "fechar / estar fechando"
+        },
+        {
+          "jp": "電気をつける",
+          "romaji": "tsukeru",
+          "pt": "acender / acender-se"
+        },
+        {
+          "jp": "電気を消す",
+          "romaji": "kesu",
+          "pt": "apagar / apagar-se"
+        },
+        {
+          "jp": "窓を閉める",
+          "romaji": "shimeru",
+          "pt": "fechar a janela"
+        },
+        {
+          "jp": "準備を始める",
+          "romaji": "hajimeru",
+          "pt": "começar / iniciar-se"
+        }
+      ]
+    },
+    {
+      "id": "aula-60-sec-0",
+      "kind": "tabela",
+      "title": "Pares Essenciais (Transitivo com を vs. Intransitivo com が)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Transitivo (ação intencional + を)",
+            "Romaji",
+            "Intransitivo (estado/acontecimento + が)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "ドアを開ける",
+              "akeru",
+              "ドアが開く (aku)",
+              "abrir / estar abrindo"
+            ],
+            [
+              "ドアを閉める",
+              "shimeru",
+              "ドアが閉まる (shimaru)",
+              "fechar / estar fechando"
+            ],
+            [
+              "電気をつける",
+              "tsukeru",
+              "電気がつく (tsuku)",
+              "acender / acender-se"
+            ],
+            [
+              "電気を消す",
+              "kesu",
+              "電気が消える (kieru)",
+              "apagar / apagar-se"
+            ],
+            [
+              "窓を閉める",
+              "shimeru",
+              "窓が閉まる (shimaru)",
+              "fechar a janela"
+            ],
+            [
+              "準備を始める",
+              "hajimeru",
+              "授業が始まる (hajimaru)",
+              "começar / iniciar-se"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-60-sec-1",
+      "kind": "conceito",
+      "title": "〜ている vs. 〜てある vs. 〜ておく",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "窓が開いています (mado ga aite imasu) = a janela está aberta (constatação neutra, verbo intransitivo)",
+            "窓が開けてあります (mado ga akete arimasu) = a janela foi deixada aberta de propósito (verbo transitivo + てある)",
+            "ホテルを予約しておきます (hoteru o yoyaku shite okimasu) = vou reservar o hotel com antecedência (preparativo)",
+            "テーブルに花がかざってあります (teeburu ni hana ga kazatte arimasu) = há flores enfeitando a mesa",
+            "資料を読んでおきます (shiryou o yonde okimasu) = vou deixar o material lido antes",
+            "予約する (yoyaku suru) = reservar",
+            "かざる (kazaru) = decorar / enfeitar",
+            "片付ける (katazukeru) = arrumar / guardar"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-60-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Atenção aos Preparativos (段取り — Dandori)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cultura japonesa valoriza muito o dandori (planejar e preparar tudo com antecedência). Por isso, o auxiliar 〜ておく é indispensável no trabalho e em viagens: ele comunica que algo foi feito agora para garantir tranquilidade depois."
+        }
+      ]
+    },
+    {
+      "id": "aula-60-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l60-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "ドアを開ける",
+        "promptRomaji": "akeru",
+        "options": [
+          "a janela está aberta (constatação neutra, verbo intransitivo)",
+          "fechar / estar fechando",
+          "começar / iniciar-se",
+          "abrir / estar abrindo"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! ドアを開ける (akeru) corresponde a \"abrir / estar abrindo\".",
+        "feedbackWrong": "Quase! ドアを開ける (akeru) significa \"abrir / estar abrindo\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-60-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l60-q2",
+        "question": "Como se escreve em japonês: \"fechar a janela\"?",
+        "options": [
+          "窓を閉める",
+          "片付ける",
+          "窓が開いています",
+          "ドアを開ける"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"fechar a janela\" se escreve 窓を閉める (shimeru).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"fechar a janela\" é 窓を閉める (shimeru)."
+      }
+    },
+    {
+      "id": "aula-60-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l60-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "資料を読んでおきます",
+        "options": [
+          "yoyaku suru",
+          "shiryou o yonde okimasu",
+          "akeru",
+          "hoteru o yoyaku shite okimasu"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 資料を読んでおきます se lê \"shiryou o yonde okimasu\" (vou deixar o material lido antes).",
+        "feedbackWrong": "Atenção à leitura: 資料を読んでおきます se pronuncia \"shiryou o yonde okimasu\" (vou deixar o material lido antes)."
+      }
+    },
+    {
+      "id": "aula-60-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l60-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "窓が開けてあります",
+        "promptRomaji": "mado ga akete arimasu",
+        "options": [
+          "a janela foi deixada aberta de propósito (verbo transitivo + てある)",
+          "fechar / estar fechando",
+          "vou deixar o material lido antes",
+          "vou reservar o hotel com antecedência (preparativo)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 窓が開けてあります (mado ga akete arimasu) corresponde a \"a janela foi deixada aberta de propósito (verbo transitivo + てある)\".",
+        "feedbackWrong": "Quase! 窓が開けてあります (mado ga akete arimasu) significa \"a janela foi deixada aberta de propósito (verbo transitivo + てある)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-60-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 60 e adicionou 14 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "ドアを開ける",
+          "romaji": "akeru",
+          "pt": "abrir / estar abrindo"
+        },
+        {
+          "jp": "ドアを閉める",
+          "romaji": "shimeru",
+          "pt": "fechar / estar fechando"
+        },
+        {
+          "jp": "電気をつける",
+          "romaji": "tsukeru",
+          "pt": "acender / acender-se"
+        },
+        {
+          "jp": "電気を消す",
+          "romaji": "kesu",
+          "pt": "apagar / apagar-se"
+        },
+        {
+          "jp": "窓を閉める",
+          "romaji": "shimeru",
+          "pt": "fechar a janela"
+        },
+        {
+          "jp": "準備を始める",
+          "romaji": "hajimeru",
+          "pt": "começar / iniciar-se"
+        },
+        {
+          "jp": "窓が開いています",
+          "romaji": "mado ga aite imasu",
+          "pt": "a janela está aberta (constatação neutra, verbo intransitivo)"
+        },
+        {
+          "jp": "窓が開けてあります",
+          "romaji": "mado ga akete arimasu",
+          "pt": "a janela foi deixada aberta de propósito (verbo transitivo + てある)"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Pares Essenciais (Transitivo com を vs. Intransitivo com が)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Transitivo (ação intencional + を)",
+            "Romaji",
+            "Intransitivo (estado/acontecimento + が)",
+            "Significado"
+          ],
+          "rows": [
+            [
+              "ドアを開ける",
+              "akeru",
+              "ドアが開く (aku)",
+              "abrir / estar abrindo"
+            ],
+            [
+              "ドアを閉める",
+              "shimeru",
+              "ドアが閉まる (shimaru)",
+              "fechar / estar fechando"
+            ],
+            [
+              "電気をつける",
+              "tsukeru",
+              "電気がつく (tsuku)",
+              "acender / acender-se"
+            ],
+            [
+              "電気を消す",
+              "kesu",
+              "電気が消える (kieru)",
+              "apagar / apagar-se"
+            ],
+            [
+              "窓を閉める",
+              "shimeru",
+              "窓が閉まる (shimaru)",
+              "fechar a janela"
+            ],
+            [
+              "準備を始める",
+              "hajimeru",
+              "授業が始まる (hajimaru)",
+              "começar / iniciar-se"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "〜ている vs. 〜てある vs. 〜ておく",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "窓が開いています (mado ga aite imasu) = a janela está aberta (constatação neutra, verbo intransitivo)",
+            "窓が開けてあります (mado ga akete arimasu) = a janela foi deixada aberta de propósito (verbo transitivo + てある)",
+            "ホテルを予約しておきます (hoteru o yoyaku shite okimasu) = vou reservar o hotel com antecedência (preparativo)",
+            "テーブルに花がかざってあります (teeburu ni hana ga kazatte arimasu) = há flores enfeitando a mesa",
+            "資料を読んでおきます (shiryou o yonde okimasu) = vou deixar o material lido antes",
+            "予約する (yoyaku suru) = reservar",
+            "かざる (kazaru) = decorar / enfeitar",
+            "片付ける (katazukeru) = arrumar / guardar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Atenção aos Preparativos (段取り — Dandori)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cultura japonesa valoriza muito o dandori (planejar e preparar tudo com antecedência). Por isso, o auxiliar 〜ておく é indispensável no trabalho e em viagens: ele comunica que algo foi feito agora para garantir tranquilidade depois."
+        }
+      ]
+    }
+  ]
+}

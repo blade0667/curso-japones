@@ -8072,5 +8072,2500 @@
     "jp": "Rafael: ええ。でも、ニュースで 明日は 雨だと 言っていました。",
     "romaji": "Ee. Demo, nyuusu de ashita wa ame da to itte imashita.",
     "pt": "Sim. Mas no noticiário estavam dizendo que amanhã vai chover."
+  },
+  {
+    "id": "aula-55-v0",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "〜前に",
+    "romaji": "mae ni",
+    "pt": "Antes de fazer algo"
+  },
+  {
+    "id": "aula-55-v1",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "〜あとで",
+    "romaji": "ato de",
+    "pt": "Depois de fazer algo"
+  },
+  {
+    "id": "aula-55-v2",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "〜とき",
+    "romaji": "toki",
+    "pt": "Quando / na hora em que"
+  },
+  {
+    "id": "aula-55-v3",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "日本へ行くとき、お土産を買います",
+    "romaji": "Nihon e iku toki, omiyage o kaimasu",
+    "pt": "Quando for para o Japão (antes de chegar), compro lembranças."
+  },
+  {
+    "id": "aula-55-v4",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "日本へ行ったとき、お土産を買いました",
+    "romaji": "Nihon e itta toki, omiyage o kaimashita",
+    "pt": "Quando fui ao Japão (já estando lá), comprei lembranças."
+  },
+  {
+    "id": "aula-55-v5",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "寝る前に、歯を磨きます",
+    "romaji": "Neru mae ni, ha o migakimasu",
+    "pt": "Antes de dormir, escovo os dentes."
+  },
+  {
+    "id": "aula-55-v6",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "ご飯を食べたあとで、散歩します",
+    "romaji": "Gohan o tabeta ato de, sanpo shimasu",
+    "pt": "Depois de comer, faço uma caminhada."
+  },
+  {
+    "id": "aula-55-v7",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "食事の前に、手を洗います",
+    "romaji": "Shokuji no mae ni, te o araimasu",
+    "pt": "Antes da refeição, lavo as mãos."
+  },
+  {
+    "id": "aula-55-v8",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "授業のあとで、図書館へ行きます",
+    "romaji": "Jugyou no ato de, toshokan e ikimasu",
+    "pt": "Depois da aula, vou à biblioteca."
+  },
+  {
+    "id": "aula-55-v9",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "歯を磨く",
+    "romaji": "ha o migaku",
+    "pt": "escovar os dentes"
+  },
+  {
+    "id": "aula-55-v10",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "手を洗う",
+    "romaji": "te o arau",
+    "pt": "lavar as mãos"
+  },
+  {
+    "id": "aula-55-v11",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "散歩する",
+    "romaji": "sanpo suru",
+    "pt": "caminhar / dar um passeio"
+  },
+  {
+    "id": "aula-55-v12",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "授業",
+    "romaji": "jugyou",
+    "pt": "aula"
+  },
+  {
+    "id": "aula-55-v13",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "図書館",
+    "romaji": "toshokan",
+    "pt": "biblioteca"
+  },
+  {
+    "id": "aula-55-v14",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "食事",
+    "romaji": "shokuji",
+    "pt": "refeição"
+  },
+  {
+    "id": "aula-55-v15",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "映画を見る前に、何か食べませんか。",
+    "romaji": "Eiga o miru mae ni, nanika tabemasen ka.",
+    "pt": "Antes de assistir ao filme, não quer comer alguma coisa?"
+  },
+  {
+    "id": "aula-55-v16",
+    "lessonId": 55,
+    "moduleId": 8,
+    "jp": "いいですね。映画のあとで、カフェへ行きましょう。",
+    "romaji": "Ii desu ne. Eiga no ato de, kafe e ikimashou.",
+    "pt": "Ótima ideia. Depois do filme, vamos a um café."
+  },
+  {
+    "id": "aula-56-v0",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "〜ながら",
+    "romaji": "nagara",
+    "pt": "Enquanto faz algo (mesmo sujeito)"
+  },
+  {
+    "id": "aula-56-v1",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "〜そうです",
+    "romaji": "sou desu",
+    "pt": "Parece que... (pelo que vejo)"
+  },
+  {
+    "id": "aula-56-v2",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "〜でしょう",
+    "romaji": "deshou",
+    "pt": "Provavelmente / né?"
+  },
+  {
+    "id": "aula-56-v3",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "音楽を聞きながら勉強します",
+    "romaji": "ongaku o kikinagara benkyou shimasu",
+    "pt": "estudo enquanto ouço música"
+  },
+  {
+    "id": "aula-56-v4",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "歩きながらスマホを見ます",
+    "romaji": "arukinagara sumaho o mimasu",
+    "pt": "olho o celular enquanto caminho"
+  },
+  {
+    "id": "aula-56-v5",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "このケーキはおいしそうです",
+    "romaji": "kono keeki wa oishisou desu",
+    "pt": "este bolo parece delicioso"
+  },
+  {
+    "id": "aula-56-v6",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "雨が降りそうです",
+    "romaji": "ame ga furisou desu",
+    "pt": "parece que vai chover"
+  },
+  {
+    "id": "aula-56-v7",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "明日は晴れるそうです",
+    "romaji": "ashita wa hareru sou desu",
+    "pt": "ouvi dizer que amanhã fará sol"
+  },
+  {
+    "id": "aula-56-v8",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "今日は寒いでしょう",
+    "romaji": "kyou wa samui deshou",
+    "pt": "hoje provavelmente vai estar frio"
+  },
+  {
+    "id": "aula-56-v9",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "急ぐ",
+    "romaji": "isogu",
+    "pt": "apressar-se"
+  },
+  {
+    "id": "aula-56-v10",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "晴れる",
+    "romaji": "hareru",
+    "pt": "ficar ensolarado / limpar o tempo"
+  },
+  {
+    "id": "aula-56-v11",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "いい",
+    "romaji": "ii",
+    "pt": "bom — vira よさそうです (yosasou desu) = parece bom"
+  },
+  {
+    "id": "aula-56-v12",
+    "lessonId": 56,
+    "moduleId": 8,
+    "jp": "ない",
+    "romaji": "nai",
+    "pt": "não há — vira なさそうです (nasasou desu) = parece que não há"
+  },
+  {
+    "id": "aula-57-v0",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "〜と",
+    "romaji": "to",
+    "pt": "Sempre que / assim que"
+  },
+  {
+    "id": "aula-57-v1",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "〜ば",
+    "romaji": "ba",
+    "pt": "Se (hipótese lógica)"
+  },
+  {
+    "id": "aula-57-v2",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "〜たら",
+    "romaji": "tara",
+    "pt": "Se / quando (sequência real)"
+  },
+  {
+    "id": "aula-57-v3",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "〜なら",
+    "romaji": "nara",
+    "pt": "Se for o caso de / quanto a"
+  },
+  {
+    "id": "aula-57-v4",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "書く → 書けば",
+    "romaji": "kaku → kakeba",
+    "pt": "se escrever (Grupo 1: troca u por e + ば)"
+  },
+  {
+    "id": "aula-57-v5",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "食べる → 食べれば",
+    "romaji": "taberu → tabereba",
+    "pt": "se comer (Grupo 2: troca る por れば)"
+  },
+  {
+    "id": "aula-57-v6",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "する → すれば",
+    "romaji": "suru → sureba",
+    "pt": "se fizer (Grupo 3 irregular)"
+  },
+  {
+    "id": "aula-57-v7",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "来る → 来れば",
+    "romaji": "kuru → kureba",
+    "pt": "se vier (Grupo 3 irregular)"
+  },
+  {
+    "id": "aula-57-v8",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "安い → 安ければ",
+    "romaji": "yasui → yasukereba",
+    "pt": "se for barato (Adjetivo-I: troca い por ければ)"
+  },
+  {
+    "id": "aula-57-v9",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "いい → よければ",
+    "romaji": "ii → yokereba",
+    "pt": "se estiver bom / se não se importar"
+  },
+  {
+    "id": "aula-57-v10",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "ボタンを押すと、切符が出ます",
+    "romaji": "botan o osu to, kippu ga demasu",
+    "pt": "ao apertar o botão, o bilhete sai"
+  },
+  {
+    "id": "aula-57-v11",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "春になると、桜が咲きます",
+    "romaji": "haru ni naru to, sakura ga sakimasu",
+    "pt": "quando chega a primavera, as cerejeiras florescem"
+  },
+  {
+    "id": "aula-57-v12",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "押す",
+    "romaji": "osu",
+    "pt": "apertar / empurrar"
+  },
+  {
+    "id": "aula-57-v13",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "切符",
+    "romaji": "kippu",
+    "pt": "bilhete / passagem"
+  },
+  {
+    "id": "aula-57-v14",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "桜が咲く",
+    "romaji": "sakura ga saku",
+    "pt": "as cerejeiras florescem"
+  },
+  {
+    "id": "aula-57-v15",
+    "lessonId": 57,
+    "moduleId": 8,
+    "jp": "まっすぐ行く",
+    "romaji": "massugu iku",
+    "pt": "seguir em frente"
+  },
+  {
+    "id": "aula-58-v0",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "書く → 書かれる",
+    "romaji": "kakareru",
+    "pt": "ser escrito"
+  },
+  {
+    "id": "aula-58-v1",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "使う → 使われる",
+    "romaji": "tsukawareru",
+    "pt": "ser usado"
+  },
+  {
+    "id": "aula-58-v2",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "食べる → 食べられる",
+    "romaji": "taberareru",
+    "pt": "ser comido"
+  },
+  {
+    "id": "aula-58-v3",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "する → される",
+    "romaji": "sareru",
+    "pt": "ser feito"
+  },
+  {
+    "id": "aula-58-v4",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "来る → 来られる",
+    "romaji": "korareru",
+    "pt": "ser visitado"
+  },
+  {
+    "id": "aula-58-v5",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "先生にほめられました",
+    "romaji": "sensei ni homeraremashita",
+    "pt": "fui elogiado pelo professor"
+  },
+  {
+    "id": "aula-58-v6",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "母にしかられました",
+    "romaji": "haha ni shikararemashita",
+    "pt": "levei bronca da minha mãe"
+  },
+  {
+    "id": "aula-58-v7",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "犬にかまれました",
+    "romaji": "inu ni kamaremashita",
+    "pt": "fui mordido por um cachorro"
+  },
+  {
+    "id": "aula-58-v8",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "雨に降られました",
+    "romaji": "ame ni furaremashita",
+    "pt": "peguei chuva (fui atingido pela chuva)"
+  },
+  {
+    "id": "aula-58-v9",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "足を踏まれました",
+    "romaji": "ashi o fumaremashita",
+    "pt": "pisaram no meu pé"
+  },
+  {
+    "id": "aula-58-v10",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "財布を盗まれました",
+    "romaji": "saifu o nusumaremashita",
+    "pt": "roubaram minha carteira"
+  },
+  {
+    "id": "aula-58-v11",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "ほめる",
+    "romaji": "homeru",
+    "pt": "elogiar"
+  },
+  {
+    "id": "aula-58-v12",
+    "lessonId": 58,
+    "moduleId": 8,
+    "jp": "しかる",
+    "romaji": "shikaru",
+    "pt": "dar bronca / repreender"
+  },
+  {
+    "id": "aula-59-v0",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "行く → 行かせる",
+    "romaji": "ikaseru",
+    "pt": "fazer/deixar ir"
+  },
+  {
+    "id": "aula-59-v1",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "買う → 買わせる",
+    "romaji": "kawaseru",
+    "pt": "fazer/deixar comprar"
+  },
+  {
+    "id": "aula-59-v2",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "食べる → 食べさせる",
+    "romaji": "tabesaseru",
+    "pt": "fazer/deixar comer"
+  },
+  {
+    "id": "aula-59-v3",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "する → させる",
+    "romaji": "saseru",
+    "pt": "fazer/deixar fazer"
+  },
+  {
+    "id": "aula-59-v4",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "来る → 来させる",
+    "romaji": "kosaseru",
+    "pt": "fazer/deixar vir"
+  },
+  {
+    "id": "aula-59-v5",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "帰らせてください",
+    "romaji": "kaerasete kudasai",
+    "pt": "por favor, deixe-me voltar para casa"
+  },
+  {
+    "id": "aula-59-v6",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "私に説明させてください",
+    "romaji": "watashi ni setsumei sasete kudasai",
+    "pt": "por favor, deixe-me explicar"
+  },
+  {
+    "id": "aula-59-v7",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "部長は私に資料を作らせました",
+    "romaji": "buchou wa watashi ni shiryou o tsukurasemashita",
+    "pt": "o gerente me fez preparar o material"
+  },
+  {
+    "id": "aula-59-v8",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "母は子供に野菜を食べさせます",
+    "romaji": "haha wa kodomo ni yasai o tabesasemasu",
+    "pt": "a mãe faz o filho comer legumes"
+  },
+  {
+    "id": "aula-59-v9",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "残業させられました",
+    "romaji": "zangyou saseraremashita",
+    "pt": "fui obrigado a fazer hora extra"
+  },
+  {
+    "id": "aula-59-v10",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "長い時間待たされました",
+    "romaji": "nagai jikan matasaremashita",
+    "pt": "fui obrigado a esperar por muito tempo"
+  },
+  {
+    "id": "aula-59-v11",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "説明する",
+    "romaji": "setsumei suru",
+    "pt": "explicar"
+  },
+  {
+    "id": "aula-59-v12",
+    "lessonId": 59,
+    "moduleId": 8,
+    "jp": "残業する",
+    "romaji": "zangyou suru",
+    "pt": "fazer hora extra"
+  },
+  {
+    "id": "aula-60-v0",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "ドアを開ける",
+    "romaji": "akeru",
+    "pt": "abrir / estar abrindo"
+  },
+  {
+    "id": "aula-60-v1",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "ドアを閉める",
+    "romaji": "shimeru",
+    "pt": "fechar / estar fechando"
+  },
+  {
+    "id": "aula-60-v2",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "電気をつける",
+    "romaji": "tsukeru",
+    "pt": "acender / acender-se"
+  },
+  {
+    "id": "aula-60-v3",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "電気を消す",
+    "romaji": "kesu",
+    "pt": "apagar / apagar-se"
+  },
+  {
+    "id": "aula-60-v4",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "窓を閉める",
+    "romaji": "shimeru",
+    "pt": "fechar a janela"
+  },
+  {
+    "id": "aula-60-v5",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "準備を始める",
+    "romaji": "hajimeru",
+    "pt": "começar / iniciar-se"
+  },
+  {
+    "id": "aula-60-v6",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "窓が開いています",
+    "romaji": "mado ga aite imasu",
+    "pt": "a janela está aberta (constatação neutra, verbo intransitivo)"
+  },
+  {
+    "id": "aula-60-v7",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "窓が開けてあります",
+    "romaji": "mado ga akete arimasu",
+    "pt": "a janela foi deixada aberta de propósito (verbo transitivo + てある)"
+  },
+  {
+    "id": "aula-60-v8",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "ホテルを予約しておきます",
+    "romaji": "hoteru o yoyaku shite okimasu",
+    "pt": "vou reservar o hotel com antecedência (preparativo)"
+  },
+  {
+    "id": "aula-60-v9",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "テーブルに花がかざってあります",
+    "romaji": "teeburu ni hana ga kazatte arimasu",
+    "pt": "há flores enfeitando a mesa"
+  },
+  {
+    "id": "aula-60-v10",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "資料を読んでおきます",
+    "romaji": "shiryou o yonde okimasu",
+    "pt": "vou deixar o material lido antes"
+  },
+  {
+    "id": "aula-60-v11",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "予約する",
+    "romaji": "yoyaku suru",
+    "pt": "reservar"
+  },
+  {
+    "id": "aula-60-v12",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "かざる",
+    "romaji": "kazaru",
+    "pt": "decorar / enfeitar"
+  },
+  {
+    "id": "aula-60-v13",
+    "lessonId": 60,
+    "moduleId": 8,
+    "jp": "片付ける",
+    "romaji": "katazukeru",
+    "pt": "arrumar / guardar"
+  },
+  {
+    "id": "aula-61-v0",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "歩",
+    "romaji": "HO / aru-ku",
+    "pt": "Caminhar / andar"
+  },
+  {
+    "id": "aula-61-v1",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "走",
+    "romaji": "SOU / hashi-ru",
+    "pt": "Correr"
+  },
+  {
+    "id": "aula-61-v2",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "止",
+    "romaji": "SHI / to-maru, to-meru",
+    "pt": "Parar"
+  },
+  {
+    "id": "aula-61-v3",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "運",
+    "romaji": "UN / hako-bu",
+    "pt": "Transportar / sorte"
+  },
+  {
+    "id": "aula-61-v4",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "転",
+    "romaji": "TEN / koro-bu",
+    "pt": "Girar / rolar"
+  },
+  {
+    "id": "aula-61-v5",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "乗",
+    "romaji": "JOU / no-ru",
+    "pt": "Embarcar / subir"
+  },
+  {
+    "id": "aula-61-v6",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "降",
+    "romaji": "KOU / o-riru, fu-ru",
+    "pt": "Desembarcar / descer"
+  },
+  {
+    "id": "aula-61-v7",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "旅",
+    "romaji": "RYO / tabi",
+    "pt": "Viagem"
+  },
+  {
+    "id": "aula-61-v8",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "駅まで歩きます",
+    "romaji": "eki made arukimasu",
+    "pt": "vou a pé até a estação"
+  },
+  {
+    "id": "aula-61-v9",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "次の駅で降ります",
+    "romaji": "tsugi no eki de orimasu",
+    "pt": "desço na próxima estação"
+  },
+  {
+    "id": "aula-61-v10",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "自転車に乗ります",
+    "romaji": "jitensha ni norimasu",
+    "pt": "ando de bicicleta"
+  },
+  {
+    "id": "aula-61-v11",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "旅行の計画",
+    "romaji": "ryokou no keikaku",
+    "pt": "plano de viagem"
+  },
+  {
+    "id": "aula-61-v12",
+    "lessonId": 61,
+    "moduleId": 9,
+    "jp": "安全運転",
+    "romaji": "anzen unten",
+    "pt": "direção segura"
+  },
+  {
+    "id": "aula-62-v0",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "思",
+    "romaji": "SHI / omo-u",
+    "pt": "Pensar / achar (sentimento)"
+  },
+  {
+    "id": "aula-62-v1",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "考",
+    "romaji": "KOU / kanga-eru",
+    "pt": "Refletir / considerar"
+  },
+  {
+    "id": "aula-62-v2",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "知",
+    "romaji": "CHI / shi-ru",
+    "pt": "Saber / conhecer"
+  },
+  {
+    "id": "aula-62-v3",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "教",
+    "romaji": "KYOU / oshi-eru",
+    "pt": "Ensinar / instruir"
+  },
+  {
+    "id": "aula-62-v4",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "習",
+    "romaji": "SHUU / nara-u",
+    "pt": "Aprender / praticar"
+  },
+  {
+    "id": "aula-62-v5",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "勉",
+    "romaji": "BEN / tsuto-meru",
+    "pt": "Esforço / diligência"
+  },
+  {
+    "id": "aula-62-v6",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "強",
+    "romaji": "KYOU, GOU / tsuyo-i",
+    "pt": "Forte / intenso"
+  },
+  {
+    "id": "aula-62-v7",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "質",
+    "romaji": "SHITSU / —",
+    "pt": "Qualidade / pergunta"
+  },
+  {
+    "id": "aula-62-v8",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "思い出",
+    "romaji": "omoide",
+    "pt": "lembrança afetiva"
+  },
+  {
+    "id": "aula-62-v9",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "よく考えます",
+    "romaji": "yoku kangaemasu",
+    "pt": "vou pensar com cuidado"
+  },
+  {
+    "id": "aula-62-v10",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "漢字を習います",
+    "romaji": "kanji o naraimasu",
+    "pt": "aprendo kanji"
+  },
+  {
+    "id": "aula-62-v11",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "質問があります",
+    "romaji": "shitsumon ga arimasu",
+    "pt": "tenho uma pergunta"
+  },
+  {
+    "id": "aula-62-v12",
+    "lessonId": 62,
+    "moduleId": 9,
+    "jp": "復習と予習",
+    "romaji": "fukushuu to yoshuu",
+    "pt": "revisão e preparação prévia"
+  },
+  {
+    "id": "aula-63-v0",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "住",
+    "romaji": "JUU / su-mu",
+    "pt": "Morar / residir"
+  },
+  {
+    "id": "aula-63-v1",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "働",
+    "romaji": "DOU / hatara-ku",
+    "pt": "Trabalhar"
+  },
+  {
+    "id": "aula-63-v2",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "使",
+    "romaji": "SHI / tsuka-u",
+    "pt": "Usar"
+  },
+  {
+    "id": "aula-63-v3",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "作",
+    "romaji": "SAKU, SA / tsuku-ru",
+    "pt": "Fazer / produzir"
+  },
+  {
+    "id": "aula-63-v4",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "売",
+    "romaji": "BAI / u-ru",
+    "pt": "Vender"
+  },
+  {
+    "id": "aula-63-v5",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "買",
+    "romaji": "BAI / ka-u",
+    "pt": "Comprar"
+  },
+  {
+    "id": "aula-63-v6",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "貸",
+    "romaji": "TAI / ka-su",
+    "pt": "Emprestar (para alguém)"
+  },
+  {
+    "id": "aula-63-v7",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "借",
+    "romaji": "SHAKU / ka-riru",
+    "pt": "Pegar emprestado"
+  },
+  {
+    "id": "aula-63-v8",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "住所を書く",
+    "romaji": "juusho o kaku",
+    "pt": "escrever o endereço"
+  },
+  {
+    "id": "aula-63-v9",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "会社で働く",
+    "romaji": "kaisha de hataraku",
+    "pt": "trabalhar em uma empresa"
+  },
+  {
+    "id": "aula-63-v10",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "料理を作る",
+    "romaji": "ryouri o tsukuru",
+    "pt": "preparar comida"
+  },
+  {
+    "id": "aula-63-v11",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "売り場を探す",
+    "romaji": "uriba o sagasu",
+    "pt": "procurar o setor de vendas"
+  },
+  {
+    "id": "aula-63-v12",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "本を貸す",
+    "romaji": "hon o kasu",
+    "pt": "emprestar um livro"
+  },
+  {
+    "id": "aula-63-v13",
+    "lessonId": 63,
+    "moduleId": 9,
+    "jp": "傘を借りる",
+    "romaji": "kasa o kariru",
+    "pt": "pegar um guarda-chuva emprestado"
+  },
+  {
+    "id": "aula-64-v0",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "旅館",
+    "romaji": "ryokan",
+    "pt": "Hospedaria tradicional japonesa com tatame e futon"
+  },
+  {
+    "id": "aula-64-v1",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "浴衣",
+    "romaji": "yukata",
+    "pt": "Quimono leve de algodão usado dentro do ryokan"
+  },
+  {
+    "id": "aula-64-v2",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "露天風呂",
+    "romaji": "rotenburo",
+    "pt": "Banho termal ao ar livre"
+  },
+  {
+    "id": "aula-64-v3",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "懐石料理",
+    "romaji": "kaiseki ryouri",
+    "pt": "Jantar tradicional em vários pratos sazonais"
+  },
+  {
+    "id": "aula-64-v4",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "布団",
+    "romaji": "futon",
+    "pt": "Colchão e edredom estendidos sobre o tatame"
+  },
+  {
+    "id": "aula-64-v5",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "脱衣所",
+    "romaji": "datsuijo",
+    "pt": "Vestiário antes de entrar na água termal"
+  },
+  {
+    "id": "aula-64-v6",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Forma Te e encadeamento",
+    "romaji": "て形",
+    "pt": "ligar ações, pedidos (〜てください), permissões (〜てもいいですか) e proibições (〜てはいけません)"
+  },
+  {
+    "id": "aula-64-v7",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Forma Nai e obrigações",
+    "romaji": "ない形",
+    "pt": "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)"
+  },
+  {
+    "id": "aula-64-v8",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Forma Dicionário e Potencial",
+    "romaji": "辞書形 / 可能形",
+    "pt": "habilidades (〜ことができます e 〜られます)"
+  },
+  {
+    "id": "aula-64-v9",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Forma Ta e experiências",
+    "romaji": "た形",
+    "pt": "passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)"
+  },
+  {
+    "id": "aula-64-v10",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Dar e receber favores",
+    "romaji": "てあげる / てくれる / てもらう",
+    "pt": "direcionalidade da gentileza no idioma"
+  },
+  {
+    "id": "aula-64-v11",
+    "lessonId": 64,
+    "moduleId": 9,
+    "jp": "Passiva e Causativa",
+    "romaji": "られる / させる",
+    "pt": "impacto sofrido, permissão e delegação"
+  },
+  {
+    "id": "aula-65-v0",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜ている",
+    "romaji": "-teru",
+    "pt": "estar fazendo / estado atual"
+  },
+  {
+    "id": "aula-65-v1",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜てしまう",
+    "romaji": "-chau",
+    "pt": "acabar fazendo / concluir"
+  },
+  {
+    "id": "aula-65-v2",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜でしまう",
+    "romaji": "-jau",
+    "pt": "acabar fazendo (após で)"
+  },
+  {
+    "id": "aula-65-v3",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜ておく",
+    "romaji": "-toku",
+    "pt": "deixar pronto antes"
+  },
+  {
+    "id": "aula-65-v4",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜なければいけない",
+    "romaji": "-nakya",
+    "pt": "ter que fazer"
+  },
+  {
+    "id": "aula-65-v5",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "〜てはだめ",
+    "romaji": "-cha dame",
+    "pt": "não pode fazer"
+  },
+  {
+    "id": "aula-65-v6",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "今、家に着いたところだよ。今、映画観てる。",
+    "romaji": "Ima, ie ni tsuita tokoro da yo. Ima, eiga miteru.",
+    "pt": "Acabei de chegar em casa. Estou vendo um filme."
+  },
+  {
+    "id": "aula-65-v7",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "ケーキ全部食べちゃった！",
+    "romaji": "Keeki zenbu tabechatta!",
+    "pt": "Acabei comendo o bolo todo!"
+  },
+  {
+    "id": "aula-65-v8",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "もう行かなきゃ。",
+    "romaji": "Mou ikanakya.",
+    "pt": "Já tenho que ir."
+  },
+  {
+    "id": "aula-65-v9",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "明日までに読んどくね。",
+    "romaji": "Ashita made ni yondoku ne.",
+    "pt": "Vou deixar lido até amanhã, tá?"
+  },
+  {
+    "id": "aula-65-v10",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "それ、触っちゃだめだよ。",
+    "romaji": "Sore, sawatcha dame da yo.",
+    "pt": "Não pode tocar nisso."
+  },
+  {
+    "id": "aula-65-v11",
+    "lessonId": 65,
+    "moduleId": 10,
+    "jp": "本当だ / マジで",
+    "romaji": "hontou da / maji de",
+    "pt": "é verdade / sério mesmo?"
+  },
+  {
+    "id": "aula-66-v0",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "パスポートを忘れてしまいました",
+    "romaji": "te shimau",
+    "pt": "Conclusão total ou arrependimento/acidente"
+  },
+  {
+    "id": "aula-66-v1",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "食べてみます",
+    "romaji": "te miru",
+    "pt": "Experimentar / tentar fazer para ver como é"
+  },
+  {
+    "id": "aula-66-v2",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "予約しておきます",
+    "romaji": "te oku",
+    "pt": "Preparar algo com antecedência"
+  },
+  {
+    "id": "aula-66-v3",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "宿題を全部やってしまいました",
+    "romaji": "shukudai o zenbu yatte shimaimashita",
+    "pt": "terminei toda a lição de casa"
+  },
+  {
+    "id": "aula-66-v4",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "電車に乗り遅れてしまいました",
+    "romaji": "densha ni noriokurete shimaimashita",
+    "pt": "acabei perdendo o trem"
+  },
+  {
+    "id": "aula-66-v5",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "この服を着てみてもいいですか",
+    "romaji": "kono fuku o kite mite mo ii desu ka",
+    "pt": "posso experimentar esta roupa?"
+  },
+  {
+    "id": "aula-66-v6",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "地図を調べておきました",
+    "romaji": "chizu o shirabete okimashita",
+    "pt": "deixei o mapa verificado antes"
+  },
+  {
+    "id": "aula-66-v7",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "乗り遅れる",
+    "romaji": "noriokureru",
+    "pt": "perder um transporte / atrasar-se para embarcar"
+  },
+  {
+    "id": "aula-66-v8",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "試す",
+    "romaji": "tamesu",
+    "pt": "testar / experimentar"
+  },
+  {
+    "id": "aula-66-v9",
+    "lessonId": 66,
+    "moduleId": 10,
+    "jp": "メモする",
+    "romaji": "memo suru",
+    "pt": "anotar"
+  },
+  {
+    "id": "aula-67-v0",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "〜そうだ",
+    "romaji": "sou da",
+    "pt": "Boato direto / notícia ouvida ou lida"
+  },
+  {
+    "id": "aula-67-v1",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "〜ようだ",
+    "romaji": "you da",
+    "pt": "Dedução pelos próprios sentidos ou impressão pessoal"
+  },
+  {
+    "id": "aula-67-v2",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "〜みたいだ",
+    "romaji": "mitai da",
+    "pt": "Igual a 〜ようだ, mas natural na fala"
+  },
+  {
+    "id": "aula-67-v3",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "〜らしい",
+    "romaji": "rashii",
+    "pt": "Inferência indireta com base em informações externas"
+  },
+  {
+    "id": "aula-67-v4",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "天気予報によると、明日は雨だそうです",
+    "romaji": "tenki yohou ni yoru to, ashita wa ame da sou desu",
+    "pt": "segundo a previsão do tempo, dizem que amanhã vai chover"
+  },
+  {
+    "id": "aula-67-v5",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "外が暗いですから、雨が降るようです",
+    "romaji": "soto ga kurai desu kara, ame ga furu you desu",
+    "pt": "como lá fora está escuro, parece que vai chover"
+  },
+  {
+    "id": "aula-67-v6",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "田中さんは風邪を引いたみたいです",
+    "romaji": "Tanaka-san wa kaze o hiita mitai desu",
+    "pt": "parece que o Tanaka pegou um resfriado"
+  },
+  {
+    "id": "aula-67-v7",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "その店はすごく人気があるらしいです",
+    "romaji": "sono mise wa sugoku ninki ga aru rashii desu",
+    "pt": "ao que tudo indica, aquela loja é muito popular"
+  },
+  {
+    "id": "aula-67-v8",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "天気予報",
+    "romaji": "tenki yohou",
+    "pt": "previsão do tempo"
+  },
+  {
+    "id": "aula-67-v9",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "風邪を引く",
+    "romaji": "kaze o hiku",
+    "pt": "pegar um resfriado"
+  },
+  {
+    "id": "aula-67-v10",
+    "lessonId": 67,
+    "moduleId": 10,
+    "jp": "人気がある",
+    "romaji": "ninki ga aru",
+    "pt": "ser popular"
+  },
+  {
+    "id": "aula-68-v0",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "〜のに",
+    "romaji": "noni",
+    "pt": "Apesar de / mesmo que (surpresa ou frustração)"
+  },
+  {
+    "id": "aula-68-v1",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "〜くせに",
+    "romaji": "kuse ni",
+    "pt": "Mesmo sendo... (crítica direta ou reprovação)"
+  },
+  {
+    "id": "aula-68-v2",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "〜はずだ",
+    "romaji": "hazu da",
+    "pt": "Deveria / com certeza é esperado que"
+  },
+  {
+    "id": "aula-68-v3",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "〜わけだ",
+    "romaji": "wake da",
+    "pt": "Então é por isso que / faz sentido que"
+  },
+  {
+    "id": "aula-68-v4",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "たくさん勉強したのに、合格できませんでした",
+    "romaji": "takusan benkyou shita noni, goukaku dekimasen deshita",
+    "pt": "apesar de ter estudado muito, não passei"
+  },
+  {
+    "id": "aula-68-v5",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "雨が降っているのに、出かけますか",
+    "romaji": "ame ga futte iru noni, dekakemasu ka",
+    "pt": "mesmo estando chovendo, você vai sair?"
+  },
+  {
+    "id": "aula-68-v6",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "知っているくせに、教えてくれませんでした",
+    "romaji": "shitte iru kuse ni, oshiete kuremasen deshita",
+    "pt": "mesmo sabendo, não quis me contar"
+  },
+  {
+    "id": "aula-68-v7",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "薬を飲んだから、すぐ良くなるはずです",
+    "romaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
+    "pt": "como tomei o remédio, devo melhorar logo"
+  },
+  {
+    "id": "aula-68-v8",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "10年も日本に住んでいたから、日本語が上手なわけだ",
+    "romaji": "juunen mo Nihon ni sunde ita kara, nihongo ga jouzu na wake da",
+    "pt": "morou 10 anos no Japão, então é por isso que fala tão bem"
+  },
+  {
+    "id": "aula-68-v9",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "合格する",
+    "romaji": "goukaku suru",
+    "pt": "ser aprovado em prova"
+  },
+  {
+    "id": "aula-68-v10",
+    "lessonId": 68,
+    "moduleId": 10,
+    "jp": "出かける",
+    "romaji": "dekakeru",
+    "pt": "sair de casa"
+  },
+  {
+    "id": "aula-69-v0",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "〜ために",
+    "romaji": "tame ni",
+    "pt": "Para / com o objetivo de (ação controlada)"
+  },
+  {
+    "id": "aula-69-v1",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "〜ように",
+    "romaji": "you ni",
+    "pt": "Para que / de modo que (estado ou habilidade)"
+  },
+  {
+    "id": "aula-69-v2",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "〜ようになる",
+    "romaji": "you ni naru",
+    "pt": "Passar a / tornar-se capaz de"
+  },
+  {
+    "id": "aula-69-v3",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "〜ようにする",
+    "romaji": "you ni suru",
+    "pt": "Esforçar-se para / procurar fazer"
+  },
+  {
+    "id": "aula-69-v4",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "日本へ行くために、貯金しています",
+    "romaji": "Nihon e iku tame ni, chokin shite imasu",
+    "pt": "estou economizando dinheiro para ir ao Japão"
+  },
+  {
+    "id": "aula-69-v5",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "健康のために、毎日歩きます",
+    "romaji": "kenkou no tame ni, mainichi arukimasu",
+    "pt": "pela saúde, caminho todos os dias"
+  },
+  {
+    "id": "aula-69-v6",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "みんなが聞こえるように、大きい声で話します",
+    "romaji": "minna ga kikoeru you ni, ookii koe de hanashimasu",
+    "pt": "falo alto para que todos possam ouvir"
+  },
+  {
+    "id": "aula-69-v7",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "漢字が読めるようになりました",
+    "romaji": "kanji ga yomeru you ni narimashita",
+    "pt": "passei a conseguir ler kanji"
+  },
+  {
+    "id": "aula-69-v8",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "遅れないようにしています",
+    "romaji": "okurenai you ni shite imasu",
+    "pt": "procuro não me atrasar"
+  },
+  {
+    "id": "aula-69-v9",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "貯金する",
+    "romaji": "chokin suru",
+    "pt": "poupar / guardar dinheiro"
+  },
+  {
+    "id": "aula-69-v10",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "健康",
+    "romaji": "kenkou",
+    "pt": "saúde"
+  },
+  {
+    "id": "aula-69-v11",
+    "lessonId": 69,
+    "moduleId": 10,
+    "jp": "遅れる",
+    "romaji": "okureru",
+    "pt": "atrasar-se"
+  },
+  {
+    "id": "aula-70-v0",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "〜うちに",
+    "romaji": "uchi ni",
+    "pt": "Enquanto ainda (antes que a condição mude)"
+  },
+  {
+    "id": "aula-70-v1",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "〜あいだに",
+    "romaji": "aida ni",
+    "pt": "Durante o período em que (uma ação pontual ocorre)"
+  },
+  {
+    "id": "aula-70-v2",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "〜たばかり",
+    "romaji": "ta bakari",
+    "pt": "Acabar de fazer (sensação subjetiva de algo recente)"
+  },
+  {
+    "id": "aula-70-v3",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "〜たびに",
+    "romaji": "tabi ni",
+    "pt": "Toda vez que / sempre que"
+  },
+  {
+    "id": "aula-70-v4",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "若いうちに、いろいろな国を旅行したいです",
+    "romaji": "wakai uchi ni, iroiro na kuni o ryokou shitai desu",
+    "pt": "enquanto ainda sou jovem, quero viajar por vários países"
+  },
+  {
+    "id": "aula-70-v5",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "熱いうちに、どうぞ召し上がってください",
+    "romaji": "atsui uchi ni, douzo meshiagatte kudasai",
+    "pt": "por favor, sirva-se enquanto ainda está quente"
+  },
+  {
+    "id": "aula-70-v6",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "昼寝をしているあいだに、雨がやみました",
+    "romaji": "hirune o shite iru aida ni, ame ga yamimashita",
+    "pt": "enquanto eu cochilava, a chuva parou"
+  },
+  {
+    "id": "aula-70-v7",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "日本に着いたばかりです",
+    "romaji": "Nihon ni tsuita bakari desu",
+    "pt": "acabei de chegar ao Japão"
+  },
+  {
+    "id": "aula-70-v8",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "この曲を聞くたびに、旅行を思い出します",
+    "romaji": "kono kyoku o kiku tabi ni, ryokou o omoidashimasu",
+    "pt": "toda vez que ouço esta música, lembro da viagem"
+  },
+  {
+    "id": "aula-70-v9",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "昼寝",
+    "romaji": "hirune",
+    "pt": "soneca / cochilo da tarde"
+  },
+  {
+    "id": "aula-70-v10",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "やむ",
+    "romaji": "yamu",
+    "pt": "parar (chuva, vento, dor)"
+  },
+  {
+    "id": "aula-70-v11",
+    "lessonId": 70,
+    "moduleId": 10,
+    "jp": "思い出す",
+    "romaji": "omoidasu",
+    "pt": "recordar / lembrar"
+  },
+  {
+    "id": "aula-71-v0",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ワクワク",
+    "romaji": "wakuwaku",
+    "pt": "Gitaigo — empolgação, ansiedade boa"
+  },
+  {
+    "id": "aula-71-v1",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ドキドキ",
+    "romaji": "dokidoki",
+    "pt": "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)"
+  },
+  {
+    "id": "aula-71-v2",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ペラペラ",
+    "romaji": "perapera",
+    "pt": "Gitaigo — falar um idioma fluentemente"
+  },
+  {
+    "id": "aula-71-v3",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ピカピカ",
+    "romaji": "pikapika",
+    "pt": "Gitaigo — brilhando, limpo, novinho"
+  },
+  {
+    "id": "aula-71-v4",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ゆっくり",
+    "romaji": "yukkuri",
+    "pt": "Gitaigo — devagar, com calma"
+  },
+  {
+    "id": "aula-71-v5",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ぎりぎり",
+    "romaji": "girigiri",
+    "pt": "Gitaigo — por um triz, no limite do tempo"
+  },
+  {
+    "id": "aula-71-v6",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "もちもち",
+    "romaji": "mochimochi",
+    "pt": "Gitaigo — textura macia e elástica (como mochi ou pão)"
+  },
+  {
+    "id": "aula-71-v7",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "ぺこぺこ",
+    "romaji": "pekopeko",
+    "pt": "Gitaigo — morrendo de fome (estômago vazio)"
+  },
+  {
+    "id": "aula-71-v8",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "明日の旅行がワクワクします",
+    "romaji": "ashita no ryokou ga wakuwaku shimasu",
+    "pt": "estou muito animado com a viagem de amanhã"
+  },
+  {
+    "id": "aula-71-v9",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "面接の前でドキドキしています",
+    "romaji": "mensetsu no mae de dokidoki shite imasu",
+    "pt": "estou nervoso antes da entrevista"
+  },
+  {
+    "id": "aula-71-v10",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "お腹がぺこぺこです",
+    "romaji": "onaka ga pekopeko desu",
+    "pt": "estou morrendo de fome"
+  },
+  {
+    "id": "aula-71-v11",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "終電にぎりぎり間に合いました",
+    "romaji": "shuuden ni girigiri ma ni aimashita",
+    "pt": "cheguei por um triz para o último trem"
+  },
+  {
+    "id": "aula-71-v12",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "日本語がペラペラになりたいです",
+    "romaji": "nihongo ga perapera ni naritai desu",
+    "pt": "quero falar japonês fluentemente"
+  },
+  {
+    "id": "aula-71-v13",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "間に合う",
+    "romaji": "ma ni au",
+    "pt": "chegar a tempo"
+  },
+  {
+    "id": "aula-71-v14",
+    "lessonId": 71,
+    "moduleId": 10,
+    "jp": "終電",
+    "romaji": "shuuden",
+    "pt": "último trem da noite"
+  },
+  {
+    "id": "aula-72-v0",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "営業時間",
+    "romaji": "eigyou jikan",
+    "pt": "Horário de funcionamento"
+  },
+  {
+    "id": "aula-72-v1",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "定休日",
+    "romaji": "teikyuubi",
+    "pt": "Dia fixo de fechamento / folga da loja"
+  },
+  {
+    "id": "aula-72-v2",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "立入禁止",
+    "romaji": "tachiiri kinshi",
+    "pt": "Entrada proibida"
+  },
+  {
+    "id": "aula-72-v3",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "故障中",
+    "romaji": "koshouchuu",
+    "pt": "Fora de serviço / em manutenção"
+  },
+  {
+    "id": "aula-72-v4",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "準備中",
+    "romaji": "junbichuu",
+    "pt": "Em preparação (fechado temporariamente)"
+  },
+  {
+    "id": "aula-72-v5",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "本日休業",
+    "romaji": "honjitsu kyuugyou",
+    "pt": "Fechado hoje"
+  },
+  {
+    "id": "aula-72-v6",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "満席",
+    "romaji": "manseki",
+    "pt": "Lotado (sem lugares livres)"
+  },
+  {
+    "id": "aula-72-v7",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "受付",
+    "romaji": "uketsuke",
+    "pt": "Recepção / balcão de atendimento"
+  },
+  {
+    "id": "aula-72-v8",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "設備点検",
+    "romaji": "setsubi tenken",
+    "pt": "inspeção/manutenção de equipamentos"
+  },
+  {
+    "id": "aula-72-v9",
+    "lessonId": 72,
+    "moduleId": 10,
+    "jp": "お客様",
+    "romaji": "okyakusama",
+    "pt": "prezado cliente / convidado"
+  },
+  {
+    "id": "aula-73-v0",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "丁寧語",
+    "pt": "Teineigo"
+  },
+  {
+    "id": "aula-73-v1",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "尊敬語",
+    "pt": "Sonkeigo"
+  },
+  {
+    "id": "aula-73-v2",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "謙譲語",
+    "pt": "Kenjougo"
+  },
+  {
+    "id": "aula-73-v3",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "お名前 / お電話",
+    "romaji": "onamae / odenwa",
+    "pt": "nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)"
+  },
+  {
+    "id": "aula-73-v4",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "ご案内 / ご確認",
+    "romaji": "goannai / gokakunin",
+    "pt": "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japoneses)"
+  },
+  {
+    "id": "aula-73-v5",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "お＋raiz Masu＋になる",
+    "romaji": "Sonkeigo regular",
+    "pt": "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)"
+  },
+  {
+    "id": "aula-73-v6",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "お＋raiz Masu＋する",
+    "romaji": "Kenjougo regular",
+    "pt": "ex.: お待ちします (omachi shimasu = eu aguardo respeitosamente)"
+  },
+  {
+    "id": "aula-73-v7",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "こちらでお待ちください",
+    "romaji": "kochira de omachi kudasai",
+    "pt": "por favor, aguarde aqui"
+  },
+  {
+    "id": "aula-73-v8",
+    "lessonId": 73,
+    "moduleId": 11,
+    "jp": "明日、資料をお送りします",
+    "romaji": "ashita, shiryou o ookuri shimasu",
+    "pt": "amanhã enviarei o material respeitosamente"
+  },
+  {
+    "id": "aula-74-v0",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "行く / 来る / いる",
+    "pt": "ir / vir / estar"
+  },
+  {
+    "id": "aula-74-v1",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "言う",
+    "pt": "dizer / chamar-se"
+  },
+  {
+    "id": "aula-74-v2",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "する",
+    "pt": "fazer"
+  },
+  {
+    "id": "aula-74-v3",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "食べる / 飲む",
+    "pt": "comer / beber"
+  },
+  {
+    "id": "aula-74-v4",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "見る",
+    "pt": "ver / olhar"
+  },
+  {
+    "id": "aula-74-v5",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "知っている",
+    "pt": "saber / conhecer"
+  },
+  {
+    "id": "aula-74-v6",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "いらっしゃいませ",
+    "romaji": "irasshaimase",
+    "pt": "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+  },
+  {
+    "id": "aula-74-v7",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "山本と申します",
+    "romaji": "Yamamoto to moushimasu",
+    "pt": "chamo-me Yamamoto (humilde)"
+  },
+  {
+    "id": "aula-74-v8",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "少々お待ちくださいませ",
+    "romaji": "shoushou omachi kudasaimase",
+    "pt": "por favor, aguarde um instante"
+  },
+  {
+    "id": "aula-74-v9",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "かしこまりました",
+    "romaji": "kashikomarimashita",
+    "pt": "perfeitamente, compreendido (Keigo formal de \"entendido\")"
+  },
+  {
+    "id": "aula-74-v10",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "どうぞお召し上がりください",
+    "romaji": "douzo omeshiagari kudasai",
+    "pt": "por favor, sirva-se"
+  },
+  {
+    "id": "aula-74-v11",
+    "lessonId": 74,
+    "moduleId": 11,
+    "jp": "資料を拝見しました",
+    "romaji": "shiryou o haiken shimashita",
+    "pt": "li/examinei o material com respeito"
+  },
+  {
+    "id": "aula-75-v0",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "お疲れ様です",
+    "romaji": "otsukaresama desu",
+    "pt": "Cumprimento padrão entre colegas no trabalho"
+  },
+  {
+    "id": "aula-75-v1",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "お世話になっております",
+    "romaji": "osewa ni natte orimasu",
+    "pt": "Abertura clássica de e-mails e ligações comerciais"
+  },
+  {
+    "id": "aula-75-v2",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "よろしくお願いいたします",
+    "romaji": "yoroshiku onegai itashimasu",
+    "pt": "Encerramento formal de e-mails e pedidos"
+  },
+  {
+    "id": "aula-75-v3",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "申し訳ございません",
+    "romaji": "moushiwake gozaimasen",
+    "pt": "Pedido formal de desculpas em negócios"
+  },
+  {
+    "id": "aula-75-v4",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "承知いたしました",
+    "romaji": "shouchi itashimashita",
+    "pt": "Confirmação formal (\"entendido, providenciarei\")"
+  },
+  {
+    "id": "aula-75-v5",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "ご確認のほどよろしくお願いいたします",
+    "romaji": "gokakunin no hodo yoroshiku onegai itashimasu",
+    "pt": "Pedido educado para que o destinatário confira um anexo ou proposta"
+  },
+  {
+    "id": "aula-75-v6",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "報告",
+    "romaji": "houkoku",
+    "pt": "reportar / informar o andamento e o resultado de uma tarefa"
+  },
+  {
+    "id": "aula-75-v7",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "連絡",
+    "romaji": "renraku",
+    "pt": "comunicar fatos relevantes e atualizações sem juízo de valor"
+  },
+  {
+    "id": "aula-75-v8",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "相談",
+    "romaji": "soudan",
+    "pt": "consultar o superior ou equipe antes que um pequeno problema cresça"
+  },
+  {
+    "id": "aula-75-v9",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "議題",
+    "romaji": "gidai",
+    "pt": "pauta de reunião"
+  },
+  {
+    "id": "aula-75-v10",
+    "lessonId": 75,
+    "moduleId": 11,
+    "jp": "締切",
+    "romaji": "shimekiri",
+    "pt": "prazo final / deadline"
+  },
+  {
+    "id": "aula-76-v0",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "〜にとって",
+    "romaji": "ni totte",
+    "pt": "Para / do ponto de vista de (avaliação subjetiva)"
+  },
+  {
+    "id": "aula-76-v1",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "〜に対して",
+    "romaji": "ni taishite",
+    "pt": "Em relação a / em contraste com / dirigido a"
+  },
+  {
+    "id": "aula-76-v2",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "〜によって",
+    "romaji": "ni yotte",
+    "pt": "Por meio de / devido a / dependendo de"
+  },
+  {
+    "id": "aula-76-v3",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "〜にもかかわらず",
+    "romaji": "ni mo kakawarazu",
+    "pt": "Apesar de / não obstante (registro formal)"
+  },
+  {
+    "id": "aula-76-v4",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "私にとって、日本語の勉強は楽しいです",
+    "romaji": "watashi ni totte, nihongo no benkyou wa tanoshii desu",
+    "pt": "para mim, estudar japonês é prazeroso"
+  },
+  {
+    "id": "aula-76-v5",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "お客様に対して、丁寧な言葉を使います",
+    "romaji": "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
+    "pt": "usamos linguagem educada em relação aos clientes"
+  },
+  {
+    "id": "aula-76-v6",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "文化によって、マナーが違います",
+    "romaji": "bunka ni yotte, manaa ga chigaimasu",
+    "pt": "dependendo da cultura, a etiqueta varia"
+  },
+  {
+    "id": "aula-76-v7",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "この橋は地震によって壊れました",
+    "romaji": "kono hashi wa jishin ni yotte kowaremashita",
+    "pt": "esta ponte foi destruída por um terremoto"
+  },
+  {
+    "id": "aula-76-v8",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "台風にもかかわらず、イベントは開催されました",
+    "romaji": "taifuu ni mo kakawarazu, ibento wa kaisai saremashita",
+    "pt": "apesar do tufão, o evento foi realizado"
+  },
+  {
+    "id": "aula-76-v9",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "開催する",
+    "romaji": "kaisai suru",
+    "pt": "realizar / sediar um evento"
+  },
+  {
+    "id": "aula-76-v10",
+    "lessonId": 76,
+    "moduleId": 11,
+    "jp": "地震",
+    "romaji": "jishin",
+    "pt": "terremoto"
+  },
+  {
+    "id": "aula-77-v0",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "〜ざるを得ない",
+    "romaji": "zaru o enai",
+    "pt": "Não ter outra escolha senão / ver-se obrigado a"
+  },
+  {
+    "id": "aula-77-v1",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "〜を余儀なくされる",
+    "romaji": "o yoginaku sareru",
+    "pt": "Ser forçado pelas circunstâncias a"
+  },
+  {
+    "id": "aula-77-v2",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "〜にほかならない",
+    "romaji": "ni hoka naranai",
+    "pt": "Não ser nada menos que / trata-se precisamente de"
+  },
+  {
+    "id": "aula-77-v3",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "〜ならでは",
+    "romaji": "nara dewa",
+    "pt": "Exclusivo de / algo que só é possível em"
+  },
+  {
+    "id": "aula-77-v4",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "悪天候のため、試合を中止せざるを得ない",
+    "romaji": "akutenkou no tame, shiai o chuushi sezaru o enai",
+    "pt": "devido ao mau tempo, somos forçados a cancelar a partida"
+  },
+  {
+    "id": "aula-77-v5",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "景気悪化により、計画の変更を余儀なくされた",
+    "romaji": "keiki akka ni yori, keikaku no henkou o yoginaku sareta",
+    "pt": "devido à piora econômica, foi inevitável alterar o plano"
+  },
+  {
+    "id": "aula-77-v6",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "成功したのは、彼の努力にほかならない",
+    "romaji": "seikou shita no wa, kare no doryoku ni hoka naranai",
+    "pt": "o sucesso deve-se exclusivamente ao esforço dele"
+  },
+  {
+    "id": "aula-77-v7",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "これは京都ならではの伝統的な味です",
+    "romaji": "kore wa Kyouto nara dewa no dentouteki na aji desu",
+    "pt": "este é um sabor tradicional único de Kyoto"
+  },
+  {
+    "id": "aula-77-v8",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "悪天候",
+    "romaji": "akutenkou",
+    "pt": "mau tempo (termo jornalístico)"
+  },
+  {
+    "id": "aula-77-v9",
+    "lessonId": 77,
+    "moduleId": 12,
+    "jp": "伝統的",
+    "romaji": "dentouteki",
+    "pt": "tradicional"
+  },
+  {
+    "id": "aula-78-v0",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "一期一会",
+    "romaji": "ichigo ichie",
+    "pt": "Um encontro, uma oportunidade — valorize cada momento único"
+  },
+  {
+    "id": "aula-78-v1",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "七転び八起き",
+    "romaji": "nanakorobi yaoki",
+    "pt": "Cair sete vezes, levantar oito — resiliência inabalável"
+  },
+  {
+    "id": "aula-78-v2",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "以心伝心",
+    "romaji": "ishin denshin",
+    "pt": "De coração para coração — compreensão tácita sem palavras"
+  },
+  {
+    "id": "aula-78-v3",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "自業自得",
+    "romaji": "jigou jitoku",
+    "pt": "Colher exatamente o que se plantou"
+  },
+  {
+    "id": "aula-78-v4",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "猿も木から落ちる",
+    "romaji": "saru mo ki kara ochiru",
+    "pt": "Até macacos caem de árvores — mesmo especialistas erram"
+  },
+  {
+    "id": "aula-78-v5",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "塵も積もれば山となる",
+    "romaji": "chiri mo tsumoreba yama to naru",
+    "pt": "Até a poeira acumulada vira montanha — pequenos esforços diários geram grande resultado"
+  },
+  {
+    "id": "aula-78-v6",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "一期一会を大切にする",
+    "romaji": "ichigo ichie o taisetsu ni suru",
+    "pt": "valorizar cada encontro como único"
+  },
+  {
+    "id": "aula-78-v7",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "継続は力なり",
+    "romaji": "keizoku wa chikara nari",
+    "pt": "a constância é a verdadeira força"
+  },
+  {
+    "id": "aula-78-v8",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "石の上にも三年",
+    "romaji": "ishi no ue ni mo sannen",
+    "pt": "até sobre uma pedra fria, em três anos ela esquenta (paciência e persistência)"
+  },
+  {
+    "id": "aula-78-v9",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "伝統",
+    "romaji": "dentou",
+    "pt": "tradição"
+  },
+  {
+    "id": "aula-78-v10",
+    "lessonId": 78,
+    "moduleId": 12,
+    "jp": "継続",
+    "romaji": "keizoku",
+    "pt": "continuidade / persistência"
+  },
+  {
+    "id": "aula-79-v0",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "〜である",
+    "romaji": "-de aru",
+    "pt": "Artigos, livros técnicos e teses"
+  },
+  {
+    "id": "aula-79-v1",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "〜ため / 〜により",
+    "romaji": "-tame / -ni yori",
+    "pt": "Causa formal"
+  },
+  {
+    "id": "aula-79-v2",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "〜ものの / 〜一方で",
+    "romaji": "-mono no / -ippou de",
+    "pt": "Contraste equilibrado"
+  },
+  {
+    "id": "aula-79-v3",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "〜と述べた / 〜と報じた",
+    "romaji": "-to nobeta / -to houjita",
+    "pt": "Declaração oficial / reportagem"
+  },
+  {
+    "id": "aula-79-v4",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "〜と考えられる",
+    "romaji": "-to kangaerareru",
+    "pt": "Hipótese / análise acadêmica"
+  },
+  {
+    "id": "aula-79-v5",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "政府は新しい政策を発表した",
+    "romaji": "seifu wa atarashii seisaku o happyou shita",
+    "pt": "o governo anunciou uma nova política"
+  },
+  {
+    "id": "aula-79-v6",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "影響が大きいと考えられる",
+    "romaji": "eikyou ga ookii to kangaerareru",
+    "pt": "considera-se que o impacto é grande"
+  },
+  {
+    "id": "aula-79-v7",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "調査によると、利用者は増加している",
+    "romaji": "chousa ni yoru to, riyousha wa zouka shite iru",
+    "pt": "segundo a pesquisa, o número de usuários está aumentando"
+  },
+  {
+    "id": "aula-79-v8",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "政策",
+    "romaji": "seisaku",
+    "pt": "política pública"
+  },
+  {
+    "id": "aula-79-v9",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "増加する",
+    "romaji": "zouka suru",
+    "pt": "aumentar / crescer"
+  },
+  {
+    "id": "aula-79-v10",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "減少する",
+    "romaji": "genshou suru",
+    "pt": "diminuir / reduzir"
+  },
+  {
+    "id": "aula-79-v11",
+    "lessonId": 79,
+    "moduleId": 12,
+    "jp": "発表する",
+    "romaji": "happyou suru",
+    "pt": "anunciar / publicar"
+  },
+  {
+    "id": "aula-80-v0",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "継続は力なり",
+    "romaji": "keizoku wa chikara nari",
+    "pt": "a constância é força"
+  },
+  {
+    "id": "aula-80-v1",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "改善",
+    "romaji": "kaizen",
+    "pt": "melhoria contínua e incremental"
+  },
+  {
+    "id": "aula-80-v2",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "一期一会",
+    "romaji": "ichigo ichie",
+    "pt": "valorize cada encontro como único"
+  },
+  {
+    "id": "aula-80-v3",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "敬語",
+    "romaji": "keigo",
+    "pt": "sistema de linguagem honorífica e humilde"
+  },
+  {
+    "id": "aula-80-v4",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "お疲れ様でした",
+    "romaji": "otsukaresama deshita",
+    "pt": "parabéns pelo esforço / bom trabalho"
+  },
+  {
+    "id": "aula-80-v5",
+    "lessonId": 80,
+    "moduleId": 12,
+    "jp": "おめでとうございます",
+    "romaji": "omedetou gozaimasu",
+    "pt": "parabéns pela conquista"
   }
 ]

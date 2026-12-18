@@ -1,0 +1,412 @@
+{
+  "id": 70,
+  "slug": "aula-70",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Tempo, Limite e Frequência (〜うちに, 〜あいだに, 〜ばかり e 〜たびに)",
+  "summary": "Estas quatro expressões refinam sua noção de tempo no N3: aproveitar uma janela de oportunidade, agir durante um intervalo, indicar repetição ou algo que acabou de acontecer.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜うちに",
+      "romaji": "uchi ni",
+      "pt": "Enquanto ainda (antes que a condição mude)"
+    },
+    {
+      "jp": "〜あいだに",
+      "romaji": "aida ni",
+      "pt": "Durante o período em que (uma ação pontual ocorre)"
+    },
+    {
+      "jp": "〜たばかり",
+      "romaji": "ta bakari",
+      "pt": "Acabar de fazer (sensação subjetiva de algo recente)"
+    },
+    {
+      "jp": "〜たびに",
+      "romaji": "tabi ni",
+      "pt": "Toda vez que / sempre que"
+    },
+    {
+      "jp": "若いうちに、いろいろな国を旅行したいです",
+      "romaji": "wakai uchi ni, iroiro na kuni o ryokou shitai desu",
+      "pt": "enquanto ainda sou jovem, quero viajar por vários países"
+    },
+    {
+      "jp": "熱いうちに、どうぞ召し上がってください",
+      "romaji": "atsui uchi ni, douzo meshiagatte kudasai",
+      "pt": "por favor, sirva-se enquanto ainda está quente"
+    },
+    {
+      "jp": "昼寝をしているあいだに、雨がやみました",
+      "romaji": "hirune o shite iru aida ni, ame ga yamimashita",
+      "pt": "enquanto eu cochilava, a chuva parou"
+    },
+    {
+      "jp": "日本に着いたばかりです",
+      "romaji": "Nihon ni tsuita bakari desu",
+      "pt": "acabei de chegar ao Japão"
+    },
+    {
+      "jp": "この曲を聞くたびに、旅行を思い出します",
+      "romaji": "kono kyoku o kiku tabi ni, ryokou o omoidashimasu",
+      "pt": "toda vez que ouço esta música, lembro da viagem"
+    },
+    {
+      "jp": "昼寝",
+      "romaji": "hirune",
+      "pt": "soneca / cochilo da tarde"
+    },
+    {
+      "jp": "やむ",
+      "romaji": "yamu",
+      "pt": "parar (chuva, vento, dor)"
+    },
+    {
+      "jp": "思い出す",
+      "romaji": "omoidasu",
+      "pt": "recordar / lembrar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-70-s0",
+      "kind": "abertura",
+      "title": "Tempo, Limite e Frequência (〜うちに, 〜あいだに, 〜ばかり e 〜たびに)",
+      "lead": "Estas quatro expressões refinam sua noção de tempo no N3: aproveitar uma janela de oportunidade, agir durante um intervalo, indicar repetição ou algo que acabou de acontecer.",
+      "previewItems": [
+        {
+          "jp": "〜うちに",
+          "romaji": "uchi ni",
+          "pt": "Enquanto ainda (antes que a condição mude)"
+        },
+        {
+          "jp": "〜あいだに",
+          "romaji": "aida ni",
+          "pt": "Durante o período em que (uma ação pontual ocorre)"
+        },
+        {
+          "jp": "〜たばかり",
+          "romaji": "ta bakari",
+          "pt": "Acabar de fazer (sensação subjetiva de algo recente)"
+        },
+        {
+          "jp": "〜たびに",
+          "romaji": "tabi ni",
+          "pt": "Toda vez que / sempre que"
+        },
+        {
+          "jp": "若いうちに、いろいろな国を旅行したいです",
+          "romaji": "wakai uchi ni, iroiro na kuni o ryokou shitai desu",
+          "pt": "enquanto ainda sou jovem, quero viajar por vários países"
+        },
+        {
+          "jp": "熱いうちに、どうぞ召し上がってください",
+          "romaji": "atsui uchi ni, douzo meshiagatte kudasai",
+          "pt": "por favor, sirva-se enquanto ainda está quente"
+        }
+      ]
+    },
+    {
+      "id": "aula-70-sec-0",
+      "kind": "tabela",
+      "title": "Tabela de Expressões Temporais N3",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado / Uso"
+          ],
+          "rows": [
+            [
+              "〜うちに",
+              "uchi ni",
+              "Enquanto ainda (antes que a condição mude)"
+            ],
+            [
+              "〜あいだに",
+              "aida ni",
+              "Durante o período em que (uma ação pontual ocorre)"
+            ],
+            [
+              "〜たばかり",
+              "ta bakari",
+              "Acabar de fazer (sensação subjetiva de algo recente)"
+            ],
+            [
+              "〜たびに",
+              "tabi ni",
+              "Toda vez que / sempre que"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-70-sec-1",
+      "kind": "vocabulario",
+      "title": "Vocabulário e Exemplos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "若いうちに、いろいろな国を旅行したいです (wakai uchi ni, iroiro na kuni o ryokou shitai desu) = enquanto ainda sou jovem, quero viajar por vários países",
+            "熱いうちに、どうぞ召し上がってください (atsui uchi ni, douzo meshiagatte kudasai) = por favor, sirva-se enquanto ainda está quente",
+            "昼寝をしているあいだに、雨がやみました (hirune o shite iru aida ni, ame ga yamimashita) = enquanto eu cochilava, a chuva parou",
+            "日本に着いたばかりです (Nihon ni tsuita bakari desu) = acabei de chegar ao Japão",
+            "この曲を聞くたびに、旅行を思い出します (kono kyoku o kiku tabi ni, ryokou o omoidashimasu) = toda vez que ouço esta música, lembro da viagem",
+            "昼寝 (hirune) = soneca / cochilo da tarde",
+            "やむ (yamu) = parar (chuva, vento, dor)",
+            "思い出す (omoidasu) = recordar / lembrar"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "若いうちに、いろいろな国を旅行したいです",
+          "romaji": "wakai uchi ni, iroiro na kuni o ryokou shitai desu",
+          "pt": "enquanto ainda sou jovem, quero viajar por vários países"
+        },
+        {
+          "jp": "熱いうちに、どうぞ召し上がってください",
+          "romaji": "atsui uchi ni, douzo meshiagatte kudasai",
+          "pt": "por favor, sirva-se enquanto ainda está quente"
+        },
+        {
+          "jp": "昼寝をしているあいだに、雨がやみました",
+          "romaji": "hirune o shite iru aida ni, ame ga yamimashita",
+          "pt": "enquanto eu cochilava, a chuva parou"
+        },
+        {
+          "jp": "日本に着いたばかりです",
+          "romaji": "Nihon ni tsuita bakari desu",
+          "pt": "acabei de chegar ao Japão"
+        },
+        {
+          "jp": "この曲を聞くたびに、旅行を思い出します",
+          "romaji": "kono kyoku o kiku tabi ni, ryokou o omoidashimasu",
+          "pt": "toda vez que ouço esta música, lembro da viagem"
+        },
+        {
+          "jp": "昼寝",
+          "romaji": "hirune",
+          "pt": "soneca / cochilo da tarde"
+        },
+        {
+          "jp": "やむ",
+          "romaji": "yamu",
+          "pt": "parar (chuva, vento, dor)"
+        },
+        {
+          "jp": "思い出す",
+          "romaji": "omoidasu",
+          "pt": "recordar / lembrar"
+        }
+      ]
+    },
+    {
+      "id": "aula-70-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: 〜たばかり vs. 〜たところ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use 〜たところ quando a ação acabou de acontecer há poucos segundos ou minutos. Use 〜たばかり mesmo dias ou meses depois, se na sua percepção o fato ainda é muito recente (por exemplo: \"Comprei este carro mês passado\" → 先月買ったばかりです)."
+        }
+      ]
+    },
+    {
+      "id": "aula-70-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l70-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜うちに",
+        "promptRomaji": "uchi ni",
+        "options": [
+          "acabei de chegar ao Japão",
+          "Enquanto ainda (antes que a condição mude)",
+          "Durante o período em que (uma ação pontual ocorre)",
+          "Toda vez que / sempre que"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Correto! 〜うちに (uchi ni) corresponde a \"Enquanto ainda (antes que a condição mude)\".",
+        "feedbackWrong": "Quase! 〜うちに (uchi ni) significa \"Enquanto ainda (antes que a condição mude)\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-70-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l70-q2",
+        "question": "Como se escreve em japonês: \"toda vez que ouço esta música, lembro da viagem\"?",
+        "options": [
+          "〜たびに",
+          "〜あいだに",
+          "この曲を聞くたびに、旅行を思い出します",
+          "〜たばかり"
+        ],
+        "correctIndex": 2,
+        "feedbackCorrect": "Excelente! \"toda vez que ouço esta música, lembro da viagem\" se escreve この曲を聞くたびに、旅行を思い出します (kono kyoku o kiku tabi ni, ryokou o omoidashimasu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"toda vez que ouço esta música, lembro da viagem\" é この曲を聞くたびに、旅行を思い出します (kono kyoku o kiku tabi ni, ryokou o omoidashimasu)."
+      }
+    },
+    {
+      "id": "aula-70-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l70-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "熱いうちに、どうぞ召し上がってください",
+        "options": [
+          "hirune",
+          "omoidasu",
+          "ta bakari",
+          "atsui uchi ni, douzo meshiagatte kudasai"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Isso mesmo! 熱いうちに、どうぞ召し上がってください se lê \"atsui uchi ni, douzo meshiagatte kudasai\" (por favor, sirva-se enquanto ainda está quente).",
+        "feedbackWrong": "Atenção à leitura: 熱いうちに、どうぞ召し上がってください se pronuncia \"atsui uchi ni, douzo meshiagatte kudasai\" (por favor, sirva-se enquanto ainda está quente)."
+      }
+    },
+    {
+      "id": "aula-70-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l70-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "昼寝",
+        "promptRomaji": "hirune",
+        "options": [
+          "soneca / cochilo da tarde",
+          "Toda vez que / sempre que",
+          "toda vez que ouço esta música, lembro da viagem",
+          "Durante o período em que (uma ação pontual ocorre)"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 昼寝 (hirune) corresponde a \"soneca / cochilo da tarde\".",
+        "feedbackWrong": "Quase! 昼寝 (hirune) significa \"soneca / cochilo da tarde\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-70-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 70 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜うちに",
+          "romaji": "uchi ni",
+          "pt": "Enquanto ainda (antes que a condição mude)"
+        },
+        {
+          "jp": "〜あいだに",
+          "romaji": "aida ni",
+          "pt": "Durante o período em que (uma ação pontual ocorre)"
+        },
+        {
+          "jp": "〜たばかり",
+          "romaji": "ta bakari",
+          "pt": "Acabar de fazer (sensação subjetiva de algo recente)"
+        },
+        {
+          "jp": "〜たびに",
+          "romaji": "tabi ni",
+          "pt": "Toda vez que / sempre que"
+        },
+        {
+          "jp": "若いうちに、いろいろな国を旅行したいです",
+          "romaji": "wakai uchi ni, iroiro na kuni o ryokou shitai desu",
+          "pt": "enquanto ainda sou jovem, quero viajar por vários países"
+        },
+        {
+          "jp": "熱いうちに、どうぞ召し上がってください",
+          "romaji": "atsui uchi ni, douzo meshiagatte kudasai",
+          "pt": "por favor, sirva-se enquanto ainda está quente"
+        },
+        {
+          "jp": "昼寝をしているあいだに、雨がやみました",
+          "romaji": "hirune o shite iru aida ni, ame ga yamimashita",
+          "pt": "enquanto eu cochilava, a chuva parou"
+        },
+        {
+          "jp": "日本に着いたばかりです",
+          "romaji": "Nihon ni tsuita bakari desu",
+          "pt": "acabei de chegar ao Japão"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Tabela de Expressões Temporais N3",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Expressão",
+            "Romaji",
+            "Significado / Uso"
+          ],
+          "rows": [
+            [
+              "〜うちに",
+              "uchi ni",
+              "Enquanto ainda (antes que a condição mude)"
+            ],
+            [
+              "〜あいだに",
+              "aida ni",
+              "Durante o período em que (uma ação pontual ocorre)"
+            ],
+            [
+              "〜たばかり",
+              "ta bakari",
+              "Acabar de fazer (sensação subjetiva de algo recente)"
+            ],
+            [
+              "〜たびに",
+              "tabi ni",
+              "Toda vez que / sempre que"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vocabulário e Exemplos",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "若いうちに、いろいろな国を旅行したいです (wakai uchi ni, iroiro na kuni o ryokou shitai desu) = enquanto ainda sou jovem, quero viajar por vários países",
+            "熱いうちに、どうぞ召し上がってください (atsui uchi ni, douzo meshiagatte kudasai) = por favor, sirva-se enquanto ainda está quente",
+            "昼寝をしているあいだに、雨がやみました (hirune o shite iru aida ni, ame ga yamimashita) = enquanto eu cochilava, a chuva parou",
+            "日本に着いたばかりです (Nihon ni tsuita bakari desu) = acabei de chegar ao Japão",
+            "この曲を聞くたびに、旅行を思い出します (kono kyoku o kiku tabi ni, ryokou o omoidashimasu) = toda vez que ouço esta música, lembro da viagem",
+            "昼寝 (hirune) = soneca / cochilo da tarde",
+            "やむ (yamu) = parar (chuva, vento, dor)",
+            "思い出す (omoidasu) = recordar / lembrar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: 〜たばかり vs. 〜たところ",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use 〜たところ quando a ação acabou de acontecer há poucos segundos ou minutos. Use 〜たばかり mesmo dias ou meses depois, se na sua percepção o fato ainda é muito recente (por exemplo: \"Comprei este carro mês passado\" → 先月買ったばかりです)."
+        }
+      ]
+    }
+  ]
+}

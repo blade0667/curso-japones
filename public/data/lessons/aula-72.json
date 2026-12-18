@@ -1,0 +1,390 @@
+{
+  "id": 72,
+  "slug": "aula-72",
+  "moduleId": 10,
+  "moduleTitle": "Intermediário e Conversação Fluida (N3)",
+  "jlpt": "N3",
+  "title": "Leitura de Textos Reais, Avisos Urbanos e Consolidação N3",
+  "summary": "Para encerrar o Nível N3, vamos decodificar avisos reais que você encontra em estações, restaurantes, prédios e sites japoneses — e revisar as estruturas centrais do nível interme…",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "営業時間",
+      "romaji": "eigyou jikan",
+      "pt": "Horário de funcionamento"
+    },
+    {
+      "jp": "定休日",
+      "romaji": "teikyuubi",
+      "pt": "Dia fixo de fechamento / folga da loja"
+    },
+    {
+      "jp": "立入禁止",
+      "romaji": "tachiiri kinshi",
+      "pt": "Entrada proibida"
+    },
+    {
+      "jp": "故障中",
+      "romaji": "koshouchuu",
+      "pt": "Fora de serviço / em manutenção"
+    },
+    {
+      "jp": "準備中",
+      "romaji": "junbichuu",
+      "pt": "Em preparação (fechado temporariamente)"
+    },
+    {
+      "jp": "本日休業",
+      "romaji": "honjitsu kyuugyou",
+      "pt": "Fechado hoje"
+    },
+    {
+      "jp": "満席",
+      "romaji": "manseki",
+      "pt": "Lotado (sem lugares livres)"
+    },
+    {
+      "jp": "受付",
+      "romaji": "uketsuke",
+      "pt": "Recepção / balcão de atendimento"
+    },
+    {
+      "jp": "設備点検",
+      "romaji": "setsubi tenken",
+      "pt": "inspeção/manutenção de equipamentos"
+    },
+    {
+      "jp": "お客様",
+      "romaji": "okyakusama",
+      "pt": "prezado cliente / convidado"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-72-s0",
+      "kind": "abertura",
+      "title": "Leitura de Textos Reais, Avisos Urbanos e Consolidação N3",
+      "lead": "Para encerrar o Nível N3, vamos decodificar avisos reais que você encontra em estações, restaurantes, prédios e sites japoneses — e revisar as estruturas centrais do nível intermediário.",
+      "previewItems": [
+        {
+          "jp": "営業時間",
+          "romaji": "eigyou jikan",
+          "pt": "Horário de funcionamento"
+        },
+        {
+          "jp": "定休日",
+          "romaji": "teikyuubi",
+          "pt": "Dia fixo de fechamento / folga da loja"
+        },
+        {
+          "jp": "立入禁止",
+          "romaji": "tachiiri kinshi",
+          "pt": "Entrada proibida"
+        },
+        {
+          "jp": "故障中",
+          "romaji": "koshouchuu",
+          "pt": "Fora de serviço / em manutenção"
+        },
+        {
+          "jp": "準備中",
+          "romaji": "junbichuu",
+          "pt": "Em preparação (fechado temporariamente)"
+        },
+        {
+          "jp": "本日休業",
+          "romaji": "honjitsu kyuugyou",
+          "pt": "Fechado hoje"
+        }
+      ]
+    },
+    {
+      "id": "aula-72-sec-0",
+      "kind": "tabela",
+      "title": "Avisos Urbanos e Placas Frequentes",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Placa / Aviso",
+            "Romaji",
+            "Significado Prático"
+          ],
+          "rows": [
+            [
+              "営業時間",
+              "eigyou jikan",
+              "Horário de funcionamento"
+            ],
+            [
+              "定休日",
+              "teikyuubi",
+              "Dia fixo de fechamento / folga da loja"
+            ],
+            [
+              "立入禁止",
+              "tachiiri kinshi",
+              "Entrada proibida"
+            ],
+            [
+              "故障中",
+              "koshouchuu",
+              "Fora de serviço / em manutenção"
+            ],
+            [
+              "準備中",
+              "junbichuu",
+              "Em preparação (fechado temporariamente)"
+            ],
+            [
+              "本日休業",
+              "honjitsu kyuugyou",
+              "Fechado hoje"
+            ],
+            [
+              "満席",
+              "manseki",
+              "Lotado (sem lugares livres)"
+            ],
+            [
+              "受付",
+              "uketsuke",
+              "Recepção / balcão de atendimento"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-72-sec-1",
+      "kind": "conceito",
+      "title": "Mini-Texto de Treino (Aviso de Loja)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "お客様へ：本日、設備点検のため、営業時間を18時までとさせていただきます。 (Okyakusama e: honjitsu, setsubi tenken no tame, eigyou jikan o juuhachiji made to sasete itadakimasu.) = Aos clientes: hoje, devido à manutenção de equipamentos, encerraremos o atendimento às 18h.",
+            "設備点検 (setsubi tenken) = inspeção/manutenção de equipamentos",
+            "お客様 (okyakusama) = prezado cliente / convidado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-72-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: Estratégia de Leitura em Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao ler placas ou comunicados, procure primeiro os blocos de Kanji de 2 a 4 caracteres (como 営業時間, 故障中, 本日) antes das partículas. Eles carregam o núcleo do significado e permitem entender um aviso em poucos segundos mesmo sem conhecer cada verbo."
+        }
+      ]
+    },
+    {
+      "id": "aula-72-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l72-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "営業時間",
+        "promptRomaji": "eigyou jikan",
+        "options": [
+          "Fechado hoje",
+          "Dia fixo de fechamento / folga da loja",
+          "Em preparação (fechado temporariamente)",
+          "Horário de funcionamento"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 営業時間 (eigyou jikan) corresponde a \"Horário de funcionamento\".",
+        "feedbackWrong": "Quase! 営業時間 (eigyou jikan) significa \"Horário de funcionamento\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-72-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l72-q2",
+        "question": "Como se escreve em japonês: \"Fora de serviço / em manutenção\"?",
+        "options": [
+          "故障中",
+          "本日休業",
+          "準備中",
+          "定休日"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Excelente! \"Fora de serviço / em manutenção\" se escreve 故障中 (koshouchuu).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"Fora de serviço / em manutenção\" é 故障中 (koshouchuu)."
+      }
+    },
+    {
+      "id": "aula-72-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l72-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "準備中",
+        "options": [
+          "tachiiri kinshi",
+          "junbichuu",
+          "eigyou jikan",
+          "okyakusama"
+        ],
+        "correctIndex": 1,
+        "feedbackCorrect": "Isso mesmo! 準備中 se lê \"junbichuu\" (Em preparação (fechado temporariamente)).",
+        "feedbackWrong": "Atenção à leitura: 準備中 se pronuncia \"junbichuu\" (Em preparação (fechado temporariamente))."
+      }
+    },
+    {
+      "id": "aula-72-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l72-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "設備点検",
+        "promptRomaji": "setsubi tenken",
+        "options": [
+          "inspeção/manutenção de equipamentos",
+          "Horário de funcionamento",
+          "Dia fixo de fechamento / folga da loja",
+          "prezado cliente / convidado"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 設備点検 (setsubi tenken) corresponde a \"inspeção/manutenção de equipamentos\".",
+        "feedbackWrong": "Quase! 設備点検 (setsubi tenken) significa \"inspeção/manutenção de equipamentos\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-72-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 72 e adicionou 10 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "営業時間",
+          "romaji": "eigyou jikan",
+          "pt": "Horário de funcionamento"
+        },
+        {
+          "jp": "定休日",
+          "romaji": "teikyuubi",
+          "pt": "Dia fixo de fechamento / folga da loja"
+        },
+        {
+          "jp": "立入禁止",
+          "romaji": "tachiiri kinshi",
+          "pt": "Entrada proibida"
+        },
+        {
+          "jp": "故障中",
+          "romaji": "koshouchuu",
+          "pt": "Fora de serviço / em manutenção"
+        },
+        {
+          "jp": "準備中",
+          "romaji": "junbichuu",
+          "pt": "Em preparação (fechado temporariamente)"
+        },
+        {
+          "jp": "本日休業",
+          "romaji": "honjitsu kyuugyou",
+          "pt": "Fechado hoje"
+        },
+        {
+          "jp": "満席",
+          "romaji": "manseki",
+          "pt": "Lotado (sem lugares livres)"
+        },
+        {
+          "jp": "受付",
+          "romaji": "uketsuke",
+          "pt": "Recepção / balcão de atendimento"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Avisos Urbanos e Placas Frequentes",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Placa / Aviso",
+            "Romaji",
+            "Significado Prático"
+          ],
+          "rows": [
+            [
+              "営業時間",
+              "eigyou jikan",
+              "Horário de funcionamento"
+            ],
+            [
+              "定休日",
+              "teikyuubi",
+              "Dia fixo de fechamento / folga da loja"
+            ],
+            [
+              "立入禁止",
+              "tachiiri kinshi",
+              "Entrada proibida"
+            ],
+            [
+              "故障中",
+              "koshouchuu",
+              "Fora de serviço / em manutenção"
+            ],
+            [
+              "準備中",
+              "junbichuu",
+              "Em preparação (fechado temporariamente)"
+            ],
+            [
+              "本日休業",
+              "honjitsu kyuugyou",
+              "Fechado hoje"
+            ],
+            [
+              "満席",
+              "manseki",
+              "Lotado (sem lugares livres)"
+            ],
+            [
+              "受付",
+              "uketsuke",
+              "Recepção / balcão de atendimento"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mini-Texto de Treino (Aviso de Loja)",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "お客様へ：本日、設備点検のため、営業時間を18時までとさせていただきます。 (Okyakusama e: honjitsu, setsubi tenken no tame, eigyou jikan o juuhachiji made to sasete itadakimasu.) = Aos clientes: hoje, devido à manutenção de equipamentos, encerraremos o atendimento às 18h.",
+            "設備点検 (setsubi tenken) = inspeção/manutenção de equipamentos",
+            "お客様 (okyakusama) = prezado cliente / convidado"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: Estratégia de Leitura em Japonês",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ao ler placas ou comunicados, procure primeiro os blocos de Kanji de 2 a 4 caracteres (como 営業時間, 故障中, 本日) antes das partículas. Eles carregam o núcleo do significado e permitem entender um aviso em poucos segundos mesmo sem conhecer cada verbo."
+        }
+      ]
+    }
+  ]
+}

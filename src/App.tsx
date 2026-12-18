@@ -59,11 +59,12 @@ export function App() {
       }),
       fetch('./data/flashcards.json').then((r) => (r.ok ? (r.json() as Promise<FlashcardItem[]>) : [])),
       fetch('./data/kanji-n5.json').then((r) => (r.ok ? (r.json() as Promise<KanjiItem[]>) : [])),
+      fetch('./data/kanji-n4.json').then((r) => (r.ok ? (r.json() as Promise<KanjiItem[]>) : [])),
     ])
-      .then(([idx, fc, kj]) => {
+      .then(([idx, fc, kj5, kj4]) => {
         setCourseIndex(idx);
         setFlashcards(fc);
-        setKanjiList(kj);
+        setKanjiList([...kj5, ...kj4]);
       })
       .catch(() => {
         setLoadError('Não foi possível carregar os dados do curso.');

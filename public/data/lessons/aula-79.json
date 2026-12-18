@@ -1,0 +1,427 @@
+{
+  "id": 79,
+  "slug": "aula-79",
+  "moduleId": 12,
+  "moduleTitle": "Nuances, Provérbios e Fluência Total (N1)",
+  "jlpt": "N1",
+  "title": "Leitura de Notícias, Registro Formal (〜である) e Discurso Indireto",
+  "summary": "Jornais, ensaios acadêmicos e documentos oficiais japoneses usam o registro escrito de-aru (である調) e estruturas condensadas de discurso indireto.",
+  "estimatedMinutes": 13,
+  "vocab": [
+    {
+      "jp": "〜である",
+      "romaji": "-de aru",
+      "pt": "Artigos, livros técnicos e teses"
+    },
+    {
+      "jp": "〜ため / 〜により",
+      "romaji": "-tame / -ni yori",
+      "pt": "Causa formal"
+    },
+    {
+      "jp": "〜ものの / 〜一方で",
+      "romaji": "-mono no / -ippou de",
+      "pt": "Contraste equilibrado"
+    },
+    {
+      "jp": "〜と述べた / 〜と報じた",
+      "romaji": "-to nobeta / -to houjita",
+      "pt": "Declaração oficial / reportagem"
+    },
+    {
+      "jp": "〜と考えられる",
+      "romaji": "-to kangaerareru",
+      "pt": "Hipótese / análise acadêmica"
+    },
+    {
+      "jp": "政府は新しい政策を発表した",
+      "romaji": "seifu wa atarashii seisaku o happyou shita",
+      "pt": "o governo anunciou uma nova política"
+    },
+    {
+      "jp": "影響が大きいと考えられる",
+      "romaji": "eikyou ga ookii to kangaerareru",
+      "pt": "considera-se que o impacto é grande"
+    },
+    {
+      "jp": "調査によると、利用者は増加している",
+      "romaji": "chousa ni yoru to, riyousha wa zouka shite iru",
+      "pt": "segundo a pesquisa, o número de usuários está aumentando"
+    },
+    {
+      "jp": "政策",
+      "romaji": "seisaku",
+      "pt": "política pública"
+    },
+    {
+      "jp": "増加する",
+      "romaji": "zouka suru",
+      "pt": "aumentar / crescer"
+    },
+    {
+      "jp": "減少する",
+      "romaji": "genshou suru",
+      "pt": "diminuir / reduzir"
+    },
+    {
+      "jp": "発表する",
+      "romaji": "happyou suru",
+      "pt": "anunciar / publicar"
+    }
+  ],
+  "quizCount": 4,
+  "steps": [
+    {
+      "id": "aula-79-s0",
+      "kind": "abertura",
+      "title": "Leitura de Notícias, Registro Formal (〜である) e Discurso Indireto",
+      "lead": "Jornais, ensaios acadêmicos e documentos oficiais japoneses usam o registro escrito de-aru (である調) e estruturas condensadas de discurso indireto.",
+      "previewItems": [
+        {
+          "jp": "〜である",
+          "romaji": "-de aru",
+          "pt": "Artigos, livros técnicos e teses"
+        },
+        {
+          "jp": "〜ため / 〜により",
+          "romaji": "-tame / -ni yori",
+          "pt": "Causa formal"
+        },
+        {
+          "jp": "〜ものの / 〜一方で",
+          "romaji": "-mono no / -ippou de",
+          "pt": "Contraste equilibrado"
+        },
+        {
+          "jp": "〜と述べた / 〜と報じた",
+          "romaji": "-to nobeta / -to houjita",
+          "pt": "Declaração oficial / reportagem"
+        },
+        {
+          "jp": "〜と考えられる",
+          "romaji": "-to kangaerareru",
+          "pt": "Hipótese / análise acadêmica"
+        },
+        {
+          "jp": "政府は新しい政策を発表した",
+          "romaji": "seifu wa atarashii seisaku o happyou shita",
+          "pt": "o governo anunciou uma nova política"
+        }
+      ]
+    },
+    {
+      "id": "aula-79-sec-0",
+      "kind": "tabela",
+      "title": "Registro Falado vs. Registro Escrito Formal",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Conversa Polida",
+            "Escrita Formal / Editorial",
+            "Romaji",
+            "Uso"
+          ],
+          "rows": [
+            [
+              "〜です / 〜だ",
+              "〜である",
+              "-de aru",
+              "Artigos, livros técnicos e teses"
+            ],
+            [
+              "〜から",
+              "〜ため / 〜により",
+              "-tame / -ni yori",
+              "Causa formal"
+            ],
+            [
+              "〜けれど",
+              "〜ものの / 〜一方で",
+              "-mono no / -ippou de",
+              "Contraste equilibrado"
+            ],
+            [
+              "〜と言いました",
+              "〜と述べた / 〜と報じた",
+              "-to nobeta / -to houjita",
+              "Declaração oficial / reportagem"
+            ],
+            [
+              "〜でしょう",
+              "〜と考えられる",
+              "-to kangaerareru",
+              "Hipótese / análise acadêmica"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-79-sec-1",
+      "kind": "vocabulario",
+      "title": "Exemplo de Manchete e Vocabulário Jornalístico",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "政府は新しい政策を発表した (seifu wa atarashii seisaku o happyou shita) = o governo anunciou uma nova política",
+            "影響が大きいと考えられる (eikyou ga ookii to kangaerareru) = considera-se que o impacto é grande",
+            "調査によると、利用者は増加している (chousa ni yoru to, riyousha wa zouka shite iru) = segundo a pesquisa, o número de usuários está aumentando",
+            "政策 (seisaku) = política pública",
+            "増加する (zouka suru) = aumentar / crescer",
+            "減少する (genshou suru) = diminuir / reduzir",
+            "発表する (happyou suru) = anunciar / publicar"
+          ]
+        }
+      ],
+      "vocabItems": [
+        {
+          "jp": "政府は新しい政策を発表した",
+          "romaji": "seifu wa atarashii seisaku o happyou shita",
+          "pt": "o governo anunciou uma nova política"
+        },
+        {
+          "jp": "影響が大きいと考えられる",
+          "romaji": "eikyou ga ookii to kangaerareru",
+          "pt": "considera-se que o impacto é grande"
+        },
+        {
+          "jp": "調査によると、利用者は増加している",
+          "romaji": "chousa ni yoru to, riyousha wa zouka shite iru",
+          "pt": "segundo a pesquisa, o número de usuários está aumentando"
+        },
+        {
+          "jp": "政策",
+          "romaji": "seisaku",
+          "pt": "política pública"
+        },
+        {
+          "jp": "増加する",
+          "romaji": "zouka suru",
+          "pt": "aumentar / crescer"
+        },
+        {
+          "jp": "減少する",
+          "romaji": "genshou suru",
+          "pt": "diminuir / reduzir"
+        },
+        {
+          "jp": "発表する",
+          "romaji": "happyou suru",
+          "pt": "anunciar / publicar"
+        }
+      ]
+    },
+    {
+      "id": "aula-79-sec-2",
+      "kind": "cultura",
+      "title": "Pílula Cultural: A Economia das Manchetes Japonesas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nas manchetes da NHK ou de jornais japoneses, partículas e verbos auxiliares costumam ser omitidos para economizar espaço. Uma manchete como 「台風上陸へ」(Rumo ao desembarque do tufão) resume uma frase inteira usando apenas substantivos + へ ou に. Ler manchetes diárias acelera muito a fluência em kanji."
+        }
+      ]
+    },
+    {
+      "id": "aula-79-quiz-0",
+      "kind": "pratica",
+      "title": "Prática 1 de 4",
+      "quiz": {
+        "id": "l79-q1",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "〜と述べた / 〜と報じた",
+        "promptRomaji": "-to nobeta / -to houjita",
+        "options": [
+          "Declaração oficial / reportagem",
+          "segundo a pesquisa, o número de usuários está aumentando",
+          "Artigos, livros técnicos e teses",
+          "Hipótese / análise acadêmica"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Correto! 〜と述べた / 〜と報じた (-to nobeta / -to houjita) corresponde a \"Declaração oficial / reportagem\".",
+        "feedbackWrong": "Quase! 〜と述べた / 〜と報じた (-to nobeta / -to houjita) significa \"Declaração oficial / reportagem\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-79-quiz-1",
+      "kind": "pratica",
+      "title": "Prática 2 de 4",
+      "quiz": {
+        "id": "l79-q2",
+        "question": "Como se escreve em japonês: \"o governo anunciou uma nova política\"?",
+        "options": [
+          "〜と述べた / 〜と報じた",
+          "〜ものの / 〜一方で",
+          "〜である",
+          "政府は新しい政策を発表した"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Excelente! \"o governo anunciou uma nova política\" se escreve 政府は新しい政策を発表した (seifu wa atarashii seisaku o happyou shita).",
+        "feedbackWrong": "Não exatamente. A forma correta para \"o governo anunciou uma nova política\" é 政府は新しい政策を発表した (seifu wa atarashii seisaku o happyou shita)."
+      }
+    },
+    {
+      "id": "aula-79-quiz-2",
+      "kind": "pratica",
+      "title": "Prática 3 de 4",
+      "quiz": {
+        "id": "l79-q3",
+        "question": "Qual é a pronúncia (romaji) de:",
+        "promptJp": "〜と考えられる",
+        "options": [
+          "-to kangaerareru",
+          "genshou suru",
+          "eikyou ga ookii to kangaerareru",
+          "-tame / -ni yori"
+        ],
+        "correctIndex": 0,
+        "feedbackCorrect": "Isso mesmo! 〜と考えられる se lê \"-to kangaerareru\" (Hipótese / análise acadêmica).",
+        "feedbackWrong": "Atenção à leitura: 〜と考えられる se pronuncia \"-to kangaerareru\" (Hipótese / análise acadêmica)."
+      }
+    },
+    {
+      "id": "aula-79-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l79-q4",
+        "question": "Qual é o significado ou leitura mais adequada para:",
+        "promptJp": "増加する",
+        "promptRomaji": "zouka suru",
+        "options": [
+          "Artigos, livros técnicos e teses",
+          "o governo anunciou uma nova política",
+          "Hipótese / análise acadêmica",
+          "aumentar / crescer"
+        ],
+        "correctIndex": 3,
+        "feedbackCorrect": "Correto! 増加する (zouka suru) corresponde a \"aumentar / crescer\".",
+        "feedbackWrong": "Quase! 増加する (zouka suru) significa \"aumentar / crescer\". Releia o quadro da aula para fixar o contraste."
+      }
+    },
+    {
+      "id": "aula-79-resumo",
+      "kind": "resumo",
+      "title": "Aula concluída",
+      "lead": "Você percorreu os conceitos da Aula 79 e adicionou 12 expressões ao seu banco de Flashcards.",
+      "previewItems": [
+        {
+          "jp": "〜である",
+          "romaji": "-de aru",
+          "pt": "Artigos, livros técnicos e teses"
+        },
+        {
+          "jp": "〜ため / 〜により",
+          "romaji": "-tame / -ni yori",
+          "pt": "Causa formal"
+        },
+        {
+          "jp": "〜ものの / 〜一方で",
+          "romaji": "-mono no / -ippou de",
+          "pt": "Contraste equilibrado"
+        },
+        {
+          "jp": "〜と述べた / 〜と報じた",
+          "romaji": "-to nobeta / -to houjita",
+          "pt": "Declaração oficial / reportagem"
+        },
+        {
+          "jp": "〜と考えられる",
+          "romaji": "-to kangaerareru",
+          "pt": "Hipótese / análise acadêmica"
+        },
+        {
+          "jp": "政府は新しい政策を発表した",
+          "romaji": "seifu wa atarashii seisaku o happyou shita",
+          "pt": "o governo anunciou uma nova política"
+        },
+        {
+          "jp": "影響が大きいと考えられる",
+          "romaji": "eikyou ga ookii to kangaerareru",
+          "pt": "considera-se que o impacto é grande"
+        },
+        {
+          "jp": "調査によると、利用者は増加している",
+          "romaji": "chousa ni yoru to, riyousha wa zouka shite iru",
+          "pt": "segundo a pesquisa, o número de usuários está aumentando"
+        }
+      ]
+    }
+  ],
+  "rawSections": [
+    {
+      "title": "Registro Falado vs. Registro Escrito Formal",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Conversa Polida",
+            "Escrita Formal / Editorial",
+            "Romaji",
+            "Uso"
+          ],
+          "rows": [
+            [
+              "〜です / 〜だ",
+              "〜である",
+              "-de aru",
+              "Artigos, livros técnicos e teses"
+            ],
+            [
+              "〜から",
+              "〜ため / 〜により",
+              "-tame / -ni yori",
+              "Causa formal"
+            ],
+            [
+              "〜けれど",
+              "〜ものの / 〜一方で",
+              "-mono no / -ippou de",
+              "Contraste equilibrado"
+            ],
+            [
+              "〜と言いました",
+              "〜と述べた / 〜と報じた",
+              "-to nobeta / -to houjita",
+              "Declaração oficial / reportagem"
+            ],
+            [
+              "〜でしょう",
+              "〜と考えられる",
+              "-to kangaerareru",
+              "Hipótese / análise acadêmica"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exemplo de Manchete e Vocabulário Jornalístico",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "政府は新しい政策を発表した (seifu wa atarashii seisaku o happyou shita) = o governo anunciou uma nova política",
+            "影響が大きいと考えられる (eikyou ga ookii to kangaerareru) = considera-se que o impacto é grande",
+            "調査によると、利用者は増加している (chousa ni yoru to, riyousha wa zouka shite iru) = segundo a pesquisa, o número de usuários está aumentando",
+            "政策 (seisaku) = política pública",
+            "増加する (zouka suru) = aumentar / crescer",
+            "減少する (genshou suru) = diminuir / reduzir",
+            "発表する (happyou suru) = anunciar / publicar"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pílula Cultural: A Economia das Manchetes Japonesas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nas manchetes da NHK ou de jornais japoneses, partículas e verbos auxiliares costumam ser omitidos para economizar espaço. Uma manchete como 「台風上陸へ」(Rumo ao desembarque do tufão) resume uma frase inteira usando apenas substantivos + へ ou に. Ler manchetes diárias acelera muito a fluência em kanji."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "char": "歩",
+    "meaning": "Caminhar / andar",
+    "readings": "HO / aru-ku",
+    "examples": "歩く (aruku = andar), 散歩 (sanpo = passeio)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "走",
+    "meaning": "Correr",
+    "readings": "SOU / hashi-ru",
+    "examples": "走る (hashiru = correr), 競走 (kyousou = corrida)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "止",
+    "meaning": "Parar",
+    "readings": "SHI / to-maru, to-meru",
+    "examples": "止まる (tomaru = parar), 中止 (chuushi = cancelamento)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "運",
+    "meaning": "Transportar / sorte",
+    "readings": "UN / hako-bu",
+    "examples": "運ぶ (hakobu = carregar), 運転 (unten = dirigir)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "転",
+    "meaning": "Girar / rolar",
+    "readings": "TEN / koro-bu",
+    "examples": "自転車 (jitensha = bicicleta), 運転手 (untenshu = motorista)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "乗",
+    "meaning": "Embarcar / subir",
+    "readings": "JOU / no-ru",
+    "examples": "乗る (noru = embarcar), 乗客 (joukyaku = passageiro)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "降",
+    "meaning": "Desembarcar / descer",
+    "readings": "KOU / o-riru, fu-ru",
+    "examples": "降りる (oriru = descer), 雨が降る (ame ga furu = chover)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "旅",
+    "meaning": "Viagem",
+    "readings": "RYO / tabi",
+    "examples": "旅行 (ryokou = viagem), 旅館 (ryokan = hospedaria tradicional)",
+    "lessonId": 61,
+    "jlpt": "N4"
+  },
+  {
+    "char": "思",
+    "meaning": "Pensar / achar (sentimento)",
+    "readings": "SHI / omo-u",
+    "examples": "思う (omou = achar), 思い出 (omoide = lembrança)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "考",
+    "meaning": "Refletir / considerar",
+    "readings": "KOU / kanga-eru",
+    "examples": "考える (kangaeru = pensar/refletir), 考え (kangae = ideia)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "知",
+    "meaning": "Saber / conhecer",
+    "readings": "CHI / shi-ru",
+    "examples": "知る (shiru = saber), 知識 (chishiki = conhecimento)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "教",
+    "meaning": "Ensinar / instruir",
+    "readings": "KYOU / oshi-eru",
+    "examples": "教える (oshieru = ensinar), 教室 (kyoushitsu = sala de aula)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "習",
+    "meaning": "Aprender / praticar",
+    "readings": "SHUU / nara-u",
+    "examples": "習う (narau = aprender), 復習 (fukushuu = revisão)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "勉",
+    "meaning": "Esforço / diligência",
+    "readings": "BEN / tsuto-meru",
+    "examples": "勉強 (benkyou = estudo), 勉強会 (benkyoukai = grupo de estudo)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "強",
+    "meaning": "Forte / intenso",
+    "readings": "KYOU, GOU / tsuyo-i",
+    "examples": "強い (tsuyoi = forte), 勉強する (benkyou suru = estudar)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "質",
+    "meaning": "Qualidade / pergunta",
+    "readings": "SHITSU / —",
+    "examples": "質問 (shitsumon = pergunta), 品質 (hinshitsu = qualidade)",
+    "lessonId": 62,
+    "jlpt": "N4"
+  },
+  {
+    "char": "住",
+    "meaning": "Morar / residir",
+    "readings": "JUU / su-mu",
+    "examples": "住む (sumu = morar), 住所 (juusho = endereço)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "働",
+    "meaning": "Trabalhar",
+    "readings": "DOU / hatara-ku",
+    "examples": "働く (hataraku = trabalhar), 労働 (roudou = trabalho)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "使",
+    "meaning": "Usar",
+    "readings": "SHI / tsuka-u",
+    "examples": "使う (tsukau = usar), 使用 (shiyou = uso)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "作",
+    "meaning": "Fazer / produzir",
+    "readings": "SAKU, SA / tsuku-ru",
+    "examples": "作る (tsukuru = fazer), 作文 (sakubun = redação)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "売",
+    "meaning": "Vender",
+    "readings": "BAI / u-ru",
+    "examples": "売る (uru = vender), 売り場 (uriba = setor de vendas)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "買",
+    "meaning": "Comprar",
+    "readings": "BAI / ka-u",
+    "examples": "買う (kau = comprar), 買い物 (kaimono = compras)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "貸",
+    "meaning": "Emprestar (para alguém)",
+    "readings": "TAI / ka-su",
+    "examples": "貸す (kasu = emprestar), 貸し出し (kashidashi = empréstimo)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  },
+  {
+    "char": "借",
+    "meaning": "Pegar emprestado",
+    "readings": "SHAKU / ka-riru",
+    "examples": "借りる (kariru = pegar emprestado), 借金 (shakkin = dívida)",
+    "lessonId": 63,
+    "jlpt": "N4"
+  }
+]
