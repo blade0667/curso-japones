@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Voz Causativa (使役形 — 〜させる) e Causativo-Passivo (〜させられる)",
   "summary": "Quando queremos dizer que alguém faz, manda ou permite que outra pessoa realize uma ação, usamos a Voz Causativa. E quando somos obrigados a fazer algo contra a nossa vontade, com…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "行く → 行かせる",
@@ -183,6 +183,84 @@
       ]
     },
     {
+      "id": "aula-59-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Pedindo permissão",
+          "jp": "私 に 説明 させて ください。",
+          "romaji": "Watashi ni setsumei sasete kudasai.",
+          "pt": "Por favor, deixe-me explicar.",
+          "tokens": [
+            "私",
+            "に",
+            "説明",
+            "させて",
+            "ください。"
+          ]
+        },
+        {
+          "context": "No trabalho",
+          "jp": "部長 は 私 に 資料 を 作らせました。",
+          "romaji": "Buchou wa watashi ni shiryou o tsukurasemashita.",
+          "pt": "O gerente me fez preparar o material.",
+          "tokens": [
+            "部長",
+            "は",
+            "私",
+            "に",
+            "資料",
+            "を",
+            "作らせました。"
+          ]
+        },
+        {
+          "context": "Causativo-passivo",
+          "jp": "昨日 は 長い 時間 待たされました。",
+          "romaji": "Kinou wa nagai jikan matasaremashita.",
+          "pt": "Ontem fui obrigado a esperar muito tempo.",
+          "tokens": [
+            "昨日",
+            "は",
+            "長い",
+            "時間",
+            "待たされました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-59-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Apresentando um projeto na reunião",
+      "dialogue": {
+        "scenario": "Apresentando um projeto na reunião",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "新しい 案 を 紹介 させて ください。",
+            "romaji": "Atarashii an o shoukai sasete kudasai.",
+            "pt": "Permita-me apresentar a nova proposta."
+          },
+          {
+            "speaker": "Gerente",
+            "jp": "はい、どうぞ お願い します。",
+            "romaji": "Hai, douzo onegai shimasu.",
+            "pt": "Sim, por favor, pode começar."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "まず、こちら の 資料 を ご覧 ください。",
+            "romaji": "Mazu, kochira no shiryou o goran kudasai.",
+            "pt": "Primeiro, observem este material, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-59-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Humildade ao Pedir Permissão com 〜させてください",
@@ -199,6 +277,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l59-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "食べる → 食べさせる",
         "promptRomaji": "tabesaseru",
@@ -219,6 +298,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l59-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"explicar\"?",
         "options": [
           "残業する",
@@ -237,17 +317,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l59-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "行く → 行かせる",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "私 に 説明 させて ください。",
+        "promptRomaji": "Watashi ni setsumei sasete kudasai.",
         "options": [
-          "nagai jikan matasaremashita",
-          "kawaseru",
-          "ikaseru",
-          "saseru"
+          "fazer/deixar vir",
+          "fazer hora extra",
+          "Por favor, deixe-me explicar.",
+          "fazer/deixar fazer"
         ],
         "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 行く → 行かせる se lê \"ikaseru\" (fazer/deixar ir).",
-        "feedbackWrong": "Atenção à leitura: 行く → 行かせる se pronuncia \"ikaseru\" (fazer/deixar ir)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 私 に 説明 させて ください。 (Watashi ni setsumei sasete kudasai.), que significa \"Por favor, deixe-me explicar.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 私 に 説明 させて ください。 (Watashi ni setsumei sasete kudasai.) — \"Por favor, deixe-me explicar.\"."
       }
     },
     {
@@ -256,18 +338,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l59-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "私に説明させてください",
-        "promptRomaji": "watashi ni setsumei sasete kudasai",
-        "options": [
-          "fazer/deixar fazer",
-          "a mãe faz o filho comer legumes",
-          "fui obrigado a fazer hora extra",
-          "por favor, deixe-me explicar"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Por favor, deixe-me explicar.",
+        "promptJp": "私 に 説明 させて ください。",
+        "promptRomaji": "Watashi ni setsumei sasete kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "私",
+          "に",
+          "説明",
+          "させて",
+          "ください。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 私に説明させてください (watashi ni setsumei sasete kudasai) corresponde a \"por favor, deixe-me explicar\".",
-        "feedbackWrong": "Quase! 私に説明させてください (watashi ni setsumei sasete kudasai) significa \"por favor, deixe-me explicar\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ください。",
+          "私",
+          "に",
+          "説明",
+          "させて"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 私 に 説明 させて ください。 (Watashi ni setsumei sasete kudasai.) — \"Por favor, deixe-me explicar.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 私 に 説明 させて ください。 (Watashi ni setsumei sasete kudasai.)."
       }
     },
     {

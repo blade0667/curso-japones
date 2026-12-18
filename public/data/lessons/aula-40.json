@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Direções Cardeais, Entradas e Movimentos (東, 西, 南, 北, 出, 入) & Revisão Geral N5",
   "summary": "Com esta aula, fechamos com chave de ouro o Módulo 7 e concluímos toda a Fase 1 (Nível N5 — Fundamentos Essenciais)! Hoje aprenderemos os 6 Kanjis que orientam direções cardeais,…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "東",
@@ -361,6 +361,82 @@
       ]
     },
     {
+      "id": "aula-40-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na estação",
+          "jp": "東口 から 出ます。",
+          "romaji": "Higashiguchi kara demasu.",
+          "pt": "Saio pela saída leste.",
+          "tokens": [
+            "東口",
+            "から",
+            "出ます。"
+          ]
+        },
+        {
+          "context": "Entrada",
+          "jp": "入口 は 南口 に あります。",
+          "romaji": "Iriguchi wa minamiguchi ni arimasu.",
+          "pt": "A entrada fica na saída sul.",
+          "tokens": [
+            "入口",
+            "は",
+            "南口",
+            "に",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Geografia",
+          "jp": "北海道 は 日本 の 北 に あります。",
+          "romaji": "Hokkaidou wa Nihon no kita ni arimasu.",
+          "pt": "Hokkaido fica ao norte do Japão.",
+          "tokens": [
+            "北海道",
+            "は",
+            "日本",
+            "の",
+            "北",
+            "に",
+            "あります。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-40-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Marcando ponto de encontro na Estação de Shinjuku",
+      "dialogue": {
+        "scenario": "Marcando ponto de encontro na Estação de Shinjuku",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "新宿駅 の どこ で 会いましょう か。",
+            "romaji": "Shinjuku-eki no doko de aimashou ka.",
+            "pt": "Onde na Estação de Shinjuku vamos nos encontrar?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "東口 の 入口 で 会いましょう。",
+            "romaji": "Higashiguchi no iriguchi de aimashou.",
+            "pt": "Vamos nos encontrar na entrada da Saída Leste."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "了解！あと で ね。",
+            "romaji": "Ryoukai! Ato de ne.",
+            "pt": "Combinado! Até já."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-40-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Navegando pelas Saídas Cardeais (Deguchi 出口) nas Estações",
@@ -408,6 +484,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l40-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "東京",
         "promptRomaji": "Toukyou",
@@ -428,6 +505,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l40-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Região de Kanto (região metropolitana de Tóquio)\"?",
         "options": [
           "南米",
@@ -446,17 +524,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l40-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "出口",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "東口 から 出ます。",
+        "promptRomaji": "Higashiguchi kara demasu.",
         "options": [
-          "Toukyou",
-          "deguchi",
-          "minamiguchi",
-          "Tounan Ajia"
+          "América do Sul (Sul 南 + América 米)",
+          "Oeste",
+          "Saio pela saída leste.",
+          "Entrada (Entrar 入 + Boca 口)"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 出口 se lê \"deguchi\" (Saída (Sair 出 + Boca 口)).",
-        "feedbackWrong": "Atenção à leitura: 出口 se pronuncia \"deguchi\" (Saída (Sair 出 + Boca 口))."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 東口 から 出ます。 (Higashiguchi kara demasu.), que significa \"Saio pela saída leste.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 東口 から 出ます。 (Higashiguchi kara demasu.) — \"Saio pela saída leste.\"."
       }
     },
     {
@@ -465,18 +545,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l40-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "西口",
-        "promptRomaji": "nishiguchi",
-        "options": [
-          "Saída Oeste",
-          "Leste",
-          "Saída (Sair 出 + Boca 口)",
-          "Saída Leste (em estações de trem!)"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Saio pela saída leste.",
+        "promptJp": "東口 から 出ます。",
+        "promptRomaji": "Higashiguchi kara demasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 西口 (nishiguchi) corresponde a \"Saída Oeste\".",
-        "feedbackWrong": "Quase! 西口 (nishiguchi) significa \"Saída Oeste\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "東口",
+          "から",
+          "出ます。"
+        ],
+        "builderShuffled": [
+          "から",
+          "出ます。",
+          "東口"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 東口 から 出ます。 (Higashiguchi kara demasu.) — \"Saio pela saída leste.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 東口 から 出ます。 (Higashiguchi kara demasu.)."
       }
     },
     {

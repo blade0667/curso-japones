@@ -37,13 +37,37 @@ export interface VocabItem {
   note?: string;
 }
 
+export interface EverydayExample {
+  context: string;
+  jp: string;
+  romaji: string;
+  pt: string;
+  tokens?: string[];
+}
+
+export interface DialogueLine {
+  speaker: string;
+  jp: string;
+  romaji: string;
+  pt: string;
+}
+
+export interface DialogueBlock {
+  scenario: string;
+  lines: DialogueLine[];
+}
+
 export interface QuizQuestion {
   id: string;
+  mode?: 'choice' | 'listening' | 'builder';
   question: string;
   promptJp?: string;
   promptRomaji?: string;
+  promptPt?: string;
   options: string[];
   correctIndex: number;
+  builderTokens?: string[];
+  builderShuffled?: string[];
   feedbackCorrect: string;
   feedbackWrong: string;
 }
@@ -58,12 +82,23 @@ export interface LessonSectionBlock {
 
 export interface LessonStep {
   id: string;
-  kind: 'abertura' | 'conceito' | 'tabela' | 'vocabulario' | 'cultura' | 'pratica' | 'resumo';
+  kind:
+    | 'abertura'
+    | 'conceito'
+    | 'tabela'
+    | 'vocabulario'
+    | 'exemplos'
+    | 'dialogo'
+    | 'cultura'
+    | 'pratica'
+    | 'resumo';
   title: string;
   lead?: string;
   blocks?: LessonSectionBlock[];
   previewItems?: VocabItem[];
   vocabItems?: VocabItem[];
+  examples?: EverydayExample[];
+  dialogue?: DialogueBlock;
   quiz?: QuizQuestion;
 }
 

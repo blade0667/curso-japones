@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Etiqueta de Ryokan (旅館), Onsen (温泉) e Revisão Geral N4",
   "summary": "Encerramos o nível N4 unindo revisão gramatical e um guia real de hospedagem tradicional japonesa: como se portar em um ryokan (hospedaria tradicional) e em um onsen (banho termal…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "旅館",
@@ -175,6 +175,84 @@
       ]
     },
     {
+      "id": "aula-64-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No ryokan",
+          "jp": "浴衣 を 着て 露天風呂 へ 行きます。",
+          "romaji": "Yukata o kite rotenburo e ikimasu.",
+          "pt": "Visto o yukata e vou ao banho termal ao ar livre.",
+          "tokens": [
+            "浴衣",
+            "を",
+            "着て",
+            "露天風呂",
+            "へ",
+            "行きます。"
+          ]
+        },
+        {
+          "context": "Jantar tradicional",
+          "jp": "今夜 は 懐石料理 を 楽しみます。",
+          "romaji": "Konya wa kaiseki ryouri o tanoshimimasu.",
+          "pt": "Hoje à noite vou aproveitar o jantar kaiseki.",
+          "tokens": [
+            "今夜",
+            "は",
+            "懐石料理",
+            "を",
+            "楽しみます。"
+          ]
+        },
+        {
+          "context": "Descanso",
+          "jp": "畳 の 部屋 で ゆっくり 休みました。",
+          "romaji": "Tatami no heya de yukkuri yasumimashita.",
+          "pt": "Descansei com calma no quarto de tatame.",
+          "tokens": [
+            "畳",
+            "の",
+            "部屋",
+            "で",
+            "ゆっくり",
+            "休みました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-64-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Chegando em um Ryokan em Hakone",
+      "dialogue": {
+        "scenario": "Chegando em um Ryokan em Hakone",
+        "lines": [
+          {
+            "speaker": "Anfitriã",
+            "jp": "ようこそ お越し くださいました。温泉 は １階 に ございます。",
+            "romaji": "Youkoso okoshi kudasaimashita. Onsen wa ikkai ni gozaimasu.",
+            "pt": "Seja muito bem-vindo. O onsen fica no primeiro andar."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "浴衣 の まま 行っても いい です か。",
+            "romaji": "Yukata no mama itte mo ii desu ka.",
+            "pt": "Posso ir vestindo o yukata?"
+          },
+          {
+            "speaker": "Anfitriã",
+            "jp": "はい、もちろんです。ごゆっくり お楽しみ ください。",
+            "romaji": "Hai, mochiron desu. Goyukkuri otanoshimi kudasai.",
+            "pt": "Sim, com certeza. Aproveite com calma."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-64-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Vestindo o Yukata do Jeito Certo",
@@ -191,6 +269,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l64-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "懐石料理",
         "promptRomaji": "kaiseki ryouri",
@@ -211,6 +290,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l64-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Hospedaria tradicional japonesa com tatame e futon\"?",
         "options": [
           "脱衣所",
@@ -229,17 +309,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l64-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "浴衣",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "浴衣 を 着て 露天風呂 へ 行きます。",
+        "promptRomaji": "Yukata o kite rotenburo e ikimasu.",
         "options": [
-          "datsuijo",
-          "rotenburo",
-          "yukata",
-          "futon"
+          "Banho termal ao ar livre",
+          "Visto o yukata e vou ao banho termal ao ar livre.",
+          "Hospedaria tradicional japonesa com tatame e futon",
+          "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 浴衣 se lê \"yukata\" (Quimono leve de algodão usado dentro do ryokan).",
-        "feedbackWrong": "Atenção à leitura: 浴衣 se pronuncia \"yukata\" (Quimono leve de algodão usado dentro do ryokan)."
+        "correctIndex": 1,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 浴衣 を 着て 露天風呂 へ 行きます。 (Yukata o kite rotenburo e ikimasu.), que significa \"Visto o yukata e vou ao banho termal ao ar livre.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 浴衣 を 着て 露天風呂 へ 行きます。 (Yukata o kite rotenburo e ikimasu.) — \"Visto o yukata e vou ao banho termal ao ar livre.\"."
       }
     },
     {
@@ -248,18 +330,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l64-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "Forma Ta e experiências",
-        "promptRomaji": "た形",
-        "options": [
-          "passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)",
-          "Banho termal ao ar livre",
-          "pedidos negativos (〜ないでください) e obrigação (〜なければなりません)",
-          "Hospedaria tradicional japonesa com tatame e futon"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Visto o yukata e vou ao banho termal ao ar livre.",
+        "promptJp": "浴衣 を 着て 露天風呂 へ 行きます。",
+        "promptRomaji": "Yukata o kite rotenburo e ikimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! Forma Ta e experiências (た形) corresponde a \"passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)\".",
-        "feedbackWrong": "Quase! Forma Ta e experiências (た形) significa \"passado informal, experiências (〜たことがあります) e lista de exemplos (〜たり〜たりします)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "浴衣",
+          "を",
+          "着て",
+          "露天風呂",
+          "へ",
+          "行きます。"
+        ],
+        "builderShuffled": [
+          "へ",
+          "露天風呂",
+          "を",
+          "行きます。",
+          "着て",
+          "浴衣"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 浴衣 を 着て 露天風呂 へ 行きます。 (Yukata o kite rotenburo e ikimasu.) — \"Visto o yukata e vou ao banho termal ao ar livre.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 浴衣 を 着て 露天風呂 へ 行きます。 (Yukata o kite rotenburo e ikimasu.)."
       }
     },
     {

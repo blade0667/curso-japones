@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Pronomes Demonstrativos de Objetos (これ, それ, あれ, どれ - Ko-So-A-Do) & A Partícula Possessiva の (No)",
   "summary": "Hoje você aprenderá o sistema espacial de referência japonês (Ko-So-A-Do), indispensável para apontar objetos em vitrines, fazer compras e entender de quem são as coisas ao seu re…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "これ",
@@ -348,6 +348,84 @@
       ]
     },
     {
+      "id": "aula-17-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na loja",
+          "jp": "これ は わたし の ほん です。",
+          "romaji": "Kore wa watashi no hon desu.",
+          "pt": "Este é o meu livro.",
+          "tokens": [
+            "これ",
+            "は",
+            "わたし",
+            "の",
+            "ほん",
+            "です。"
+          ]
+        },
+        {
+          "context": "Perguntando sobre objeto",
+          "jp": "それ は なん です か。",
+          "romaji": "Sore wa nan desu ka.",
+          "pt": "O que é isso aí?",
+          "tokens": [
+            "それ",
+            "は",
+            "なん",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Apontando longe",
+          "jp": "あれ は にほん の おちゃ です。",
+          "romaji": "Are wa Nihon no ocha desu.",
+          "pt": "Aquilo lá é chá japonês.",
+          "tokens": [
+            "あれ",
+            "は",
+            "にほん",
+            "の",
+            "おちゃ",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-17-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Achados e perdidos na sala de aula",
+      "dialogue": {
+        "scenario": "Achados e perdidos na sala de aula",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "これ は ゆきさん の かさ です か。",
+            "romaji": "Kore wa Yuki-san no kasa desu ka.",
+            "pt": "Este guarda-chuva é seu, Yuki?"
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "いいえ、それ は わたし の じゃありません。あれ が わたし の かさ です。",
+            "romaji": "Iie, sore wa watashi no ja arimasen. Are ga watashi no kasa desu.",
+            "pt": "Não, esse não é meu. Aquele ali é o meu guarda-chuva."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "ああ、そう です か。",
+            "romaji": "Aa, sou desu ka.",
+            "pt": "Ah, entendi."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-17-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: O Sistema de Achados e Perdidos (Otoshimono 落とし物) & O Koban (交番)",
@@ -372,6 +450,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l17-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "とけい",
         "promptRomaji": "tokei",
@@ -392,6 +471,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l17-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"livro de inglês\"?",
         "options": [
           "だれ",
@@ -410,17 +490,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l17-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "だれ の [objeto] です か。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "これ は わたし の ほん です。",
+        "promptRomaji": "Kore wa watashi no hon desu.",
         "options": [
-          "Dare no [objeto] desu ka.",
-          "sore",
-          "hon",
-          "Kore wa hon desu."
+          "Este é o meu livro.",
+          "bolsa / mochila",
+          "Isto é um livro.",
+          "Isto"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! だれ の [objeto] です か。 se lê \"Dare no [objeto] desu ka.\" (De quem é este [objeto]?).",
-        "feedbackWrong": "Atenção à leitura: だれ の [objeto] です か。 se pronuncia \"Dare no [objeto] desu ka.\" (De quem é este [objeto]?)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu これ は わたし の ほん です。 (Kore wa watashi no hon desu.), que significa \"Este é o meu livro.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era これ は わたし の ほん です。 (Kore wa watashi no hon desu.) — \"Este é o meu livro.\"."
       }
     },
     {
@@ -429,18 +511,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l17-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "たなかさん の とけい",
-        "promptRomaji": "Tanaka",
-        "options": [
-          "chave",
-          "san no tokei = o relógio do Sr. Tanaka",
-          "Isto",
-          "Aquilo"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Este é o meu livro.",
+        "promptJp": "これ は わたし の ほん です。",
+        "promptRomaji": "Kore wa watashi no hon desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "これ",
+          "は",
+          "わたし",
+          "の",
+          "ほん",
+          "です。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! たなかさん の とけい (Tanaka) corresponde a \"san no tokei = o relógio do Sr. Tanaka\".",
-        "feedbackWrong": "Quase! たなかさん の とけい (Tanaka) significa \"san no tokei = o relógio do Sr. Tanaka\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "これ",
+          "わたし",
+          "ほん",
+          "です。",
+          "は",
+          "の"
+        ],
+        "feedbackCorrect": "Ordem perfeita! これ は わたし の ほん です。 (Kore wa watashi no hon desu.) — \"Este é o meu livro.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): これ は わたし の ほん です。 (Kore wa watashi no hon desu.)."
       }
     },
     {

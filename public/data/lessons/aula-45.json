@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Obrigações e Dispensas (〜なければなりません vs. 〜なくてもいいです) & Rotina Profissional",
   "summary": "Na Aula 44 dominamos a Forma Nai (〜ない形). Hoje veremos as duas estruturas mais importantes derivadas dessa raiz no nível N4: expressar o que você precisa / tem obrigação de fazer e…",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 22,
   "vocab": [
     {
       "jp": "〜なければ いけません",
@@ -265,6 +265,82 @@
       ]
     },
     {
+      "id": "aula-45-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Obrigação",
+          "jp": "明日 までに レポート を 出さなければ なりません。",
+          "romaji": "Ashita made ni repooto o dasanakereba narimasen.",
+          "pt": "Preciso entregar o relatório até amanhã.",
+          "tokens": [
+            "明日",
+            "までに",
+            "レポート",
+            "を",
+            "出さなければ",
+            "なりません。"
+          ]
+        },
+        {
+          "context": "Dispensa",
+          "jp": "靴 を 脱がなくても いい です。",
+          "romaji": "Kutsu o nuganakute mo ii desu.",
+          "pt": "Não precisa tirar os sapatos.",
+          "tokens": [
+            "靴",
+            "を",
+            "脱がなくても",
+            "いい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Viagem",
+          "jp": "パスポート を 見せなければ なりません。",
+          "romaji": "Pasupooto o misenakereba narimasen.",
+          "pt": "É necessário mostrar o passaporte.",
+          "tokens": [
+            "パスポート",
+            "を",
+            "見せなければ",
+            "なりません。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-45-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "No check-out do hotel",
+      "dialogue": {
+        "scenario": "No check-out do hotel",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "カードキー は フロント に 返さなければ なりません か。",
+            "romaji": "Kaadokii wa furonto ni kaesanakereba narimasen ka.",
+            "pt": "Preciso devolver o cartão-chave na recepção?"
+          },
+          {
+            "speaker": "Recepção",
+            "jp": "いいえ、箱 に 入れれば、並ばなくても いい です よ。",
+            "romaji": "Iie, hako ni irereba, narabanakute mo ii desu yo.",
+            "pt": "Não, se colocar na caixa, não precisa pegar fila."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "便利 です ね！ありがとう ございます。",
+            "romaji": "Benri desu ne! Arigatou gozaimasu.",
+            "pt": "Que prático! Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-45-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Cultura das Horas Extras (Zangyou 残業) & O Último Trem (Shuuden 終電)",
@@ -331,6 +407,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l45-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜ないと いけません",
         "promptRomaji": "-naito ikemasen",
@@ -351,6 +428,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l45-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"entregar relatório\"?",
         "options": [
           "朝早く",
@@ -369,17 +447,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l45-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜なければ いけません",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "明日 までに レポート を 出さなければ なりません。",
+        "promptRomaji": "Ashita made ni repooto o dasanakereba narimasen.",
         "options": [
-          "-nakereba ikemasen",
-          "miseru ➔ 見せない",
-          "kusuri o nomu ➔ 飲まない",
-          "zangyou suru ➔ 残業しない"
+          "Preciso entregar o relatório até amanhã.",
+          "Muito usada na fala educada cotidiana.",
+          "Mais leve e natural em conversas diárias.",
+          "tomar remédio"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜なければ いけません se lê \"-nakereba ikemasen\" (Muito usada na fala educada cotidiana.).",
-        "feedbackWrong": "Atenção à leitura: 〜なければ いけません se pronuncia \"-nakereba ikemasen\" (Muito usada na fala educada cotidiana.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 明日 までに レポート を 出さなければ なりません。 (Ashita made ni repooto o dasanakereba narimasen.), que significa \"Preciso entregar o relatório até amanhã.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 明日 までに レポート を 出さなければ なりません。 (Ashita made ni repooto o dasanakereba narimasen.) — \"Preciso entregar o relatório até amanhã.\"."
       }
     },
     {
@@ -388,18 +468,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l45-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "帰る",
-        "promptRomaji": "kaeru = voltar",
-        "options": [
-          "fazer hora extra",
-          "Muito usada na fala educada cotidiana.",
-          "\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。",
-          "mostrar"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Preciso entregar o relatório até amanhã.",
+        "promptJp": "明日 までに レポート を 出さなければ なりません。",
+        "promptRomaji": "Ashita made ni repooto o dasanakereba narimasen.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "明日",
+          "までに",
+          "レポート",
+          "を",
+          "出さなければ",
+          "なりません。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 帰る (kaeru = voltar) corresponde a \"\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。\".",
-        "feedbackWrong": "Quase! 帰る (kaeru = voltar) significa \"\"Tenho que voltar cedo.\" (早く hayaku) ➔ 早く 。\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "レポート",
+          "までに",
+          "出さなければ",
+          "なりません。",
+          "明日",
+          "を"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 明日 までに レポート を 出さなければ なりません。 (Ashita made ni repooto o dasanakereba narimasen.) — \"Preciso entregar o relatório até amanhã.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 明日 までに レポート を 出さなければ なりません。 (Ashita made ni repooto o dasanakereba narimasen.)."
       }
     },
     {

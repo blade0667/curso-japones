@@ -6,7 +6,7 @@
   "jlpt": "N1",
   "title": "Gramática Literária e Jornalística do N1 (〜ざるを得ない, 〜を余儀なくされる, 〜にほかならない, 〜ならでは)",
   "summary": "Chegamos ao Módulo 12 (JLPT N1). Aqui o objetivo não é apenas entender o que está escrito, mas perceber o peso retórico, literário e jornalístico das construções avançadas.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜ざるを得ない",
@@ -155,6 +155,92 @@
       ]
     },
     {
+      "id": "aula-77-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Jornalístico",
+          "jp": "悪天候 の ため、試合 を 中止 せざる を 得ない。",
+          "romaji": "Akutenkou no tame, shiai o chuushi sezaru o enai.",
+          "pt": "Devido ao mau tempo, somos obrigados a cancelar a partida.",
+          "tokens": [
+            "悪天候",
+            "の",
+            "ため、",
+            "試合",
+            "を",
+            "中止",
+            "せざる",
+            "を",
+            "得ない。"
+          ]
+        },
+        {
+          "context": "Exclusividade",
+          "jp": "これ は 京都 ならでは の 伝統的 な 味 です。",
+          "romaji": "Kore wa Kyouto nara dewa no dentouteki na aji desu.",
+          "pt": "Este é um sabor tradicional único de Kyoto.",
+          "tokens": [
+            "これ",
+            "は",
+            "京都",
+            "ならでは",
+            "の",
+            "伝統的",
+            "な",
+            "味",
+            "です。"
+          ]
+        },
+        {
+          "context": "Ênfase",
+          "jp": "成功 は 彼 の 努力 に ほかならない。",
+          "romaji": "Seikou wa kare no doryoku ni hoka naranai.",
+          "pt": "O sucesso deve-se exclusivamente ao esforço dele.",
+          "tokens": [
+            "成功",
+            "は",
+            "彼",
+            "の",
+            "努力",
+            "に",
+            "ほかならない。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-77-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comentando sobre culinária regional e notícias",
+      "dialogue": {
+        "scenario": "Comentando sobre culinária regional e notícias",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "この 抹茶 の お菓子、京都 ならでは の 繊細 な 味 だ ね。",
+            "romaji": "Kono matcha no okashi, Kyouto nara dewa no sensai na aji da ne.",
+            "pt": "Este doce de matcha tem um sabor delicado único de Kyoto."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "本当 だ ね。長い 歴史 の 賜物 に ほかならない ね。",
+            "romaji": "Hontou da ne. Nagai rekishi no tamamono ni hoka naranai ne.",
+            "pt": "Verdade. É fruto direto de uma longa história."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "お土産 に 買って 帰ろう！",
+            "romaji": "Omiyage ni katte kaerou!",
+            "pt": "Vamos levar de lembrança!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-77-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Marca do Japonês Clássico (Kogo) no N1",
@@ -171,6 +257,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l77-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜を余儀なくされる",
         "promptRomaji": "o yoginaku sareru",
@@ -191,6 +278,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l77-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"devido à piora econômica, foi inevitável alterar o plano\"?",
         "options": [
           "これは京都ならではの伝統的な味です",
@@ -209,17 +297,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l77-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜ざるを得ない",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "悪天候 の ため、試合 を 中止 せざる を 得ない。",
+        "promptRomaji": "Akutenkou no tame, shiai o chuushi sezaru o enai.",
         "options": [
-          "zaru o enai",
-          "ni hoka naranai",
-          "seikou shita no wa, kare no doryoku ni hoka naranai",
-          "akutenkou no tame, shiai o chuushi sezaru o enai"
+          "Não ser nada menos que / trata-se precisamente de",
+          "Ser forçado pelas circunstâncias a",
+          "Devido ao mau tempo, somos obrigados a cancelar a partida.",
+          "devido ao mau tempo, somos forçados a cancelar a partida"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜ざるを得ない se lê \"zaru o enai\" (Não ter outra escolha senão / ver-se obrigado a).",
-        "feedbackWrong": "Atenção à leitura: 〜ざるを得ない se pronuncia \"zaru o enai\" (Não ter outra escolha senão / ver-se obrigado a)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 悪天候 の ため、試合 を 中止 せざる を 得ない。 (Akutenkou no tame, shiai o chuushi sezaru o enai.), que significa \"Devido ao mau tempo, somos obrigados a cancelar a partida.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 悪天候 の ため、試合 を 中止 せざる を 得ない。 (Akutenkou no tame, shiai o chuushi sezaru o enai.) — \"Devido ao mau tempo, somos obrigados a cancelar a partida.\"."
       }
     },
     {
@@ -228,18 +318,37 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l77-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "これは京都ならではの伝統的な味です",
-        "promptRomaji": "kore wa Kyouto nara dewa no dentouteki na aji desu",
-        "options": [
-          "devido ao mau tempo, somos forçados a cancelar a partida",
-          "este é um sabor tradicional único de Kyoto",
-          "Não ser nada menos que / trata-se precisamente de",
-          "Ser forçado pelas circunstâncias a"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Devido ao mau tempo, somos obrigados a cancelar a partida.",
+        "promptJp": "悪天候 の ため、試合 を 中止 せざる を 得ない。",
+        "promptRomaji": "Akutenkou no tame, shiai o chuushi sezaru o enai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "悪天候",
+          "の",
+          "ため、",
+          "試合",
+          "を",
+          "中止",
+          "せざる",
+          "を",
+          "得ない。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) corresponde a \"este é um sabor tradicional único de Kyoto\".",
-        "feedbackWrong": "Quase! これは京都ならではの伝統的な味です (kore wa Kyouto nara dewa no dentouteki na aji desu) significa \"este é um sabor tradicional único de Kyoto\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ため、",
+          "を",
+          "得ない。",
+          "中止",
+          "試合",
+          "せざる",
+          "を",
+          "悪天候",
+          "の"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 悪天候 の ため、試合 を 中止 せざる を 得ない。 (Akutenkou no tame, shiai o chuushi sezaru o enai.) — \"Devido ao mau tempo, somos obrigados a cancelar a partida.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 悪天候 の ため、試合 を 中止 せざる を 得ない。 (Akutenkou no tame, shiai o chuushi sezaru o enai.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N2",
   "title": "Japonês Corporativo: Reuniões, E-mails e Horenso (報連相)",
   "summary": "Além do Keigo, trabalhar ou colaborar com equipes japonesas exige conhecer as expressões fixas de e-mail, abertura de reuniões e a cultura do Horenso.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "お疲れ様です",
@@ -152,6 +152,82 @@
       ]
     },
     {
+      "id": "aula-75-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Abertura de e-mail",
+          "jp": "いつも お世話 に なって おります。",
+          "romaji": "Itsumo osewa ni natte orimasu.",
+          "pt": "Agradeço sempre pela parceria e apoio.",
+          "tokens": [
+            "いつも",
+            "お世話",
+            "に",
+            "なって",
+            "おります。"
+          ]
+        },
+        {
+          "context": "Confirmação",
+          "jp": "承知 いたしました。すぐ に 対応 いたします。",
+          "romaji": "Shouchi itashimashita. Sugu ni taiou itashimasu.",
+          "pt": "Entendido. Providenciarei imediatamente.",
+          "tokens": [
+            "承知",
+            "いたしました。",
+            "すぐ",
+            "に",
+            "対応",
+            "いたします。"
+          ]
+        },
+        {
+          "context": "Horenso",
+          "jp": "進捗 を ご報告 いたします。",
+          "romaji": "Shinchoku o gohoukoku itashimasu.",
+          "pt": "Informo o andamento do projeto.",
+          "tokens": [
+            "進捗",
+            "を",
+            "ご報告",
+            "いたします。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-75-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Horenso rápido com o líder da equipe",
+      "dialogue": {
+        "scenario": "Horenso rápido com o líder da equipe",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "お疲れ様 です。締切 に ついて ご相談 が あります。",
+            "romaji": "Otsukaresama desu. Shimekiri ni tsuite gosoudan ga arimasu.",
+            "pt": "Bom trabalho. Gostaria de consultar sobre o prazo."
+          },
+          {
+            "speaker": "Líder",
+            "jp": "はい、どう しました か。早め に 教えて くれて 助かります。",
+            "romaji": "Hai, dou shimashita ka. Hayame ni oshiete kurete tasukarimasu.",
+            "pt": "Sim, o que houve? Agradeço por avisar cedo."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "データ の 確認 に あと 半日 いただき たい です。",
+            "romaji": "Deeta no kakunin ni ato hannichi itadakitai desu.",
+            "pt": "Gostaria de mais meio dia para validar os dados."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-75-sec-1",
       "kind": "cultura",
       "title": "A Cultura do Horenso (報・連・相)",
@@ -185,6 +261,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l75-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "お疲れ様です",
         "promptRomaji": "otsukaresama desu",
@@ -205,6 +282,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l75-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Encerramento formal de e-mails e pedidos\"?",
         "options": [
           "お世話になっております",
@@ -223,17 +301,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l75-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "締切",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "いつも お世話 に なって おります。",
+        "promptRomaji": "Itsumo osewa ni natte orimasu.",
         "options": [
-          "shimekiri",
-          "moushiwake gozaimasen",
-          "yoroshiku onegai itashimasu",
-          "otsukaresama desu"
+          "Agradeço sempre pela parceria e apoio.",
+          "Pedido formal de desculpas em negócios",
+          "Pedido educado para que o destinatário confira um anexo ou proposta",
+          "Abertura clássica de e-mails e ligações comerciais"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 締切 se lê \"shimekiri\" (prazo final / deadline).",
-        "feedbackWrong": "Atenção à leitura: 締切 se pronuncia \"shimekiri\" (prazo final / deadline)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu いつも お世話 に なって おります。 (Itsumo osewa ni natte orimasu.), que significa \"Agradeço sempre pela parceria e apoio.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era いつも お世話 に なって おります。 (Itsumo osewa ni natte orimasu.) — \"Agradeço sempre pela parceria e apoio.\"."
       }
     },
     {
@@ -242,18 +322,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l75-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "議題",
-        "promptRomaji": "gidai",
-        "options": [
-          "Pedido formal de desculpas em negócios",
-          "Abertura clássica de e-mails e ligações comerciais",
-          "Encerramento formal de e-mails e pedidos",
-          "pauta de reunião"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Agradeço sempre pela parceria e apoio.",
+        "promptJp": "いつも お世話 に なって おります。",
+        "promptRomaji": "Itsumo osewa ni natte orimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "いつも",
+          "お世話",
+          "に",
+          "なって",
+          "おります。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 議題 (gidai) corresponde a \"pauta de reunião\".",
-        "feedbackWrong": "Quase! 議題 (gidai) significa \"pauta de reunião\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "なって",
+          "いつも",
+          "お世話",
+          "おります。",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! いつも お世話 に なって おります。 (Itsumo osewa ni natte orimasu.) — \"Agradeço sempre pela parceria e apoio.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): いつも お世話 に なって おります。 (Itsumo osewa ni natte orimasu.)."
       }
     },
     {

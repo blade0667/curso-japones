@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "A Partícula de Ação no Espaço で (De) vs. Local de Existência に (Ni) & Rotina Diária",
   "summary": "Em português usamos a mesma preposição \"em / no / na\" para dizer \"Estou no hotel\" e \"Almoço no hotel\". No japonês, essa diferença gramatical entre existir em um lugar e agir em um…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "かいます",
@@ -227,6 +227,82 @@
       ]
     },
     {
+      "id": "aula-25-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Local de ação (で)",
+          "jp": "カフェ で コーヒー を のみます。",
+          "romaji": "Kafe de koohii o nomimasu.",
+          "pt": "Tomo café na cafeteria.",
+          "tokens": [
+            "カフェ",
+            "で",
+            "コーヒー",
+            "を",
+            "のみます。"
+          ]
+        },
+        {
+          "context": "Local de existência (に)",
+          "jp": "としょかん に せんせい が います。",
+          "romaji": "Toshokan ni sensei ga imasu.",
+          "pt": "O professor está na biblioteca.",
+          "tokens": [
+            "としょかん",
+            "に",
+            "せんせい",
+            "が",
+            "います。"
+          ]
+        },
+        {
+          "context": "Compras",
+          "jp": "スーパー で やさい を かいました。",
+          "romaji": "Suupaa de yasai o kaimashita.",
+          "pt": "Comprei legumes no supermercado.",
+          "tokens": [
+            "スーパー",
+            "で",
+            "やさい",
+            "を",
+            "かいました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-25-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Planejando a tarde de estudos",
+      "dialogue": {
+        "scenario": "Planejando a tarde de estudos",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "いつも どこ で べんきょう します か。",
+            "romaji": "Itsumo doko de benkyou shimasu ka.",
+            "pt": "Onde você costuma estudar?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "としょかん で べんきょう します。しずか です から。",
+            "romaji": "Toshokan de benkyou shimasu. Shizuka desu kara.",
+            "pt": "Estudo na biblioteca. Porque é silenciosa."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "わたし は カフェ で べんきょう します。",
+            "romaji": "Watashi wa kafe de benkyou shimasu.",
+            "pt": "Eu estudo na cafeteria."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-25-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Engenharia do Onigiri (おにぎり) nos Konbinis",
@@ -253,6 +329,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l25-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "よみます",
         "promptRomaji": "yomimasu / よむ",
@@ -273,6 +350,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l25-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"bolinho de arroz recheado triangular\"?",
         "options": [
           "まいにち",
@@ -291,17 +369,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l25-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "はたらきます",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "カフェ で コーヒー を のみます。",
+        "promptRomaji": "Kafe de koohii o nomimasu.",
         "options": [
-          "benkyou shimasu",
-          "shinbun",
-          "hatarakimasu / はたらく",
-          "ongaku"
+          "Tomo café na cafeteria.",
+          "jornal impresso",
+          "bolinho de arroz recheado triangular",
+          "estudar"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! はたらきます se lê \"hatarakimasu / はたらく\" (trabalhar).",
-        "feedbackWrong": "Atenção à leitura: はたらきます se pronuncia \"hatarakimasu / はたらく\" (trabalhar)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu カフェ で コーヒー を のみます。 (Kafe de koohii o nomimasu.), que significa \"Tomo café na cafeteria.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era カフェ で コーヒー を のみます。 (Kafe de koohii o nomimasu.) — \"Tomo café na cafeteria.\"."
       }
     },
     {
@@ -310,18 +390,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l25-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "まいにち",
-        "promptRomaji": "mainichi",
-        "options": [
-          "estudar",
-          "comprar",
-          "todos os dias / diariamente",
-          "bolinho de arroz recheado triangular"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Tomo café na cafeteria.",
+        "promptJp": "カフェ で コーヒー を のみます。",
+        "promptRomaji": "Kafe de koohii o nomimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "カフェ",
+          "で",
+          "コーヒー",
+          "を",
+          "のみます。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! まいにち (mainichi) corresponde a \"todos os dias / diariamente\".",
-        "feedbackWrong": "Quase! まいにち (mainichi) significa \"todos os dias / diariamente\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "のみます。",
+          "コーヒー",
+          "を",
+          "カフェ",
+          "で"
+        ],
+        "feedbackCorrect": "Ordem perfeita! カフェ で コーヒー を のみます。 (Kafe de koohii o nomimasu.) — \"Tomo café na cafeteria.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): カフェ で コーヒー を のみます。 (Kafe de koohii o nomimasu.)."
       }
     },
     {

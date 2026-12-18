@@ -302,6 +302,201 @@ select:focus-visible {
   background: var(--surface-subtle);
 }
 
+.audio-btn.playing {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Everyday Examples */
+.examples-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.example-row-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.example-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.example-context {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.example-jp {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.example-romaji {
+  font-size: 0.88rem;
+  color: var(--indigo);
+  font-weight: 500;
+}
+
+.example-pt {
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+/* Real Conversation (Dialogue) */
+.dialogue-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 18px;
+}
+
+.dialogue-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dialogue-line {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--indigo);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+}
+
+.dialogue-line.alt {
+  border-left-color: var(--muted);
+  margin-left: 16px;
+}
+
+.dialogue-line.speaking {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  border-left-color: var(--accent);
+}
+
+.dialogue-line-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dialogue-speaker {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--indigo);
+}
+
+.dialogue-line.alt .dialogue-speaker {
+  color: var(--accent);
+}
+
+.dialogue-jp {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.dialogue-romaji {
+  font-size: 0.85rem;
+  color: var(--indigo);
+}
+
+.dialogue-pt {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+/* Listening & Sentence Builder Practice */
+.listening-box {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  margin: 14px 0 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.builder-pt {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 10px 0 16px;
+}
+
+.builder-slot {
+  min-height: 58px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1.5px dashed var(--border-strong);
+  background: var(--bg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.builder-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.builder-token {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 13px;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out), opacity var(--dur-fast) var(--ease-out);
+}
+
+.builder-token:hover:not(:disabled) {
+  border-color: var(--indigo);
+  background: var(--indigo-soft);
+}
+
+.builder-token.placed {
+  background: var(--indigo-soft);
+  border-color: var(--indigo);
+  color: var(--indigo);
+}
+
+.builder-token.used {
+  opacity: 0.32;
+  cursor: default;
+}
+
 /* Segmented control */
 .segmented {
   display: inline-flex;

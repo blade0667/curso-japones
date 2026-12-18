@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Convites e Propostas (〜ませんか / 〜ましょう) & A Vida Social Noturna (Izakaya & Nomikai) [Conclusão do Módulo 5]",
   "summary": "Fazer amigos no Japão, socializar com colegas de trabalho e aproveitar viagens exige saber como convidar pessoas com a delicadeza e etiqueta esperadas pela cultura local.",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "Para Aceitar: いい です ね！いきましょう。",
@@ -246,6 +246,77 @@
       ]
     },
     {
+      "id": "aula-27-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Convite polido",
+          "jp": "いっしょ に ごはん を たべません か。",
+          "romaji": "Issho ni gohan o tabemasen ka.",
+          "pt": "Não quer jantar comigo?",
+          "tokens": [
+            "いっしょ",
+            "に",
+            "ごはん",
+            "を",
+            "たべません",
+            "か。"
+          ]
+        },
+        {
+          "context": "Proposta",
+          "jp": "すこし やすみましょう。",
+          "romaji": "Sukoshi yasumimashou.",
+          "pt": "Vamos descansar um pouco.",
+          "tokens": [
+            "すこし",
+            "やすみましょう。"
+          ]
+        },
+        {
+          "context": "No izakaya",
+          "jp": "かんぱい しましょう！",
+          "romaji": "Kanpai shimashou!",
+          "pt": "Vamos brindar!",
+          "tokens": [
+            "かんぱい",
+            "しましょう！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-27-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Convidando um colega para um izakaya depois do expediente",
+      "dialogue": {
+        "scenario": "Convidando um colega para um izakaya depois do expediente",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "こんばん、いっしょ に いざかや へ いきません か。",
+            "romaji": "Konban, issho ni izakaya e ikimasen ka.",
+            "pt": "Hoje à noite, não quer ir a um izakaya comigo?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いい です ね！いきましょう。",
+            "romaji": "Ii desu ne! Ikimashou.",
+            "pt": "Ótima ideia! Vamos sim."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "７じ に えき で あいましょう。",
+            "romaji": "Shichiji ni eki de aimashou.",
+            "pt": "Vamos nos encontrar na estação às 19h."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-27-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: A Etiqueta dos Izakayas (居酒屋) & A Regra do Tejaku (手酌)",
@@ -270,6 +341,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l27-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "いっしょに",
         "promptRomaji": "issho ni",
@@ -290,6 +362,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l27-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"esta noite\"?",
         "options": [
           "Para Aceitar: いい です ね！いきましょう。",
@@ -308,17 +381,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l27-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "ビール",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "いっしょ に ごはん を たべません か。",
+        "promptRomaji": "Issho ni gohan o tabemasen ka.",
         "options": [
-          "konban",
-          "nomikai",
-          "biiru",
-          "issho ni"
+          "Não quer jantar comigo?",
+          "saúde! / um brinde!",
+          "pub tradicional japonês",
+          "cerveja"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! ビール se lê \"biiru\" (cerveja).",
-        "feedbackWrong": "Atenção à leitura: ビール se pronuncia \"biiru\" (cerveja)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu いっしょ に ごはん を たべません か。 (Issho ni gohan o tabemasen ka.), que significa \"Não quer jantar comigo?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era いっしょ に ごはん を たべません か。 (Issho ni gohan o tabemasen ka.) — \"Não quer jantar comigo?\"."
       }
     },
     {
@@ -327,18 +402,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l27-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "カンパイ",
-        "promptRomaji": "kanpai",
-        "options": [
-          "pub tradicional japonês",
-          "juntos",
-          "esta noite",
-          "saúde! / um brinde!"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Não quer jantar comigo?",
+        "promptJp": "いっしょ に ごはん を たべません か。",
+        "promptRomaji": "Issho ni gohan o tabemasen ka.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "いっしょ",
+          "に",
+          "ごはん",
+          "を",
+          "たべません",
+          "か。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! カンパイ (kanpai) corresponde a \"saúde! / um brinde!\".",
-        "feedbackWrong": "Quase! カンパイ (kanpai) significa \"saúde! / um brinde!\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ごはん",
+          "を",
+          "たべません",
+          "か。",
+          "いっしょ",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! いっしょ に ごはん を たべません か。 (Issho ni gohan o tabemasen ka.) — \"Não quer jantar comigo?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): いっしょ に ごはん を たべません か。 (Issho ni gohan o tabemasen ka.)."
       }
     },
     {

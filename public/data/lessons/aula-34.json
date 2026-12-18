@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Elementos e Orientação Espacial (火, 水, 金, 土, 上, 下, 中) & Dias da Semana em Ideogramas",
   "summary": "Dando continuidade aos ideogramas fundamentais do nível N5, hoje aprenderemos os 4 Kanjis dos elementos clássicos que completam a escrita dos dias da semana e os 3 Kanjis fundamen…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "火曜日",
@@ -434,6 +434,87 @@
       ]
     },
     {
+      "id": "aula-34-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Localização",
+          "jp": "かばん の 中 に 水 が あります。",
+          "romaji": "Kaban no naka ni mizu ga arimasu.",
+          "pt": "Há água dentro da bolsa.",
+          "tokens": [
+            "かばん",
+            "の",
+            "中",
+            "に",
+            "水",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Dias",
+          "jp": "金曜日 の よる は ひま です。",
+          "romaji": "Kinyoubi no yoru wa hima desu.",
+          "pt": "Sexta-feira à noite estou livre.",
+          "tokens": [
+            "金曜日",
+            "の",
+            "よる",
+            "は",
+            "ひま",
+            "です。"
+          ]
+        },
+        {
+          "context": "Posição",
+          "jp": "テーブル の 下 に ねこ が います。",
+          "romaji": "Teeburu no shita ni neko ga imasu.",
+          "pt": "Há um gato debaixo da mesa.",
+          "tokens": [
+            "テーブル",
+            "の",
+            "下",
+            "に",
+            "ねこ",
+            "が",
+            "います。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-34-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Procurando um objeto em casa",
+      "dialogue": {
+        "scenario": "Procurando um objeto em casa",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "かぎ は どこ に あります か。",
+            "romaji": "Kagi wa doko ni arimasu ka.",
+            "pt": "Onde está a chave?"
+          },
+          {
+            "speaker": "Mika",
+            "jp": "テーブル の 上 か、かばん の 中 に あります よ。",
+            "romaji": "Teeburu no ue ka, kaban no naka ni arimasu yo.",
+            "pt": "Está em cima da mesa ou dentro da bolsa."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "あ、かばん の 中 に ありました！",
+            "romaji": "A, kaban no naka ni arimashita!",
+            "pt": "Ah, estava dentro da bolsa!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-34-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: O Respeito ao Dinheiro Vivo (Okane お金 / Genkin 現金)",
@@ -454,6 +535,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l34-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "靴下",
         "promptRomaji": "kutsushita",
@@ -474,6 +556,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l34-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Sábado (Dia da Terra)\"?",
         "options": [
           "土曜日",
@@ -492,17 +575,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l34-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "土",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "かばん の 中 に 水 が あります。",
+        "promptRomaji": "Kaban no naka ni mizu ga arimasu.",
         "options": [
-          "Mokuyoubi",
-          "kin",
-          "kazan",
-          "tsuchi"
+          "🌙 Lua (月)",
+          "Terça-feira (Dia do Fogo)",
+          "Meias (Calçado 靴 + Abaixo 下)",
+          "Há água dentro da bolsa."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 土 se lê \"tsuchi\" (Terra / Solo).",
-        "feedbackWrong": "Atenção à leitura: 土 se pronuncia \"tsuchi\" (Terra / Solo)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu かばん の 中 に 水 が あります。 (Kaban no naka ni mizu ga arimasu.), que significa \"Há água dentro da bolsa.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era かばん の 中 に 水 が あります。 (Kaban no naka ni mizu ga arimasu.) — \"Há água dentro da bolsa.\"."
       }
     },
     {
@@ -511,18 +596,33 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l34-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "中",
-        "promptRomaji": "naka",
-        "options": [
-          "Dentro / No meio",
-          "O dia inteiro / Durante o dia todo",
-          "Fogos de artifício (Flor 花 + Fogo 火)",
-          "Água"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Há água dentro da bolsa.",
+        "promptJp": "かばん の 中 に 水 が あります。",
+        "promptRomaji": "Kaban no naka ni mizu ga arimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 中 (naka) corresponde a \"Dentro / No meio\".",
-        "feedbackWrong": "Quase! 中 (naka) significa \"Dentro / No meio\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "かばん",
+          "の",
+          "中",
+          "に",
+          "水",
+          "が",
+          "あります。"
+        ],
+        "builderShuffled": [
+          "かばん",
+          "あります。",
+          "水",
+          "が",
+          "中",
+          "の",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! かばん の 中 に 水 が あります。 (Kaban no naka ni mizu ga arimasu.) — \"Há água dentro da bolsa.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): かばん の 中 に 水 が あります。 (Kaban no naka ni mizu ga arimasu.)."
       }
     },
     {

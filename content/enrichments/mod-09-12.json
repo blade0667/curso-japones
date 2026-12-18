@@ -1,0 +1,302 @@
+{
+  "61": {
+    "examples": [
+      { "context": "Desembarque", "jp": "次 の 駅 で 降ります。", "romaji": "Tsugi no eki de orimasu.", "pt": "Desço na próxima estação.", "tokens": ["次", "の", "駅", "で", "降ります。"] },
+      { "context": "Bicicleta", "jp": "毎日 自転車 に 乗ります。", "romaji": "Mainichi jitensha ni norimasu.", "pt": "Ando de bicicleta todos os dias.", "tokens": ["毎日", "自転車", "に", "乗ります。"] },
+      { "context": "Viagem", "jp": "夏 の 旅行 の 計画 を 立てます。", "romaji": "Natsu no ryokou no keikaku o tatemasu.", "pt": "Faço o plano da viagem de verão.", "tokens": ["夏", "の", "旅行", "の", "計画", "を", "立てます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Descendo na estação certa do trem",
+      "lines": [
+        { "speaker": "Rafael", "jp": "すみません、次 の 駅 で 降ります。", "romaji": "Sumimasen, tsugi no eki de orimasu.", "pt": "Com licença, vou descer na próxima estação." },
+        { "speaker": "Passageiro", "jp": "あ、失礼 しました。どうぞ。", "romaji": "A, shitsurei shimashita. Douzo.", "pt": "Ah, com licença. Pode passar." },
+        { "speaker": "Rafael", "jp": "ありがとう ございます。", "romaji": "Arigatou gozaimasu.", "pt": "Muito obrigado." }
+      ]
+    }
+  },
+  "62": {
+    "examples": [
+      { "context": "Sala de aula", "jp": "質問 が あります。", "romaji": "Shitsumon ga arimasu.", "pt": "Tenho uma pergunta.", "tokens": ["質問", "が", "あります。"] },
+      { "context": "Reflexão", "jp": "将来 の こと を よく 考えます。", "romaji": "Shourai no koto o yoku kangaemasu.", "pt": "Reflito com cuidado sobre o futuro.", "tokens": ["将来", "の", "こと", "を", "よく", "考えます。"] },
+      { "context": "Estudo", "jp": "先生 に 漢字 を 習いました。", "romaji": "Sensei ni kanji o naraimashita.", "pt": "Aprendi kanji com o professor.", "tokens": ["先生", "に", "漢字", "を", "習いました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Tirando uma dúvida após a aula",
+      "lines": [
+        { "speaker": "Rafael", "jp": "先生、ちょっと 質問 が あります。", "romaji": "Sensei, chotto shitsumon ga arimasu.", "pt": "Professor, tenho uma pequena pergunta." },
+        { "speaker": "Sensei", "jp": "はい、何 です か。どうぞ。", "romaji": "Hai, nan desu ka. Douzo.", "pt": "Sim, qual é? Pode falar." },
+        { "speaker": "Rafael", "jp": "「思う」 と 「考える」 の 違い を 教えて ください。", "romaji": "Omou to kangaeru no chigai o oshiete kudasai.", "pt": "Pode me explicar a diferença entre omou e kangaeru?" }
+      ]
+    }
+  },
+  "63": {
+    "examples": [
+      { "context": "Formulário", "jp": "ここ に 住所 を 書いて ください。", "romaji": "Koko ni juusho o kaite kudasai.", "pt": "Escreva seu endereço aqui, por favor.", "tokens": ["ここ", "に", "住所", "を", "書いて", "ください。"] },
+      { "context": "Empréstimo", "jp": "傘 を 借りても いい です か。", "romaji": "Kasa o karite mo ii desu ka.", "pt": "Posso pegar um guarda-chuva emprestado?", "tokens": ["傘", "を", "借りても", "いい", "です", "か。"] },
+      { "context": "Trabalho", "jp": "東京 の 会社 で 働いて います。", "romaji": "Toukyou no kaisha de hataraite imasu.", "pt": "Trabalho em uma empresa em Tóquio.", "tokens": ["東京", "の", "会社", "で", "働いて", "います。"] }
+    ],
+    "dialogue": {
+      "scenario": "Na biblioteca pegando um livro emprestado",
+      "lines": [
+        { "speaker": "Rafael", "jp": "この 本 を 借りたい のです が。", "romaji": "Kono hon o karitai no desu ga.", "pt": "Gostaria de pegar este livro emprestado." },
+        { "speaker": "Bibliotecária", "jp": "はい、２週間 貸し出し が できます。", "romaji": "Hai, nishuukan kashidashi ga dekimasu.", "pt": "Sim, o empréstimo é por duas semanas." },
+        { "speaker": "Rafael", "jp": "わかりました。ありがとう ございます。", "romaji": "Wakarimashita. Arigatou gozaimasu.", "pt": "Entendi. Muito obrigado." }
+      ]
+    }
+  },
+  "64": {
+    "examples": [
+      { "context": "No ryokan", "jp": "浴衣 を 着て 露天風呂 へ 行きます。", "romaji": "Yukata o kite rotenburo e ikimasu.", "pt": "Visto o yukata e vou ao banho termal ao ar livre.", "tokens": ["浴衣", "を", "着て", "露天風呂", "へ", "行きます。"] },
+      { "context": "Jantar tradicional", "jp": "今夜 は 懐石料理 を 楽しみます。", "romaji": "Konya wa kaiseki ryouri o tanoshimimasu.", "pt": "Hoje à noite vou aproveitar o jantar kaiseki.", "tokens": ["今夜", "は", "懐石料理", "を", "楽しみます。"] },
+      { "context": "Descanso", "jp": "畳 の 部屋 で ゆっくり 休みました。", "romaji": "Tatami no heya de yukkuri yasumimashita.", "pt": "Descansei com calma no quarto de tatame.", "tokens": ["畳", "の", "部屋", "で", "ゆっくり", "休みました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Chegando em um Ryokan em Hakone",
+      "lines": [
+        { "speaker": "Anfitriã", "jp": "ようこそ お越し くださいました。温泉 は １階 に ございます。", "romaji": "Youkoso okoshi kudasaimashita. Onsen wa ikkai ni gozaimasu.", "pt": "Seja muito bem-vindo. O onsen fica no primeiro andar." },
+        { "speaker": "Rafael", "jp": "浴衣 の まま 行っても いい です か。", "romaji": "Yukata no mama itte mo ii desu ka.", "pt": "Posso ir vestindo o yukata?" },
+        { "speaker": "Anfitriã", "jp": "はい、もちろんです。ごゆっくり お楽しみ ください。", "romaji": "Hai, mochiron desu. Goyukkuri otanoshimi kudasai.", "pt": "Sim, com certeza. Aproveite com calma." }
+      ]
+    }
+  },
+  "65": {
+    "examples": [
+      { "context": "Entre amigos", "jp": "今、映画 観てる よ。", "romaji": "Ima, eiga miteru yo.", "pt": "Estou vendo um filme agora.", "tokens": ["今、", "映画", "観てる", "よ。"] },
+      { "context": "Com pressa", "jp": "もう すぐ 行かなきゃ！", "romaji": "Mou sugu ikanakya!", "pt": "Tenho que ir logo!", "tokens": ["もう", "すぐ", "行かなきゃ！"] },
+      { "context": "Acidente leve", "jp": "ケーキ 全部 食べちゃった。", "romaji": "Keeki zenbu tabechatta.", "pt": "Acabei comendo o bolo inteiro.", "tokens": ["ケーキ", "全部", "食べちゃった。"] }
+    ],
+    "dialogue": {
+      "scenario": "Conversa casual (Tameguchi) entre amigos",
+      "lines": [
+        { "speaker": "Kenji", "jp": "今、何 してる の？", "romaji": "Ima, nani shiteru no?", "pt": "O que você tá fazendo agora?" },
+        { "speaker": "Rafael", "jp": "明日 の 資料、読んどく つもり なんだ。", "romaji": "Ashita no shiryou, yondoku tsumori nanda.", "pt": "Tô querendo deixar o material de amanhã lido." },
+        { "speaker": "Kenji", "jp": "えらい ね！終わったら ラーメン 行こう よ。", "romaji": "Erai ne! Owattara raamen ikou yo.", "pt": "Mandou bem! Quando terminar vamos comer lámen." }
+      ]
+    }
+  },
+  "66": {
+    "examples": [
+      { "context": "Arrependimento", "jp": "電車 に 乗り遅れて しまいました。", "romaji": "Densha ni noriokurete shimaimashita.", "pt": "Acabei perdendo o trem.", "tokens": ["電車", "に", "乗り遅れて", "しまいました。"] },
+      { "context": "Na loja", "jp": "この 服 を 着て みても いい です か。", "romaji": "Kono fuku o kite mite mo ii desu ka.", "pt": "Posso experimentar esta roupa?", "tokens": ["この", "服", "を", "着て", "みても", "いい", "です", "か。"] },
+      { "context": "Preparação", "jp": "出発 の 前 に 地図 を 調べて おきました。", "romaji": "Shuppatsu no mae ni chizu o shirabete okimashita.", "pt": "Deixei o mapa verificado antes de sair.", "tokens": ["出発", "の", "前", "に", "地図", "を", "調べて", "おきました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Experimentando um casaco em Shibuya",
+      "lines": [
+        { "speaker": "Rafael", "jp": "すみません、この ジャケット を 着て みても いい です か。", "romaji": "Sumimasen, kono jaketto o kite mite mo ii desu ka.", "pt": "Com licença, posso experimentar esta jaqueta?" },
+        { "speaker": "Vendedora", "jp": "はい、試着室 は こちら です。", "romaji": "Hai, shichakushitsu wa kochira desu.", "pt": "Sim, o provador é por aqui." },
+        { "speaker": "Rafael", "jp": "サイズ が ぴったり です！これ に します。", "romaji": "Saizu ga pittari desu! Kore ni shimasu.", "pt": "O tamanho ficou perfeito! Vou levar esta." }
+      ]
+    }
+  },
+  "67": {
+    "examples": [
+      { "context": "Previsão", "jp": "天気予報 に よると、明日 は 雨 だ そう です。", "romaji": "Tenki yohou ni yoru to, ashita wa ame da sou desu.", "pt": "Segundo a previsão, dizem que amanhã vai chover.", "tokens": ["天気予報", "に", "よると、", "明日", "は", "雨", "だ", "そう", "です。"] },
+      { "context": "Impressão", "jp": "田中さん は 風邪 を 引いた みたい です。", "romaji": "Tanaka-san wa kaze o hiita mitai desu.", "pt": "Parece que o Tanaka pegou um resfriado.", "tokens": ["田中さん", "は", "風邪", "を", "引いた", "みたい", "です。"] },
+      { "context": "Boato", "jp": "その 店 は すごく 人気 が ある らしい です。", "romaji": "Sono mise wa sugoku ninki ga aru rashii desu.", "pt": "Pelo que dizem, aquela loja é muito popular.", "tokens": ["その", "店", "は", "すごく", "人気", "が", "ある", "らしい", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Comentando sobre uma cafeteria famosa",
+      "lines": [
+        { "speaker": "Mika", "jp": "駅 の 前 の 新しい カフェ、すごく 人気 らしい よ。", "romaji": "Eki no mae no atarashii kafe, sugoku ninki rashii yo.", "pt": "Parece que o café novo em frente à estação é super popular." },
+        { "speaker": "Rafael", "jp": "本当？外 から 見た けど、いつも 混んで いる みたい だ ね。", "romaji": "Hontou? Soto kara mita kedo, itsumo konde iru mitai da ne.", "pt": "Sério? Vi de fora e parece que está sempre cheio." },
+        { "speaker": "Mika", "jp": "平日 の 朝 なら すいて いる そう だよ。", "romaji": "Heijitsu no asa nara suite iru sou da yo.", "pt": "Ouvi dizer que de manhã em dia de semana é vazio." }
+      ]
+    }
+  },
+  "68": {
+    "examples": [
+      { "context": "Frustração", "jp": "たくさん 勉強 した のに、テスト が 難しかった です。", "romaji": "Takusan benkyou shita noni, tesuto ga muzukashikatta desu.", "pt": "Apesar de ter estudado muito, a prova foi difícil.", "tokens": ["たくさん", "勉強", "した", "のに、", "テスト", "が", "難しかった", "です。"] },
+      { "context": "Expectativa", "jp": "薬 を 飲んだ から、すぐ 良く なる はず です。", "romaji": "Kusuri o nonda kara, sugu yoku naru hazu desu.", "pt": "Como tomei o remédio, devo melhorar logo.", "tokens": ["薬", "を", "飲んだ", "から、", "すぐ", "良く", "なる", "はず", "です。"] },
+      { "context": "Conclusão", "jp": "毎日 練習 した から、上手 な わけ だ。", "romaji": "Mainichi renshuu shita kara, jouzu na wake da.", "pt": "Treinou todo dia, então é por isso que é bom.", "tokens": ["毎日", "練習", "した", "から、", "上手", "な", "わけ", "だ。"] }
+    ],
+    "dialogue": {
+      "scenario": "Procurando um documento esperado na pasta",
+      "lines": [
+        { "speaker": "Kenji", "jp": "あれ、パスポート が ない！カバン に 入れた はず なのに。", "romaji": "Are, pasupooto ga nai! Kaban ni ireta hazu nanoni.", "pt": "Ué, cadê o passaporte? Era para estar na bolsa!" },
+        { "speaker": "Rafael", "jp": "あ、さっき ジャケット の ポケット に 入れなかった？", "romaji": "A, sakki jaketto no poketto ni irenakatta?", "pt": "Ah, você não colocou no bolso da jaqueta agora há pouco?" },
+        { "speaker": "Kenji", "jp": "あった！だから カバン に ない わけ だ。", "romaji": "Atta! Dakara kaban ni nai wake da.", "pt": "Achei! Então é por isso que não estava na bolsa." }
+      ]
+    }
+  },
+  "69": {
+    "examples": [
+      { "context": "Meta clara", "jp": "日本 へ 行く ために、貯金 して います。", "romaji": "Nihon e iku tame ni, chokin shite imasu.", "pt": "Estou economizando dinheiro para ir ao Japão.", "tokens": ["日本", "へ", "行く", "ために、", "貯金", "して", "います。"] },
+      { "context": "Evolução", "jp": "漢字 が 読める ように なりました。", "romaji": "Kanji ga yomeru you ni narimashita.", "pt": "Passei a conseguir ler kanji.", "tokens": ["漢字", "が", "読める", "ように", "なりました。"] },
+      { "context": "Esforço diário", "jp": "遅れない ように して います。", "romaji": "Okurenai you ni shite imasu.", "pt": "Procuro não me atrasar.", "tokens": ["遅れない", "ように", "して", "います。"] }
+    ],
+    "dialogue": {
+      "scenario": "Conversando sobre metas de estudo",
+      "lines": [
+        { "speaker": "Yuki", "jp": "最近、日本語 が すごく 自然 に なった ね。", "romaji": "Saikin, nihongo ga sugoku shizen ni natta ne.", "pt": "Ultimamente seu japonês ficou super natural." },
+        { "speaker": "Rafael", "jp": "ありがとう！毎日 少し でも 聞く ように して いる んだ。", "romaji": "Arigatou! Mainichi sukoshi demo kiku you ni shite iru nda.", "pt": "Obrigado! Procuro ouvir um pouquinho todo dia." },
+        { "speaker": "Yuki", "jp": "続けたら、ニュース も わかる ように なる よ。", "romaji": "Tsuzuketara, nyuusu mo wakaru you ni naru yo.", "pt": "Se continuar, vai passar a entender até o noticiário." }
+      ]
+    }
+  },
+  "70": {
+    "examples": [
+      { "context": "Oportunidade", "jp": "熱い うちに、どうぞ 召し上がって ください。", "romaji": "Atsui uchi ni, douzo meshiagatte kudasai.", "pt": "Sirva-se enquanto ainda está quente.", "tokens": ["熱い", "うちに、", "どうぞ", "召し上がって", "ください。"] },
+      { "context": "Recente", "jp": "日本 に 着いた ばかり です。", "romaji": "Nihon ni tsuita bakari desu.", "pt": "Acabei de chegar ao Japão.", "tokens": ["日本", "に", "着いた", "ばかり", "です。"] },
+      { "context": "Frequência", "jp": "この 曲 を 聞く たびに、旅行 を 思い出します。", "romaji": "Kono kyoku o kiku tabi ni, ryokou o omoidashimasu.", "pt": "Toda vez que ouço esta música, lembro da viagem.", "tokens": ["この", "曲", "を", "聞く", "たびに、", "旅行", "を", "思い出します。"] }
+    ],
+    "dialogue": {
+      "scenario": "Servindo lámen fresquinho na mesa",
+      "lines": [
+        { "speaker": "Chef", "jp": "お待たせ しました。熱い うちに どうぞ！", "romaji": "Omatase shimashita. Atsui uchi ni douzo!", "pt": "Obrigado pela espera. Aproveite enquanto está quente!" },
+        { "speaker": "Rafael", "jp": "いただきます！ここ に 来る たびに、この 味 を 思い出します。", "romaji": "Itadakimasu! Koko ni kuru tabi ni, kono aji o omoidashimasu.", "pt": "Itadakimasu! Toda vez que venho aqui, lembro deste sabor." },
+        { "speaker": "Chef", "jp": "ありがとう ございます！", "romaji": "Arigatou gozaimasu!", "pt": "Muito obrigado!" }
+      ]
+    }
+  },
+  "71": {
+    "examples": [
+      { "context": "Empolgação", "jp": "明日 の 旅行 が ワクワク します。", "romaji": "Ashita no ryokou ga wakuwaku shimasu.", "pt": "Estou muito animado com a viagem de amanhã.", "tokens": ["明日", "の", "旅行", "が", "ワクワク", "します。"] },
+      { "context": "No limite", "jp": "終電 に ぎりぎり 間に合いました。", "romaji": "Shuuden ni girigiri ma ni aimashita.", "pt": "Cheguei por um triz para o último trem.", "tokens": ["終電", "に", "ぎりぎり", "間に合いました。"] },
+      { "context": "Fome", "jp": "お腹 が ぺこぺこ です。", "romaji": "Onaka ga pekopeko desu.", "pt": "Estou morrendo de fome.", "tokens": ["お腹", "が", "ぺこぺこ", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Chegando na hora certa para o embarque",
+      "lines": [
+        { "speaker": "Rafael", "jp": "ふう、新幹線 に ぎりぎり 間に合った！", "romaji": "Fuu, shinkansen ni girigiri ma ni atta!", "pt": "Ufa, cheguei por um triz para o Shinkansen!" },
+        { "speaker": "Kenji", "jp": "ドキドキ した よ！お腹 ぺこぺこ じゃない？", "romaji": "Dokidoki shita yo! Onaka pekopeko janai?", "pt": "Que susto! Você não está morrendo de fome?" },
+        { "speaker": "Rafael", "jp": "うん、駅弁 を 食べよう！旅行 が ワクワク する ね。", "romaji": "Un, ekiben o tabeyou! Ryokou ga wakuwaku suru ne.", "pt": "Sim, vamos comer um ekiben! Estou empolgado com a viagem." }
+      ]
+    }
+  },
+  "72": {
+    "examples": [
+      { "context": "Placa de loja", "jp": "定休日 は 水曜日 です。", "romaji": "Teikyuubi wa suiyoubi desu.", "pt": "O dia fixo de folga é quarta-feira.", "tokens": ["定休日", "は", "水曜日", "です。"] },
+      { "context": "Aviso urbano", "jp": "ただいま 準備中 です。", "romaji": "Tadaima junbichuu desu.", "pt": "No momento estamos em preparação.", "tokens": ["ただいま", "準備中", "です。"] },
+      { "context": "Restaurante", "jp": "申し訳 ありません、ただいま 満席 です。", "romaji": "Moushiwake arimasen, tadaima manseki desu.", "pt": "Sentimos muito, no momento está lotado.", "tokens": ["申し訳", "ありません、", "ただいま", "満席", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Lendo a placa na porta de um restaurante",
+      "lines": [
+        { "speaker": "Rafael", "jp": "あ、入口 に 「準備中」 って 書いて ある よ。", "romaji": "A, iriguchi ni junbichuu tte kaite aru yo.", "pt": "Ah, está escrito 'em preparação' na entrada." },
+        { "speaker": "Yuki", "jp": "営業時間 を 見よう。午後 ５時 から だね。", "romaji": "Eigyou jikan o miyou. Gogo goji kara da ne.", "pt": "Vamos ver o horário de funcionamento. Abre às 17h." },
+        { "speaker": "Rafael", "jp": "あと １５分 だ から、少し 待とう か。", "romaji": "Ato juugofun da kara, sukoshi matou ka.", "pt": "Faltam 15 minutos, vamos esperar um pouco?" }
+      ]
+    }
+  },
+  "73": {
+    "examples": [
+      { "context": "Atendimento", "jp": "こちら で お待ち ください。", "romaji": "Kochira de omachi kudasai.", "pt": "Por favor, aguarde aqui.", "tokens": ["こちら", "で", "お待ち", "ください。"] },
+      { "context": "Kenjougo", "jp": "明日、資料 を お送り します。", "romaji": "Ashita, shiryou o ookuri shimasu.", "pt": "Amanhã enviarei o material respeitosamente.", "tokens": ["明日、", "資料", "を", "お送り", "します。"] },
+      { "context": "Sonkeigo", "jp": "社長 は もう お帰り に なりました。", "romaji": "Shachou wa mou okaeri ni narimashita.", "pt": "O presidente já retornou para casa.", "tokens": ["社長", "は", "もう", "お帰り", "に", "なりました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Recebendo um cliente na empresa",
+      "lines": [
+        { "speaker": "Recepcionista", "jp": "いらっしゃいませ。お名前 を お伺い しても よろしい です か。", "romaji": "Irasshaimase. Onamae o oukagai shite mo yoroshii desu ka.", "pt": "Bem-vindo. Poderia me informar seu nome, por favor?" },
+        { "speaker": "Rafael", "jp": "ラファエル と 申します。佐藤様 と お約束 が あります。", "romaji": "Rafaeru to moushimasu. Satou-sama to oyakusoku ga arimasu.", "pt": "Chamo-me Rafael. Tenho horário marcado com o Sr. Satou." },
+        { "speaker": "Recepcionista", "jp": "かしこまりました。少々 お待ち ください。", "romaji": "Kashikomarimashita. Shoushou omachi kudasai.", "pt": "Perfeitamente. Aguarde um instante, por favor." }
+      ]
+    }
+  },
+  "74": {
+    "examples": [
+      { "context": "Apresentação formal", "jp": "山本 と 申します。", "romaji": "Yamamoto to moushimasu.", "pt": "Chamo-me Yamamoto (humilde).", "tokens": ["山本", "と", "申します。"] },
+      { "context": "Oferecendo refeição", "jp": "どうぞ お召し上がり ください。", "romaji": "Douzo omeshiagari kudasai.", "pt": "Por favor, sirva-se.", "tokens": ["どうぞ", "お召し上がり", "ください。"] },
+      { "context": "Leitura respeitosa", "jp": "資料 を 拝見 しました。", "romaji": "Shiryou o haiken shimashita.", "pt": "Examinei o material respeitosamente.", "tokens": ["資料", "を", "拝見", "しました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Reunião com um cliente japonês",
+      "lines": [
+        { "speaker": "Cliente", "jp": "昨日 の 企画書 は ご覧 に なりました か。", "romaji": "Kinou no kikakusho wa goran ni narimashita ka.", "pt": "O senhor chegou a ver a proposta de ontem?" },
+        { "speaker": "Rafael", "jp": "はい、今朝 拝見 いたしました。とても わかりやすい です。", "romaji": "Hai, kesa haiken itashimashita. Totemo wakariyasui desu.", "pt": "Sim, examinei hoje de manhã. Está muito clara." },
+        { "speaker": "Cliente", "jp": "ありがとう ございます。では、詳細 を ご説明 いたします。", "romaji": "Arigatou gozaimasu. Dewa, shousai o gosetsumei itashimasu.", "pt": "Muito obrigado. Então apresentarei os detalhes." }
+      ]
+    }
+  },
+  "75": {
+    "examples": [
+      { "context": "Abertura de e-mail", "jp": "いつも お世話 に なって おります。", "romaji": "Itsumo osewa ni natte orimasu.", "pt": "Agradeço sempre pela parceria e apoio.", "tokens": ["いつも", "お世話", "に", "なって", "おります。"] },
+      { "context": "Confirmação", "jp": "承知 いたしました。すぐ に 対応 いたします。", "romaji": "Shouchi itashimashita. Sugu ni taiou itashimasu.", "pt": "Entendido. Providenciarei imediatamente.", "tokens": ["承知", "いたしました。", "すぐ", "に", "対応", "いたします。"] },
+      { "context": "Horenso", "jp": "進捗 を ご報告 いたします。", "romaji": "Shinchoku o gohoukoku itashimasu.", "pt": "Informo o andamento do projeto.", "tokens": ["進捗", "を", "ご報告", "いたします。"] }
+    ],
+    "dialogue": {
+      "scenario": "Horenso rápido com o líder da equipe",
+      "lines": [
+        { "speaker": "Rafael", "jp": "お疲れ様 です。締切 に ついて ご相談 が あります。", "romaji": "Otsukaresama desu. Shimekiri ni tsuite gosoudan ga arimasu.", "pt": "Bom trabalho. Gostaria de consultar sobre o prazo." },
+        { "speaker": "Líder", "jp": "はい、どう しました か。早め に 教えて くれて 助かります。", "romaji": "Hai, dou shimashita ka. Hayame ni oshiete kurete tasukarimasu.", "pt": "Sim, o que houve? Agradeço por avisar cedo." },
+        { "speaker": "Rafael", "jp": "データ の 確認 に あと 半日 いただき たい です。", "romaji": "Deeta no kakunin ni ato hannichi itadakitai desu.", "pt": "Gostaria de mais meio dia para validar os dados." }
+      ]
+    }
+  },
+  "76": {
+    "examples": [
+      { "context": "Ponto de vista", "jp": "私 にとって、日本語 の 勉強 は 楽しい です。", "romaji": "Watashi ni totte, nihongo no benkyou wa tanoshii desu.", "pt": "Para mim, estudar japonês é prazeroso.", "tokens": ["私", "にとって、", "日本語", "の", "勉強", "は", "楽しい", "です。"] },
+      { "context": "Variação", "jp": "文化 に よって、マナー が 違います。", "romaji": "Bunka ni yotte, manaa ga chigaimasu.", "pt": "Dependendo da cultura, a etiqueta varia.", "tokens": ["文化", "に", "よって、", "マナー", "が", "違います。"] },
+      { "context": "Concessão formal", "jp": "台風 にもかかわらず、イベント は 開催 されました。", "romaji": "Taifuu ni mo kakawarazu, ibento wa kaisai saremashita.", "pt": "Apesar do tufão, o evento foi realizado.", "tokens": ["台風", "にもかかわらず、", "イベント", "は", "開催", "されました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Debatendo diferenças culturais em um seminário",
+      "lines": [
+        { "speaker": "Moderador", "jp": "国 に よって、働き方 は 大きく 違います ね。", "romaji": "Kuni ni yotte, hatarakikata wa ookiku chigaimasu ne.", "pt": "Dependendo do país, a forma de trabalhar varia muito, né?" },
+        { "speaker": "Rafael", "jp": "はい。私 にとって、日本 の チームワーク は とても 勉強 に なります。", "romaji": "Hai. Watashi ni totte, Nihon no chiimuwaaku wa totemo benkyou ni narimasu.", "pt": "Sim. Para mim, o trabalho em equipe japonês é um grande aprendizado." },
+        { "speaker": "Moderador", "jp": "貴重 な ご意見 を ありがとう ございます。", "romaji": "Kichou na goiken o arigatou gozaimasu.", "pt": "Muito obrigado pela sua valiosa opinião." }
+      ]
+    }
+  },
+  "77": {
+    "examples": [
+      { "context": "Jornalístico", "jp": "悪天候 の ため、試合 を 中止 せざる を 得ない。", "romaji": "Akutenkou no tame, shiai o chuushi sezaru o enai.", "pt": "Devido ao mau tempo, somos obrigados a cancelar a partida.", "tokens": ["悪天候", "の", "ため、", "試合", "を", "中止", "せざる", "を", "得ない。"] },
+      { "context": "Exclusividade", "jp": "これ は 京都 ならでは の 伝統的 な 味 です。", "romaji": "Kore wa Kyouto nara dewa no dentouteki na aji desu.", "pt": "Este é um sabor tradicional único de Kyoto.", "tokens": ["これ", "は", "京都", "ならでは", "の", "伝統的", "な", "味", "です。"] },
+      { "context": "Ênfase", "jp": "成功 は 彼 の 努力 に ほかならない。", "romaji": "Seikou wa kare no doryoku ni hoka naranai.", "pt": "O sucesso deve-se exclusivamente ao esforço dele.", "tokens": ["成功", "は", "彼", "の", "努力", "に", "ほかならない。"] }
+    ],
+    "dialogue": {
+      "scenario": "Comentando sobre culinária regional e notícias",
+      "lines": [
+        { "speaker": "Yuki", "jp": "この 抹茶 の お菓子、京都 ならでは の 繊細 な 味 だ ね。", "romaji": "Kono matcha no okashi, Kyouto nara dewa no sensai na aji da ne.", "pt": "Este doce de matcha tem um sabor delicado único de Kyoto." },
+        { "speaker": "Rafael", "jp": "本当 だ ね。長い 歴史 の 賜物 に ほかならない ね。", "romaji": "Hontou da ne. Nagai rekishi no tamamono ni hoka naranai ne.", "pt": "Verdade. É fruto direto de uma longa história." },
+        { "speaker": "Yuki", "jp": "お土産 に 買って 帰ろう！", "romaji": "Omiyage ni katte kaerou!", "pt": "Vamos levar de lembrança!" }
+      ]
+    }
+  },
+  "78": {
+    "examples": [
+      { "context": "Filosofia", "jp": "一期一会 を 大切 に します。", "romaji": "Ichigo ichie o taisetsu ni shimasu.", "pt": "Valorizo cada encontro como único.", "tokens": ["一期一会", "を", "大切", "に", "します。"] },
+      { "context": "Motivação", "jp": "継続 は 力 なり と 思います。", "romaji": "Keizoku wa chikara nari to omoimasu.", "pt": "Acredito que a constância é força.", "tokens": ["継続", "は", "力", "なり", "と", "思います。"] },
+      { "context": "Resiliência", "jp": "七転び八起き の 精神 で 挑戦 します。", "romaji": "Nanakorobi yaoki no seishin de chousen shimasu.", "pt": "Enfrento o desafio com espírito de resiliência.", "tokens": ["七転び八起き", "の", "精神", "で", "挑戦", "します。"] }
+    ],
+    "dialogue": {
+      "scenario": "Despedida memorável ao fim de uma viagem",
+      "lines": [
+        { "speaker": "Anfitrião", "jp": "今日 は お会い できて 本当 に よかった です。一期一会 です ね。", "romaji": "Kyou wa oai dekite hontou ni yokatta desu. Ichigo ichie desu ne.", "pt": "Foi uma grande alegria conhecê-lo hoje. Ichigo ichie." },
+        { "speaker": "Rafael", "jp": "こちら こそ、忘れられない 思い出 に なりました。", "romaji": "Kochira koso, wasurerarenai omoide ni narimashita.", "pt": "Igualmente, tornou-se uma lembrança inesquecível." },
+        { "speaker": "Anfitrião", "jp": "また いつか お会い しましょう。", "romaji": "Mata itsuka oai shimashou.", "pt": "Vamos nos encontrar novamente algum dia." }
+      ]
+    }
+  },
+  "79": {
+    "examples": [
+      { "context": "Noticiário", "jp": "政府 は 新しい 政策 を 発表 した。", "romaji": "Seifu wa atarashii seisaku o happyou shita.", "pt": "O governo anunciou uma nova política.", "tokens": ["政府", "は", "新しい", "政策", "を", "発表", "した。"] },
+      { "context": "Análise", "jp": "影響 が 大きい と 考えられる。", "romaji": "Eikyou ga ookii to kangaerareru.", "pt": "Considera-se que o impacto é grande.", "tokens": ["影響", "が", "大きい", "と", "考えられる。"] },
+      { "context": "Pesquisa", "jp": "調査 に よると、利用者 は 増加 して いる。", "romaji": "Chousa ni yoru to, riyousha wa zouka shite iru.", "pt": "Segundo a pesquisa, o número de usuários está aumentando.", "tokens": ["調査", "に", "よると、", "利用者", "は", "増加", "して", "いる。"] }
+    ],
+    "dialogue": {
+      "scenario": "Comentando uma reportagem da NHK",
+      "lines": [
+        { "speaker": "Kenji", "jp": "今朝 の ニュース 見た？旅行者 が 過去 最高 に なった らしい よ。", "romaji": "Kesa no nyuusu mita? Ryokousha ga kako saikou ni natta rashii yo.", "pt": "Viu o noticiário hoje cedo? Parece que o número de turistas bateu recorde." },
+        { "speaker": "Rafael", "jp": "うん、調査 に よると 地方 へ 行く 人 も 増加 して いる そうだ ね。", "romaji": "Un, chousa ni yoru to chihou e iku hito mo zouka shite iru sou da ne.", "pt": "Sim, segundo a pesquisa, quem visita o interior também está aumentando." },
+        { "speaker": "Kenji", "jp": "いろんな 町 の 魅力 が 知られる の は いい こと だ ね。", "romaji": "Ironna machi no miryoku ga shirareru no wa ii koto da ne.", "pt": "É muito bom que o charme de várias cidades seja conhecido." }
+      ]
+    }
+  },
+  "80": {
+    "examples": [
+      { "context": "Encerramento", "jp": "毎日 の 改善 が 大きな 力 に なります。", "romaji": "Mainichi no kaizen ga ookina chikara ni narimasu.", "pt": "A melhoria diária se torna uma grande força.", "tokens": ["毎日", "の", "改善", "が", "大きな", "力", "に", "なります。"] },
+      { "context": "Constância", "jp": "これからも 楽しみながら 日本語 を 続けます。", "romaji": "Kore kara mo tanoshiminagara nihongo o tsuzukemasu.", "pt": "De agora em diante continuarei o japonês me divertindo.", "tokens": ["これからも", "楽しみながら", "日本語", "を", "続けます。"] },
+      { "context": "Celebração", "jp": "全８０回 の コース、お疲れ様 でした！", "romaji": "Zen hachijuukai no koosu, otsukaresama deshita!", "pt": "Parabéns por concluir o curso inteiro de 80 aulas!", "tokens": ["全８０回", "の", "コース、", "お疲れ様", "でした！"] }
+    ],
+    "dialogue": {
+      "scenario": "Celebrando a conclusão do curso completo",
+      "lines": [
+        { "speaker": "Sensei", "jp": "８０回 の コース、本当 に おめでとう ございます！", "romaji": "Hachijuukai no koosu, hontou ni omedetou gozaimasu!", "pt": "Muitos parabéns pelas 80 aulas do curso!" },
+        { "speaker": "Rafael", "jp": "ありがとう ございます！これから は 本 や 会話 を 楽しみます。", "romaji": "Arigatou gozaimasu! Kore kara wa hon ya kaiwa o tanoshimimasu.", "pt": "Muito obrigado! Agora vou aproveitar livros e conversas reais." },
+        { "speaker": "Sensei", "jp": "継続 は 力 なり。これからも 応援 して います！", "romaji": "Keizoku wa chikara nari. Kore kara mo ouen shite imasu!", "pt": "Constância é força. Continuo torcendo por você!" }
+      ]
+    }
+  }
+}

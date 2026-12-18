@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Introdução aos Kanjis do N5",
   "summary": "Origem Pictográfica, Radicais e Leituras On'yomi vs. Kun'yomi (Módulo 7)",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "箸",
@@ -346,6 +346,81 @@
       ]
     },
     {
+      "id": "aula-32-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Contando itens",
+          "jp": "コーヒー を 二つ ください。",
+          "romaji": "Koohii o futatsu kudasai.",
+          "pt": "Dois cafés, por favor.",
+          "tokens": [
+            "コーヒー",
+            "を",
+            "二つ",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Datas",
+          "jp": "一月 一日 は おしょうがつ です。",
+          "romaji": "Ichigatsu tsuitachi wa oshougatsu desu.",
+          "pt": "1º de janeiro é Ano Novo.",
+          "tokens": [
+            "一月",
+            "一日",
+            "は",
+            "おしょうがつ",
+            "です。"
+          ]
+        },
+        {
+          "context": "Preço",
+          "jp": "この 本 は 千円 です。",
+          "romaji": "Kono hon wa sen en desu.",
+          "pt": "Este livro custa mil ienes.",
+          "tokens": [
+            "この",
+            "本",
+            "は",
+            "千円",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-32-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comprando ingressos no guichê",
+      "dialogue": {
+        "scenario": "Comprando ingressos no guichê",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "チケット を 三枚 ください。",
+            "romaji": "Chiketto o sanmai kudasai.",
+            "pt": "Três ingressos, por favor."
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "はい、三千円 に なります。",
+            "romaji": "Hai, sanzen en ni narimasu.",
+            "pt": "Sim, ficam três mil ienes."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "どうぞ、よろしく おねがい します。",
+            "romaji": "Douzo, yoroshiku onegai shimasu.",
+            "pt": "Aqui está, obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-32-sec-5",
       "kind": "cultura",
       "title": "Pílula Cultural: O Ritual do \"Kanji do Ano\" (Kotoshi no Kanji 今年の漢字)",
@@ -366,6 +441,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l32-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "一",
         "promptRomaji": "ICHI",
@@ -386,6 +462,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l32-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"palitinhos de comer\"?",
         "options": [
           "三",
@@ -404,17 +481,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l32-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "五",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "コーヒー を 二つ ください。",
+        "promptRomaji": "Koohii o futatsu kudasai.",
         "options": [
-          "SHI",
-          "On'yomi",
-          "GO",
-          "SAN"
+          "duas pessoas / casal",
+          "Quatro (4)",
+          "Dois cafés, por favor.",
+          "Um (1)"
         ],
         "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 五 se lê \"GO\" (Cinco (5)).",
-        "feedbackWrong": "Atenção à leitura: 五 se pronuncia \"GO\" (Cinco (5))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu コーヒー を 二つ ください。 (Koohii o futatsu kudasai.), que significa \"Dois cafés, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era コーヒー を 二つ ください。 (Koohii o futatsu kudasai.) — \"Dois cafés, por favor.\"."
       }
     },
     {
@@ -423,18 +502,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l32-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "音読み",
-        "promptRomaji": "On'yomi",
-        "options": [
-          "uma pessoa / sozinho",
-          "palitinhos de comer",
-          "On'yomi",
-          "ponte"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Dois cafés, por favor.",
+        "promptJp": "コーヒー を 二つ ください。",
+        "promptRomaji": "Koohii o futatsu kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "コーヒー",
+          "を",
+          "二つ",
+          "ください。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 音読み (On'yomi) corresponde a \"On'yomi\".",
-        "feedbackWrong": "Quase! 音読み (On'yomi) significa \"On'yomi\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ください。",
+          "コーヒー",
+          "を",
+          "二つ"
+        ],
+        "feedbackCorrect": "Ordem perfeita! コーヒー を 二つ ください。 (Koohii o futatsu kudasai.) — \"Dois cafés, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): コーヒー を 二つ ください。 (Koohii o futatsu kudasai.)."
       }
     },
     {

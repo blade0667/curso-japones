@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Aparência, Boato e Dedução (〜ようだ, 〜みたいだ, 〜らしい e 〜そうだ)",
   "summary": "Um dos pontos mais cobrados no JLPT N3 é distinguir as quatro maneiras de dizer \"parece que\" ou \"ouvi dizer que\", conforme a fonte da informação.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜そうだ",
@@ -166,6 +166,92 @@
       ]
     },
     {
+      "id": "aula-67-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Previsão",
+          "jp": "天気予報 に よると、明日 は 雨 だ そう です。",
+          "romaji": "Tenki yohou ni yoru to, ashita wa ame da sou desu.",
+          "pt": "Segundo a previsão, dizem que amanhã vai chover.",
+          "tokens": [
+            "天気予報",
+            "に",
+            "よると、",
+            "明日",
+            "は",
+            "雨",
+            "だ",
+            "そう",
+            "です。"
+          ]
+        },
+        {
+          "context": "Impressão",
+          "jp": "田中さん は 風邪 を 引いた みたい です。",
+          "romaji": "Tanaka-san wa kaze o hiita mitai desu.",
+          "pt": "Parece que o Tanaka pegou um resfriado.",
+          "tokens": [
+            "田中さん",
+            "は",
+            "風邪",
+            "を",
+            "引いた",
+            "みたい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Boato",
+          "jp": "その 店 は すごく 人気 が ある らしい です。",
+          "romaji": "Sono mise wa sugoku ninki ga aru rashii desu.",
+          "pt": "Pelo que dizem, aquela loja é muito popular.",
+          "tokens": [
+            "その",
+            "店",
+            "は",
+            "すごく",
+            "人気",
+            "が",
+            "ある",
+            "らしい",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-67-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comentando sobre uma cafeteria famosa",
+      "dialogue": {
+        "scenario": "Comentando sobre uma cafeteria famosa",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "駅 の 前 の 新しい カフェ、すごく 人気 らしい よ。",
+            "romaji": "Eki no mae no atarashii kafe, sugoku ninki rashii yo.",
+            "pt": "Parece que o café novo em frente à estação é super popular."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "本当？外 から 見た けど、いつも 混んで いる みたい だ ね。",
+            "romaji": "Hontou? Soto kara mita kedo, itsumo konde iru mitai da ne.",
+            "pt": "Sério? Vi de fora e parece que está sempre cheio."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "平日 の 朝 なら すいて いる そう だよ。",
+            "romaji": "Heijitsu no asa nara suite iru sou da yo.",
+            "pt": "Ouvi dizer que de manhã em dia de semana é vazio."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-67-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: らしい para Qualidades Típicas",
@@ -182,6 +268,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l67-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜そうだ",
         "promptRomaji": "sou da",
@@ -202,6 +289,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l67-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Igual a 〜ようだ, mas natural na fala\"?",
         "options": [
           "〜ようだ",
@@ -220,17 +308,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l67-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜ようだ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "天気予報 に よると、明日 は 雨 だ そう です。",
+        "promptRomaji": "Tenki yohou ni yoru to, ashita wa ame da sou desu.",
         "options": [
-          "you da",
-          "tenki yohou ni yoru to, ashita wa ame da sou desu",
-          "soto ga kurai desu kara, ame ga furu you desu",
-          "kaze o hiku"
+          "Inferência indireta com base em informações externas",
+          "parece que o Tanaka pegou um resfriado",
+          "Segundo a previsão, dizem que amanhã vai chover.",
+          "previsão do tempo"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜ようだ se lê \"you da\" (Dedução pelos próprios sentidos ou impressão pessoal).",
-        "feedbackWrong": "Atenção à leitura: 〜ようだ se pronuncia \"you da\" (Dedução pelos próprios sentidos ou impressão pessoal)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 天気予報 に よると、明日 は 雨 だ そう です。 (Tenki yohou ni yoru to, ashita wa ame da sou desu.), que significa \"Segundo a previsão, dizem que amanhã vai chover.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 天気予報 に よると、明日 は 雨 だ そう です。 (Tenki yohou ni yoru to, ashita wa ame da sou desu.) — \"Segundo a previsão, dizem que amanhã vai chover.\"."
       }
     },
     {
@@ -239,18 +329,37 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l67-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "風邪を引く",
-        "promptRomaji": "kaze o hiku",
-        "options": [
-          "Dedução pelos próprios sentidos ou impressão pessoal",
-          "ao que tudo indica, aquela loja é muito popular",
-          "como lá fora está escuro, parece que vai chover",
-          "pegar um resfriado"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Segundo a previsão, dizem que amanhã vai chover.",
+        "promptJp": "天気予報 に よると、明日 は 雨 だ そう です。",
+        "promptRomaji": "Tenki yohou ni yoru to, ashita wa ame da sou desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "天気予報",
+          "に",
+          "よると、",
+          "明日",
+          "は",
+          "雨",
+          "だ",
+          "そう",
+          "です。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 風邪を引く (kaze o hiku) corresponde a \"pegar um resfriado\".",
-        "feedbackWrong": "Quase! 風邪を引く (kaze o hiku) significa \"pegar um resfriado\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "明日",
+          "雨",
+          "です。",
+          "そう",
+          "天気予報",
+          "は",
+          "に",
+          "よると、",
+          "だ"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 天気予報 に よると、明日 は 雨 だ そう です。 (Tenki yohou ni yoru to, ashita wa ame da sou desu.) — \"Segundo a previsão, dizem que amanhã vai chover.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 天気予報 に よると、明日 は 雨 だ そう です。 (Tenki yohou ni yoru to, ashita wa ame da sou desu.)."
       }
     },
     {

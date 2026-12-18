@@ -6,7 +6,7 @@
   "jlpt": "N2",
   "title": "Estruturas Formais e Argumentativas do N2 (〜にとって, 〜に対して, 〜によって, 〜にもかかわらず)",
   "summary": "Para ler artigos, ensaios e apresentar argumentos precisos em japonês avançado, estas quatro locuções relacionais são pilares do JLPT N2.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜にとって",
@@ -161,6 +161,87 @@
       ]
     },
     {
+      "id": "aula-76-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Ponto de vista",
+          "jp": "私 にとって、日本語 の 勉強 は 楽しい です。",
+          "romaji": "Watashi ni totte, nihongo no benkyou wa tanoshii desu.",
+          "pt": "Para mim, estudar japonês é prazeroso.",
+          "tokens": [
+            "私",
+            "にとって、",
+            "日本語",
+            "の",
+            "勉強",
+            "は",
+            "楽しい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Variação",
+          "jp": "文化 に よって、マナー が 違います。",
+          "romaji": "Bunka ni yotte, manaa ga chigaimasu.",
+          "pt": "Dependendo da cultura, a etiqueta varia.",
+          "tokens": [
+            "文化",
+            "に",
+            "よって、",
+            "マナー",
+            "が",
+            "違います。"
+          ]
+        },
+        {
+          "context": "Concessão formal",
+          "jp": "台風 にもかかわらず、イベント は 開催 されました。",
+          "romaji": "Taifuu ni mo kakawarazu, ibento wa kaisai saremashita.",
+          "pt": "Apesar do tufão, o evento foi realizado.",
+          "tokens": [
+            "台風",
+            "にもかかわらず、",
+            "イベント",
+            "は",
+            "開催",
+            "されました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-76-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Debatendo diferenças culturais em um seminário",
+      "dialogue": {
+        "scenario": "Debatendo diferenças culturais em um seminário",
+        "lines": [
+          {
+            "speaker": "Moderador",
+            "jp": "国 に よって、働き方 は 大きく 違います ね。",
+            "romaji": "Kuni ni yotte, hatarakikata wa ookiku chigaimasu ne.",
+            "pt": "Dependendo do país, a forma de trabalhar varia muito, né?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい。私 にとって、日本 の チームワーク は とても 勉強 に なります。",
+            "romaji": "Hai. Watashi ni totte, Nihon no chiimuwaaku wa totemo benkyou ni narimasu.",
+            "pt": "Sim. Para mim, o trabalho em equipe japonês é um grande aprendizado."
+          },
+          {
+            "speaker": "Moderador",
+            "jp": "貴重 な ご意見 を ありがとう ございます。",
+            "romaji": "Kichou na goiken o arigatou gozaimasu.",
+            "pt": "Muito obrigado pela sua valiosa opinião."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-76-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Escolhendo o Registro Certo na Escrita",
@@ -177,6 +258,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l76-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "台風にもかかわらず、イベントは開催されました",
         "promptRomaji": "taifuu ni mo kakawarazu, ibento wa kaisai saremashita",
@@ -197,6 +279,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l76-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"para mim, estudar japonês é prazeroso\"?",
         "options": [
           "この橋は地震によって壊れました",
@@ -215,17 +298,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l76-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "お客様に対して、丁寧な言葉を使います",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "私 にとって、日本語 の 勉強 は 楽しい です。",
+        "promptRomaji": "Watashi ni totte, nihongo no benkyou wa tanoshii desu.",
         "options": [
-          "kaisai suru",
-          "okyakusama ni taishite, teinei na kotoba o tsukaimasu",
-          "ni mo kakawarazu",
-          "bunka ni yotte, manaa ga chigaimasu"
+          "apesar do tufão, o evento foi realizado",
+          "esta ponte foi destruída por um terremoto",
+          "Para mim, estudar japonês é prazeroso.",
+          "dependendo da cultura, a etiqueta varia"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! お客様に対して、丁寧な言葉を使います se lê \"okyakusama ni taishite, teinei na kotoba o tsukaimasu\" (usamos linguagem educada em relação aos clientes).",
-        "feedbackWrong": "Atenção à leitura: お客様に対して、丁寧な言葉を使います se pronuncia \"okyakusama ni taishite, teinei na kotoba o tsukaimasu\" (usamos linguagem educada em relação aos clientes)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 私 にとって、日本語 の 勉強 は 楽しい です。 (Watashi ni totte, nihongo no benkyou wa tanoshii desu.), que significa \"Para mim, estudar japonês é prazeroso.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 私 にとって、日本語 の 勉強 は 楽しい です。 (Watashi ni totte, nihongo no benkyou wa tanoshii desu.) — \"Para mim, estudar japonês é prazeroso.\"."
       }
     },
     {
@@ -234,18 +319,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l76-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "文化によって、マナーが違います",
-        "promptRomaji": "bunka ni yotte, manaa ga chigaimasu",
-        "options": [
-          "Por meio de / devido a / dependendo de",
-          "Para / do ponto de vista de (avaliação subjetiva)",
-          "dependendo da cultura, a etiqueta varia",
-          "para mim, estudar japonês é prazeroso"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Para mim, estudar japonês é prazeroso.",
+        "promptJp": "私 にとって、日本語 の 勉強 は 楽しい です。",
+        "promptRomaji": "Watashi ni totte, nihongo no benkyou wa tanoshii desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "私",
+          "にとって、",
+          "日本語",
+          "の",
+          "勉強",
+          "は",
+          "楽しい",
+          "です。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) corresponde a \"dependendo da cultura, a etiqueta varia\".",
-        "feedbackWrong": "Quase! 文化によって、マナーが違います (bunka ni yotte, manaa ga chigaimasu) significa \"dependendo da cultura, a etiqueta varia\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "です。",
+          "は",
+          "勉強",
+          "日本語",
+          "の",
+          "私",
+          "にとって、",
+          "楽しい"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 私 にとって、日本語 の 勉強 は 楽しい です。 (Watashi ni totte, nihongo no benkyou wa tanoshii desu.) — \"Para mim, estudar japonês é prazeroso.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 私 にとって、日本語 の 勉強 は 楽しい です。 (Watashi ni totte, nihongo no benkyou wa tanoshii desu.)."
       }
     },
     {

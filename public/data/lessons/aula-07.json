@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Ma (ま, み, む, め, も) & Linha Ya (や, ゆ, よ)",
   "summary": "A linha do M é totalmente regular na fonética, combinando a consoante com as 5 vogais (A - I - U - E - O). Esta linha não aceita modificadores de som (Dakuten ou Handakuten).",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "ま",
@@ -319,6 +319,80 @@
       ]
     },
     {
+      "id": "aula-07-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No restaurante",
+          "jp": "みず を ください。",
+          "romaji": "Mizu o kudasai.",
+          "pt": "Água, por favor.",
+          "tokens": [
+            "みず",
+            "を",
+            "ください。"
+          ]
+        },
+        {
+          "context": "No telefone",
+          "jp": "もしもし、いま まち に います。",
+          "romaji": "Moshimoshi, ima machi ni imasu.",
+          "pt": "Alô, agora estou na cidade.",
+          "tokens": [
+            "もしもし、",
+            "いま",
+            "まち",
+            "に",
+            "います。"
+          ]
+        },
+        {
+          "context": "No inverno",
+          "jp": "やま に ゆき が あります。",
+          "romaji": "Yama ni yuki ga arimasu.",
+          "pt": "Há neve na montanha.",
+          "tokens": [
+            "やま",
+            "に",
+            "ゆき",
+            "が",
+            "あります。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-07-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Ligação rápida combinando um passeio",
+      "dialogue": {
+        "scenario": "Ligação rápida combinando um passeio",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "もしもし、あした は やすみ です か。",
+            "romaji": "Moshimoshi, ashita wa yasumi desu ka.",
+            "pt": "Alô, amanhã é folga?"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "はい、やすみ です。やま へ いきます。",
+            "romaji": "Hai, yasumi desu. Yama e ikimasu.",
+            "pt": "Sim, é folga. Vou para a montanha."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "いい です ね！き を つけて。",
+            "romaji": "Ii desu ne! Ki o tsukete.",
+            "pt": "Que ótimo! Tome cuidado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-07-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Etiqueta dos Banhos Termais (Onsen 温泉 & Sentou 銭湯)",
@@ -344,6 +418,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l7-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "やすみ",
         "promptRomaji": "yasumi",
@@ -364,6 +439,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l7-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Cidade / Bairro / Centro urbano\"?",
         "options": [
           "みせ",
@@ -382,17 +458,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l7-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "む",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "みず を ください。",
+        "promptRomaji": "Mizu o kudasai.",
         "options": [
-          "ya",
-          "yoru",
-          "mu",
-          "yo"
+          "Água, por favor.",
+          "\"Alô?\" (usado exclusivamente ao atender chamadas telefônicas)",
+          "ia de iate",
+          "me de medo"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! む se lê \"mu\" (mu de muro).",
-        "feedbackWrong": "Atenção à leitura: む se pronuncia \"mu\" (mu de muro)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu みず を ください。 (Mizu o kudasai.), que significa \"Água, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era みず を ください。 (Mizu o kudasai.) — \"Água, por favor.\"."
       }
     },
     {
@@ -401,18 +479,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l7-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "やま",
-        "promptRomaji": "yama",
-        "options": [
-          "Neve",
-          "Noite",
-          "Água (palavra indispensável para sobrevivência, refeições e compras!)",
-          "Montanha (ex.: Fuji-san / Monte Fuji)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Água, por favor.",
+        "promptJp": "みず を ください。",
+        "promptRomaji": "Mizu o kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "みず",
+          "を",
+          "ください。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! やま (yama) corresponde a \"Montanha (ex.: Fuji-san / Monte Fuji)\".",
-        "feedbackWrong": "Quase! やま (yama) significa \"Montanha (ex.: Fuji-san / Monte Fuji)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "を",
+          "みず",
+          "ください。"
+        ],
+        "feedbackCorrect": "Ordem perfeita! みず を ください。 (Mizu o kudasai.) — \"Água, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): みず を ください。 (Mizu o kudasai.)."
       }
     },
     {

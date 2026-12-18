@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis Fundamentais da Natureza e do Tempo (日, 月, 木, 山, 川, 田) & Regras de Traçado",
   "summary": "Na aula anterior compreendemos a lógica entre leituras On'yomi (chinesas) e Kun'yomi (japonesas), além dos radicais básicos. Hoje aprenderemos os 6 Kanjis mais frequentes do japon…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "日本",
@@ -353,6 +353,84 @@
       ]
     },
     {
+      "id": "aula-33-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Natureza",
+          "jp": "日曜日 に 山 へ 行きます。",
+          "romaji": "Nichiyoubi ni yama e ikimasu.",
+          "pt": "No domingo vou para a montanha.",
+          "tokens": [
+            "日曜日",
+            "に",
+            "山",
+            "へ",
+            "行きます。"
+          ]
+        },
+        {
+          "context": "Paisagem",
+          "jp": "きれい な 川 と 木 が あります。",
+          "romaji": "Kirei na kawa to ki ga arimasu.",
+          "pt": "Há um rio bonito e árvores.",
+          "tokens": [
+            "きれい",
+            "な",
+            "川",
+            "と",
+            "木",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Calendário",
+          "jp": "今月 は とても いそがしい です。",
+          "romaji": "Kongetsu wa totemo isogashii desu.",
+          "pt": "Este mês está muito corrido.",
+          "tokens": [
+            "今月",
+            "は",
+            "とても",
+            "いそがしい",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-33-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Passeio pelo interior de Kyoto",
+      "dialogue": {
+        "scenario": "Passeio pelo interior de Kyoto",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "あの 山 は とても きれい です ね。",
+            "romaji": "Ano yama wa totemo kirei desu ne.",
+            "pt": "Aquela montanha é muito bonita, né?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい！川 も あります ね。日本 の 風景 が すき です。",
+            "romaji": "Hai! Kawa mo arimasu ne. Nihon no fuukei ga suki desu.",
+            "pt": "Sim! E tem um rio também. Gosto da paisagem do Japão."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "写真 を とりましょう。",
+            "romaji": "Shashin o torimashou.",
+            "pt": "Vamos tirar uma foto."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-33-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Sacralidade da Natureza no Xintoísmo (Shinto 神道) & O Respeito aos Kami (神)",
@@ -373,6 +451,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l33-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "川",
         "promptRomaji": "kawa",
@@ -393,6 +472,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l33-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Riacho / Córrego pequeno\"?",
         "options": [
           "鴨川",
@@ -411,17 +491,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l33-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "今月",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "日曜日 に 山 へ 行きます。",
+        "promptRomaji": "Nichiyoubi ni yama e ikimasu.",
         "options": [
-          "Kongetsu",
-          "Tanaka",
-          "Mokuzou",
-          "Mainichi"
+          "No domingo vou para a montanha.",
+          "Dia de folga / Feriado",
+          "Árvore / Madeira",
+          "Monte Fuji (utiliza a leitura On'yomi \"san\")"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 今月 se lê \"Kongetsu\" (Este mês).",
-        "feedbackWrong": "Atenção à leitura: 今月 se pronuncia \"Kongetsu\" (Este mês)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 日曜日 に 山 へ 行きます。 (Nichiyoubi ni yama e ikimasu.), que significa \"No domingo vou para a montanha.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 日曜日 に 山 へ 行きます。 (Nichiyoubi ni yama e ikimasu.) — \"No domingo vou para a montanha.\"."
       }
     },
     {
@@ -430,18 +512,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l33-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "鴨川",
-        "promptRomaji": "Kamo-gawa",
-        "options": [
-          "Janeiro / Mês 1",
-          "Rio Kamo (famoso rio que corta a cidade de Kyoto)",
-          "Japão (Sol + Origem)",
-          "Monte Fuji (utiliza a leitura On'yomi \"san\")"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "No domingo vou para a montanha.",
+        "promptJp": "日曜日 に 山 へ 行きます。",
+        "promptRomaji": "Nichiyoubi ni yama e ikimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "日曜日",
+          "に",
+          "山",
+          "へ",
+          "行きます。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! 鴨川 (Kamo-gawa) corresponde a \"Rio Kamo (famoso rio que corta a cidade de Kyoto)\".",
-        "feedbackWrong": "Quase! 鴨川 (Kamo-gawa) significa \"Rio Kamo (famoso rio que corta a cidade de Kyoto)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "行きます。",
+          "山",
+          "へ",
+          "日曜日",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 日曜日 に 山 へ 行きます。 (Nichiyoubi ni yama e ikimasu.) — \"No domingo vou para a montanha.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 日曜日 に 山 へ 行きます。 (Nichiyoubi ni yama e ikimasu.)."
       }
     },
     {

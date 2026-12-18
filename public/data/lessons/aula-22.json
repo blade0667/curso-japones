@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Introdução aos Verbos Japoneses (Os 3 Grupos Verbais: Godan, Ichidan e Irregulares) & A Forma Polida 〜ます (Masu)",
   "summary": "Entramos agora em uma das etapas mais recompensadoras do aprendizado: a estrutura verbal. A gramática verbal japonesa é muito mais simples e lógica do que a do português.",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "かく (kaku",
@@ -110,7 +110,7 @@
       "pt": "bebida alcoólica / saquê"
     }
   ],
-  "quizCount": 3,
+  "quizCount": 4,
   "steps": [
     {
       "id": "aula-22-s0",
@@ -356,6 +356,81 @@
       ]
     },
     {
+      "id": "aula-22-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Refeição",
+          "jp": "わたし は すし を たべます。",
+          "romaji": "Watashi wa sushi o tabemasu.",
+          "pt": "Eu como sushi.",
+          "tokens": [
+            "わたし",
+            "は",
+            "すし",
+            "を",
+            "たべます。"
+          ]
+        },
+        {
+          "context": "Passado",
+          "jp": "きのう コーヒー を のみました。",
+          "romaji": "Kinou koohii o nomimashita.",
+          "pt": "Ontem tomei café.",
+          "tokens": [
+            "きのう",
+            "コーヒー",
+            "を",
+            "のみました。"
+          ]
+        },
+        {
+          "context": "Estudo",
+          "jp": "まいにち にほんご を べんきょう します。",
+          "romaji": "Mainichi nihongo o benkyou shimasu.",
+          "pt": "Estudo japonês todos os dias.",
+          "tokens": [
+            "まいにち",
+            "にほんご",
+            "を",
+            "べんきょう",
+            "します。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-22-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversa na hora do almoço",
+      "dialogue": {
+        "scenario": "Conversa na hora do almoço",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "きょう なに を たべます か。",
+            "romaji": "Kyou nani o tabemasu ka.",
+            "pt": "O que você vai comer hoje?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ラーメン を たべます。おちゃ も のみます。",
+            "romaji": "Raamen o tabemasu. Ocha mo nomimasu.",
+            "pt": "Vou comer lámen. Também vou beber chá."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "いい です ね！いっしょ に いきましょう。",
+            "romaji": "Ii desu ne! Issho ni ikimashou.",
+            "pt": "Que ótimo! Vamos juntos."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-22-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Cultura do \"Gohan\" (ご飯) & O Equilíbrio do Ichijuu-sansai",
@@ -372,9 +447,10 @@
     {
       "id": "aula-22-quiz-0",
       "kind": "pratica",
-      "title": "Prática 1 de 3",
+      "title": "Prática 1 de 4",
       "quiz": {
         "id": "l22-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "かく (kaku",
         "options": [
@@ -391,9 +467,10 @@
     {
       "id": "aula-22-quiz-1",
       "kind": "pratica",
-      "title": "Prática 2 de 3",
+      "title": "Prática 2 de 4",
       "quiz": {
         "id": "l22-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ver / assistir) ➔ み + ます = みます (mimasu)\"?",
         "options": [
           "みる (miru",
@@ -409,20 +486,53 @@
     {
       "id": "aula-22-quiz-2",
       "kind": "pratica",
-      "title": "Prática 3 de 3",
+      "title": "Prática 3 de 4",
       "quiz": {
         "id": "l22-q3",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "みる (miru",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "わたし は すし を たべます。",
+        "promptRomaji": "Watashi wa sushi o tabemasu.",
         "options": [
-          "Comi",
-          "ir) ➔ いき + ます = いきます (ikimasu)",
-          "falar) ➔ はなし + ます = はなします (hanashimasu)",
-          "ver / assistir) ➔ み + ます = みます (mimasu)"
+          "beber) ➔ のみ + ます = のみます (nomimasu)",
+          "comer) ➔ たべ + ます = たべます (tabemasu)",
+          "chá verde",
+          "Eu como sushi."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Correto! みる (miru corresponde a \"ver / assistir) ➔ み + ます = みます (mimasu)\".",
-        "feedbackWrong": "Quase! みる (miru significa \"ver / assistir) ➔ み + ます = みます (mimasu)\". Releia o quadro da aula para fixar o contraste."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu わたし は すし を たべます。 (Watashi wa sushi o tabemasu.), que significa \"Eu como sushi.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era わたし は すし を たべます。 (Watashi wa sushi o tabemasu.) — \"Eu como sushi.\"."
+      }
+    },
+    {
+      "id": "aula-22-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l22-q4",
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu como sushi.",
+        "promptJp": "わたし は すし を たべます。",
+        "promptRomaji": "Watashi wa sushi o tabemasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "わたし",
+          "は",
+          "すし",
+          "を",
+          "たべます。"
+        ],
+        "builderShuffled": [
+          "わたし",
+          "すし",
+          "たべます。",
+          "を",
+          "は"
+        ],
+        "feedbackCorrect": "Ordem perfeita! わたし は すし を たべます。 (Watashi wa sushi o tabemasu.) — \"Eu como sushi.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): わたし は すし を たべます。 (Watashi wa sushi o tabemasu.)."
       }
     },
     {

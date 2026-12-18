@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Pessoas e Relações Humanas (人, 子, 女, 男, 父, 母) & A Dinâmica Cultural de Família (Uchi vs. Soto)",
   "summary": "Hoje daremos continuidade ao estudo dos ideogramas do nível N5, aprendendo os 6 Kanjis fundamentais para se referir a seres humanos, gêneros e laços familiares, além de dominar a…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "人",
@@ -288,6 +288,85 @@
       ]
     },
     {
+      "id": "aula-35-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Família",
+          "jp": "父 と 母 は ブラジル に います。",
+          "romaji": "Chichi to haha wa Burajiru ni imasu.",
+          "pt": "Meu pai e minha mãe estão no Brasil.",
+          "tokens": [
+            "父",
+            "と",
+            "母",
+            "は",
+            "ブラジル",
+            "に",
+            "います。"
+          ]
+        },
+        {
+          "context": "Pessoas",
+          "jp": "あの 女の子 は とても げんき です。",
+          "romaji": "Ano onna no ko wa totemo genki desu.",
+          "pt": "Aquela menina é muito animada.",
+          "tokens": [
+            "あの",
+            "女の子",
+            "は",
+            "とても",
+            "げんき",
+            "です。"
+          ]
+        },
+        {
+          "context": "Cortesia",
+          "jp": "ご家族 は おげんき です か。",
+          "romaji": "Gokazoku wa ogenki desu ka.",
+          "pt": "Sua família está bem?",
+          "tokens": [
+            "ご家族",
+            "は",
+            "おげんき",
+            "です",
+            "か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-35-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Perguntando sobre a família (Uchi vs. Soto)",
+      "dialogue": {
+        "scenario": "Perguntando sobre a família (Uchi vs. Soto)",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "お母さん は おげんき です か。",
+            "romaji": "Okaasan wa ogenki desu ka.",
+            "pt": "Sua mãe está bem?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、母 は とても げんき です。ありがとう ございます。",
+            "romaji": "Hai, haha wa totemo genki desu. Arigatou gozaimasu.",
+            "pt": "Sim, minha mãe está muito bem. Obrigado."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "それは よかったです。",
+            "romaji": "Sore wa yokatta desu.",
+            "pt": "Que bom saber."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-35-sec-1",
       "kind": "cultura",
       "title": "A Regra de Ouro Cultural: Família Própria (Uchi) vs. Família Alheia (Soto)",
@@ -362,6 +441,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l35-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "男の子",
         "promptRomaji": "otokonoko",
@@ -382,6 +462,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l35-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Sexo feminino / Moça / Aluna\"?",
         "options": [
           "二人",
@@ -400,17 +481,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l35-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "男性",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "父 と 母 は ブラジル に います。",
+        "promptRomaji": "Chichi to haha wa Burajiru ni imasu.",
         "options": [
-          "dansei",
-          "okaasan",
-          "sannin",
-          "Nihon-jin"
+          "Meu pai e minha mãe estão no Brasil.",
+          "Pessoa / Ser humano",
+          "Japonês (Pessoa do Japão)",
+          "Pai e mãe / Progenitores"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 男性 se lê \"dansei\" (Homem / Gênero masculino (termo formal e polido)).",
-        "feedbackWrong": "Atenção à leitura: 男性 se pronuncia \"dansei\" (Homem / Gênero masculino (termo formal e polido))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 父 と 母 は ブラジル に います。 (Chichi to haha wa Burajiru ni imasu.), que significa \"Meu pai e minha mãe estão no Brasil.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 父 と 母 は ブラジル に います。 (Chichi to haha wa Burajiru ni imasu.) — \"Meu pai e minha mãe estão no Brasil.\"."
       }
     },
     {
@@ -419,18 +502,33 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l35-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "子ども / 子供",
-        "promptRomaji": "kodomo",
-        "options": [
-          "Sexo masculino / Rapaz / Aluno",
-          "Japonês (Pessoa do Japão)",
-          "Duas pessoas / Um casal",
-          "Criança / Filhos"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Meu pai e minha mãe estão no Brasil.",
+        "promptJp": "父 と 母 は ブラジル に います。",
+        "promptRomaji": "Chichi to haha wa Burajiru ni imasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "父",
+          "と",
+          "母",
+          "は",
+          "ブラジル",
+          "に",
+          "います。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 子ども / 子供 (kodomo) corresponde a \"Criança / Filhos\".",
-        "feedbackWrong": "Quase! 子ども / 子供 (kodomo) significa \"Criança / Filhos\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "母",
+          "は",
+          "と",
+          "父",
+          "います。",
+          "ブラジル",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 父 と 母 は ブラジル に います。 (Chichi to haha wa Burajiru ni imasu.) — \"Meu pai e minha mãe estão no Brasil.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 父 と 母 は ブラジル に います。 (Chichi to haha wa Burajiru ni imasu.)."
       }
     },
     {

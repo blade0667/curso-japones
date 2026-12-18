@@ -6,7 +6,7 @@
   "jlpt": "N2",
   "title": "Verbos Especiais de Sonkeigo e Kenjougo (いらっしゃる, おっしゃる, まいる, いたす, いただく)",
   "summary": "No Keigo do dia a dia profissional, alguns verbos fundamentais não seguem a regra regular — eles têm formas totalmente próprias que você precisa reconhecer instantaneamente.",
-  "estimatedMinutes": 11,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "行く / 来る / いる",
@@ -63,7 +63,7 @@
       "pt": "li/examinei o material com respeito"
     }
   ],
-  "quizCount": 3,
+  "quizCount": 4,
   "steps": [
     {
       "id": "aula-74-s0",
@@ -202,6 +202,77 @@
       ]
     },
     {
+      "id": "aula-74-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Apresentação formal",
+          "jp": "山本 と 申します。",
+          "romaji": "Yamamoto to moushimasu.",
+          "pt": "Chamo-me Yamamoto (humilde).",
+          "tokens": [
+            "山本",
+            "と",
+            "申します。"
+          ]
+        },
+        {
+          "context": "Oferecendo refeição",
+          "jp": "どうぞ お召し上がり ください。",
+          "romaji": "Douzo omeshiagari kudasai.",
+          "pt": "Por favor, sirva-se.",
+          "tokens": [
+            "どうぞ",
+            "お召し上がり",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Leitura respeitosa",
+          "jp": "資料 を 拝見 しました。",
+          "romaji": "Shiryou o haiken shimashita.",
+          "pt": "Examinei o material respeitosamente.",
+          "tokens": [
+            "資料",
+            "を",
+            "拝見",
+            "しました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-74-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Reunião com um cliente japonês",
+      "dialogue": {
+        "scenario": "Reunião com um cliente japonês",
+        "lines": [
+          {
+            "speaker": "Cliente",
+            "jp": "昨日 の 企画書 は ご覧 に なりました か。",
+            "romaji": "Kinou no kikakusho wa goran ni narimashita ka.",
+            "pt": "O senhor chegou a ver a proposta de ontem?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、今朝 拝見 いたしました。とても わかりやすい です。",
+            "romaji": "Hai, kesa haiken itashimashita. Totemo wakariyasui desu.",
+            "pt": "Sim, examinei hoje de manhã. Está muito clara."
+          },
+          {
+            "speaker": "Cliente",
+            "jp": "ありがとう ございます。では、詳細 を ご説明 いたします。",
+            "romaji": "Arigatou gozaimasu. Dewa, shousai o gosetsumei itashimasu.",
+            "pt": "Muito obrigado. Então apresentarei os detalhes."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-74-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Origem de いただきます",
@@ -215,9 +286,10 @@
     {
       "id": "aula-74-quiz-0",
       "kind": "pratica",
-      "title": "Prática 1 de 3",
+      "title": "Prática 1 de 4",
       "quiz": {
         "id": "l74-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "どうぞお召し上がりください",
         "promptRomaji": "douzo omeshiagari kudasai",
@@ -235,9 +307,10 @@
     {
       "id": "aula-74-quiz-1",
       "kind": "pratica",
-      "title": "Prática 2 de 3",
+      "title": "Prática 2 de 4",
       "quiz": {
         "id": "l74-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\"?",
         "options": [
           "いらっしゃいませ",
@@ -253,21 +326,49 @@
     {
       "id": "aula-74-quiz-2",
       "kind": "pratica",
-      "title": "Prática 3 de 3",
+      "title": "Prática 3 de 4",
       "quiz": {
         "id": "l74-q3",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "いらっしゃいませ",
-        "promptRomaji": "irasshaimase",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "山本 と 申します。",
+        "promptRomaji": "Yamamoto to moushimasu.",
         "options": [
-          "li/examinei o material com respeito",
-          "perfeitamente, compreendido (Keigo formal de \"entendido\")",
+          "comer / beber",
+          "por favor, sirva-se",
           "ver / olhar",
-          "seja muito bem-vindo (literalmente \"que honra que o senhor veio\")"
+          "Chamo-me Yamamoto (humilde)."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Correto! いらっしゃいませ (irasshaimase) corresponde a \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\".",
-        "feedbackWrong": "Quase! いらっしゃいませ (irasshaimase) significa \"seja muito bem-vindo (literalmente \"que honra que o senhor veio\")\". Releia o quadro da aula para fixar o contraste."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 山本 と 申します。 (Yamamoto to moushimasu.), que significa \"Chamo-me Yamamoto (humilde).\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 山本 と 申します。 (Yamamoto to moushimasu.) — \"Chamo-me Yamamoto (humilde).\"."
+      }
+    },
+    {
+      "id": "aula-74-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l74-q4",
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Chamo-me Yamamoto (humilde).",
+        "promptJp": "山本 と 申します。",
+        "promptRomaji": "Yamamoto to moushimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "山本",
+          "と",
+          "申します。"
+        ],
+        "builderShuffled": [
+          "山本",
+          "申します。",
+          "と"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 山本 と 申します。 (Yamamoto to moushimasu.) — \"Chamo-me Yamamoto (humilde).\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 山本 と 申します。 (Yamamoto to moushimasu.)."
       }
     },
     {

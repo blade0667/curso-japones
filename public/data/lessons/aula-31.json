@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Expressando Desejos Pessoais (A Forma Desiderativa 〜たい / 〜たくない) & Desejo de Objetos (ほしい) [Conclusão do Módulo 6]",
   "summary": "Hoje você aprenderá como expressar vontades, planos e desejos em japonês, diferenciando a vontade de realizar uma ação da vontade de possuir um objeto material.",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "します (shimasu) ➔ し + たい です = したい です",
@@ -221,6 +221,81 @@
       ]
     },
     {
+      "id": "aula-31-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Desejo de ação",
+          "jp": "にほん へ いきたい です。",
+          "romaji": "Nihon e ikitai desu.",
+          "pt": "Quero ir para o Japão.",
+          "tokens": [
+            "にほん",
+            "へ",
+            "いきたい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Desejo de objeto",
+          "jp": "あたらしい カメラ が ほしい です。",
+          "romaji": "Atarashii kamera ga hoshii desu.",
+          "pt": "Eu quero uma câmera nova.",
+          "tokens": [
+            "あたらしい",
+            "カメラ",
+            "が",
+            "ほしい",
+            "です。"
+          ]
+        },
+        {
+          "context": "No restaurante",
+          "jp": "つめたい おちゃ が のみたい です。",
+          "romaji": "Tsumetai ocha ga nomitai desu.",
+          "pt": "Quero beber chá gelado.",
+          "tokens": [
+            "つめたい",
+            "おちゃ",
+            "が",
+            "のみたい",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-31-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversando sobre planos para as férias",
+      "dialogue": {
+        "scenario": "Conversando sobre planos para as férias",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "なつやすみ に なに が したい です か。",
+            "romaji": "Natsuyasumi ni nani ga shitai desu ka.",
+            "pt": "O que você quer fazer nas férias de verão?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ほっかいどう で おいしい ラーメン を たべたい です。",
+            "romaji": "Hokkaidou de oishii raamen o tabetai desu.",
+            "pt": "Quero comer um lámen delicioso em Hokkaido."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "いい です ね！わたし は おんせん に はいりたい です。",
+            "romaji": "Ii desu ne! Watashi wa onsen ni hairitai desu.",
+            "pt": "Que demais! Eu quero ir a um onsen."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-31-sec-3",
       "kind": "cultura",
       "title": "Regras Psicológicas e Etiqueta em Lojas/Restaurantes",
@@ -318,6 +393,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l31-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ほしい",
         "promptRomaji": "hoshii",
@@ -338,6 +414,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l31-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Queria / Quis comer\"?",
         "options": [
           "します (shimasu) ➔ し + たい です = したい です",
@@ -356,17 +433,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l31-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "あたらしい",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "にほん へ いきたい です。",
+        "promptRomaji": "Nihon e ikitai desu.",
         "options": [
-          "atarashii",
-          "tabetakunai desu",
-          "kaitai",
-          "tabetai desu"
+          "Quero comer",
+          "Não quero comer",
+          "Quero ir para o Japão.",
+          "querer comprar"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! あたらしい se lê \"atarashii\" (novo).",
-        "feedbackWrong": "Atenção à leitura: あたらしい se pronuncia \"atarashii\" (novo)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu にほん へ いきたい です。 (Nihon e ikitai desu.), que significa \"Quero ir para o Japão.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era にほん へ いきたい です。 (Nihon e ikitai desu.) — \"Quero ir para o Japão.\"."
       }
     },
     {
@@ -375,18 +454,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l31-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "いきたい",
-        "promptRomaji": "ikitai",
-        "options": [
-          "Quero comer",
-          "querer (objeto)",
-          "Não queria comer",
-          "querer ir"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Quero ir para o Japão.",
+        "promptJp": "にほん へ いきたい です。",
+        "promptRomaji": "Nihon e ikitai desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "にほん",
+          "へ",
+          "いきたい",
+          "です。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! いきたい (ikitai) corresponde a \"querer ir\".",
-        "feedbackWrong": "Quase! いきたい (ikitai) significa \"querer ir\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "にほん",
+          "いきたい",
+          "へ",
+          "です。"
+        ],
+        "feedbackCorrect": "Ordem perfeita! にほん へ いきたい です。 (Nihon e ikitai desu.) — \"Quero ir para o Japão.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): にほん へ いきたい です。 (Nihon e ikitai desu.)."
       }
     },
     {

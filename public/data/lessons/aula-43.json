@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Permissões (〜てもいいですか) & Proibições (〜てはいけません) em Espaços Públicos e Templos",
   "summary": "Dando continuidade ao uso da Forma Te (〜て形) no Módulo 8, hoje aprenderemos duas estruturas fundamentais para viajar e conviver com segurança e educação no Japão: pedir permissão a…",
-  "estimatedMinutes": 18,
+  "estimatedMinutes": 21,
   "vocab": [
     {
       "jp": "はい、いい です よ。",
@@ -264,6 +264,85 @@
       ]
     },
     {
+      "id": "aula-43-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Permissão",
+          "jp": "ここ で 写真 を 撮っても いい です か。",
+          "romaji": "Koko de shashin o totte mo ii desu ka.",
+          "pt": "Posso tirar foto aqui?",
+          "tokens": [
+            "ここ",
+            "で",
+            "写真",
+            "を",
+            "撮っても",
+            "いい",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Proibição",
+          "jp": "ここ に 入っては いけません。",
+          "romaji": "Koko ni haitte wa ikemasen.",
+          "pt": "Não é permitido entrar aqui.",
+          "tokens": [
+            "ここ",
+            "に",
+            "入っては",
+            "いけません。"
+          ]
+        },
+        {
+          "context": "Na aula",
+          "jp": "辞書 を 使っても いい です か。",
+          "romaji": "Jisho o tsukatte mo ii desu ka.",
+          "pt": "Posso usar dicionário?",
+          "tokens": [
+            "辞書",
+            "を",
+            "使っても",
+            "いい",
+            "です",
+            "か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-43-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Visitando um templo em Kyoto",
+      "dialogue": {
+        "scenario": "Visitando um templo em Kyoto",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、ここ で 写真 を 撮っても いい です か。",
+            "romaji": "Sumimasen, koko de shashin o totte mo ii desu ka.",
+            "pt": "Com licença, posso tirar foto aqui?"
+          },
+          {
+            "speaker": "Monitor",
+            "jp": "庭 は いい です が、中 で 撮っては いけません。",
+            "romaji": "Niwa wa ii desu ga, naka de totte wa ikemasen.",
+            "pt": "No jardim pode, mas lá dentro não é permitido fotografar."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "わかりました。ありがとう ございます。",
+            "romaji": "Wakarimashita. Arigatou gozaimasu.",
+            "pt": "Entendi. Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-43-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Onde Fotografar, Onde Fumar & As Regras de Silêncio em Espaços Sagrados",
@@ -334,6 +413,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l43-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "締める / 閉める",
         "promptRomaji": "shimeru",
@@ -354,6 +434,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l43-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Proibido fotografar / filmar\"?",
         "options": [
           "はい、いい です よ。",
@@ -372,17 +453,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l43-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "座る",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ここ で 写真 を 撮っても いい です か。",
+        "promptRomaji": "Koko de shashin o totte mo ii desu ka.",
         "options": [
-          "suu",
-          "Satsuei kinshi",
-          "suwaru",
-          "kinshi"
+          "Posso tirar foto aqui?",
+          "Abrir",
+          "Tocar / Encostar",
+          "Sim, pode sim / Sem problema."
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 座る se lê \"suwaru\" (Sentar-se).",
-        "feedbackWrong": "Atenção à leitura: 座る se pronuncia \"suwaru\" (Sentar-se)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ここ で 写真 を 撮っても いい です か。 (Koko de shashin o totte mo ii desu ka.), que significa \"Posso tirar foto aqui?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ここ で 写真 を 撮っても いい です か。 (Koko de shashin o totte mo ii desu ka.) — \"Posso tirar foto aqui?\"."
       }
     },
     {
@@ -391,18 +474,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l43-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "吸う",
-        "promptRomaji": "suu",
-        "options": [
-          "Sim, pode sim / Sem problema.",
-          "Sentar-se",
-          "Tocar / Encostar",
-          "Fumar / Sugar (たばこを吸う = fumar)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Posso tirar foto aqui?",
+        "promptJp": "ここ で 写真 を 撮っても いい です か。",
+        "promptRomaji": "Koko de shashin o totte mo ii desu ka.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "ここ",
+          "で",
+          "写真",
+          "を",
+          "撮っても",
+          "いい",
+          "です",
+          "か。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 吸う (suu) corresponde a \"Fumar / Sugar (たばこを吸う = fumar)\".",
-        "feedbackWrong": "Quase! 吸う (suu) significa \"Fumar / Sugar (たばこを吸う = fumar)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ここ",
+          "です",
+          "いい",
+          "撮っても",
+          "を",
+          "で",
+          "写真",
+          "か。"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ここ で 写真 を 撮っても いい です か。 (Koko de shashin o totte mo ii desu ka.) — \"Posso tirar foto aqui?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ここ で 写真 を 撮っても いい です か。 (Koko de shashin o totte mo ii desu ka.)."
       }
     },
     {

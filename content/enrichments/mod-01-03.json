@@ -1,0 +1,273 @@
+{
+  "1": {
+    "examples": [
+      { "context": "No dia a dia", "jp": "いいえ、あおい いえ です。", "romaji": "Iie, aoi ie desu.", "pt": "Não, é uma casa azul.", "tokens": ["いいえ、", "あおい", "いえ", "です。"] },
+      { "context": "Indicando direção", "jp": "うえ です。", "romaji": "Ue desu.", "pt": "É em cima.", "tokens": ["うえ", "です。"] },
+      { "context": "Conversa simples", "jp": "あう の は いい です。", "romaji": "Au no wa ii desu.", "pt": "Encontrar-se é bom.", "tokens": ["あう", "の", "は", "いい", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Primeiro contato com palavras das 5 vogais",
+      "lines": [
+        { "speaker": "Yuki", "jp": "あおい いえ です か。", "romaji": "Aoi ie desu ka.", "pt": "É a casa azul?" },
+        { "speaker": "Kenji", "jp": "いいえ、うえ の いえ です。", "romaji": "Iie, ue no ie desu.", "pt": "Não, é a casa de cima." },
+        { "speaker": "Yuki", "jp": "ああ、いい です ね。", "romaji": "Aa, ii desu ne.", "pt": "Ah, que legal." }
+      ]
+    }
+  },
+  "2": {
+    "examples": [
+      { "context": "Na estação", "jp": "えき は ここ です。", "romaji": "Eki wa koko desu.", "pt": "A estação é aqui.", "tokens": ["えき", "は", "ここ", "です。"] },
+      { "context": "No hotel", "jp": "かぎ が あります。", "romaji": "Kagi ga arimasu.", "pt": "Tenho a chave.", "tokens": ["かぎ", "が", "あります。"] },
+      { "context": "Estudando", "jp": "えいご を ききます。", "romaji": "Eigo o kikimasu.", "pt": "Ouço inglês.", "tokens": ["えいご", "を", "ききます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Perguntando onde fica a estação",
+      "lines": [
+        { "speaker": "Viajante", "jp": "えき は ここ です か。", "romaji": "Eki wa koko desu ka.", "pt": "A estação é aqui?" },
+        { "speaker": "Morador", "jp": "はい、ここ です。", "romaji": "Hai, koko desu.", "pt": "Sim, é aqui." },
+        { "speaker": "Viajante", "jp": "ありがとう ございます。", "romaji": "Arigatou gozaimasu.", "pt": "Muito obrigado." }
+      ]
+    }
+  },
+  "3": {
+    "examples": [
+      { "context": "No restaurante", "jp": "すし が すき です。", "romaji": "Sushi ga suki desu.", "pt": "Eu gosto de sushi.", "tokens": ["すし", "が", "すき", "です。"] },
+      { "context": "Dia de chuva", "jp": "かさ を かいます。", "romaji": "Kasa o kaimasu.", "pt": "Compro um guarda-chuva.", "tokens": ["かさ", "を", "かいます。"] },
+      { "context": "Na padaria", "jp": "あさ、おかし を たべます。", "romaji": "Asa, okashi o tabemasu.", "pt": "De manhã, como doces.", "tokens": ["あさ、", "おかし", "を", "たべます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Conversando sobre comida japonesa",
+      "lines": [
+        { "speaker": "Hana", "jp": "すし は すき です か。", "romaji": "Sushi wa suki desu ka.", "pt": "Você gosta de sushi?" },
+        { "speaker": "Rafael", "jp": "はい、すし が すき です。", "romaji": "Hai, sushi ga suki desu.", "pt": "Sim, eu gosto de sushi." },
+        { "speaker": "Hana", "jp": "おかし も すき です か。", "romaji": "Okashi mo suki desu ka.", "pt": "Também gosta de doces?" }
+      ]
+    }
+  },
+  "4": {
+    "examples": [
+      { "context": "No metrô", "jp": "ちかてつ は どこ です か。", "romaji": "Chikatetsu wa doko desu ka.", "pt": "Onde fica o metrô?", "tokens": ["ちかてつ", "は", "どこ", "です", "か。"] },
+      { "context": "Turismo", "jp": "ちず を みます。", "romaji": "Chizu o mimasu.", "pt": "Olho o mapa.", "tokens": ["ちず", "を", "みます。"] },
+      { "context": "À noite", "jp": "そと で つき を みます。", "romaji": "Soto de tsuki o mimasu.", "pt": "Lá fora vejo a lua.", "tokens": ["そと", "で", "つき", "を", "みます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Procurando o metrô com um mapa",
+      "lines": [
+        { "speaker": "Rafael", "jp": "すみません、ちかてつ は どこ です か。", "romaji": "Sumimasen, chikatetsu wa doko desu ka.", "pt": "Com licença, onde fica o metrô?" },
+        { "speaker": "Atendente", "jp": "ちず を みてください。ここ です。", "romaji": "Chizu o mite kudasai. Koko desu.", "pt": "Olhe o mapa, por favor. É aqui." },
+        { "speaker": "Rafael", "jp": "わかりました。ありがとう ございます。", "romaji": "Wakarimashita. Arigatou gozaimasu.", "pt": "Entendi. Muito obrigado." }
+      ]
+    }
+  },
+  "5": {
+    "examples": [
+      { "context": "Clima", "jp": "きょう は いい てんき です。", "romaji": "Kyou wa ii tenki desu.", "pt": "Hoje o tempo está bom.", "tokens": ["きょう", "は", "いい", "てんき", "です。"] },
+      { "context": "Em casa", "jp": "ねこ と いぬ が います。", "romaji": "Neko to inu ga imasu.", "pt": "Tenho um gato e um cachorro.", "tokens": ["ねこ", "と", "いぬ", "が", "います。"] },
+      { "context": "Restaurante", "jp": "さかな と にく、どちら が すき です か。", "romaji": "Sakana to niku, dochira ga suki desu ka.", "pt": "Peixe ou carne, qual você prefere?", "tokens": ["さかな", "と", "にく、", "どちら", "が", "すき", "です", "か。"] }
+    ],
+    "dialogue": {
+      "scenario": "Falando sobre animais e comida",
+      "lines": [
+        { "speaker": "Mika", "jp": "ねこ が すき です か。", "romaji": "Neko ga suki desu ka.", "pt": "Você gosta de gatos?" },
+        { "speaker": "Kenji", "jp": "はい、ねこ も いぬ も すき です。", "romaji": "Hai, neko mo inu mo suki desu.", "pt": "Sim, gosto de gatos e de cachorros." },
+        { "speaker": "Mika", "jp": "いい です ね。", "romaji": "Ii desu ne.", "pt": "Que legal!" }
+      ]
+    }
+  },
+  "6": {
+    "examples": [
+      { "context": "No konbini", "jp": "べんとう を かいます。", "romaji": "Bentou o kaimasu.", "pt": "Compro um bentou.", "tokens": ["べんとう", "を", "かいます。"] },
+      { "context": "Na estação", "jp": "きっぷ を ください。", "romaji": "Kippu o kudasai.", "pt": "Um bilhete, por favor.", "tokens": ["きっぷ", "を", "ください。"] },
+      { "context": "Em casa", "jp": "へや で ほん を よみます。", "romaji": "Heya de hon o yomimasu.", "pt": "Leio um livro no quarto.", "tokens": ["へや", "で", "ほん", "を", "よみます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Comprando marmita no konbini",
+      "lines": [
+        { "speaker": "Cliente", "jp": "この べんとう を ください。", "romaji": "Kono bentou o kudasai.", "pt": "Este bentou, por favor." },
+        { "speaker": "Atendente", "jp": "はい。はし は いります か。", "romaji": "Hai. Hashi wa irimasu ka.", "pt": "Sim. Vai precisar de hashi?" },
+        { "speaker": "Cliente", "jp": "はい、おねがい します。", "romaji": "Hai, onegai shimasu.", "pt": "Sim, por favor." }
+      ]
+    }
+  },
+  "7": {
+    "examples": [
+      { "context": "No restaurante", "jp": "みず を ください。", "romaji": "Mizu o kudasai.", "pt": "Água, por favor.", "tokens": ["みず", "を", "ください。"] },
+      { "context": "No telefone", "jp": "もしもし、いま まち に います。", "romaji": "Moshimoshi, ima machi ni imasu.", "pt": "Alô, agora estou na cidade.", "tokens": ["もしもし、", "いま", "まち", "に", "います。"] },
+      { "context": "No inverno", "jp": "やま に ゆき が あります。", "romaji": "Yama ni yuki ga arimasu.", "pt": "Há neve na montanha.", "tokens": ["やま", "に", "ゆき", "が", "あります。"] }
+    ],
+    "dialogue": {
+      "scenario": "Ligação rápida combinando um passeio",
+      "lines": [
+        { "speaker": "Yuki", "jp": "もしもし、あした は やすみ です か。", "romaji": "Moshimoshi, ashita wa yasumi desu ka.", "pt": "Alô, amanhã é folga?" },
+        { "speaker": "Kenji", "jp": "はい、やすみ です。やま へ いきます。", "romaji": "Hai, yasumi desu. Yama e ikimasu.", "pt": "Sim, é folga. Vou para a montanha." },
+        { "speaker": "Yuki", "jp": "いい です ね！き を つけて。", "romaji": "Ii desu ne! Ki o tsukete.", "pt": "Que ótimo! Tome cuidado." }
+      ]
+    }
+  },
+  "8": {
+    "examples": [
+      { "context": "Na loja", "jp": "これ を ください。", "romaji": "Kore o kudasai.", "pt": "Isto, por favor.", "tokens": ["これ", "を", "ください。"] },
+      { "context": "Apresentação", "jp": "わたし は にほんご が すこし わかります。", "romaji": "Watashi wa nihongo ga sukoshi wakarimasu.", "pt": "Eu entendo um pouco de japonês.", "tokens": ["わたし", "は", "にほんご", "が", "すこし", "わかります。"] },
+      { "context": "No dia a dia", "jp": "はる は いい です ね。", "romaji": "Haru wa ii desu ne.", "pt": "A primavera é ótima, né?", "tokens": ["はる", "は", "いい", "です", "ね。"] }
+    ],
+    "dialogue": {
+      "scenario": "Pedindo um item em uma loja japonesa",
+      "lines": [
+        { "speaker": "Rafael", "jp": "すみません、これ を ください。", "romaji": "Sumimasen, kore o kudasai.", "pt": "Com licença, quero isto, por favor." },
+        { "speaker": "Vendedora", "jp": "はい、ありがとう ございます。", "romaji": "Hai, arigatou gozaimasu.", "pt": "Sim, muito obrigada." },
+        { "speaker": "Rafael", "jp": "わかりました。ありがとう ございます。", "romaji": "Wakarimashita. Arigatou gozaimasu.", "pt": "Entendi. Muito obrigado." }
+      ]
+    }
+  },
+  "9": {
+    "examples": [
+      { "context": "No café", "jp": "おちゃ を のみます。", "romaji": "Ocha o nomimasu.", "pt": "Bebo chá verde.", "tokens": ["おちゃ", "を", "のみます。"] },
+      { "context": "Pedindo calma", "jp": "ちょっと まって ください。", "romaji": "Chotto matte kudasai.", "pt": "Espere um pouco, por favor.", "tokens": ["ちょっと", "まって", "ください。"] },
+      { "context": "Rotina", "jp": "きょう、がっこう へ いきます。", "romaji": "Kyou, gakkou e ikimasu.", "pt": "Hoje vou para a escola.", "tokens": ["きょう、", "がっこう", "へ", "いきます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Diferenciando hospital e salão de beleza",
+      "lines": [
+        { "speaker": "Hana", "jp": "きょう どこ へ いきます か。", "romaji": "Kyou doko e ikimasu ka.", "pt": "Aonde você vai hoje?" },
+        { "speaker": "Kenji", "jp": "びよういん へ いきます。びょういん じゃない です よ。", "romaji": "Biyouin e ikimasu. Byouin janai desu yo.", "pt": "Vou ao salão de beleza. Não é hospital, viu!" },
+        { "speaker": "Hana", "jp": "ああ、よかった！", "romaji": "Aa, yokatta!", "pt": "Ah, que alívio!" }
+      ]
+    }
+  },
+  "10": {
+    "examples": [
+      { "context": "Na cafeteria", "jp": "ケーキ と コーヒー を ください。", "romaji": "Keeki to koohii o kudasai.", "pt": "Bolo e café, por favor.", "tokens": ["ケーキ", "と", "コーヒー", "を", "ください。"] },
+      { "context": "No verão", "jp": "アイス が たべたい です。", "romaji": "Aisu ga tabetai desu.", "pt": "Quero comer sorvete.", "tokens": ["アイス", "が", "たべたい", "です。"] },
+      { "context": "No restaurante", "jp": "コーラ を ください。", "romaji": "Koora o kudasai.", "pt": "Uma Coca-Cola, por favor.", "tokens": ["コーラ", "を", "ください。"] }
+    ],
+    "dialogue": {
+      "scenario": "Fazendo pedido em uma cafeteria em Tóquio",
+      "lines": [
+        { "speaker": "Atendente", "jp": "いらっしゃいませ。ごちゅうもん は？", "romaji": "Irasshaimase. Gochuumon wa?", "pt": "Bem-vindo! Qual será o seu pedido?" },
+        { "speaker": "Rafael", "jp": "アイスコーヒー と ケーキ を ください。", "romaji": "Aisu koohii to keeki o kudasai.", "pt": "Café gelado e bolo, por favor." },
+        { "speaker": "Atendente", "jp": "かしこまりました。少々 おまち ください。", "romaji": "Kashikomarimashita. Shoushou omachi kudasai.", "pt": "Perfeitamente. Aguarde um instante, por favor." }
+      ]
+    }
+  },
+  "11": {
+    "examples": [
+      { "context": "No shopping", "jp": "トイレ は どこ です か。", "romaji": "Toire wa doko desu ka.", "pt": "Onde fica o banheiro?", "tokens": ["トイレ", "は", "どこ", "です", "か。"] },
+      { "context": "No aeroporto", "jp": "パスポート を みせて ください。", "romaji": "Pasupooto o misete kudasai.", "pt": "Mostre o passaporte, por favor.", "tokens": ["パスポート", "を", "みせて", "ください。"] },
+      { "context": "Transporte", "jp": "タクシー で ホテル へ いきます。", "romaji": "Takushii de hoteru e ikimasu.", "pt": "Vou ao hotel de táxi.", "tokens": ["タクシー", "で", "ホテル", "へ", "いきます。"] }
+    ],
+    "dialogue": {
+      "scenario": "Chegando ao hotel de táxi",
+      "lines": [
+        { "speaker": "Rafael", "jp": "すみません、この ホテル まで おねがい します。", "romaji": "Sumimasen, kono hoteru made onegai shimasu.", "pt": "Com licença, até este hotel, por favor." },
+        { "speaker": "Motorista", "jp": "はい、わかりました。", "romaji": "Hai, wakarimashita.", "pt": "Sim, entendido." },
+        { "speaker": "Rafael", "jp": "トイレ は ロビー に あります か。", "romaji": "Toire wa robii ni arimasu ka.", "pt": "O banheiro fica no saguão?" }
+      ]
+    }
+  },
+  "12": {
+    "examples": [
+      { "context": "No restaurante", "jp": "ラーメン が だいすき です。", "romaji": "Raamen ga daisuki desu.", "pt": "Eu adoro lámen.", "tokens": ["ラーメン", "が", "だいすき", "です。"] },
+      { "context": "No restaurante", "jp": "メニュー を ください。", "romaji": "Menyuu o kudasai.", "pt": "O cardápio, por favor.", "tokens": ["メニュー", "を", "ください。"] },
+      { "context": "Compras", "jp": "カメラ を かいました。", "romaji": "Kamera o kaimashita.", "pt": "Comprei uma câmera.", "tokens": ["カメラ", "を", "かいました。"] }
+    ],
+    "dialogue": {
+      "scenario": "Pedindo o cardápio em uma casa de lámen",
+      "lines": [
+        { "speaker": "Cliente", "jp": "すみません、メニュー を ください。", "romaji": "Sumimasen, menyuu o kudasai.", "pt": "Com licença, o cardápio, por favor." },
+        { "speaker": "Atendente", "jp": "はい、どうぞ。おすすめ は ラーメン です。", "romaji": "Hai, douzo. Osusume wa raamen desu.", "pt": "Aqui está. A recomendação é o lámen." },
+        { "speaker": "Cliente", "jp": "じゃ、ラーメン を ください。", "romaji": "Ja, raamen o kudasai.", "pt": "Então, um lámen, por favor." }
+      ]
+    }
+  },
+  "13": {
+    "examples": [
+      { "context": "Na cafeteria", "jp": "カフェラテ を おねがい します。", "romaji": "Kaferate o onegai shimasu.", "pt": "Um café latte, por favor.", "tokens": ["カフェラテ", "を", "おねがい", "します。"] },
+      { "context": "No hotel", "jp": "チェックイン を おねがい します。", "romaji": "Chekkuin o onegai shimasu.", "pt": "Quero fazer o check-in, por favor.", "tokens": ["チェックイン", "を", "おねがい", "します。"] },
+      { "context": "Tecnologia", "jp": "Wi-Fi の パスワード は なん です か。", "romaji": "Waifai no pasuwaado wa nan desu ka.", "pt": "Qual é a senha do Wi-Fi?", "tokens": ["Wi-Fi", "の", "パスワード", "は", "なん", "です", "か。"] }
+    ],
+    "dialogue": {
+      "scenario": "Check-in no hotel pedindo a senha do Wi-Fi",
+      "lines": [
+        { "speaker": "Rafael", "jp": "チェックイン を おねがい します。", "romaji": "Chekkuin o onegai shimasu.", "pt": "Check-in, por favor." },
+        { "speaker": "Recepção", "jp": "かしこまりました。こちら が カギ です。", "romaji": "Kashikomarimashita. Kochira ga kagi desu.", "pt": "Perfeitamente. Aqui está a chave." },
+        { "speaker": "Rafael", "jp": "Wi-Fi は あります か。", "romaji": "Waifai wa arimasu ka.", "pt": "Tem Wi-Fi?" },
+        { "speaker": "Recepção", "jp": "はい、カード に パスワード が あります。", "romaji": "Hai, kaado ni pasuwaado ga arimasu.", "pt": "Sim, a senha está no cartão." }
+      ]
+    }
+  },
+  "14": {
+    "examples": [
+      { "context": "Pela manhã", "jp": "おはよう ございます。きょう も いい てんき です ね。", "romaji": "Ohayou gozaimasu. Kyou mo ii tenki desu ne.", "pt": "Bom dia. Hoje também está um bom tempo, né?", "tokens": ["おはよう", "ございます。", "きょう", "も", "いい", "てんき", "です", "ね。"] },
+      { "context": "No restaurante", "jp": "すみません、おみず を おねがい します。", "romaji": "Sumimasen, omizu o onegai shimasu.", "pt": "Com licença, água, por favor.", "tokens": ["すみません、", "おみず", "を", "おねがい", "します。"] },
+      { "context": "Saindo do escritório", "jp": "おさき に しつれい します。", "romaji": "Osaki ni shitsurei shimasu.", "pt": "Com licença, estou saindo primeiro.", "tokens": ["おさき", "に", "しつれい", "します。"] }
+    ],
+    "dialogue": {
+      "scenario": "Encontro educado na recepção",
+      "lines": [
+        { "speaker": "Kenji", "jp": "こんにちは。よろしく おねがい します。", "romaji": "Konnichiwa. Yoroshiku onegai shimasu.", "pt": "Boa tarde. Muito prazer (conto com sua gentileza)." },
+        { "speaker": "Rafael", "jp": "こちら こそ、よろしく おねがい します。", "romaji": "Kochira koso, yoroshiku onegai shimasu.", "pt": "Eu é que agradeço, muito prazer." },
+        { "speaker": "Kenji", "jp": "どうぞ、こちら へ。", "romaji": "Douzo, kochira e.", "pt": "Por favor, por aqui." }
+      ]
+    }
+  },
+  "15": {
+    "examples": [
+      { "context": "Apresentação", "jp": "はじめまして。わたし は ラファエル です。", "romaji": "Hajimemashite. Watashi wa Rafaeru desu.", "pt": "Muito prazer. Eu sou o Rafael.", "tokens": ["はじめまして。", "わたし", "は", "ラファエル", "です。"] },
+      { "context": "Nacionalidade", "jp": "ブラジルじん です。", "romaji": "Burajirujin desu.", "pt": "Sou brasileiro.", "tokens": ["ブラジルじん", "です。"] },
+      { "context": "Profissão", "jp": "エンジニア です。", "romaji": "Enjinia desu.", "pt": "Sou engenheiro.", "tokens": ["エンジニア", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Apresentação pessoal em um intercâmbio",
+      "lines": [
+        { "speaker": "Rafael", "jp": "はじめまして。ラファエル です。ブラジル から きました。", "romaji": "Hajimemashite. Rafaeru desu. Burajiru kara kimashita.", "pt": "Prazer. Sou Rafael. Vim do Brasil." },
+        { "speaker": "Yuki", "jp": "はじめまして。ゆき です。よろしく おねがい します。", "romaji": "Hajimemashite. Yuki desu. Yoroshiku onegai shimasu.", "pt": "Prazer. Sou Yuki. Muito prazer em conhecê-lo." },
+        { "speaker": "Rafael", "jp": "こちら こそ、よろしく おねがい します。", "romaji": "Kochira koso, yoroshiku onegai shimasu.", "pt": "Igualmente, muito prazer." }
+      ]
+    }
+  },
+  "16": {
+    "examples": [
+      { "context": "Negando educadamente", "jp": "わたし は がくせい じゃありません。", "romaji": "Watashi wa gakusei ja arimasen.", "pt": "Eu não sou estudante.", "tokens": ["わたし", "は", "がくせい", "じゃありません。"] },
+      { "context": "Perguntando", "jp": "たなかさん は せんせい です か。", "romaji": "Tanaka-san wa sensei desu ka.", "pt": "O Tanaka é professor?", "tokens": ["たなかさん", "は", "せんせい", "です", "か。"] },
+      { "context": "Confirmando", "jp": "いいえ、かいしゃいん です。", "romaji": "Iie, kaishain desu.", "pt": "Não, é funcionário de empresa.", "tokens": ["いいえ、", "かいしゃいん", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Conversa em um evento social",
+      "lines": [
+        { "speaker": "Mika", "jp": "ラファエルさん は がくせい です か。", "romaji": "Rafaeru-san wa gakusei desu ka.", "pt": "Rafael, você é estudante?" },
+        { "speaker": "Rafael", "jp": "いいえ、がくせい じゃありません。かいしゃいん です。", "romaji": "Iie, gakusei ja arimasen. Kaishain desu.", "pt": "Não, não sou estudante. Sou funcionário de empresa." },
+        { "speaker": "Mika", "jp": "そう です か！", "romaji": "Sou desu ka!", "pt": "Ah, é mesmo!" }
+      ]
+    }
+  },
+  "17": {
+    "examples": [
+      { "context": "Na loja", "jp": "これ は わたし の ほん です。", "romaji": "Kore wa watashi no hon desu.", "pt": "Este é o meu livro.", "tokens": ["これ", "は", "わたし", "の", "ほん", "です。"] },
+      { "context": "Perguntando sobre objeto", "jp": "それ は なん です か。", "romaji": "Sore wa nan desu ka.", "pt": "O que é isso aí?", "tokens": ["それ", "は", "なん", "です", "か。"] },
+      { "context": "Apontando longe", "jp": "あれ は にほん の おちゃ です。", "romaji": "Are wa Nihon no ocha desu.", "pt": "Aquilo lá é chá japonês.", "tokens": ["あれ", "は", "にほん", "の", "おちゃ", "です。"] }
+    ],
+    "dialogue": {
+      "scenario": "Achados e perdidos na sala de aula",
+      "lines": [
+        { "speaker": "Kenji", "jp": "これ は ゆきさん の かさ です か。", "romaji": "Kore wa Yuki-san no kasa desu ka.", "pt": "Este guarda-chuva é seu, Yuki?" },
+        { "speaker": "Yuki", "jp": "いいえ、それ は わたし の じゃありません。あれ が わたし の かさ です。", "romaji": "Iie, sore wa watashi no ja arimasen. Are ga watashi no kasa desu.", "pt": "Não, esse não é meu. Aquele ali é o meu guarda-chuva." },
+        { "speaker": "Kenji", "jp": "ああ、そう です か。", "romaji": "Aa, sou desu ka.", "pt": "Ah, entendi." }
+      ]
+    }
+  },
+  "18": {
+    "examples": [
+      { "context": "No shopping", "jp": "エレベーター は あそこ です。", "romaji": "Erebeetaa wa asoko desu.", "pt": "O elevador é ali.", "tokens": ["エレベーター", "は", "あそこ", "です。"] },
+      { "context": "No hotel", "jp": "レストラン は ２かい に あります。", "romaji": "Resutoran wa nikai ni arimasu.", "pt": "O restaurante fica no 2º andar.", "tokens": ["レストラン", "は", "２かい", "に", "あります。"] },
+      { "context": "Pedindo direção", "jp": "うけつけ は どこ です か。", "romaji": "Uketsuke wa doko desu ka.", "pt": "Onde fica a recepção?", "tokens": ["うけつけ", "は", "どこ", "です", "か。"] }
+    ],
+    "dialogue": {
+      "scenario": "Orientando-se em uma loja de departamentos",
+      "lines": [
+        { "speaker": "Cliente", "jp": "すみません、カフェ は どこ です か。", "romaji": "Sumimasen, kafe wa doko desu ka.", "pt": "Com licença, onde fica o café?" },
+        { "speaker": "Atendente", "jp": "カフェ は ３かい に あります。エレベーター は あそこ です。", "romaji": "Kafe wa sankai ni arimasu. Erebeetaa wa asoko desu.", "pt": "O café fica no 3º andar. O elevador é logo ali." },
+        { "speaker": "Cliente", "jp": "ありがとう ございます。", "romaji": "Arigatou gozaimasu.", "pt": "Muito obrigado." }
+      ]
+    }
+  }
+}

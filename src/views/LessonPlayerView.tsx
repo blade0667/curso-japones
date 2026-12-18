@@ -1,8 +1,22 @@
 import { useEffect, useState, useCallback } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, Layers, PenTool } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Eye,
+  EyeOff,
+  Headphones,
+  Layers,
+  PenTool,
+  Play,
+  RotateCcw,
+  Square,
+  Turtle,
+  Volume2,
+} from 'lucide-react';
 import type { LessonData, LessonSectionBlock, LessonStep, ProgressState } from '../types';
 import { AudioButtons } from '../components/AudioButtons';
-import { playSfx, speakJapanese } from '../lib/audio';
+import { playSfx, speakDialogueSequence, speakJapanese, stopAllSpeech } from '../lib/audio';
 
 interface LessonPlayerViewProps {
   lessonId: number;
@@ -144,13 +158,23 @@ export function LessonPlayerView({
   const [stepIdx, setStepIdx] = useState(0);
   const [viewMode, setViewMode] = useState<'guided' | 'reading'>('guided');
   const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [builderPicked, setBuilderPicked] = useState<Record<string, number[]>>({});
+  const [builderResult, setBuilderResult] = useState<Record<string, boolean>>({});
   const [completionSaved, setCompletionSaved] = useState(false);
+
+  // Dialogue interactive state
+  const [hideDialoguePt, setHideDialoguePt] = useState(false);
+  const [activeDialogueLine, setActiveDialogueLine] = useState(-1);
 
   useEffect(() => {
     let active = true;
+    stopAllSpeech();
+    setActiveDialogueLine(-1);
     setLesson(null);
     setError(null);
     setAnswers({});
+    setBuilderPicked({});
+    setBuilderResult({});
     setCompletionSaved(false);
     setViewMode('guided');
 
@@ -174,14 +198,26 @@ export function LessonPlayerView({
 
     return () => {
       active = false;
+      stopAllSpeech();
     };
   }, [lessonId]);
 
+  useEffect(() => {
+    stopAllSpeech();
+    setActiveDialogueLine(-1);
+  }, [stepIdx, viewMode]);
+
   const currentStep: LessonStep | undefined = lesson?.steps[stepIdx];
-  const isQuizStep = currentStep?.kind === 'pratica' && currentStep.quiz;
+  const currentQuiz = currentStep?.kind === 'pratica' ? currentStep.quiz : undefined;
+  const isQuizStep = Boolean(currentQuiz);
+  const isBuilderQuiz = currentQuiz?.mode === 'builder';
   const selectedAnswer =
-    isQuizStep && currentStep?.quiz ? answers[currentStep.quiz.id] : undefined;
-  const isAnswered = typeof selectedAnswer === 'number';
+    currentQuiz && !isBuilderQuiz ? answers[currentQuiz.id] : undefined;
+  const isAnswered = currentQuiz
+    ? isBuilderQuiz
+      ? typeof builderResult[currentQuiz.id] === 'boolean'
+      : typeof selectedAnswer === 'number'
+    : false;
   const isLastStep = lesson ? stepIdx === lesson.steps.length - 1 : false;
 
   const computeQuizScore = useCallback(() => {
@@ -191,21 +227,61 @@ export function LessonPlayerView({
     for (const s of lesson.steps) {
       if (s.kind === 'pratica' && s.quiz) {
         total++;
-        if (answers[s.quiz.id] === s.quiz.correctIndex) score++;
+        if (s.quiz.mode === 'builder') {
+          if (builderResult[s.quiz.id] === true) score++;
+        } else if (answers[s.quiz.id] === s.quiz.correctIndex) {
+          score++;
+        }
       }
     }
     return { score, total };
-  }, [lesson, answers]);
+  }, [lesson, answers, builderResult]);
 
   const handleSelectAnswer = useCallback(
     (optIndex: number) => {
-      if (!currentStep?.quiz || isAnswered) return;
-      const q = currentStep.quiz;
-      setAnswers((prev) => ({ ...prev, [q.id]: optIndex }));
-      playSfx(optIndex === q.correctIndex ? 'correct' : 'wrong', progress.prefs.soundEnabled);
+      if (!currentQuiz || isBuilderQuiz || isAnswered) return;
+      setAnswers((prev) => ({ ...prev, [currentQuiz.id]: optIndex }));
+      playSfx(
+        optIndex === currentQuiz.correctIndex ? 'correct' : 'wrong',
+        progress.prefs.soundEnabled
+      );
     },
-    [currentStep, isAnswered, progress.prefs.soundEnabled]
+    [currentQuiz, isBuilderQuiz, isAnswered, progress.prefs.soundEnabled]
   );
+
+  const handleToggleBuilderToken = (quizId: string, tokenIndex: number) => {
+    if (typeof builderResult[quizId] === 'boolean') return;
+    setBuilderPicked((prev) => {
+      const curr = prev[quizId] || [];
+      const exists = curr.includes(tokenIndex);
+      return {
+        ...prev,
+        [quizId]: exists ? curr.filter((i) => i !== tokenIndex) : [...curr, tokenIndex],
+      };
+    });
+  };
+
+  const handleCheckBuilder = () => {
+    if (!currentQuiz || !currentQuiz.builderTokens || !currentQuiz.builderShuffled) return;
+    const picked = builderPicked[currentQuiz.id] || [];
+    if (picked.length !== currentQuiz.builderTokens.length) return;
+    const built = picked.map((i) => currentQuiz.builderShuffled![i]);
+    const ok = built.join('') === currentQuiz.builderTokens.join('');
+    setBuilderResult((prev) => ({ ...prev, [currentQuiz.id]: ok }));
+    playSfx(ok ? 'correct' : 'wrong', progress.prefs.soundEnabled);
+    if (currentQuiz.promptJp) {
+      speakJapanese(currentQuiz.promptJp, 0.95);
+    }
+  };
+
+  const handlePlayFullDialogue = async (lines: string[], rate: number, pauseMs: number) => {
+    if (activeDialogueLine >= 0) {
+      stopAllSpeech();
+      setActiveDialogueLine(-1);
+      return;
+    }
+    await speakDialogueSequence(lines, rate, (idx) => setActiveDialogueLine(idx), pauseMs);
+  };
 
   const goNext = useCallback(() => {
     if (!lesson) return;
@@ -246,8 +322,7 @@ export function LessonPlayerView({
 
   const goPrev = useCallback(() => {
     if (stepIdx <= 0) return;
-    const prev = stepIdx - 1;
-    setStepIdx(prev);
+    setStepIdx(stepIdx - 1);
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   }, [stepIdx]);
 
@@ -257,9 +332,9 @@ export function LessonPlayerView({
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
-      if (isQuizStep && !isAnswered && ['1', '2', '3', '4'].includes(e.key)) {
+      if (isQuizStep && !isBuilderQuiz && !isAnswered && ['1', '2', '3', '4'].includes(e.key)) {
         const idx = Number(e.key) - 1;
-        if (currentStep?.quiz && idx < currentStep.quiz.options.length) {
+        if (currentQuiz && idx < currentQuiz.options.length) {
           e.preventDefault();
           handleSelectAnswer(idx);
         }
@@ -277,7 +352,7 @@ export function LessonPlayerView({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [viewMode, isQuizStep, isAnswered, currentStep, handleSelectAnswer, goNext, goPrev]);
+  }, [viewMode, isQuizStep, isBuilderQuiz, isAnswered, currentQuiz, handleSelectAnswer, goNext, goPrev]);
 
   if (error) {
     return (
@@ -398,14 +473,16 @@ export function LessonPlayerView({
                         key={i}
                         type="button"
                         className="preview-tile"
-                        onClick={() => speakJapanese(item.jp, 0.9)}
+                        onClick={() => speakJapanese(item.jp, 0.92)}
                         title="Clique para ouvir a pronúncia"
                       >
                         <span className="jp">{item.jp}</span>
                         {progress.prefs.showRomaji && item.romaji && (
                           <span className="romaji">{item.romaji}</span>
                         )}
-                        <span className="pt">{item.pt.length > 26 ? item.pt.slice(0, 25) + '…' : item.pt}</span>
+                        <span className="pt">
+                          {item.pt.length > 26 ? item.pt.slice(0, 25) + '…' : item.pt}
+                        </span>
                       </button>
                     ))}
                   </div>
@@ -444,6 +521,108 @@ export function LessonPlayerView({
               </>
             )}
 
+            {currentStep.kind === 'exemplos' && currentStep.examples && (
+              <>
+                <h2 className="step-heading">{currentStep.title}</h2>
+                {currentStep.lead && <p className="step-prose muted">{currentStep.lead}</p>}
+                <div className="examples-stack">
+                  {currentStep.examples.map((ex, i) => (
+                    <div key={i} className="example-row-card">
+                      <div className="example-top">
+                        <span className="example-context">{ex.context}</span>
+                        <AudioButtons text={ex.jp} />
+                      </div>
+                      <div className="example-jp">{ex.jp}</div>
+                      {progress.prefs.showRomaji && (
+                        <div className="example-romaji">{ex.romaji}</div>
+                      )}
+                      <div className="example-pt">{ex.pt}</div>
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+
+            {currentStep.kind === 'dialogo' && currentStep.dialogue && (
+              <>
+                <div className="dialogue-head">
+                  <div>
+                    <h2 className="step-heading" style={{ marginBottom: 4 }}>
+                      {currentStep.title}
+                    </h2>
+                    <p className="step-prose muted" style={{ margin: 0 }}>
+                      Cenário: {currentStep.dialogue.scenario}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="dialogue-controls">
+                  <button
+                    type="button"
+                    className="btn-primary"
+                    onClick={() =>
+                      handlePlayFullDialogue(
+                        currentStep.dialogue!.lines.map((l) => l.jp),
+                        1.0,
+                        450
+                      )
+                    }
+                  >
+                    {activeDialogueLine >= 0 ? <Square size={14} /> : <Play size={14} />}
+                    <span>
+                      {activeDialogueLine >= 0 ? 'Parar áudio' : 'Ouvir diálogo completo'}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    onClick={() =>
+                      handlePlayFullDialogue(
+                        currentStep.dialogue!.lines.map((l) => l.jp),
+                        0.75,
+                        950
+                      )
+                    }
+                    title="Reproduz devagar com pausa extra para você repetir em voz alta"
+                  >
+                    <Turtle size={15} />
+                    <span>Shadowing (0.75x)</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="btn-secondary"
+                    onClick={() => setHideDialoguePt((h) => !h)}
+                  >
+                    {hideDialoguePt ? <Eye size={15} /> : <EyeOff size={15} />}
+                    <span>{hideDialoguePt ? 'Mostrar tradução' : 'Treinar escuta'}</span>
+                  </button>
+                </div>
+
+                <div className="dialogue-list">
+                  {currentStep.dialogue.lines.map((line, idx) => (
+                    <div
+                      key={idx}
+                      className={`dialogue-line ${idx % 2 === 1 ? 'alt' : ''} ${
+                        activeDialogueLine === idx ? 'speaking' : ''
+                      }`}
+                    >
+                      <div className="dialogue-line-top">
+                        <span className="dialogue-speaker">{line.speaker}</span>
+                        <AudioButtons text={line.jp} compact />
+                      </div>
+                      <div className="dialogue-jp">{line.jp}</div>
+                      {progress.prefs.showRomaji && (
+                        <div className="dialogue-romaji">{line.romaji}</div>
+                      )}
+                      {!hideDialoguePt && <div className="dialogue-pt">{line.pt}</div>}
+                    </div>
+                  ))}
+                </div>
+              </>
+            )}
+
             {currentStep.kind === 'cultura' && (
               <div className="culture-box">
                 <h2 className="step-heading">{currentStep.title}</h2>
@@ -451,64 +630,194 @@ export function LessonPlayerView({
               </div>
             )}
 
-            {currentStep.kind === 'pratica' && currentStep.quiz && (
+            {currentStep.kind === 'pratica' && currentQuiz && (
               <>
-                <h2 className="quiz-question">{currentStep.quiz.question}</h2>
-                {currentStep.quiz.promptJp && (
+                <h2 className="quiz-question">{currentQuiz.question}</h2>
+
+                {currentQuiz.mode === 'listening' && currentQuiz.promptJp && (
+                  <div className="listening-box">
+                    <button
+                      type="button"
+                      className="btn-primary"
+                      onClick={() => speakJapanese(currentQuiz.promptJp!, 1.0)}
+                    >
+                      <Headphones size={16} />
+                      <span>Ouvir em japonês</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-secondary"
+                      onClick={() => speakJapanese(currentQuiz.promptJp!, 0.72)}
+                    >
+                      <Turtle size={15} />
+                      <span>Ouvir devagar (0.7x)</span>
+                    </button>
+                    {isAnswered && (
+                      <div style={{ width: '100%', marginTop: 8 }}>
+                        <div className="jp-serif" style={{ fontSize: '1.35rem', fontWeight: 700 }}>
+                          {currentQuiz.promptJp}
+                        </div>
+                        {progress.prefs.showRomaji && currentQuiz.promptRomaji && (
+                          <div className="vocab-romaji">{currentQuiz.promptRomaji}</div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {(!currentQuiz.mode || currentQuiz.mode === 'choice') && currentQuiz.promptJp && (
                   <div className="quiz-prompt-jp">
-                    <span>{currentStep.quiz.promptJp}</span>
-                    <AudioButtons text={currentStep.quiz.promptJp} />
+                    <span>{currentQuiz.promptJp}</span>
+                    <AudioButtons text={currentQuiz.promptJp} />
                   </div>
                 )}
-                {progress.prefs.showRomaji &&
-                  currentStep.quiz.promptJp &&
-                  currentStep.quiz.promptRomaji &&
-                  isAnswered && (
-                    <p className="step-prose muted" style={{ marginTop: -8 }}>
-                      Leitura: {currentStep.quiz.promptRomaji}
-                    </p>
-                  )}
 
-                <div className="quiz-options">
-                  {currentStep.quiz.options.map((opt, idx) => {
-                    const q = currentStep.quiz!;
-                    let cls = 'quiz-option';
-                    if (isAnswered) {
-                      if (idx === selectedAnswer) {
-                        cls += idx === q.correctIndex ? ' selected-correct' : ' selected-wrong';
-                      } else if (idx === q.correctIndex) {
-                        cls += ' reveal-correct';
-                      }
-                    }
-                    return (
-                      <button
-                        key={idx}
-                        type="button"
-                        className={cls}
-                        disabled={isAnswered}
-                        onClick={() => handleSelectAnswer(idx)}
+                {(!currentQuiz.mode || currentQuiz.mode === 'choice' || currentQuiz.mode === 'listening') && (
+                  <>
+                    <div className="quiz-options">
+                      {currentQuiz.options.map((opt, idx) => {
+                        let cls = 'quiz-option';
+                        if (isAnswered) {
+                          if (idx === selectedAnswer) {
+                            cls +=
+                              idx === currentQuiz.correctIndex
+                                ? ' selected-correct'
+                                : ' selected-wrong';
+                          } else if (idx === currentQuiz.correctIndex) {
+                            cls += ' reveal-correct';
+                          }
+                        }
+                        return (
+                          <button
+                            key={idx}
+                            type="button"
+                            className={cls}
+                            disabled={isAnswered}
+                            onClick={() => handleSelectAnswer(idx)}
+                          >
+                            <span className="quiz-key">{idx + 1}</span>
+                            <span className={HAS_JP_RE.test(opt) ? 'jp-serif' : undefined}>
+                              {opt}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {isAnswered && (
+                      <div
+                        className={`quiz-feedback ${
+                          selectedAnswer === currentQuiz.correctIndex ? 'ok' : 'err'
+                        }`}
+                        role="status"
                       >
-                        <span className="quiz-key">{idx + 1}</span>
-                        <span className={HAS_JP_RE.test(opt) ? 'jp-serif' : undefined}>
-                          {opt}
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {isAnswered && (
-                  <div
-                    className={`quiz-feedback ${
-                      selectedAnswer === currentStep.quiz.correctIndex ? 'ok' : 'err'
-                    }`}
-                    role="status"
-                  >
-                    {selectedAnswer === currentStep.quiz.correctIndex
-                      ? currentStep.quiz.feedbackCorrect
-                      : currentStep.quiz.feedbackWrong}
-                  </div>
+                        {selectedAnswer === currentQuiz.correctIndex
+                          ? currentQuiz.feedbackCorrect
+                          : currentQuiz.feedbackWrong}
+                      </div>
+                    )}
+                  </>
                 )}
+
+                {currentQuiz.mode === 'builder' &&
+                  currentQuiz.builderShuffled &&
+                  currentQuiz.builderTokens && (
+                    <div className="builder-wrap">
+                      {currentQuiz.promptPt && (
+                        <p className="builder-pt">“{currentQuiz.promptPt}”</p>
+                      )}
+
+                      <div className="builder-slot" aria-label="Frase montada">
+                        {(builderPicked[currentQuiz.id] || []).length === 0 ? (
+                          <span className="stat-label">
+                            Clique nas peças abaixo na ordem correta...
+                          </span>
+                        ) : (
+                          (builderPicked[currentQuiz.id] || []).map((tIdx) => (
+                            <button
+                              key={`picked-${tIdx}`}
+                              type="button"
+                              className="builder-token placed"
+                              disabled={isAnswered}
+                              onClick={() => handleToggleBuilderToken(currentQuiz.id, tIdx)}
+                            >
+                              {currentQuiz.builderShuffled![tIdx]}
+                            </button>
+                          ))
+                        )}
+                      </div>
+
+                      <div className="builder-bank">
+                        {currentQuiz.builderShuffled.map((tok, idx) => {
+                          const used = (builderPicked[currentQuiz.id] || []).includes(idx);
+                          return (
+                            <button
+                              key={`bank-${idx}`}
+                              type="button"
+                              className={`builder-token ${used ? 'used' : ''}`}
+                              disabled={used || isAnswered}
+                              onClick={() => handleToggleBuilderToken(currentQuiz.id, idx)}
+                            >
+                              {tok}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {!isAnswered && (
+                        <div style={{ display: 'flex', gap: 10, marginTop: 14, flexWrap: 'wrap' }}>
+                          <button
+                            type="button"
+                            className="btn-primary"
+                            disabled={
+                              (builderPicked[currentQuiz.id] || []).length !==
+                              currentQuiz.builderTokens.length
+                            }
+                            onClick={handleCheckBuilder}
+                          >
+                            Conferir ordem
+                          </button>
+                          <button
+                            type="button"
+                            className="btn-secondary"
+                            onClick={() =>
+                              setBuilderPicked((prev) => ({ ...prev, [currentQuiz.id]: [] }))
+                            }
+                          >
+                            <RotateCcw size={14} />
+                            Limpar
+                          </button>
+                        </div>
+                      )}
+
+                      {isAnswered && (
+                        <div
+                          className={`quiz-feedback ${
+                            builderResult[currentQuiz.id] ? 'ok' : 'err'
+                          }`}
+                          role="status"
+                        >
+                          <div>
+                            {builderResult[currentQuiz.id]
+                              ? currentQuiz.feedbackCorrect
+                              : currentQuiz.feedbackWrong}
+                          </div>
+                          {currentQuiz.promptJp && (
+                            <div style={{ marginTop: 8 }}>
+                              <button
+                                type="button"
+                                className="audio-btn"
+                                onClick={() => speakJapanese(currentQuiz.promptJp!, 0.95)}
+                              >
+                                <Volume2 size={14} />
+                                <span>Ouvir frase</span>
+                              </button>
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  )}
               </>
             )}
 
@@ -593,7 +902,9 @@ export function LessonPlayerView({
             >
               <span>
                 {isQuizStep && !isAnswered
-                  ? 'Escolha uma resposta'
+                  ? isBuilderQuiz
+                    ? 'Monte e confira a frase'
+                    : 'Escolha uma resposta'
                   : isLastStep
                     ? lesson.id < totalLessons
                       ? `Próxima aula (${String(lesson.id + 1).padStart(2, '0')})`

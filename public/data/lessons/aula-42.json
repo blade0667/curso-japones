@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Pedidos Educados (〜てください) & Ações em Andamento / Estado Resultante (〜ている)",
   "summary": "Na Aula 41 você aprendeu a construir a Forma Te (〜て形). Hoje veremos as duas aplicações mais frequentes dessa forma no dia a dia e em viagens: fazer pedidos educados e expressar o…",
-  "estimatedMinutes": 18,
+  "estimatedMinutes": 21,
   "vocab": [
     {
       "jp": "ゆっくり",
@@ -247,6 +247,81 @@
       ]
     },
     {
+      "id": "aula-42-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Pedido educado",
+          "jp": "もう一度 ゆっくり 言って ください。",
+          "romaji": "Mou ichido yukkuri itte kudasai.",
+          "pt": "Por favor, diga mais uma vez devagar.",
+          "tokens": [
+            "もう一度",
+            "ゆっくり",
+            "言って",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Ação em andamento",
+          "jp": "今、日本語 を 勉強 して います。",
+          "romaji": "Ima, nihongo o benkyou shite imasu.",
+          "pt": "Agora estou estudando japonês.",
+          "tokens": [
+            "今、",
+            "日本語",
+            "を",
+            "勉強",
+            "して",
+            "います。"
+          ]
+        },
+        {
+          "context": "Estado atual",
+          "jp": "東京 に 住んで います。",
+          "romaji": "Toukyou ni sunde imasu.",
+          "pt": "Moro em Tóquio.",
+          "tokens": [
+            "東京",
+            "に",
+            "住んで",
+            "います。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-42-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pedindo ajuda para preencher um formulário",
+      "dialogue": {
+        "scenario": "Pedindo ajuda para preencher um formulário",
+        "lines": [
+          {
+            "speaker": "Atendente",
+            "jp": "ここ に お名前 を 書いて ください。",
+            "romaji": "Koko ni onamae o kaite kudasai.",
+            "pt": "Por favor, escreva seu nome aqui."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、わかりました。ちょっと 待って ください。",
+            "romaji": "Hai, wakarimashita. Chotto matte kudasai.",
+            "pt": "Sim, entendido. Espere um instante, por favor."
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "どうぞ、ごゆっくり。",
+            "romaji": "Douzo, goyukkuri.",
+            "pt": "Fique à vontade, sem pressa."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-42-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta de Fotos no Japão & O Som Obrigatório do Obturador",
@@ -320,6 +395,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l42-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "めがねをかける",
         "promptRomaji": "megane o kakeru",
@@ -340,6 +416,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l42-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Saber / conhecer\"?",
         "options": [
           "知る",
@@ -358,17 +435,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l42-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "写真を撮る",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "もう一度 ゆっくり 言って ください。",
+        "promptRomaji": "Mou ichido yukkuri itte kudasai.",
         "options": [
-          "yukkuri",
-          "mou ichido",
-          "shiru",
-          "shashin o toru"
+          "Chover",
+          "Usar óculos",
+          "Devagar / com calma",
+          "Por favor, diga mais uma vez devagar."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 写真を撮る se lê \"shashin o toru\" (Tirar foto).",
-        "feedbackWrong": "Atenção à leitura: 写真を撮る se pronuncia \"shashin o toru\" (Tirar foto)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu もう一度 ゆっくり 言って ください。 (Mou ichido yukkuri itte kudasai.), que significa \"Por favor, diga mais uma vez devagar.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era もう一度 ゆっくり 言って ください。 (Mou ichido yukkuri itte kudasai.) — \"Por favor, diga mais uma vez devagar.\"."
       }
     },
     {
@@ -377,18 +456,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l42-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ゆっくり",
-        "promptRomaji": "yukkuri",
-        "options": [
-          "Saber / conhecer",
-          "Chover",
-          "Devagar / com calma",
-          "Mais uma vez / de novo"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Por favor, diga mais uma vez devagar.",
+        "promptJp": "もう一度 ゆっくり 言って ください。",
+        "promptRomaji": "Mou ichido yukkuri itte kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "もう一度",
+          "ゆっくり",
+          "言って",
+          "ください。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! ゆっくり (yukkuri) corresponde a \"Devagar / com calma\".",
-        "feedbackWrong": "Quase! ゆっくり (yukkuri) significa \"Devagar / com calma\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ゆっくり",
+          "言って",
+          "ください。",
+          "もう一度"
+        ],
+        "feedbackCorrect": "Ordem perfeita! もう一度 ゆっくり 言って ください。 (Mou ichido yukkuri itte kudasai.) — \"Por favor, diga mais uma vez devagar.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): もう一度 ゆっくり 言って ください。 (Mou ichido yukkuri itte kudasai.)."
       }
     },
     {

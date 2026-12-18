@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Aula 53 — Expressando Razão, Causa e Explicação (〜から, 〜ので e 〜んです)",
   "summary": "Em japonês, a causa ou motivo vem sempre antes do resultado ou da conclusão. Dependendo do nível de polidez e da sua intenção comunicativa, você escolherá entre 〜から, 〜ので ou 〜んです.",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "〜から",
@@ -252,6 +252,87 @@
       ]
     },
     {
+      "id": "aula-53-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Explicação polida",
+          "jp": "雨 が 降って いる ので、タクシー で 行きます。",
+          "romaji": "Ame ga futte iru node, takushii de ikimasu.",
+          "pt": "Como está chovendo, vou de táxi.",
+          "tokens": [
+            "雨",
+            "が",
+            "降って",
+            "いる",
+            "ので、",
+            "タクシー",
+            "で",
+            "行きます。"
+          ]
+        },
+        {
+          "context": "Nuance 〜んです",
+          "jp": "ちょっと 頭 が 痛い んです。",
+          "romaji": "Chotto atama ga itai n desu.",
+          "pt": "É que estou com um pouco de dor de cabeça.",
+          "tokens": [
+            "ちょっと",
+            "頭",
+            "が",
+            "痛い",
+            "んです。"
+          ]
+        },
+        {
+          "context": "Motivo pessoal",
+          "jp": "安い から、この 店 が 好き です。",
+          "romaji": "Yasui kara, kono mise ga suki desu.",
+          "pt": "Gosto desta loja porque é barata.",
+          "tokens": [
+            "安い",
+            "から、",
+            "この",
+            "店",
+            "が",
+            "好き",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-53-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pedindo licença para sair mais cedo",
+      "dialogue": {
+        "scenario": "Pedindo licença para sair mais cedo",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、ちょっと 体調 が 悪い ので、早く 帰っても いい です か。",
+            "romaji": "Sumimasen, chotto taichou ga warui node, hayaku kaette mo ii desu ka.",
+            "pt": "Com licença, como não estou me sentindo bem, posso voltar mais cedo?"
+          },
+          {
+            "speaker": "Gerente",
+            "jp": "大丈夫 です か。どうぞ ゆっくり 休んで ください。",
+            "romaji": "Daijoubu desu ka. Douzo yukkuri yasunde kudasai.",
+            "pt": "Você está bem? Por favor, descanse bastante."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう ございます。お先に 失礼 します。",
+            "romaji": "Arigatou gozaimasu. Osaki ni shitsurei shimasu.",
+            "pt": "Muito obrigado. Com licença."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-53-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural & Hábitos Locais: Suavidade ao Justificar (〜ので e 〜んです)",
@@ -275,6 +356,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l53-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜から",
         "promptRomaji": "-kara",
@@ -295,6 +377,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l53-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"[n-dess] — É que... (explicativo).\"?",
         "options": [
           "お腹が痛い",
@@ -313,17 +396,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l53-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "ここは 静かなので、勉強しやすいです。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "雨 が 降って いる ので、タクシー で 行きます。",
+        "promptRomaji": "Ame ga futte iru node, takushii de ikimasu.",
         "options": [
-          "Koko wa shizuka na node, benkyou shiyasui desu.",
-          "おなかがいたい / onaka ga itai",
-          "-n desu",
-          "-kara"
+          "Como está chovendo, vou de táxi.",
+          "[o-na-ka ga i-tai] — Estar com dor de barriga.",
+          "É que no ano que vem vou viajar para Tóquio.",
+          "[no-de] — Como / Já que (suave e polido)."
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! ここは 静かなので、勉強しやすいです。 se lê \"Koko wa shizuka na node, benkyou shiyasui desu.\" (Como aqui é silencioso, é fácil de estudar.).",
-        "feedbackWrong": "Atenção à leitura: ここは 静かなので、勉強しやすいです。 se pronuncia \"Koko wa shizuka na node, benkyou shiyasui desu.\" (Como aqui é silencioso, é fácil de estudar.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 雨 が 降って いる ので、タクシー で 行きます。 (Ame ga futte iru node, takushii de ikimasu.), que significa \"Como está chovendo, vou de táxi.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 雨 が 降って いる ので、タクシー で 行きます。 (Ame ga futte iru node, takushii de ikimasu.) — \"Como está chovendo, vou de táxi.\"."
       }
     },
     {
@@ -332,18 +417,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l53-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "どうして 日本語を 勉強しているんですか。",
-        "promptRomaji": "Doushite nihongo o benkyou shite iru n desu ka?",
-        "options": [
-          "[ko-shô-u] — Defeito / Avaria (máquina, elevador, Wi-Fi).",
-          "Por que você está estudando japonês?",
-          "Como aqui é silencioso, é fácil de estudar.",
-          "[dô-u-shi-te] — Por quê?"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Como está chovendo, vou de táxi.",
+        "promptJp": "雨 が 降って いる ので、タクシー で 行きます。",
+        "promptRomaji": "Ame ga futte iru node, takushii de ikimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "雨",
+          "が",
+          "降って",
+          "いる",
+          "ので、",
+          "タクシー",
+          "で",
+          "行きます。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) corresponde a \"Por que você está estudando japonês?\".",
-        "feedbackWrong": "Quase! どうして 日本語を 勉強しているんですか。 (Doushite nihongo o benkyou shite iru n desu ka?) significa \"Por que você está estudando japonês?\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "降って",
+          "いる",
+          "で",
+          "行きます。",
+          "雨",
+          "が",
+          "ので、",
+          "タクシー"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 雨 が 降って いる ので、タクシー で 行きます。 (Ame ga futte iru node, takushii de ikimasu.) — \"Como está chovendo, vou de táxi.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 雨 が 降って いる ので、タクシー で 行きます。 (Ame ga futte iru node, takushii de ikimasu.)."
       }
     },
     {

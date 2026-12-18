@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Katakana — Linhas Ta, Na e Ha (タ, チ, ツ, テ, ト / ナ, ニ, ヌ, ネ, ノ / ハ, ヒ, フ, ヘ, ホ), Modificadores & O Duelo Visual: シ (Shi) vs ツ (Tsu)",
   "summary": "Domine os conceitos essenciais da Aula 11 (Sistemas de Escrita e Fonética).",
-  "estimatedMinutes": 21,
+  "estimatedMinutes": 22,
   "vocab": [
     {
       "jp": "タ",
@@ -463,6 +463,81 @@
       ]
     },
     {
+      "id": "aula-11-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No shopping",
+          "jp": "トイレ は どこ です か。",
+          "romaji": "Toire wa doko desu ka.",
+          "pt": "Onde fica o banheiro?",
+          "tokens": [
+            "トイレ",
+            "は",
+            "どこ",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "No aeroporto",
+          "jp": "パスポート を みせて ください。",
+          "romaji": "Pasupooto o misete kudasai.",
+          "pt": "Mostre o passaporte, por favor.",
+          "tokens": [
+            "パスポート",
+            "を",
+            "みせて",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Transporte",
+          "jp": "タクシー で ホテル へ いきます。",
+          "romaji": "Takushii de hoteru e ikimasu.",
+          "pt": "Vou ao hotel de táxi.",
+          "tokens": [
+            "タクシー",
+            "で",
+            "ホテル",
+            "へ",
+            "いきます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-11-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Chegando ao hotel de táxi",
+      "dialogue": {
+        "scenario": "Chegando ao hotel de táxi",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、この ホテル まで おねがい します。",
+            "romaji": "Sumimasen, kono hoteru made onegai shimasu.",
+            "pt": "Com licença, até este hotel, por favor."
+          },
+          {
+            "speaker": "Motorista",
+            "jp": "はい、わかりました。",
+            "romaji": "Hai, wakarimashita.",
+            "pt": "Sim, entendido."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "トイレ は ロビー に あります か。",
+            "romaji": "Toire wa robii ni arimasu ka.",
+            "pt": "O banheiro fica no saguão?"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-11-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Comer Enquanto Caminha (Aruki-gui - 歩き食い) & O Mistério das Lixeiras Públicas",
@@ -490,6 +565,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l11-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ネ",
         "promptRomaji": "ne",
@@ -510,6 +586,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l11-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Táxi\"?",
         "options": [
           "ハ",
@@ -528,17 +605,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l11-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "テ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "トイレ は どこ です か。",
+        "promptRomaji": "Toire wa doko desu ka.",
         "options": [
-          "to",
-          "nooto",
-          "te",
-          "tsu"
+          "Onde fica o banheiro?",
+          "ヅ (zu)",
+          "4 traços: traço curto no topo, linha vertical esquerda, traço horizontal que qu…",
+          "ボ (bo)"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! テ se lê \"te\" (デ (de)).",
-        "feedbackWrong": "Atenção à leitura: テ se pronuncia \"te\" (デ (de))."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu トイレ は どこ です か。 (Toire wa doko desu ka.), que significa \"Onde fica o banheiro?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era トイレ は どこ です か。 (Toire wa doko desu ka.) — \"Onde fica o banheiro?\"."
       }
     },
     {
@@ -547,18 +626,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l11-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ノート",
-        "promptRomaji": "nooto",
-        "options": [
-          "Banheiro / Sanitário (do inglês toilet)",
-          "Passaporte",
-          "バ (ba)",
-          "Caderno / Bloco de anotações"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Onde fica o banheiro?",
+        "promptJp": "トイレ は どこ です か。",
+        "promptRomaji": "Toire wa doko desu ka.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "トイレ",
+          "は",
+          "どこ",
+          "です",
+          "か。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! ノート (nooto) corresponde a \"Caderno / Bloco de anotações\".",
-        "feedbackWrong": "Quase! ノート (nooto) significa \"Caderno / Bloco de anotações\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "は",
+          "です",
+          "トイレ",
+          "か。",
+          "どこ"
+        ],
+        "feedbackCorrect": "Ordem perfeita! トイレ は どこ です か。 (Toire wa doko desu ka.) — \"Onde fica o banheiro?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): トイレ は どこ です か。 (Toire wa doko desu ka.)."
       }
     },
     {

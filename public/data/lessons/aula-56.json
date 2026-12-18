@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Ações Simultâneas (〜ながら) e Aparência ou Suposição (〜そうです e 〜でしょう)",
   "summary": "Neste passo do N4 você aprende a ligar duas ações que acontecem ao mesmo tempo e a expressar impressões visuais, boatos ou suposições com naturalidade.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜ながら",
@@ -244,6 +244,82 @@
       ]
     },
     {
+      "id": "aula-56-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Simultaneidade",
+          "jp": "音楽 を 聞きながら 勉強 します。",
+          "romaji": "Ongaku o kikinagara benkyou shimasu.",
+          "pt": "Estudo enquanto ouço música.",
+          "tokens": [
+            "音楽",
+            "を",
+            "聞きながら",
+            "勉強",
+            "します。"
+          ]
+        },
+        {
+          "context": "Aparência",
+          "jp": "この ケーキ は おいしそう です。",
+          "romaji": "Kono keeki wa oishisou desu.",
+          "pt": "Este bolo parece delicioso.",
+          "tokens": [
+            "この",
+            "ケーキ",
+            "は",
+            "おいしそう",
+            "です。"
+          ]
+        },
+        {
+          "context": "Previsão",
+          "jp": "雨 が 降りそう です ね。",
+          "romaji": "Ame ga furisou desu ne.",
+          "pt": "Parece que vai chover, né?",
+          "tokens": [
+            "雨",
+            "が",
+            "降りそう",
+            "です",
+            "ね。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-56-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Olhando a vitrine de uma confeitaria",
+      "dialogue": {
+        "scenario": "Olhando a vitrine de uma confeitaria",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "見て！あの ケーキ、とても おいしそう です ね。",
+            "romaji": "Mite! Ano keeki, totemo oishisou desu ne.",
+            "pt": "Olha! Aquele bolo parece muito delicioso, né?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "本当 です ね。コーヒー を 飲みながら 食べましょう。",
+            "romaji": "Hontou desu ne. Koohii o nominagara tabemashou.",
+            "pt": "Verdade! Vamos comer enquanto tomamos café."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "賛成 です！",
+            "romaji": "Sansei desu!",
+            "pt": "Apoiado!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-56-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Prudência do Japonês em Suposições",
@@ -260,6 +336,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l56-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "歩きながらスマホを見ます",
         "promptRomaji": "arukinagara sumaho o mimasu",
@@ -280,6 +357,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l56-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"apressar-se\"?",
         "options": [
           "急ぐ",
@@ -298,17 +376,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l56-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "明日は晴れるそうです",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "音楽 を 聞きながら 勉強 します。",
+        "promptRomaji": "Ongaku o kikinagara benkyou shimasu.",
         "options": [
-          "kyou wa samui deshou",
-          "ashita wa hareru sou desu",
-          "ame ga furisou desu",
-          "ongaku o kikinagara benkyou shimasu"
+          "olho o celular enquanto caminho",
+          "Estudo enquanto ouço música.",
+          "Enquanto faz algo (mesmo sujeito)",
+          "hoje provavelmente vai estar frio"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 明日は晴れるそうです se lê \"ashita wa hareru sou desu\" (ouvi dizer que amanhã fará sol).",
-        "feedbackWrong": "Atenção à leitura: 明日は晴れるそうです se pronuncia \"ashita wa hareru sou desu\" (ouvi dizer que amanhã fará sol)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 音楽 を 聞きながら 勉強 します。 (Ongaku o kikinagara benkyou shimasu.), que significa \"Estudo enquanto ouço música.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 音楽 を 聞きながら 勉強 します。 (Ongaku o kikinagara benkyou shimasu.) — \"Estudo enquanto ouço música.\"."
       }
     },
     {
@@ -317,18 +397,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l56-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "今日は寒いでしょう",
-        "promptRomaji": "kyou wa samui deshou",
-        "options": [
-          "este bolo parece delicioso",
-          "olho o celular enquanto caminho",
-          "hoje provavelmente vai estar frio",
-          "Enquanto faz algo (mesmo sujeito)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Estudo enquanto ouço música.",
+        "promptJp": "音楽 を 聞きながら 勉強 します。",
+        "promptRomaji": "Ongaku o kikinagara benkyou shimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "音楽",
+          "を",
+          "聞きながら",
+          "勉強",
+          "します。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 今日は寒いでしょう (kyou wa samui deshou) corresponde a \"hoje provavelmente vai estar frio\".",
-        "feedbackWrong": "Quase! 今日は寒いでしょう (kyou wa samui deshou) significa \"hoje provavelmente vai estar frio\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "音楽",
+          "勉強",
+          "聞きながら",
+          "を",
+          "します。"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 音楽 を 聞きながら 勉強 します。 (Ongaku o kikinagara benkyou shimasu.) — \"Estudo enquanto ouço música.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 音楽 を 聞きながら 勉強 します。 (Ongaku o kikinagara benkyou shimasu.)."
       }
     },
     {

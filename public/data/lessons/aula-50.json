@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Aula 50 — Dar e Receber Objetos e Favores (あげる, くれる, もらう e 〜てあげる / 〜てくれる / 〜てもらう)",
   "summary": "Em português, usamos apenas dois verbos principais: dar e receber. Em japonês, o verbo escolhido muda conforme quem está dando e em direção a quem o objeto ou favor vai, sempre te…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "あげる",
@@ -343,6 +343,84 @@
       ]
     },
     {
+      "id": "aula-50-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Receber ajuda",
+          "jp": "友達 に 日本語 を 教えて もらいました。",
+          "romaji": "Tomodachi ni nihongo o oshiete moraimashita.",
+          "pt": "Um amigo me ensinou japonês (recebi o favor).",
+          "tokens": [
+            "友達",
+            "に",
+            "日本語",
+            "を",
+            "教えて",
+            "もらいました。"
+          ]
+        },
+        {
+          "context": "Alguém me fez favor",
+          "jp": "母 が お弁当 を 作って くれました。",
+          "romaji": "Haha ga obentou o tsukutte kuremashita.",
+          "pt": "Minha mãe preparou o bentou para mim.",
+          "tokens": [
+            "母",
+            "が",
+            "お弁当",
+            "を",
+            "作って",
+            "くれました。"
+          ]
+        },
+        {
+          "context": "Presentear",
+          "jp": "友達 に お土産 を あげました。",
+          "romaji": "Tomodachi ni omiyage o agemashita.",
+          "pt": "Dei uma lembrança para um amigo.",
+          "tokens": [
+            "友達",
+            "に",
+            "お土産",
+            "を",
+            "あげました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-50-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Agradecendo uma gentileza",
+      "dialogue": {
+        "scenario": "Agradecendo uma gentileza",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "すてき な カバン です ね！",
+            "romaji": "Suteki na kaban desu ne!",
+            "pt": "Que bolsa bonita!"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう ございます。誕生日 に 妹 が くれました。",
+            "romaji": "Arigatou gozaimasu. Tanjoubi ni imouto ga kuremashita.",
+            "pt": "Obrigado. Minha irmã mais nova me deu de aniversário."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "やさしい 妹さん です ね。",
+            "romaji": "Yasashii imoutosan desu ne.",
+            "pt": "Que irmã gentil!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-50-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural & Hábitos Locais: A Arte de Presentear no Japão (Omiyage e Oseibo)",
@@ -368,6 +446,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l50-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "誕生日に 姉（あね）から 時計（とけい）を もらいました。",
         "promptRomaji": "Tanjoubi ni ane kara tokei o moraimashita.",
@@ -388,6 +467,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l50-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Meu amigo japonês me ensinou kanji (gentilmente).\"?",
         "options": [
           "日本人の 友達が 漢字（かんじ）を 教えて くれました。",
@@ -406,17 +486,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l50-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "直す",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "友達 に 日本語 を 教えて もらいました。",
+        "promptRomaji": "Tomodachi ni nihongo o oshiete moraimashita.",
         "options": [
-          "Nihonjin no tomodachi ga kanji o oshiete kuremashita.",
-          "もつ / motsu",
-          "kuremasu / くれます — Grupo 2 Ichidan",
-          "なおす / naosu"
+          "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)",
+          "Consertar / Corrigir (Forma Te: 直して / naoshite)",
+          "Receber um favor / Pedir que alguém faça algo",
+          "Um amigo me ensinou japonês (recebi o favor)."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 直す se lê \"なおす / naosu\" (Consertar / Corrigir (Forma Te: 直して / naoshite)).",
-        "feedbackWrong": "Atenção à leitura: 直す se pronuncia \"なおす / naosu\" (Consertar / Corrigir (Forma Te: 直して / naoshite))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 友達 に 日本語 を 教えて もらいました。 (Tomodachi ni nihongo o oshiete moraimashita.), que significa \"Um amigo me ensinou japonês (recebi o favor).\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 友達 に 日本語 を 教えて もらいました。 (Tomodachi ni nihongo o oshiete moraimashita.) — \"Um amigo me ensinou japonês (recebi o favor).\"."
       }
     },
     {
@@ -425,18 +507,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l50-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "送る",
-        "promptRomaji": "おくる / okuru",
-        "options": [
-          "Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)",
-          "Lembrancinha de viagem (geralmente comestível)",
-          "Segurar / Carregar (Forma Te: 持って / motte)",
-          "Alguém faz algo por mim"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Um amigo me ensinou japonês (recebi o favor).",
+        "promptJp": "友達 に 日本語 を 教えて もらいました。",
+        "promptRomaji": "Tomodachi ni nihongo o oshiete moraimashita.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 送る (おくる / okuru) corresponde a \"Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)\".",
-        "feedbackWrong": "Quase! 送る (おくる / okuru) significa \"Enviar / Acompanhar alguém até um lugar (Forma Te: 送って / okutte)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "友達",
+          "に",
+          "日本語",
+          "を",
+          "教えて",
+          "もらいました。"
+        ],
+        "builderShuffled": [
+          "を",
+          "教えて",
+          "に",
+          "日本語",
+          "もらいました。",
+          "友達"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 友達 に 日本語 を 教えて もらいました。 (Tomodachi ni nihongo o oshiete moraimashita.) — \"Um amigo me ensinou japonês (recebi o favor).\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 友達 に 日本語 を 教えて もらいました。 (Tomodachi ni nihongo o oshiete moraimashita.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N1",
   "title": "Leitura de Notícias, Registro Formal (〜である) e Discurso Indireto",
   "summary": "Jornais, ensaios acadêmicos e documentos oficiais japoneses usam o registro escrito de-aru (である調) e estruturas condensadas de discurso indireto.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜である",
@@ -214,6 +214,87 @@
       ]
     },
     {
+      "id": "aula-79-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Noticiário",
+          "jp": "政府 は 新しい 政策 を 発表 した。",
+          "romaji": "Seifu wa atarashii seisaku o happyou shita.",
+          "pt": "O governo anunciou uma nova política.",
+          "tokens": [
+            "政府",
+            "は",
+            "新しい",
+            "政策",
+            "を",
+            "発表",
+            "した。"
+          ]
+        },
+        {
+          "context": "Análise",
+          "jp": "影響 が 大きい と 考えられる。",
+          "romaji": "Eikyou ga ookii to kangaerareru.",
+          "pt": "Considera-se que o impacto é grande.",
+          "tokens": [
+            "影響",
+            "が",
+            "大きい",
+            "と",
+            "考えられる。"
+          ]
+        },
+        {
+          "context": "Pesquisa",
+          "jp": "調査 に よると、利用者 は 増加 して いる。",
+          "romaji": "Chousa ni yoru to, riyousha wa zouka shite iru.",
+          "pt": "Segundo a pesquisa, o número de usuários está aumentando.",
+          "tokens": [
+            "調査",
+            "に",
+            "よると、",
+            "利用者",
+            "は",
+            "増加",
+            "して",
+            "いる。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-79-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comentando uma reportagem da NHK",
+      "dialogue": {
+        "scenario": "Comentando uma reportagem da NHK",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "今朝 の ニュース 見た？旅行者 が 過去 最高 に なった らしい よ。",
+            "romaji": "Kesa no nyuusu mita? Ryokousha ga kako saikou ni natta rashii yo.",
+            "pt": "Viu o noticiário hoje cedo? Parece que o número de turistas bateu recorde."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "うん、調査 に よると 地方 へ 行く 人 も 増加 して いる そうだ ね。",
+            "romaji": "Un, chousa ni yoru to chihou e iku hito mo zouka shite iru sou da ne.",
+            "pt": "Sim, segundo a pesquisa, quem visita o interior também está aumentando."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "いろんな 町 の 魅力 が 知られる の は いい こと だ ね。",
+            "romaji": "Ironna machi no miryoku ga shirareru no wa ii koto da ne.",
+            "pt": "É muito bom que o charme de várias cidades seja conhecido."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-79-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Economia das Manchetes Japonesas",
@@ -230,6 +311,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l79-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜と述べた / 〜と報じた",
         "promptRomaji": "-to nobeta / -to houjita",
@@ -250,6 +332,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l79-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"o governo anunciou uma nova política\"?",
         "options": [
           "〜と述べた / 〜と報じた",
@@ -268,17 +351,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l79-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜と考えられる",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "政府 は 新しい 政策 を 発表 した。",
+        "promptRomaji": "Seifu wa atarashii seisaku o happyou shita.",
         "options": [
-          "-to kangaerareru",
-          "genshou suru",
-          "eikyou ga ookii to kangaerareru",
-          "-tame / -ni yori"
+          "Hipótese / análise acadêmica",
+          "Artigos, livros técnicos e teses",
+          "O governo anunciou uma nova política.",
+          "Contraste equilibrado"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜と考えられる se lê \"-to kangaerareru\" (Hipótese / análise acadêmica).",
-        "feedbackWrong": "Atenção à leitura: 〜と考えられる se pronuncia \"-to kangaerareru\" (Hipótese / análise acadêmica)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 政府 は 新しい 政策 を 発表 した。 (Seifu wa atarashii seisaku o happyou shita.), que significa \"O governo anunciou uma nova política.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 政府 は 新しい 政策 を 発表 した。 (Seifu wa atarashii seisaku o happyou shita.) — \"O governo anunciou uma nova política.\"."
       }
     },
     {
@@ -287,18 +372,33 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l79-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "増加する",
-        "promptRomaji": "zouka suru",
-        "options": [
-          "Artigos, livros técnicos e teses",
-          "o governo anunciou uma nova política",
-          "Hipótese / análise acadêmica",
-          "aumentar / crescer"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "O governo anunciou uma nova política.",
+        "promptJp": "政府 は 新しい 政策 を 発表 した。",
+        "promptRomaji": "Seifu wa atarashii seisaku o happyou shita.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "政府",
+          "は",
+          "新しい",
+          "政策",
+          "を",
+          "発表",
+          "した。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 増加する (zouka suru) corresponde a \"aumentar / crescer\".",
-        "feedbackWrong": "Quase! 増加する (zouka suru) significa \"aumentar / crescer\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "新しい",
+          "政策",
+          "は",
+          "発表",
+          "政府",
+          "した。",
+          "を"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 政府 は 新しい 政策 を 発表 した。 (Seifu wa atarashii seisaku o happyou shita.) — \"O governo anunciou uma nova política.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 政府 は 新しい 政策 を 発表 した。 (Seifu wa atarashii seisaku o happyou shita.)."
       }
     },
     {

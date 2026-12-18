@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Onomatopeias Japonesas (Giongo e Gitaigo) no Cotidiano",
   "summary": "O japonês possui milhares de expressões onomatopaicas que descrevem não apenas sons reais (giongo), mas também texturas, sentimentos e maneiras de agir (gitaigo). Elas dão vida e…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "ワクワク",
@@ -238,6 +238,81 @@
       ]
     },
     {
+      "id": "aula-71-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Empolgação",
+          "jp": "明日 の 旅行 が ワクワク します。",
+          "romaji": "Ashita no ryokou ga wakuwaku shimasu.",
+          "pt": "Estou muito animado com a viagem de amanhã.",
+          "tokens": [
+            "明日",
+            "の",
+            "旅行",
+            "が",
+            "ワクワク",
+            "します。"
+          ]
+        },
+        {
+          "context": "No limite",
+          "jp": "終電 に ぎりぎり 間に合いました。",
+          "romaji": "Shuuden ni girigiri ma ni aimashita.",
+          "pt": "Cheguei por um triz para o último trem.",
+          "tokens": [
+            "終電",
+            "に",
+            "ぎりぎり",
+            "間に合いました。"
+          ]
+        },
+        {
+          "context": "Fome",
+          "jp": "お腹 が ぺこぺこ です。",
+          "romaji": "Onaka ga pekopeko desu.",
+          "pt": "Estou morrendo de fome.",
+          "tokens": [
+            "お腹",
+            "が",
+            "ぺこぺこ",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-71-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Chegando na hora certa para o embarque",
+      "dialogue": {
+        "scenario": "Chegando na hora certa para o embarque",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "ふう、新幹線 に ぎりぎり 間に合った！",
+            "romaji": "Fuu, shinkansen ni girigiri ma ni atta!",
+            "pt": "Ufa, cheguei por um triz para o Shinkansen!"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "ドキドキ した よ！お腹 ぺこぺこ じゃない？",
+            "romaji": "Dokidoki shita yo! Onaka pekopeko janai?",
+            "pt": "Que susto! Você não está morrendo de fome?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "うん、駅弁 を 食べよう！旅行 が ワクワク する ね。",
+            "romaji": "Un, ekiben o tabeyou! Ryokou ga wakuwaku suru ne.",
+            "pt": "Sim, vamos comer um ekiben! Estou empolgado com a viagem."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-71-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Textura Importa na Culinária Japonesa",
@@ -254,6 +329,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l71-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "もちもち",
         "promptRomaji": "mochimochi",
@@ -274,6 +350,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l71-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"estou morrendo de fome\"?",
         "options": [
           "終電にぎりぎり間に合いました",
@@ -292,17 +369,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l71-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "ワクワク",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "明日 の 旅行 が ワクワク します。",
+        "promptRomaji": "Ashita no ryokou ga wakuwaku shimasu.",
         "options": [
-          "pekopeko",
-          "dokidoki",
-          "wakuwaku",
-          "pikapika"
+          "Estou muito animado com a viagem de amanhã.",
+          "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)",
+          "Gitaigo — por um triz, no limite do tempo",
+          "Gitaigo — brilhando, limpo, novinho"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! ワクワク se lê \"wakuwaku\" (Gitaigo — empolgação, ansiedade boa).",
-        "feedbackWrong": "Atenção à leitura: ワクワク se pronuncia \"wakuwaku\" (Gitaigo — empolgação, ansiedade boa)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 明日 の 旅行 が ワクワク します。 (Ashita no ryokou ga wakuwaku shimasu.), que significa \"Estou muito animado com a viagem de amanhã.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 明日 の 旅行 が ワクワク します。 (Ashita no ryokou ga wakuwaku shimasu.) — \"Estou muito animado com a viagem de amanhã.\"."
       }
     },
     {
@@ -311,18 +390,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l71-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "日本語がペラペラになりたいです",
-        "promptRomaji": "nihongo ga perapera ni naritai desu",
-        "options": [
-          "Gitaigo — morrendo de fome (estômago vazio)",
-          "estou nervoso antes da entrevista",
-          "Giongo/Gitaigo — coração acelerado (nervosismo ou paixão)",
-          "quero falar japonês fluentemente"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Estou muito animado com a viagem de amanhã.",
+        "promptJp": "明日 の 旅行 が ワクワク します。",
+        "promptRomaji": "Ashita no ryokou ga wakuwaku shimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "明日",
+          "の",
+          "旅行",
+          "が",
+          "ワクワク",
+          "します。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) corresponde a \"quero falar japonês fluentemente\".",
-        "feedbackWrong": "Quase! 日本語がペラペラになりたいです (nihongo ga perapera ni naritai desu) significa \"quero falar japonês fluentemente\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "明日",
+          "ワクワク",
+          "旅行",
+          "します。",
+          "が",
+          "の"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 明日 の 旅行 が ワクワク します。 (Ashita no ryokou ga wakuwaku shimasu.) — \"Estou muito animado com a viagem de amanhã.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 明日 の 旅行 が ワクワク します。 (Ashita no ryokou ga wakuwaku shimasu.)."
       }
     },
     {

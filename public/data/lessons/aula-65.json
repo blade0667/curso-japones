@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Linguagem Casual (Tameguchi) e Contrações da Fala Real (〜てる, 〜ちゃう, 〜なきゃ)",
   "summary": "Bem-vindo ao Nível N3. Na fala real entre amigos, em animes, séries e podcasts japoneses, os falantes comprimem formas gramaticais do N4. Entender essas contrações destrava a comp…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜ている",
@@ -182,6 +182,77 @@
       ]
     },
     {
+      "id": "aula-65-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Entre amigos",
+          "jp": "今、映画 観てる よ。",
+          "romaji": "Ima, eiga miteru yo.",
+          "pt": "Estou vendo um filme agora.",
+          "tokens": [
+            "今、",
+            "映画",
+            "観てる",
+            "よ。"
+          ]
+        },
+        {
+          "context": "Com pressa",
+          "jp": "もう すぐ 行かなきゃ！",
+          "romaji": "Mou sugu ikanakya!",
+          "pt": "Tenho que ir logo!",
+          "tokens": [
+            "もう",
+            "すぐ",
+            "行かなきゃ！"
+          ]
+        },
+        {
+          "context": "Acidente leve",
+          "jp": "ケーキ 全部 食べちゃった。",
+          "romaji": "Keeki zenbu tabechatta.",
+          "pt": "Acabei comendo o bolo inteiro.",
+          "tokens": [
+            "ケーキ",
+            "全部",
+            "食べちゃった。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-65-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversa casual (Tameguchi) entre amigos",
+      "dialogue": {
+        "scenario": "Conversa casual (Tameguchi) entre amigos",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "今、何 してる の？",
+            "romaji": "Ima, nani shiteru no?",
+            "pt": "O que você tá fazendo agora?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "明日 の 資料、読んどく つもり なんだ。",
+            "romaji": "Ashita no shiryou, yondoku tsumori nanda.",
+            "pt": "Tô querendo deixar o material de amanhã lido."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "えらい ね！終わったら ラーメン 行こう よ。",
+            "romaji": "Erai ne! Owattara raamen ikou yo.",
+            "pt": "Mandou bem! Quando terminar vamos comer lámen."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-65-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Quando Usar Tameguchi Sem Ser Rude",
@@ -198,6 +269,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l65-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "明日までに読んどくね。",
         "promptRomaji": "Ashita made ni yondoku ne.",
@@ -218,6 +290,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l65-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"deixar pronto antes\"?",
         "options": [
           "明日までに読んどくね。",
@@ -236,17 +309,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l65-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜なければいけない",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "今、映画 観てる よ。",
+        "promptRomaji": "Ima, eiga miteru yo.",
         "options": [
-          "-nakya",
-          "-toku",
-          "Keeki zenbu tabechatta!",
-          "-teru"
+          "Estou vendo um filme agora.",
+          "ter que fazer",
+          "acabar fazendo (após で)",
+          "Já tenho que ir."
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜なければいけない se lê \"-nakya\" (ter que fazer).",
-        "feedbackWrong": "Atenção à leitura: 〜なければいけない se pronuncia \"-nakya\" (ter que fazer)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 今、映画 観てる よ。 (Ima, eiga miteru yo.), que significa \"Estou vendo um filme agora.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 今、映画 観てる よ。 (Ima, eiga miteru yo.) — \"Estou vendo um filme agora.\"."
       }
     },
     {
@@ -255,18 +330,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l65-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "〜てはだめ",
-        "promptRomaji": "-cha dame",
-        "options": [
-          "é verdade / sério mesmo?",
-          "não pode fazer",
-          "estar fazendo / estado atual",
-          "acabar fazendo (após で)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Estou vendo um filme agora.",
+        "promptJp": "今、映画 観てる よ。",
+        "promptRomaji": "Ima, eiga miteru yo.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "今、",
+          "映画",
+          "観てる",
+          "よ。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! 〜てはだめ (-cha dame) corresponde a \"não pode fazer\".",
-        "feedbackWrong": "Quase! 〜てはだめ (-cha dame) significa \"não pode fazer\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "観てる",
+          "よ。",
+          "今、",
+          "映画"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 今、映画 観てる よ。 (Ima, eiga miteru yo.) — \"Estou vendo um filme agora.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 今、映画 観てる よ。 (Ima, eiga miteru yo.)."
       }
     },
     {

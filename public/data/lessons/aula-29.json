@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Passado e Negação dos Adjetivos-I e Adjetivos-Na (〜くない, 〜かった / 〜じゃない, 〜でした)",
   "summary": "Na aula anterior aprendemos a usar os adjetivos no presente afirmativo. Hoje você aprenderá a negar e falar no passado, permitindo relatar impressões de viagens, refeições, hosped…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "たかい です",
@@ -321,6 +321,84 @@
       ]
     },
     {
+      "id": "aula-29-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Negativo Adjetivo-I",
+          "jp": "きょう は あまり さむくない です。",
+          "romaji": "Kyou wa amari samukunai desu.",
+          "pt": "Hoje não está muito frio.",
+          "tokens": [
+            "きょう",
+            "は",
+            "あまり",
+            "さむくない",
+            "です。"
+          ]
+        },
+        {
+          "context": "Passado Adjetivo-I",
+          "jp": "きのう の えいが は おもしろかった です。",
+          "romaji": "Kinou no eiga wa omoshirokatta desu.",
+          "pt": "O filme de ontem foi interessante.",
+          "tokens": [
+            "きのう",
+            "の",
+            "えいが",
+            "は",
+            "おもしろかった",
+            "です。"
+          ]
+        },
+        {
+          "context": "Passado Adjetivo-Na",
+          "jp": "ホテル の へや は きれい でした。",
+          "romaji": "Hoteru no heya wa kirei deshita.",
+          "pt": "O quarto do hotel era limpo/bonito.",
+          "tokens": [
+            "ホテル",
+            "の",
+            "へや",
+            "は",
+            "きれい",
+            "でした。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-29-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Contando como foi a viagem do fim de semana",
+      "dialogue": {
+        "scenario": "Contando como foi a viagem do fim de semana",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "りょこう は どう でした か。",
+            "romaji": "Ryokou wa dou deshita ka.",
+            "pt": "Como foi a viagem?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "とても たのしかった です！でも、てんき は よくなかった です。",
+            "romaji": "Totemo tanoshikatta desu! Demo, tenki wa yokunakatta desu.",
+            "pt": "Foi muito divertida! Mas o tempo não esteve bom."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "そう です か。つぎ は はれる と いい です ね。",
+            "romaji": "Sou desu ka. Tsugi wa hareru to ii desu ne.",
+            "pt": "Entendi. Tomara que faça sol na próxima."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-29-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: A Expressão \"Yokatta!\" (よかった！) & O Retorno com Omiyage (お土産)",
@@ -340,6 +418,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l29-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "たかくない です",
         "promptRomaji": "takakunai desu",
@@ -360,6 +439,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l29-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"É calmo\"?",
         "options": [
           "たかかった です",
@@ -378,17 +458,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l29-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "たのしい",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "きょう は あまり さむくない です。",
+        "promptRomaji": "Kyou wa amari samukunai desu.",
         "options": [
-          "tanoshii",
-          "yokatta desu",
-          "shizuka desu",
-          "takakunai desu"
+          "Hoje não está muito frio.",
+          "bonito / limpo):",
+          "não é bom) ➔ Nunca se diz \"ikunai\"!",
+          "Foi / Era caro"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! たのしい se lê \"tanoshii\" (divertido / alegre).",
-        "feedbackWrong": "Atenção à leitura: たのしい se pronuncia \"tanoshii\" (divertido / alegre)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu きょう は あまり さむくない です。 (Kyou wa amari samukunai desu.), que significa \"Hoje não está muito frio.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era きょう は あまり さむくない です。 (Kyou wa amari samukunai desu.) — \"Hoje não está muito frio.\"."
       }
     },
     {
@@ -397,17 +479,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l29-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "Negativo: よくない です (yokunai desu",
-        "options": [
-          "Foi / Era caro",
-          "não é bom) ➔ Nunca se diz \"ikunai\"!",
-          "viagem",
-          "foi bom / que bom!) ➔ Nunca se diz \"ikatta\"!"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Hoje não está muito frio.",
+        "promptJp": "きょう は あまり さむくない です。",
+        "promptRomaji": "Kyou wa amari samukunai desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "きょう",
+          "は",
+          "あまり",
+          "さむくない",
+          "です。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! Negativo: よくない です (yokunai desu corresponde a \"não é bom) ➔ Nunca se diz \"ikunai\"!\".",
-        "feedbackWrong": "Quase! Negativo: よくない です (yokunai desu significa \"não é bom) ➔ Nunca se diz \"ikunai\"!\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "です。",
+          "あまり",
+          "さむくない",
+          "きょう",
+          "は"
+        ],
+        "feedbackCorrect": "Ordem perfeita! きょう は あまり さむくない です。 (Kyou wa amari samukunai desu.) — \"Hoje não está muito frio.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): きょう は あまり さむくない です。 (Kyou wa amari samukunai desu.)."
       }
     },
     {

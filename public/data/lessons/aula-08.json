@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Ra (ら, り, る, れ, ろ) & Linha Wa/Wo (わ, を) [Conclusão dos 46 Caracteres Básicos]",
   "summary": "O som de R em japonês é um dos aspectos fonéticos mais importantes do idioma. Ele não é o \"R\" forte da garganta (como em rato ou carro), nem o \"R\" enrolado americano (como em red).",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "ら",
@@ -280,6 +280,81 @@
       ]
     },
     {
+      "id": "aula-08-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na loja",
+          "jp": "これ を ください。",
+          "romaji": "Kore o kudasai.",
+          "pt": "Isto, por favor.",
+          "tokens": [
+            "これ",
+            "を",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Apresentação",
+          "jp": "わたし は にほんご が すこし わかります。",
+          "romaji": "Watashi wa nihongo ga sukoshi wakarimasu.",
+          "pt": "Eu entendo um pouco de japonês.",
+          "tokens": [
+            "わたし",
+            "は",
+            "にほんご",
+            "が",
+            "すこし",
+            "わかります。"
+          ]
+        },
+        {
+          "context": "No dia a dia",
+          "jp": "はる は いい です ね。",
+          "romaji": "Haru wa ii desu ne.",
+          "pt": "A primavera é ótima, né?",
+          "tokens": [
+            "はる",
+            "は",
+            "いい",
+            "です",
+            "ね。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-08-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pedindo um item em uma loja japonesa",
+      "dialogue": {
+        "scenario": "Pedindo um item em uma loja japonesa",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、これ を ください。",
+            "romaji": "Sumimasen, kore o kudasai.",
+            "pt": "Com licença, quero isto, por favor."
+          },
+          {
+            "speaker": "Vendedora",
+            "jp": "はい、ありがとう ございます。",
+            "romaji": "Hai, arigatou gozaimasu.",
+            "pt": "Sim, muito obrigada."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "わかりました。ありがとう ございます。",
+            "romaji": "Wakarimashita. Arigatou gozaimasu.",
+            "pt": "Entendi. Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-08-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta do Manuseio com as Duas Mãos (Ryoute 両手) & Cartões de Visita (Meishi 名刺)",
@@ -307,6 +382,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l8-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ら",
         "promptRomaji": "ra",
@@ -327,6 +403,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l8-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Carro / Automóvel\"?",
         "options": [
           "る",
@@ -345,17 +422,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l8-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "ろ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "これ を ください。",
+        "promptRomaji": "Kore o kudasai.",
         "options": [
-          "wa",
-          "ro",
-          "watashi",
-          "wo / o"
+          "ri de perigo",
+          "Isto, por favor.",
+          "Eu / Mim (o pronome pessoal mais utilizado e educado)",
+          "ro de coro"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! ろ se lê \"ro\" (ro de coro).",
-        "feedbackWrong": "Atenção à leitura: ろ se pronuncia \"ro\" (ro de coro)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu これ を ください。 (Kore o kudasai.), que significa \"Isto, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era これ を ください。 (Kore o kudasai.) — \"Isto, por favor.\"."
       }
     },
     {
@@ -364,18 +443,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l8-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "よる",
-        "promptRomaji": "yoru",
-        "options": [
-          "Som de ua em quase / water",
-          "re de careca",
-          "Noite",
-          "Pássaro / Ave (base do prato yakitori)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Isto, por favor.",
+        "promptJp": "これ を ください。",
+        "promptRomaji": "Kore o kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "これ",
+          "を",
+          "ください。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! よる (yoru) corresponde a \"Noite\".",
-        "feedbackWrong": "Quase! よる (yoru) significa \"Noite\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "これ",
+          "ください。",
+          "を"
+        ],
+        "feedbackCorrect": "Ordem perfeita! これ を ください。 (Kore o kudasai.) — \"Isto, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): これ を ください。 (Kore o kudasai.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Kanjis do N4 — Pensamento, Comunicação e Estudo (思, 考, 知, 教, 習, 勉, 強, 質)",
   "summary": "Estes 8 Kanjis aparecem diariamente em sala de aula, reuniões, livros e conversas sobre opiniões e aprendizado.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "思",
@@ -225,6 +225,81 @@
       ]
     },
     {
+      "id": "aula-62-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Sala de aula",
+          "jp": "質問 が あります。",
+          "romaji": "Shitsumon ga arimasu.",
+          "pt": "Tenho uma pergunta.",
+          "tokens": [
+            "質問",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Reflexão",
+          "jp": "将来 の こと を よく 考えます。",
+          "romaji": "Shourai no koto o yoku kangaemasu.",
+          "pt": "Reflito com cuidado sobre o futuro.",
+          "tokens": [
+            "将来",
+            "の",
+            "こと",
+            "を",
+            "よく",
+            "考えます。"
+          ]
+        },
+        {
+          "context": "Estudo",
+          "jp": "先生 に 漢字 を 習いました。",
+          "romaji": "Sensei ni kanji o naraimashita.",
+          "pt": "Aprendi kanji com o professor.",
+          "tokens": [
+            "先生",
+            "に",
+            "漢字",
+            "を",
+            "習いました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-62-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Tirando uma dúvida após a aula",
+      "dialogue": {
+        "scenario": "Tirando uma dúvida após a aula",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "先生、ちょっと 質問 が あります。",
+            "romaji": "Sensei, chotto shitsumon ga arimasu.",
+            "pt": "Professor, tenho uma pequena pergunta."
+          },
+          {
+            "speaker": "Sensei",
+            "jp": "はい、何 です か。どうぞ。",
+            "romaji": "Hai, nan desu ka. Douzo.",
+            "pt": "Sim, qual é? Pode falar."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "「思う」 と 「考える」 の 違い を 教えて ください。",
+            "romaji": "Omou to kangaeru no chigai o oshiete kudasai.",
+            "pt": "Pode me explicar a diferença entre omou e kangaeru?"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-62-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Diferença Entre 思う e 考える",
@@ -241,6 +316,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l62-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "漢字を習います",
         "promptRomaji": "kanji o naraimasu",
@@ -261,6 +337,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l62-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Ensinar / instruir\"?",
         "options": [
           "教",
@@ -279,17 +356,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l62-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "考",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "質問 が あります。",
+        "promptRomaji": "Shitsumon ga arimasu.",
         "options": [
-          "SHUU / nara-u",
-          "fukushuu to yoshuu",
-          "kanji o naraimasu",
-          "KOU / kanga-eru"
+          "revisão e preparação prévia",
+          "Saber / conhecer",
+          "Aprender / praticar",
+          "Tenho uma pergunta."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 考 se lê \"KOU / kanga-eru\" (Refletir / considerar).",
-        "feedbackWrong": "Atenção à leitura: 考 se pronuncia \"KOU / kanga-eru\" (Refletir / considerar)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 質問 が あります。 (Shitsumon ga arimasu.), que significa \"Tenho uma pergunta.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 質問 が あります。 (Shitsumon ga arimasu.) — \"Tenho uma pergunta.\"."
       }
     },
     {
@@ -298,18 +377,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l62-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "思い出",
-        "promptRomaji": "omoide",
-        "options": [
-          "vou pensar com cuidado",
-          "Aprender / praticar",
-          "lembrança afetiva",
-          "Pensar / achar (sentimento)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Tenho uma pergunta.",
+        "promptJp": "質問 が あります。",
+        "promptRomaji": "Shitsumon ga arimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "質問",
+          "が",
+          "あります。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 思い出 (omoide) corresponde a \"lembrança afetiva\".",
-        "feedbackWrong": "Quase! 思い出 (omoide) significa \"lembrança afetiva\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "が",
+          "あります。",
+          "質問"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 質問 が あります。 (Shitsumon ga arimasu.) — \"Tenho uma pergunta.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 質問 が あります。 (Shitsumon ga arimasu.)."
       }
     },
     {

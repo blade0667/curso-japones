@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Contraste, Concessão e Expectativa (〜のに, 〜くせに, 〜はずだ e 〜わけだ)",
   "summary": "Para argumentar com emoção, surpresa ou lógica no nível N3, você precisa de conectores que vão além do simples が ou でも.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜のに",
@@ -203,6 +203,92 @@
       ]
     },
     {
+      "id": "aula-68-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Frustração",
+          "jp": "たくさん 勉強 した のに、テスト が 難しかった です。",
+          "romaji": "Takusan benkyou shita noni, tesuto ga muzukashikatta desu.",
+          "pt": "Apesar de ter estudado muito, a prova foi difícil.",
+          "tokens": [
+            "たくさん",
+            "勉強",
+            "した",
+            "のに、",
+            "テスト",
+            "が",
+            "難しかった",
+            "です。"
+          ]
+        },
+        {
+          "context": "Expectativa",
+          "jp": "薬 を 飲んだ から、すぐ 良く なる はず です。",
+          "romaji": "Kusuri o nonda kara, sugu yoku naru hazu desu.",
+          "pt": "Como tomei o remédio, devo melhorar logo.",
+          "tokens": [
+            "薬",
+            "を",
+            "飲んだ",
+            "から、",
+            "すぐ",
+            "良く",
+            "なる",
+            "はず",
+            "です。"
+          ]
+        },
+        {
+          "context": "Conclusão",
+          "jp": "毎日 練習 した から、上手 な わけ だ。",
+          "romaji": "Mainichi renshuu shita kara, jouzu na wake da.",
+          "pt": "Treinou todo dia, então é por isso que é bom.",
+          "tokens": [
+            "毎日",
+            "練習",
+            "した",
+            "から、",
+            "上手",
+            "な",
+            "わけ",
+            "だ。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-68-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Procurando um documento esperado na pasta",
+      "dialogue": {
+        "scenario": "Procurando um documento esperado na pasta",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "あれ、パスポート が ない！カバン に 入れた はず なのに。",
+            "romaji": "Are, pasupooto ga nai! Kaban ni ireta hazu nanoni.",
+            "pt": "Ué, cadê o passaporte? Era para estar na bolsa!"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "あ、さっき ジャケット の ポケット に 入れなかった？",
+            "romaji": "A, sakki jaketto no poketto ni irenakatta?",
+            "pt": "Ah, você não colocou no bolso da jaqueta agora há pouco?"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "あった！だから カバン に ない わけ だ。",
+            "romaji": "Atta! Dakara kaban ni nai wake da.",
+            "pt": "Achei! Então é por isso que não estava na bolsa."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-68-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Cuidado com 〜くせに",
@@ -219,6 +305,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l68-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "出かける",
         "promptRomaji": "dekakeru",
@@ -239,6 +326,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l68-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ser aprovado em prova\"?",
         "options": [
           "合格する",
@@ -257,17 +345,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l68-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "雨が降っているのに、出かけますか",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "たくさん 勉強 した のに、テスト が 難しかった です。",
+        "promptRomaji": "Takusan benkyou shita noni, tesuto ga muzukashikatta desu.",
         "options": [
-          "goukaku suru",
-          "ame ga futte iru noni, dekakemasu ka",
-          "shitte iru kuse ni, oshiete kuremasen deshita",
-          "wake da"
+          "morou 10 anos no Japão, então é por isso que fala tão bem",
+          "Deveria / com certeza é esperado que",
+          "Apesar de ter estudado muito, a prova foi difícil.",
+          "como tomei o remédio, devo melhorar logo"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 雨が降っているのに、出かけますか se lê \"ame ga futte iru noni, dekakemasu ka\" (mesmo estando chovendo, você vai sair?).",
-        "feedbackWrong": "Atenção à leitura: 雨が降っているのに、出かけますか se pronuncia \"ame ga futte iru noni, dekakemasu ka\" (mesmo estando chovendo, você vai sair?)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu たくさん 勉強 した のに、テスト が 難しかった です。 (Takusan benkyou shita noni, tesuto ga muzukashikatta desu.), que significa \"Apesar de ter estudado muito, a prova foi difícil.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era たくさん 勉強 した のに、テスト が 難しかった です。 (Takusan benkyou shita noni, tesuto ga muzukashikatta desu.) — \"Apesar de ter estudado muito, a prova foi difícil.\"."
       }
     },
     {
@@ -276,18 +366,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l68-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "薬を飲んだから、すぐ良くなるはずです",
-        "promptRomaji": "kusuri o nonda kara, sugu yoku naru hazu desu",
-        "options": [
-          "como tomei o remédio, devo melhorar logo",
-          "Então é por isso que / faz sentido que",
-          "apesar de ter estudado muito, não passei",
-          "mesmo sabendo, não quis me contar"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Apesar de ter estudado muito, a prova foi difícil.",
+        "promptJp": "たくさん 勉強 した のに、テスト が 難しかった です。",
+        "promptRomaji": "Takusan benkyou shita noni, tesuto ga muzukashikatta desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) corresponde a \"como tomei o remédio, devo melhorar logo\".",
-        "feedbackWrong": "Quase! 薬を飲んだから、すぐ良くなるはずです (kusuri o nonda kara, sugu yoku naru hazu desu) significa \"como tomei o remédio, devo melhorar logo\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "たくさん",
+          "勉強",
+          "した",
+          "のに、",
+          "テスト",
+          "が",
+          "難しかった",
+          "です。"
+        ],
+        "builderShuffled": [
+          "勉強",
+          "のに、",
+          "が",
+          "です。",
+          "した",
+          "たくさん",
+          "テスト",
+          "難しかった"
+        ],
+        "feedbackCorrect": "Ordem perfeita! たくさん 勉強 した のに、テスト が 難しかった です。 (Takusan benkyou shita noni, tesuto ga muzukashikatta desu.) — \"Apesar de ter estudado muito, a prova foi difícil.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): たくさん 勉強 した のに、テスト が 難しかった です。 (Takusan benkyou shita noni, tesuto ga muzukashikatta desu.)."
       }
     },
     {

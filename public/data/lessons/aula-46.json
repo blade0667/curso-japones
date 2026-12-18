@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "A Forma Dicionário (辞書形) & Expressando Habilidades / Hobbies (〜ことができます)",
   "summary": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos a Forma Dicionário (辞書形 - Jishokei), a forma raiz e neutra dos verbos japoneses. Dominá-la abre as portas para express…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "食べます (tabemasu) ➔ 食べる",
@@ -448,6 +448,92 @@
       ]
     },
     {
+      "id": "aula-46-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Habilidade",
+          "jp": "わたし は 日本語 を 話す こと が できます。",
+          "romaji": "Watashi wa nihongo o hanasu koto ga dekimasu.",
+          "pt": "Eu consigo falar japonês.",
+          "tokens": [
+            "わたし",
+            "は",
+            "日本語",
+            "を",
+            "話す",
+            "こと",
+            "が",
+            "できます。"
+          ]
+        },
+        {
+          "context": "Hobby",
+          "jp": "わたし の 趣味 は 写真 を 撮る こと です。",
+          "romaji": "Watashi no shumi wa shashin o toru koto desu.",
+          "pt": "Meu hobby é tirar fotos.",
+          "tokens": [
+            "わたし",
+            "の",
+            "趣味",
+            "は",
+            "写真",
+            "を",
+            "撮る",
+            "こと",
+            "です。"
+          ]
+        },
+        {
+          "context": "Serviço",
+          "jp": "ここ で カード を 使う こと が できます。",
+          "romaji": "Koko de kaado o tsukau koto ga dekimasu.",
+          "pt": "É possível usar cartão aqui.",
+          "tokens": [
+            "ここ",
+            "で",
+            "カード",
+            "を",
+            "使う",
+            "こと",
+            "が",
+            "できます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-46-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Falando sobre hobbies em um encontro",
+      "dialogue": {
+        "scenario": "Falando sobre hobbies em um encontro",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "ラファエルさん の 趣味 は 何 です か。",
+            "romaji": "Rafaeru-san no shumi wa nan desu ka.",
+            "pt": "Qual é o seu hobby, Rafael?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "料理 を 作る こと です。日本料理 も 少し 作る こと が できます。",
+            "romaji": "Ryouri o tsukuru koto desu. Nihon ryouri mo sukoshi tsukuru koto ga dekimasu.",
+            "pt": "É cozinhar. Também consigo fazer um pouco de comida japonesa."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "すごい です ね！",
+            "romaji": "Sugoi desu ne!",
+            "pt": "Que incrível!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-46-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Cultura dos Hobbies (Shumi 趣味) como Quebra-Gelo Social",
@@ -467,6 +553,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l46-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "趣味",
         "promptRomaji": "shumi",
@@ -487,6 +574,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l46-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"comprar\"?",
         "options": [
           "起きます (okimasu) ➔ 起きる",
@@ -505,17 +593,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l46-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "来ます (kimasu) ➔ 来る",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "わたし は 日本語 を 話す こと が できます。",
+        "promptRomaji": "Watashi wa nihongo o hanasu koto ga dekimasu.",
         "options": [
-          "tsukuru",
-          "Unten ga dekimasu.",
-          "machimasu",
-          "kuru"
+          "esperar",
+          "culinária / prato",
+          "comer",
+          "Eu consigo falar japonês."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 来ます (kimasu) ➔ 来る se lê \"kuru\" (vir).",
-        "feedbackWrong": "Atenção à leitura: 来ます (kimasu) ➔ 来る se pronuncia \"kuru\" (vir)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu わたし は 日本語 を 話す こと が できます。 (Watashi wa nihongo o hanasu koto ga dekimasu.), que significa \"Eu consigo falar japonês.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era わたし は 日本語 を 話す こと が できます。 (Watashi wa nihongo o hanasu koto ga dekimasu.) — \"Eu consigo falar japonês.\"."
       }
     },
     {
@@ -524,18 +614,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l46-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "歌う",
-        "promptRomaji": "utau",
-        "options": [
-          "cantar",
-          "filme",
-          "vir",
-          "comer"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu consigo falar japonês.",
+        "promptJp": "わたし は 日本語 を 話す こと が できます。",
+        "promptRomaji": "Watashi wa nihongo o hanasu koto ga dekimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 歌う (utau) corresponde a \"cantar\".",
-        "feedbackWrong": "Quase! 歌う (utau) significa \"cantar\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "わたし",
+          "は",
+          "日本語",
+          "を",
+          "話す",
+          "こと",
+          "が",
+          "できます。"
+        ],
+        "builderShuffled": [
+          "できます。",
+          "を",
+          "が",
+          "わたし",
+          "こと",
+          "日本語",
+          "は",
+          "話す"
+        ],
+        "feedbackCorrect": "Ordem perfeita! わたし は 日本語 を 話す こと が できます。 (Watashi wa nihongo o hanasu koto ga dekimasu.) — \"Eu consigo falar japonês.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): わたし は 日本語 を 話す こと が できます。 (Watashi wa nihongo o hanasu koto ga dekimasu.)."
       }
     },
     {

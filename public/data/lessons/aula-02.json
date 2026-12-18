@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Ka (か, き, く, け, こ) & Modificador Dakuten (が, ぎ, ぐ, げ, ご)",
   "summary": "A linha do K segue a mesma sequência de vogais que vimos na aula anterior (A - I - U - E - O), combinando a consoante com cada uma das vogais.",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "か",
@@ -268,6 +268,77 @@
       ]
     },
     {
+      "id": "aula-02-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na estação",
+          "jp": "えき は ここ です。",
+          "romaji": "Eki wa koko desu.",
+          "pt": "A estação é aqui.",
+          "tokens": [
+            "えき",
+            "は",
+            "ここ",
+            "です。"
+          ]
+        },
+        {
+          "context": "No hotel",
+          "jp": "かぎ が あります。",
+          "romaji": "Kagi ga arimasu.",
+          "pt": "Tenho a chave.",
+          "tokens": [
+            "かぎ",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Estudando",
+          "jp": "えいご を ききます。",
+          "romaji": "Eigo o kikimasu.",
+          "pt": "Ouço inglês.",
+          "tokens": [
+            "えいご",
+            "を",
+            "ききます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-02-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Perguntando onde fica a estação",
+      "dialogue": {
+        "scenario": "Perguntando onde fica a estação",
+        "lines": [
+          {
+            "speaker": "Viajante",
+            "jp": "えき は ここ です か。",
+            "romaji": "Eki wa koko desu ka.",
+            "pt": "A estação é aqui?"
+          },
+          {
+            "speaker": "Morador",
+            "jp": "はい、ここ です。",
+            "romaji": "Hai, koko desu.",
+            "pt": "Sim, é aqui."
+          },
+          {
+            "speaker": "Viajante",
+            "jp": "ありがとう ございます。",
+            "romaji": "Arigatou gozaimasu.",
+            "pt": "Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-02-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: Etiqueta no Transporte Público (Manner Mode)",
@@ -292,6 +363,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l2-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "く",
         "promptRomaji": "ku",
@@ -312,6 +384,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l2-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"co de corpo\"?",
         "options": [
           "えき",
@@ -330,17 +403,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l2-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "あき",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "えき は ここ です。",
+        "promptRomaji": "Eki wa koko desu.",
         "options": [
-          "ki",
-          "eki",
-          "gaikoku",
-          "aki"
+          "Aqui / Este lugar",
+          "Chave",
+          "ca de casa",
+          "A estação é aqui."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! あき se lê \"aki\" (Outono).",
-        "feedbackWrong": "Atenção à leitura: あき se pronuncia \"aki\" (Outono)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu えき は ここ です。 (Eki wa koko desu.), que significa \"A estação é aqui.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era えき は ここ です。 (Eki wa koko desu.) — \"A estação é aqui.\"."
       }
     },
     {
@@ -349,18 +424,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l2-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "えき",
-        "promptRomaji": "eki",
-        "options": [
-          "Estação de trem / metrô (termo essencial para se locomover no Japão)",
-          "Outono",
-          "País estrangeiro / Exterior",
-          "ca de casa"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "A estação é aqui.",
+        "promptJp": "えき は ここ です。",
+        "promptRomaji": "Eki wa koko desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! えき (eki) corresponde a \"Estação de trem / metrô (termo essencial para se locomover no Japão)\".",
-        "feedbackWrong": "Quase! えき (eki) significa \"Estação de trem / metrô (termo essencial para se locomover no Japão)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "えき",
+          "は",
+          "ここ",
+          "です。"
+        ],
+        "builderShuffled": [
+          "は",
+          "です。",
+          "ここ",
+          "えき"
+        ],
+        "feedbackCorrect": "Ordem perfeita! えき は ここ です。 (Eki wa koko desu.) — \"A estação é aqui.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): えき は ここ です。 (Eki wa koko desu.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Verbos de Deslocamento (いく, くる, かえる), As Partículas de Direção へ / に & Meios de Transporte com で",
   "summary": "Hoje você aprenderá como expressar movimentação no espaço, perguntar e informar destinos e indicar meios de transporte, habilidades vitais para transitar pelo Japão.",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 22,
   "vocab": [
     {
       "jp": "いきます",
@@ -381,6 +381,81 @@
       ]
     },
     {
+      "id": "aula-23-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Transporte",
+          "jp": "でんしゃ で かいしゃ へ いきます。",
+          "romaji": "Densha de kaisha e ikimasu.",
+          "pt": "Vou para a empresa de trem.",
+          "tokens": [
+            "でんしゃ",
+            "で",
+            "かいしゃ",
+            "へ",
+            "いきます。"
+          ]
+        },
+        {
+          "context": "Viagem",
+          "jp": "らいしゅう きょうと へ いきます。",
+          "romaji": "Raishuu Kyouto e ikimasu.",
+          "pt": "Semana que vem vou para Kyoto.",
+          "tokens": [
+            "らいしゅう",
+            "きょうと",
+            "へ",
+            "いきます。"
+          ]
+        },
+        {
+          "context": "Voltando",
+          "jp": "６じ に うち へ かえります。",
+          "romaji": "Rokuji ni uchi e kaerimasu.",
+          "pt": "Volto para casa às 6 horas.",
+          "tokens": [
+            "６じ",
+            "に",
+            "うち",
+            "へ",
+            "かえります。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-23-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Perguntando como chegar a Shibuya",
+      "dialogue": {
+        "scenario": "Perguntando como chegar a Shibuya",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "しぶや へ どうやって いきます か。",
+            "romaji": "Shibuya e douyatte ikimasu ka.",
+            "pt": "Como se vai para Shibuya?"
+          },
+          {
+            "speaker": "Mika",
+            "jp": "でんしゃ で いきます。ここから １５ふん です。",
+            "romaji": "Densha de ikimasu. Koko kara juugofun desu.",
+            "pt": "Vai de trem. Daqui são 15 minutos."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう ございます。いって きます！",
+            "romaji": "Arigatou gozaimasu. Itte kimasu!",
+            "pt": "Muito obrigado. Estou indo!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-23-sec-7",
       "kind": "cultura",
       "title": "Pílula Cultural: Os Cartões Inteligentes de Transporte (IC Cards: Suica, Pasmo, Icoca)",
@@ -400,6 +475,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l23-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "あるいて",
         "promptRomaji": "aruite",
@@ -420,6 +496,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l23-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ônibus\"?",
         "options": [
           "うち に かえります。",
@@ -438,17 +515,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l23-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "でんしゃ で いきます。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "でんしゃ で かいしゃ へ いきます。",
+        "promptRomaji": "Densha de kaisha e ikimasu.",
         "options": [
-          "aruite",
-          "kuru",
-          "Densha de ikimasu.",
-          "hikouki"
+          "Volto para casa.",
+          "Voltar / Retornar (ao lar, hotel ou país de origem)",
+          "Vou para a empresa de trem.",
+          "casa / lar"
         ],
         "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! でんしゃ で いきます。 se lê \"Densha de ikimasu.\" (Vou de trem.).",
-        "feedbackWrong": "Atenção à leitura: でんしゃ で いきます。 se pronuncia \"Densha de ikimasu.\" (Vou de trem.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu でんしゃ で かいしゃ へ いきます。 (Densha de kaisha e ikimasu.), que significa \"Vou para a empresa de trem.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era でんしゃ で かいしゃ へ いきます。 (Densha de kaisha e ikimasu.) — \"Vou para a empresa de trem.\"."
       }
     },
     {
@@ -457,18 +536,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l23-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "しんかんせん で いきます。",
-        "promptRomaji": "Shinkansen de ikimasu.",
-        "options": [
-          "trem urbano",
-          "Volto de táxi.",
-          "Vou para Tóquio / Vou rumo a Tóquio.",
-          "Vou de trem-bala."
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Vou para a empresa de trem.",
+        "promptJp": "でんしゃ で かいしゃ へ いきます。",
+        "promptRomaji": "Densha de kaisha e ikimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "でんしゃ",
+          "で",
+          "かいしゃ",
+          "へ",
+          "いきます。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! しんかんせん で いきます。 (Shinkansen de ikimasu.) corresponde a \"Vou de trem-bala.\".",
-        "feedbackWrong": "Quase! しんかんせん で いきます。 (Shinkansen de ikimasu.) significa \"Vou de trem-bala.\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "いきます。",
+          "へ",
+          "でんしゃ",
+          "かいしゃ",
+          "で"
+        ],
+        "feedbackCorrect": "Ordem perfeita! でんしゃ で かいしゃ へ いきます。 (Densha de kaisha e ikimasu.) — \"Vou para a empresa de trem.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): でんしゃ で かいしゃ へ いきます。 (Densha de kaisha e ikimasu.)."
       }
     },
     {

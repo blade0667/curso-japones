@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Sa (さ, し, す, せ, そ) & Modificador Dakuten (ざ, じ, ず, ぜ, ぞ)",
   "summary": "A linha do S combina a consoante com as 5 vogais básicas (A - I - U - E - O), trazendo uma exceção fonética fundamental que você deve memorizar.",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "さ",
@@ -264,6 +264,78 @@
       ]
     },
     {
+      "id": "aula-03-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No restaurante",
+          "jp": "すし が すき です。",
+          "romaji": "Sushi ga suki desu.",
+          "pt": "Eu gosto de sushi.",
+          "tokens": [
+            "すし",
+            "が",
+            "すき",
+            "です。"
+          ]
+        },
+        {
+          "context": "Dia de chuva",
+          "jp": "かさ を かいます。",
+          "romaji": "Kasa o kaimasu.",
+          "pt": "Compro um guarda-chuva.",
+          "tokens": [
+            "かさ",
+            "を",
+            "かいます。"
+          ]
+        },
+        {
+          "context": "Na padaria",
+          "jp": "あさ、おかし を たべます。",
+          "romaji": "Asa, okashi o tabemasu.",
+          "pt": "De manhã, como doces.",
+          "tokens": [
+            "あさ、",
+            "おかし",
+            "を",
+            "たべます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-03-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversando sobre comida japonesa",
+      "dialogue": {
+        "scenario": "Conversando sobre comida japonesa",
+        "lines": [
+          {
+            "speaker": "Hana",
+            "jp": "すし は すき です か。",
+            "romaji": "Sushi wa suki desu ka.",
+            "pt": "Você gosta de sushi?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、すし が すき です。",
+            "romaji": "Hai, sushi ga suki desu.",
+            "pt": "Sim, eu gosto de sushi."
+          },
+          {
+            "speaker": "Hana",
+            "jp": "おかし も すき です か。",
+            "romaji": "Okashi mo suki desu ka.",
+            "pt": "Também gosta de doces?"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-03-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta do Genkan (玄関) e a Remoção de Sapatos",
@@ -293,6 +365,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l3-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "さけ",
         "promptRomaji": "sake",
@@ -313,6 +386,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l3-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Doces / Guloseimas / Snacks\"?",
         "options": [
           "せ",
@@ -331,17 +405,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l3-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "あさ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "すし が すき です。",
+        "promptRomaji": "Sushi ga suki desu.",
         "options": [
-          "asa",
-          "shi",
-          "ashi",
-          "sake"
+          "Sushi",
+          "Cadeira",
+          "Eu gosto de sushi.",
+          "⚠️ Exceção: Som de xi em xícara (ou she em inglês)"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! あさ se lê \"asa\" (Manhã).",
-        "feedbackWrong": "Atenção à leitura: あさ se pronuncia \"asa\" (Manhã)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu すし が すき です。 (Sushi ga suki desu.), que significa \"Eu gosto de sushi.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era すし が すき です。 (Sushi ga suki desu.) — \"Eu gosto de sushi.\"."
       }
     },
     {
@@ -350,18 +426,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l3-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "いす",
-        "promptRomaji": "isu",
-        "options": [
-          "Doces / Guloseimas / Snacks",
-          "Guarda-chuva",
-          "Sushi",
-          "Cadeira"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu gosto de sushi.",
+        "promptJp": "すし が すき です。",
+        "promptRomaji": "Sushi ga suki desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "すし",
+          "が",
+          "すき",
+          "です。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! いす (isu) corresponde a \"Cadeira\".",
-        "feedbackWrong": "Quase! いす (isu) significa \"Cadeira\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "が",
+          "すき",
+          "です。",
+          "すし"
+        ],
+        "feedbackCorrect": "Ordem perfeita! すし が すき です。 (Sushi ga suki desu.) — \"Eu gosto de sushi.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): すし が すき です。 (Sushi ga suki desu.)."
       }
     },
     {

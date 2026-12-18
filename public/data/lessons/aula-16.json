@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Negação Polida (〜じゃありません / 〜ではありません) & A Partícula Interrogativa か",
   "summary": "Na aula anterior aprendemos a afirmar identidade com a cópula です (desu). Hoje aprenderemos a negar e a formular qualquer pergunta básica no idioma.",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 22,
   "vocab": [
     {
       "jp": "はい、[B] です。",
@@ -265,6 +265,79 @@
       ]
     },
     {
+      "id": "aula-16-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Negando educadamente",
+          "jp": "わたし は がくせい じゃありません。",
+          "romaji": "Watashi wa gakusei ja arimasen.",
+          "pt": "Eu não sou estudante.",
+          "tokens": [
+            "わたし",
+            "は",
+            "がくせい",
+            "じゃありません。"
+          ]
+        },
+        {
+          "context": "Perguntando",
+          "jp": "たなかさん は せんせい です か。",
+          "romaji": "Tanaka-san wa sensei desu ka.",
+          "pt": "O Tanaka é professor?",
+          "tokens": [
+            "たなかさん",
+            "は",
+            "せんせい",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Confirmando",
+          "jp": "いいえ、かいしゃいん です。",
+          "romaji": "Iie, kaishain desu.",
+          "pt": "Não, é funcionário de empresa.",
+          "tokens": [
+            "いいえ、",
+            "かいしゃいん",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-16-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversa em um evento social",
+      "dialogue": {
+        "scenario": "Conversa em um evento social",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "ラファエルさん は がくせい です か。",
+            "romaji": "Rafaeru-san wa gakusei desu ka.",
+            "pt": "Rafael, você é estudante?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いいえ、がくせい じゃありません。かいしゃいん です。",
+            "romaji": "Iie, gakusei ja arimasen. Kaishain desu.",
+            "pt": "Não, não sou estudante. Sou funcionário de empresa."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "そう です か！",
+            "romaji": "Sou desu ka!",
+            "pt": "Ah, é mesmo!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-16-sec-7",
       "kind": "cultura",
       "title": "Pílula Cultural: A Arte de Evitar o \"Não\" Direto (Chotto... ちょっと…)",
@@ -288,6 +361,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l16-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "はい、[B] です。",
         "promptRomaji": "Hai, [B] desu. (Sim, sou/é [B].)",
@@ -308,6 +382,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l16-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Funcionário de empresa\"?",
         "options": [
           "かいしゃいん",
@@ -326,17 +401,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l16-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "せんせい",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "わたし は がくせい じゃありません。",
+        "promptRomaji": "Watashi wa gakusei ja arimasen.",
         "options": [
-          "hai",
-          "anata",
-          "sensei",
-          "isha"
+          "Iie, [B] ja arimasen. (Não, não sou/não é [B].)",
+          "Eu não sou estudante.",
+          "Professor / Mestre / Médico",
+          "Sim"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! せんせい se lê \"sensei\" (Professor / Mestre / Médico).",
-        "feedbackWrong": "Atenção à leitura: せんせい se pronuncia \"sensei\" (Professor / Mestre / Médico)."
+        "correctIndex": 1,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu わたし は がくせい じゃありません。 (Watashi wa gakusei ja arimasen.), que significa \"Eu não sou estudante.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era わたし は がくせい じゃありません。 (Watashi wa gakusei ja arimasen.) — \"Eu não sou estudante.\"."
       }
     },
     {
@@ -345,18 +422,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l16-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "はい",
-        "promptRomaji": "hai",
-        "options": [
-          "Sim",
-          "Funcionário de empresa",
-          "Médico",
-          "Não"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu não sou estudante.",
+        "promptJp": "わたし は がくせい じゃありません。",
+        "promptRomaji": "Watashi wa gakusei ja arimasen.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! はい (hai) corresponde a \"Sim\".",
-        "feedbackWrong": "Quase! はい (hai) significa \"Sim\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "わたし",
+          "は",
+          "がくせい",
+          "じゃありません。"
+        ],
+        "builderShuffled": [
+          "は",
+          "じゃありません。",
+          "わたし",
+          "がくせい"
+        ],
+        "feedbackCorrect": "Ordem perfeita! わたし は がくせい じゃありません。 (Watashi wa gakusei ja arimasen.) — \"Eu não sou estudante.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): わたし は がくせい じゃありません。 (Watashi wa gakusei ja arimasen.)."
       }
     },
     {

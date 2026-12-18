@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "A Poderosa Forma Te (〜て形) — Regras de Conjugação dos 3 Grupos Verbais",
   "summary": "Bem-vindo à Fase 2 (Nível N4 — Intermediário Inicial) e ao Módulo 8: Formas Verbais Avançadas! Hoje você dominará a conjugação mais importante e versátil de toda a língua japonesa…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "食べる (taberu",
@@ -63,7 +63,7 @@
       "pt": "falar / conversar"
     }
   ],
-  "quizCount": 3,
+  "quizCount": 4,
   "steps": [
     {
       "id": "aula-41-s0",
@@ -284,6 +284,90 @@
       ]
     },
     {
+      "id": "aula-41-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Rotina encadeada",
+          "jp": "朝 起きて、コーヒー を 飲んで、会社 へ 行きます。",
+          "romaji": "Asa okite, koohii o nonde, kaisha e ikimasu.",
+          "pt": "De manhã acordo, tomo café e vou para a empresa.",
+          "tokens": [
+            "朝",
+            "起きて、",
+            "コーヒー",
+            "を",
+            "飲んで、",
+            "会社",
+            "へ",
+            "行きます。"
+          ]
+        },
+        {
+          "context": "Transporte",
+          "jp": "駅 で 切符 を 買って、電車 に 乗ります。",
+          "romaji": "Eki de kippu o katte, densha ni norimasu.",
+          "pt": "Compro o bilhete na estação e embarco no trem.",
+          "tokens": [
+            "駅",
+            "で",
+            "切符",
+            "を",
+            "買って、",
+            "電車",
+            "に",
+            "乗ります。"
+          ]
+        },
+        {
+          "context": "No passado",
+          "jp": "昨日、友達 と 会って、ご飯 を 食べました。",
+          "romaji": "Kinou, tomodachi to atte, gohan o tabemashita.",
+          "pt": "Ontem encontrei um amigo e comi.",
+          "tokens": [
+            "昨日、",
+            "友達",
+            "と",
+            "会って、",
+            "ご飯",
+            "を",
+            "食べました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-41-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Contando a rotina da manhã",
+      "dialogue": {
+        "scenario": "Contando a rotina da manhã",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "朝、いつも 何 を します か。",
+            "romaji": "Asa, itsumo nani o shimasu ka.",
+            "pt": "O que você costuma fazer de manhã?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "７時 に 起きて、シャワー を あびて、コーヒー を 飲みます。",
+            "romaji": "Shichiji ni okite, shawaa o abite, koohii o nomimasu.",
+            "pt": "Acordo às 7h, tomo banho e tomo café."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "いいですね！",
+            "romaji": "Ii desu ne!",
+            "pt": "Que ótimo!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-41-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A \"Música da Forma Te\" & Os Comandos em Sequência no Japão",
@@ -300,9 +384,10 @@
     {
       "id": "aula-41-quiz-0",
       "kind": "pratica",
-      "title": "Prática 1 de 3",
+      "title": "Prática 1 de 4",
       "quiz": {
         "id": "l41-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "見る (miru",
         "options": [
@@ -319,9 +404,10 @@
     {
       "id": "aula-41-quiz-1",
       "kind": "pratica",
-      "title": "Prática 2 de 3",
+      "title": "Prática 2 de 4",
       "quiz": {
         "id": "l41-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\"?",
         "options": [
           "来る (kuru",
@@ -337,20 +423,59 @@
     {
       "id": "aula-41-quiz-2",
       "kind": "pratica",
-      "title": "Prática 3 de 3",
+      "title": "Prática 3 de 4",
       "quiz": {
         "id": "l41-q3",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "する (suru",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "朝 起きて、コーヒー を 飲んで、会社 へ 行きます。",
+        "promptRomaji": "Asa okite, koohii o nonde, kaisha e ikimasu.",
         "options": [
-          "comprar",
-          "vir) ➔ 来て (kite)",
-          "fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)",
-          "ver) ➔ 見て (mite)"
+          "acordar) ➔ 起きて (okite)",
+          "nadar",
+          "De manhã acordo, tomo café e vou para a empresa.",
+          "esperar"
         ],
         "correctIndex": 2,
-        "feedbackCorrect": "Correto! する (suru corresponde a \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\".",
-        "feedbackWrong": "Quase! する (suru significa \"fazer) ➔ して (shite) (ex.: 勉強する ➔ 勉強して)\". Releia o quadro da aula para fixar o contraste."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 (Asa okite, koohii o nonde, kaisha e ikimasu.), que significa \"De manhã acordo, tomo café e vou para a empresa.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 (Asa okite, koohii o nonde, kaisha e ikimasu.) — \"De manhã acordo, tomo café e vou para a empresa.\"."
+      }
+    },
+    {
+      "id": "aula-41-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l41-q4",
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "De manhã acordo, tomo café e vou para a empresa.",
+        "promptJp": "朝 起きて、コーヒー を 飲んで、会社 へ 行きます。",
+        "promptRomaji": "Asa okite, koohii o nonde, kaisha e ikimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "朝",
+          "起きて、",
+          "コーヒー",
+          "を",
+          "飲んで、",
+          "会社",
+          "へ",
+          "行きます。"
+        ],
+        "builderShuffled": [
+          "コーヒー",
+          "会社",
+          "へ",
+          "飲んで、",
+          "行きます。",
+          "を",
+          "朝",
+          "起きて、"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 (Asa okite, koohii o nonde, kaisha e ikimasu.) — \"De manhã acordo, tomo café e vou para a empresa.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 朝 起きて、コーヒー を 飲んで、会社 へ 行きます。 (Asa okite, koohii o nonde, kaisha e ikimasu.)."
       }
     },
     {

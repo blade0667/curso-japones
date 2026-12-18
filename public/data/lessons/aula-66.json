@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Arrependimento, Conclusão e Preparação (〜てしまう, 〜てみる e 〜ておく)",
   "summary": "Estas três combinações com a Forma Te adicionam nuance emocional e intencionalidade essenciais para a fluência no nível N3.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "パスポートを忘れてしまいました",
@@ -192,6 +192,87 @@
       ]
     },
     {
+      "id": "aula-66-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Arrependimento",
+          "jp": "電車 に 乗り遅れて しまいました。",
+          "romaji": "Densha ni noriokurete shimaimashita.",
+          "pt": "Acabei perdendo o trem.",
+          "tokens": [
+            "電車",
+            "に",
+            "乗り遅れて",
+            "しまいました。"
+          ]
+        },
+        {
+          "context": "Na loja",
+          "jp": "この 服 を 着て みても いい です か。",
+          "romaji": "Kono fuku o kite mite mo ii desu ka.",
+          "pt": "Posso experimentar esta roupa?",
+          "tokens": [
+            "この",
+            "服",
+            "を",
+            "着て",
+            "みても",
+            "いい",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Preparação",
+          "jp": "出発 の 前 に 地図 を 調べて おきました。",
+          "romaji": "Shuppatsu no mae ni chizu o shirabete okimashita.",
+          "pt": "Deixei o mapa verificado antes de sair.",
+          "tokens": [
+            "出発",
+            "の",
+            "前",
+            "に",
+            "地図",
+            "を",
+            "調べて",
+            "おきました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-66-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Experimentando um casaco em Shibuya",
+      "dialogue": {
+        "scenario": "Experimentando um casaco em Shibuya",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、この ジャケット を 着て みても いい です か。",
+            "romaji": "Sumimasen, kono jaketto o kite mite mo ii desu ka.",
+            "pt": "Com licença, posso experimentar esta jaqueta?"
+          },
+          {
+            "speaker": "Vendedora",
+            "jp": "はい、試着室 は こちら です。",
+            "romaji": "Hai, shichakushitsu wa kochira desu.",
+            "pt": "Sim, o provador é por aqui."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "サイズ が ぴったり です！これ に します。",
+            "romaji": "Saizu ga pittari desu! Kore ni shimasu.",
+            "pt": "O tamanho ficou perfeito! Vou levar esta."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-66-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Experimentando em Lojas no Japão",
@@ -208,6 +289,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l66-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "予約しておきます",
         "promptRomaji": "te oku",
@@ -228,6 +310,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l66-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"posso experimentar esta roupa?\"?",
         "options": [
           "この服を着てみてもいいですか",
@@ -246,17 +329,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l66-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "電車に乗り遅れてしまいました",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "電車 に 乗り遅れて しまいました。",
+        "promptRomaji": "Densha ni noriokurete shimaimashita.",
         "options": [
-          "noriokureru",
-          "kono fuku o kite mite mo ii desu ka",
-          "memo suru",
-          "densha ni noriokurete shimaimashita"
+          "terminei toda a lição de casa",
+          "Preparar algo com antecedência",
+          "Experimentar / tentar fazer para ver como é",
+          "Acabei perdendo o trem."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 電車に乗り遅れてしまいました se lê \"densha ni noriokurete shimaimashita\" (acabei perdendo o trem).",
-        "feedbackWrong": "Atenção à leitura: 電車に乗り遅れてしまいました se pronuncia \"densha ni noriokurete shimaimashita\" (acabei perdendo o trem)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 電車 に 乗り遅れて しまいました。 (Densha ni noriokurete shimaimashita.), que significa \"Acabei perdendo o trem.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 電車 に 乗り遅れて しまいました。 (Densha ni noriokurete shimaimashita.) — \"Acabei perdendo o trem.\"."
       }
     },
     {
@@ -265,18 +350,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l66-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "試す",
-        "promptRomaji": "tamesu",
-        "options": [
-          "terminei toda a lição de casa",
-          "anotar",
-          "testar / experimentar",
-          "posso experimentar esta roupa?"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Acabei perdendo o trem.",
+        "promptJp": "電車 に 乗り遅れて しまいました。",
+        "promptRomaji": "Densha ni noriokurete shimaimashita.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "電車",
+          "に",
+          "乗り遅れて",
+          "しまいました。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 試す (tamesu) corresponde a \"testar / experimentar\".",
-        "feedbackWrong": "Quase! 試す (tamesu) significa \"testar / experimentar\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "に",
+          "しまいました。",
+          "乗り遅れて",
+          "電車"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 電車 に 乗り遅れて しまいました。 (Densha ni noriokurete shimaimashita.) — \"Acabei perdendo o trem.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 電車 に 乗り遅れて しまいました。 (Densha ni noriokurete shimaimashita.)."
       }
     },
     {

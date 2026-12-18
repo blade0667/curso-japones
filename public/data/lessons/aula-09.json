@@ -372,6 +372,77 @@
       ]
     },
     {
+      "id": "aula-09-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No café",
+          "jp": "おちゃ を のみます。",
+          "romaji": "Ocha o nomimasu.",
+          "pt": "Bebo chá verde.",
+          "tokens": [
+            "おちゃ",
+            "を",
+            "のみます。"
+          ]
+        },
+        {
+          "context": "Pedindo calma",
+          "jp": "ちょっと まって ください。",
+          "romaji": "Chotto matte kudasai.",
+          "pt": "Espere um pouco, por favor.",
+          "tokens": [
+            "ちょっと",
+            "まって",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Rotina",
+          "jp": "きょう、がっこう へ いきます。",
+          "romaji": "Kyou, gakkou e ikimasu.",
+          "pt": "Hoje vou para a escola.",
+          "tokens": [
+            "きょう、",
+            "がっこう",
+            "へ",
+            "いきます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-09-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Diferenciando hospital e salão de beleza",
+      "dialogue": {
+        "scenario": "Diferenciando hospital e salão de beleza",
+        "lines": [
+          {
+            "speaker": "Hana",
+            "jp": "きょう どこ へ いきます か。",
+            "romaji": "Kyou doko e ikimasu ka.",
+            "pt": "Aonde você vai hoje?"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "びよういん へ いきます。びょういん じゃない です よ。",
+            "romaji": "Biyouin e ikimasu. Byouin janai desu yo.",
+            "pt": "Vou ao salão de beleza. Não é hospital, viu!"
+          },
+          {
+            "speaker": "Hana",
+            "jp": "ああ、よかった！",
+            "romaji": "Aa, yokatta!",
+            "pt": "Ah, que alívio!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-09-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: A Rigorosa Pontualidade e a Regra dos 5 Minutos (5-fun mae koudou)",
@@ -395,6 +466,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l9-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "きっぷ",
         "promptRomaji": "kippu",
@@ -415,6 +487,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l9-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Chá verde japonês\"?",
         "options": [
           "ちょっと",
@@ -433,17 +506,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l9-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "がっこう",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "おちゃ を のみます。",
+        "promptRomaji": "Ocha o nomimasu.",
         "options": [
-          "kippu",
-          "byo-u-i-n — com ょ pequeno",
-          "gakkou = escola",
-          "kyou"
+          "Bebo chá verde.",
+          "Trava a língua no céu da boca antes de pronunciar o to (chot...to).",
+          "Hoje",
+          "Salão de beleza"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! がっこう se lê \"gakkou = escola\" (Trava a garganta antes de soltar o kou (gak...kou).).",
-        "feedbackWrong": "Atenção à leitura: がっこう se pronuncia \"gakkou = escola\" (Trava a garganta antes de soltar o kou (gak...kou).)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu おちゃ を のみます。 (Ocha o nomimasu.), que significa \"Bebo chá verde.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era おちゃ を のみます。 (Ocha o nomimasu.) — \"Bebo chá verde.\"."
       }
     },
     {
@@ -452,18 +527,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l9-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ありがとう",
-        "promptRomaji": "arigatou",
-        "options": [
-          "Hoje",
-          "Obrigado / Agradecido",
-          "\"Espere um momento, por favor\" (uma das frases mais úteis do idioma!)",
-          "Hospital"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Bebo chá verde.",
+        "promptJp": "おちゃ を のみます。",
+        "promptRomaji": "Ocha o nomimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "おちゃ",
+          "を",
+          "のみます。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! ありがとう (arigatou) corresponde a \"Obrigado / Agradecido\".",
-        "feedbackWrong": "Quase! ありがとう (arigatou) significa \"Obrigado / Agradecido\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "を",
+          "のみます。",
+          "おちゃ"
+        ],
+        "feedbackCorrect": "Ordem perfeita! おちゃ を のみます。 (Ocha o nomimasu.) — \"Bebo chá verde.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): おちゃ を のみます。 (Ocha o nomimasu.)."
       }
     },
     {

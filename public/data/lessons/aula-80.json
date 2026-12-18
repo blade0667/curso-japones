@@ -6,7 +6,7 @@
   "jlpt": "N1",
   "title": "Síntese da Fluência: Revisão Geral N5–N1 e Estratégias de Imersão Contínua",
   "summary": "Parabéns por percorrer toda a jornada de 80 aulas — do primeiro traço de あ ao raciocínio formal do N1. Esta aula final consolida o mapa inteiro da língua e apresenta um plano conc…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "継続は力なり",
@@ -144,6 +144,85 @@
       ]
     },
     {
+      "id": "aula-80-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Encerramento",
+          "jp": "毎日 の 改善 が 大きな 力 に なります。",
+          "romaji": "Mainichi no kaizen ga ookina chikara ni narimasu.",
+          "pt": "A melhoria diária se torna uma grande força.",
+          "tokens": [
+            "毎日",
+            "の",
+            "改善",
+            "が",
+            "大きな",
+            "力",
+            "に",
+            "なります。"
+          ]
+        },
+        {
+          "context": "Constância",
+          "jp": "これからも 楽しみながら 日本語 を 続けます。",
+          "romaji": "Kore kara mo tanoshiminagara nihongo o tsuzukemasu.",
+          "pt": "De agora em diante continuarei o japonês me divertindo.",
+          "tokens": [
+            "これからも",
+            "楽しみながら",
+            "日本語",
+            "を",
+            "続けます。"
+          ]
+        },
+        {
+          "context": "Celebração",
+          "jp": "全８０回 の コース、お疲れ様 でした！",
+          "romaji": "Zen hachijuukai no koosu, otsukaresama deshita!",
+          "pt": "Parabéns por concluir o curso inteiro de 80 aulas!",
+          "tokens": [
+            "全８０回",
+            "の",
+            "コース、",
+            "お疲れ様",
+            "でした！"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-80-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Celebrando a conclusão do curso completo",
+      "dialogue": {
+        "scenario": "Celebrando a conclusão do curso completo",
+        "lines": [
+          {
+            "speaker": "Sensei",
+            "jp": "８０回 の コース、本当 に おめでとう ございます！",
+            "romaji": "Hachijuukai no koosu, hontou ni omedetou gozaimasu!",
+            "pt": "Muitos parabéns pelas 80 aulas do curso!"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう ございます！これから は 本 や 会話 を 楽しみます。",
+            "romaji": "Arigatou gozaimasu! Kore kara wa hon ya kaiwa o tanoshimimasu.",
+            "pt": "Muito obrigado! Agora vou aproveitar livros e conversas reais."
+          },
+          {
+            "speaker": "Sensei",
+            "jp": "継続 は 力 なり。これからも 応援 して います！",
+            "romaji": "Keizoku wa chikara nari. Kore kara mo ouen shite imasu!",
+            "pt": "Constância é força. Continuo torcendo por você!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-80-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: O Ciclo Sem Fim do Aprendizado (Kaizen — 改善)",
@@ -160,6 +239,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l80-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "お疲れ様でした",
         "promptRomaji": "otsukaresama deshita",
@@ -180,6 +260,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l80-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"sistema de linguagem honorífica e humilde\"?",
         "options": [
           "敬語",
@@ -198,17 +279,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l80-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "一期一会",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "毎日 の 改善 が 大きな 力 に なります。",
+        "promptRomaji": "Mainichi no kaizen ga ookina chikara ni narimasu.",
         "options": [
-          "omedetou gozaimasu",
-          "kaizen",
-          "ichigo ichie",
-          "keigo"
+          "melhoria contínua e incremental",
+          "A melhoria diária se torna uma grande força.",
+          "parabéns pelo esforço / bom trabalho",
+          "sistema de linguagem honorífica e humilde"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 一期一会 se lê \"ichigo ichie\" (valorize cada encontro como único).",
-        "feedbackWrong": "Atenção à leitura: 一期一会 se pronuncia \"ichigo ichie\" (valorize cada encontro como único)."
+        "correctIndex": 1,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 毎日 の 改善 が 大きな 力 に なります。 (Mainichi no kaizen ga ookina chikara ni narimasu.), que significa \"A melhoria diária se torna uma grande força.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 毎日 の 改善 が 大きな 力 に なります。 (Mainichi no kaizen ga ookina chikara ni narimasu.) — \"A melhoria diária se torna uma grande força.\"."
       }
     },
     {
@@ -217,18 +300,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l80-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "改善",
-        "promptRomaji": "kaizen",
-        "options": [
-          "melhoria contínua e incremental",
-          "valorize cada encontro como único",
-          "parabéns pela conquista",
-          "parabéns pelo esforço / bom trabalho"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "A melhoria diária se torna uma grande força.",
+        "promptJp": "毎日 の 改善 が 大きな 力 に なります。",
+        "promptRomaji": "Mainichi no kaizen ga ookina chikara ni narimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 改善 (kaizen) corresponde a \"melhoria contínua e incremental\".",
-        "feedbackWrong": "Quase! 改善 (kaizen) significa \"melhoria contínua e incremental\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "毎日",
+          "の",
+          "改善",
+          "が",
+          "大きな",
+          "力",
+          "に",
+          "なります。"
+        ],
+        "builderShuffled": [
+          "大きな",
+          "が",
+          "に",
+          "なります。",
+          "の",
+          "毎日",
+          "力",
+          "改善"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 毎日 の 改善 が 大きな 力 に なります。 (Mainichi no kaizen ga ookina chikara ni narimasu.) — \"A melhoria diária se torna uma grande força.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 毎日 の 改善 が 大きな 力 に なります。 (Mainichi no kaizen ga ookina chikara ni narimasu.)."
       }
     },
     {

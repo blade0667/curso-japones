@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Tempo, Limite e Frequência (〜うちに, 〜あいだに, 〜ばかり e 〜たびに)",
   "summary": "Estas quatro expressões refinam sua noção de tempo no N3: aproveitar uma janela de oportunidade, agir durante um intervalo, indicar repetição ou algo que acabou de acontecer.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜うちに",
@@ -209,6 +209,85 @@
       ]
     },
     {
+      "id": "aula-70-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Oportunidade",
+          "jp": "熱い うちに、どうぞ 召し上がって ください。",
+          "romaji": "Atsui uchi ni, douzo meshiagatte kudasai.",
+          "pt": "Sirva-se enquanto ainda está quente.",
+          "tokens": [
+            "熱い",
+            "うちに、",
+            "どうぞ",
+            "召し上がって",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Recente",
+          "jp": "日本 に 着いた ばかり です。",
+          "romaji": "Nihon ni tsuita bakari desu.",
+          "pt": "Acabei de chegar ao Japão.",
+          "tokens": [
+            "日本",
+            "に",
+            "着いた",
+            "ばかり",
+            "です。"
+          ]
+        },
+        {
+          "context": "Frequência",
+          "jp": "この 曲 を 聞く たびに、旅行 を 思い出します。",
+          "romaji": "Kono kyoku o kiku tabi ni, ryokou o omoidashimasu.",
+          "pt": "Toda vez que ouço esta música, lembro da viagem.",
+          "tokens": [
+            "この",
+            "曲",
+            "を",
+            "聞く",
+            "たびに、",
+            "旅行",
+            "を",
+            "思い出します。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-70-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Servindo lámen fresquinho na mesa",
+      "dialogue": {
+        "scenario": "Servindo lámen fresquinho na mesa",
+        "lines": [
+          {
+            "speaker": "Chef",
+            "jp": "お待たせ しました。熱い うちに どうぞ！",
+            "romaji": "Omatase shimashita. Atsui uchi ni douzo!",
+            "pt": "Obrigado pela espera. Aproveite enquanto está quente!"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いただきます！ここ に 来る たびに、この 味 を 思い出します。",
+            "romaji": "Itadakimasu! Koko ni kuru tabi ni, kono aji o omoidashimasu.",
+            "pt": "Itadakimasu! Toda vez que venho aqui, lembro deste sabor."
+          },
+          {
+            "speaker": "Chef",
+            "jp": "ありがとう ございます！",
+            "romaji": "Arigatou gozaimasu!",
+            "pt": "Muito obrigado!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-70-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: 〜たばかり vs. 〜たところ",
@@ -225,6 +304,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l70-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜うちに",
         "promptRomaji": "uchi ni",
@@ -245,6 +325,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l70-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"toda vez que ouço esta música, lembro da viagem\"?",
         "options": [
           "〜たびに",
@@ -263,17 +344,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l70-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "熱いうちに、どうぞ召し上がってください",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "熱い うちに、どうぞ 召し上がって ください。",
+        "promptRomaji": "Atsui uchi ni, douzo meshiagatte kudasai.",
         "options": [
-          "hirune",
-          "omoidasu",
-          "ta bakari",
-          "atsui uchi ni, douzo meshiagatte kudasai"
+          "enquanto eu cochilava, a chuva parou",
+          "Toda vez que / sempre que",
+          "por favor, sirva-se enquanto ainda está quente",
+          "Sirva-se enquanto ainda está quente."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 熱いうちに、どうぞ召し上がってください se lê \"atsui uchi ni, douzo meshiagatte kudasai\" (por favor, sirva-se enquanto ainda está quente).",
-        "feedbackWrong": "Atenção à leitura: 熱いうちに、どうぞ召し上がってください se pronuncia \"atsui uchi ni, douzo meshiagatte kudasai\" (por favor, sirva-se enquanto ainda está quente)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 熱い うちに、どうぞ 召し上がって ください。 (Atsui uchi ni, douzo meshiagatte kudasai.), que significa \"Sirva-se enquanto ainda está quente.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 熱い うちに、どうぞ 召し上がって ください。 (Atsui uchi ni, douzo meshiagatte kudasai.) — \"Sirva-se enquanto ainda está quente.\"."
       }
     },
     {
@@ -282,18 +365,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l70-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "昼寝",
-        "promptRomaji": "hirune",
-        "options": [
-          "soneca / cochilo da tarde",
-          "Toda vez que / sempre que",
-          "toda vez que ouço esta música, lembro da viagem",
-          "Durante o período em que (uma ação pontual ocorre)"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Sirva-se enquanto ainda está quente.",
+        "promptJp": "熱い うちに、どうぞ 召し上がって ください。",
+        "promptRomaji": "Atsui uchi ni, douzo meshiagatte kudasai.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 昼寝 (hirune) corresponde a \"soneca / cochilo da tarde\".",
-        "feedbackWrong": "Quase! 昼寝 (hirune) significa \"soneca / cochilo da tarde\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "熱い",
+          "うちに、",
+          "どうぞ",
+          "召し上がって",
+          "ください。"
+        ],
+        "builderShuffled": [
+          "どうぞ",
+          "うちに、",
+          "熱い",
+          "ください。",
+          "召し上がって"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 熱い うちに、どうぞ 召し上がって ください。 (Atsui uchi ni, douzo meshiagatte kudasai.) — \"Sirva-se enquanto ainda está quente.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 熱い うちに、どうぞ 召し上がって ください。 (Atsui uchi ni, douzo meshiagatte kudasai.)."
       }
     },
     {

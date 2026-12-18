@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Aula 54 — Opiniões, Citações e Modificadores Nominais (〜と思います, 〜と言いました e Orações Relativas)",
   "summary": "Um dos maiores saltos do nível N4 é aprender a encaixar uma frase dentro de outra usando a Forma Simples (futsuukei — dicionário, nai, ta, nakatta). A partícula と atua como aspas…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "昨日 買った 本",
@@ -299,6 +299,86 @@
       ]
     },
     {
+      "id": "aula-54-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Opinião",
+          "jp": "明日 は 晴れる と 思います。",
+          "romaji": "Ashita wa hareru to omoimasu.",
+          "pt": "Acho que amanhã vai fazer sol.",
+          "tokens": [
+            "明日",
+            "は",
+            "晴れる",
+            "と",
+            "思います。"
+          ]
+        },
+        {
+          "context": "Oração relativa",
+          "jp": "昨日 買った 本 は おもしろい です。",
+          "romaji": "Kinou katta hon wa omoshiroi desu.",
+          "pt": "O livro que comprei ontem é interessante.",
+          "tokens": [
+            "昨日",
+            "買った",
+            "本",
+            "は",
+            "おもしろい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Citação",
+          "jp": "先生 は 明日 テスト が ある と 言いました。",
+          "romaji": "Sensei wa ashita tesuto ga aru to iimashita.",
+          "pt": "O professor disse que amanhã há prova.",
+          "tokens": [
+            "先生",
+            "は",
+            "明日",
+            "テスト",
+            "が",
+            "ある",
+            "と",
+            "言いました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-54-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comentando sobre um restaurante novo",
+      "dialogue": {
+        "scenario": "Comentando sobre um restaurante novo",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "昨日 行った レストラン は どう でした か。",
+            "romaji": "Kinou itta resutoran wa dou deshita ka.",
+            "pt": "Como era o restaurante aonde você foi ontem?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "とても おいしい と 思います。値段 も 安かった です。",
+            "romaji": "Totemo oishii to omoimasu. Nedan mo yasukatta desu.",
+            "pt": "Acho que é muito gostoso. O preço também era barato."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "今度、一緒 に 行きましょう！",
+            "romaji": "Kondo, issho ni ikimashou!",
+            "pt": "Da próxima vez, vamos juntos!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-54-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural & Hábitos Locais: Suavizando Opiniões no Japão",
@@ -323,6 +403,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l54-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "これは 昨日 渋谷（しぶや）で 撮（と）った 写真（しゃしん）です。",
         "promptRomaji": "Kore wa kinou Shibuya de totta shashin desu.",
@@ -343,6 +424,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l54-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"[to-ru] — Tirar (foto) (Forma Ta: 撮った).\"?",
         "options": [
           "撮る",
@@ -361,17 +443,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l54-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "作る",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "明日 は 晴れる と 思います。",
+        "promptRomaji": "Ashita wa hareru to omoimasu.",
         "options": [
-          "いう / iu",
-          "おもう / omou",
-          "わすれる / wasureru",
-          "つくる / tsukuru"
+          "[ten-ki yo-hô-u] — Previsão do tempo.",
+          "A comida que minha mãe fez.",
+          "A cidade onde eu moro.",
+          "Acho que amanhã vai fazer sol."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 作る se lê \"つくる / tsukuru\" ([tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).).",
-        "feedbackWrong": "Atenção à leitura: 作る se pronuncia \"つくる / tsukuru\" ([tsu-ku-ru] — Fazer / Preparar (Forma Ta: 作った).)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 明日 は 晴れる と 思います。 (Ashita wa hareru to omoimasu.), que significa \"Acho que amanhã vai fazer sol.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 明日 は 晴れる と 思います。 (Ashita wa hareru to omoimasu.) — \"Acho que amanhã vai fazer sol.\"."
       }
     },
     {
@@ -380,18 +464,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l54-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ニュース",
-        "promptRomaji": "nyuusu",
-        "options": [
-          "[nyû-su] — Notícia / Noticiário.",
-          "O professor disse que vai haver prova na semana que vem.",
-          "A cidade onde eu moro.",
-          "O livro que comprei ontem."
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Acho que amanhã vai fazer sol.",
+        "promptJp": "明日 は 晴れる と 思います。",
+        "promptRomaji": "Ashita wa hareru to omoimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! ニュース (nyuusu) corresponde a \"[nyû-su] — Notícia / Noticiário.\".",
-        "feedbackWrong": "Quase! ニュース (nyuusu) significa \"[nyû-su] — Notícia / Noticiário.\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "明日",
+          "は",
+          "晴れる",
+          "と",
+          "思います。"
+        ],
+        "builderShuffled": [
+          "は",
+          "晴れる",
+          "と",
+          "思います。",
+          "明日"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 明日 は 晴れる と 思います。 (Ashita wa hareru to omoimasu.) — \"Acho que amanhã vai fazer sol.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 明日 は 晴れる と 思います。 (Ashita wa hareru to omoimasu.)."
       }
     },
     {

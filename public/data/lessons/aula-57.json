@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Condicionais Completas (〜ば, 〜と e Comparação com 〜たら e 〜なら)",
   "summary": "Você já conhece 〜たら e 〜なら da Aula 52. Hoje fechamos o quarteto de condicionais do japonês com 〜ば e 〜と, aprendendo exatamente qual escolher em cada situação.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜と",
@@ -192,6 +192,85 @@
       ]
     },
     {
+      "id": "aula-57-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Direção automática",
+          "jp": "まっすぐ 行く と、右 に 駅 が あります。",
+          "romaji": "Massugu iku to, migi ni eki ga arimasu.",
+          "pt": "Se seguir em frente, a estação fica à direita.",
+          "tokens": [
+            "まっすぐ",
+            "行く",
+            "と、",
+            "右",
+            "に",
+            "駅",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Condição lógica",
+          "jp": "安ければ、買いたい です。",
+          "romaji": "Yasukereba, kaitai desu.",
+          "pt": "Se for barato, quero comprar.",
+          "tokens": [
+            "安ければ、",
+            "買いたい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Estações do ano",
+          "jp": "春 に なる と、桜 が 咲きます。",
+          "romaji": "Haru ni naru to, sakura ga sakimasu.",
+          "pt": "Quando chega a primavera, as cerejeiras florescem.",
+          "tokens": [
+            "春",
+            "に",
+            "なる",
+            "と、",
+            "桜",
+            "が",
+            "咲きます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-57-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Usando a máquina de bilhetes do metrô",
+      "dialogue": {
+        "scenario": "Usando a máquina de bilhetes do metrô",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "この 機械 は どう 使います か。",
+            "romaji": "Kono kikai wa dou tsukaimasu ka.",
+            "pt": "Como se usa esta máquina?"
+          },
+          {
+            "speaker": "Funcionário",
+            "jp": "お金 を 入れて この ボタン を 押す と、切符 が 出ます よ。",
+            "romaji": "Okane o irete kono botan o osu to, kippu ga demasu yo.",
+            "pt": "Ao colocar o dinheiro e apertar este botão, o bilhete sai."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "簡単 です ね！ありがとう ございます。",
+            "romaji": "Kantan desu ne! Arigatou gozaimasu.",
+            "pt": "Que fácil! Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-57-sec-2",
       "kind": "cultura",
       "title": "Vocabulário e Pílula Cultural",
@@ -221,6 +300,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l57-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ボタンを押すと、切符が出ます",
         "promptRomaji": "botan o osu to, kippu ga demasu",
@@ -241,6 +321,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l57-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Se / quando (sequência real)\"?",
         "options": [
           "〜と",
@@ -259,17 +340,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l57-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜なら",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "まっすぐ 行く と、右 に 駅 が あります。",
+        "promptRomaji": "Massugu iku to, migi ni eki ga arimasu.",
         "options": [
-          "sakura ga saku",
-          "taberu → tabereba",
-          "nara",
-          "massugu iku"
+          "Se seguir em frente, a estação fica à direita.",
+          "Se for o caso de / quanto a",
+          "apertar / empurrar",
+          "se escrever (Grupo 1: troca u por e + ば)"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 〜なら se lê \"nara\" (Se for o caso de / quanto a).",
-        "feedbackWrong": "Atenção à leitura: 〜なら se pronuncia \"nara\" (Se for o caso de / quanto a)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu まっすぐ 行く と、右 に 駅 が あります。 (Massugu iku to, migi ni eki ga arimasu.), que significa \"Se seguir em frente, a estação fica à direita.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era まっすぐ 行く と、右 に 駅 が あります。 (Massugu iku to, migi ni eki ga arimasu.) — \"Se seguir em frente, a estação fica à direita.\"."
       }
     },
     {
@@ -278,18 +361,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l57-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "安い → 安ければ",
-        "promptRomaji": "yasui → yasukereba",
-        "options": [
-          "se estiver bom / se não se importar",
-          "se for barato (Adjetivo-I: troca い por ければ)",
-          "se vier (Grupo 3 irregular)",
-          "Se / quando (sequência real)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Se seguir em frente, a estação fica à direita.",
+        "promptJp": "まっすぐ 行く と、右 に 駅 が あります。",
+        "promptRomaji": "Massugu iku to, migi ni eki ga arimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "まっすぐ",
+          "行く",
+          "と、",
+          "右",
+          "に",
+          "駅",
+          "が",
+          "あります。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! 安い → 安ければ (yasui → yasukereba) corresponde a \"se for barato (Adjetivo-I: troca い por ければ)\".",
-        "feedbackWrong": "Quase! 安い → 安ければ (yasui → yasukereba) significa \"se for barato (Adjetivo-I: troca い por ければ)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "まっすぐ",
+          "に",
+          "右",
+          "駅",
+          "と、",
+          "が",
+          "あります。",
+          "行く"
+        ],
+        "feedbackCorrect": "Ordem perfeita! まっすぐ 行く と、右 に 駅 が あります。 (Massugu iku to, migi ni eki ga arimasu.) — \"Se seguir em frente, a estação fica à direita.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): まっすぐ 行く と、右 に 駅 が あります。 (Massugu iku to, migi ni eki ga arimasu.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Voz Passiva (受身形 — 〜られる) e Expressando Impacto",
   "summary": "A voz passiva em japonês vai além do português: além de descrever o que foi feito com algo ou alguém, ela expressa incômodo ou impacto emocional quando uma ação alheia afeta você…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "書く → 書かれる",
@@ -229,6 +229,80 @@
       ]
     },
     {
+      "id": "aula-58-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Elogio",
+          "jp": "先生 に ほめられました。",
+          "romaji": "Sensei ni homeraremashita.",
+          "pt": "Fui elogiado pelo professor.",
+          "tokens": [
+            "先生",
+            "に",
+            "ほめられました。"
+          ]
+        },
+        {
+          "context": "Adversidade",
+          "jp": "帰り道 で 雨 に 降られました。",
+          "romaji": "Kaerimichi de ame ni furaremashita.",
+          "pt": "Peguei chuva no caminho de volta.",
+          "tokens": [
+            "帰り道",
+            "で",
+            "雨",
+            "に",
+            "降られました。"
+          ]
+        },
+        {
+          "context": "Transporte lotado",
+          "jp": "電車 で 足 を 踏まれました。",
+          "romaji": "Densha de ashi o fumaremashita.",
+          "pt": "Pisaram no meu pé no trem.",
+          "tokens": [
+            "電車",
+            "で",
+            "足",
+            "を",
+            "踏まれました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-58-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Chegando molhado no escritório",
+      "dialogue": {
+        "scenario": "Chegando molhado no escritório",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "わあ、どう した んです か。",
+            "romaji": "Waa, dou shita n desu ka.",
+            "pt": "Nossa, o que aconteceu?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "傘 を 忘れて、急 に 雨 に 降られました。",
+            "romaji": "Kasa o wasurete, kyuu ni ame ni furaremashita.",
+            "pt": "Esqueci o guarda-chuva e acabei pegando chuva de repente."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "大変 でした ね。タオル を どうぞ。",
+            "romaji": "Taihen deshita ne. Taoru o douzo.",
+            "pt": "Que sufoco! Tome uma toalha."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-58-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Por que a Passiva é Tão Comum em Notícias e Avisos",
@@ -245,6 +319,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l58-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "しかる",
         "promptRomaji": "shikaru",
@@ -265,6 +340,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l58-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ser feito\"?",
         "options": [
           "食べる → 食べられる",
@@ -283,17 +359,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l58-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "食べる → 食べられる",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "先生 に ほめられました。",
+        "promptRomaji": "Sensei ni homeraremashita.",
         "options": [
-          "shikaru",
-          "korareru",
-          "tsukawareru",
-          "taberareru"
+          "ser comido",
+          "levei bronca da minha mãe",
+          "ser escrito",
+          "Fui elogiado pelo professor."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 食べる → 食べられる se lê \"taberareru\" (ser comido).",
-        "feedbackWrong": "Atenção à leitura: 食べる → 食べられる se pronuncia \"taberareru\" (ser comido)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 先生 に ほめられました。 (Sensei ni homeraremashita.), que significa \"Fui elogiado pelo professor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 先生 に ほめられました。 (Sensei ni homeraremashita.) — \"Fui elogiado pelo professor.\"."
       }
     },
     {
@@ -302,18 +380,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l58-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "犬にかまれました",
-        "promptRomaji": "inu ni kamaremashita",
-        "options": [
-          "fui mordido por um cachorro",
-          "pisaram no meu pé",
-          "ser feito",
-          "ser visitado"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Fui elogiado pelo professor.",
+        "promptJp": "先生 に ほめられました。",
+        "promptRomaji": "Sensei ni homeraremashita.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 犬にかまれました (inu ni kamaremashita) corresponde a \"fui mordido por um cachorro\".",
-        "feedbackWrong": "Quase! 犬にかまれました (inu ni kamaremashita) significa \"fui mordido por um cachorro\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "先生",
+          "に",
+          "ほめられました。"
+        ],
+        "builderShuffled": [
+          "先生",
+          "ほめられました。",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 先生 に ほめられました。 (Sensei ni homeraremashita.) — \"Fui elogiado pelo professor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 先生 に ほめられました。 (Sensei ni homeraremashita.)."
       }
     },
     {

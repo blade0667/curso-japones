@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Propósito, Esforço e Mudança de Hábito (〜ために, 〜ように, 〜ようになる e 〜ようにする)",
   "summary": "Distinguir 〜ために de 〜ように é uma das chaves do N3 para expressar metas pessoais, objetivos e mudanças graduais ao longo do tempo.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "〜ために",
@@ -172,6 +172,83 @@
       ]
     },
     {
+      "id": "aula-69-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Meta clara",
+          "jp": "日本 へ 行く ために、貯金 して います。",
+          "romaji": "Nihon e iku tame ni, chokin shite imasu.",
+          "pt": "Estou economizando dinheiro para ir ao Japão.",
+          "tokens": [
+            "日本",
+            "へ",
+            "行く",
+            "ために、",
+            "貯金",
+            "して",
+            "います。"
+          ]
+        },
+        {
+          "context": "Evolução",
+          "jp": "漢字 が 読める ように なりました。",
+          "romaji": "Kanji ga yomeru you ni narimashita.",
+          "pt": "Passei a conseguir ler kanji.",
+          "tokens": [
+            "漢字",
+            "が",
+            "読める",
+            "ように",
+            "なりました。"
+          ]
+        },
+        {
+          "context": "Esforço diário",
+          "jp": "遅れない ように して います。",
+          "romaji": "Okurenai you ni shite imasu.",
+          "pt": "Procuro não me atrasar.",
+          "tokens": [
+            "遅れない",
+            "ように",
+            "して",
+            "います。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-69-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conversando sobre metas de estudo",
+      "dialogue": {
+        "scenario": "Conversando sobre metas de estudo",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "最近、日本語 が すごく 自然 に なった ね。",
+            "romaji": "Saikin, nihongo ga sugoku shizen ni natta ne.",
+            "pt": "Ultimamente seu japonês ficou super natural."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう！毎日 少し でも 聞く ように して いる んだ。",
+            "romaji": "Arigatou! Mainichi sukoshi demo kiku you ni shite iru nda.",
+            "pt": "Obrigado! Procuro ouvir um pouquinho todo dia."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "続けたら、ニュース も わかる ように なる よ。",
+            "romaji": "Tsuzuketara, nyuusu mo wakaru you ni naru yo.",
+            "pt": "Se continuar, vai passar a entender até o noticiário."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-69-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Progresso Gradual (〜ようになる)",
@@ -188,6 +265,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l69-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "みんなが聞こえるように、大きい声で話します",
         "promptRomaji": "minna ga kikoeru you ni, ookii koe de hanashimasu",
@@ -208,6 +286,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l69-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"pela saúde, caminho todos os dias\"?",
         "options": [
           "〜ために",
@@ -226,17 +305,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l69-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜ようにする",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "日本 へ 行く ために、貯金 して います。",
+        "promptRomaji": "Nihon e iku tame ni, chokin shite imasu.",
         "options": [
-          "you ni suru",
-          "Nihon e iku tame ni, chokin shite imasu",
-          "chokin suru",
-          "okureru"
+          "Passar a / tornar-se capaz de",
+          "procuro não me atrasar",
+          "Estou economizando dinheiro para ir ao Japão.",
+          "estou economizando dinheiro para ir ao Japão"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 〜ようにする se lê \"you ni suru\" (Esforçar-se para / procurar fazer).",
-        "feedbackWrong": "Atenção à leitura: 〜ようにする se pronuncia \"you ni suru\" (Esforçar-se para / procurar fazer)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 日本 へ 行く ために、貯金 して います。 (Nihon e iku tame ni, chokin shite imasu.), que significa \"Estou economizando dinheiro para ir ao Japão.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 日本 へ 行く ために、貯金 して います。 (Nihon e iku tame ni, chokin shite imasu.) — \"Estou economizando dinheiro para ir ao Japão.\"."
       }
     },
     {
@@ -245,18 +326,33 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l69-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "遅れる",
-        "promptRomaji": "okureru",
-        "options": [
-          "falo alto para que todos possam ouvir",
-          "procuro não me atrasar",
-          "atrasar-se",
-          "Passar a / tornar-se capaz de"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Estou economizando dinheiro para ir ao Japão.",
+        "promptJp": "日本 へ 行く ために、貯金 して います。",
+        "promptRomaji": "Nihon e iku tame ni, chokin shite imasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "日本",
+          "へ",
+          "行く",
+          "ために、",
+          "貯金",
+          "して",
+          "います。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 遅れる (okureru) corresponde a \"atrasar-se\".",
-        "feedbackWrong": "Quase! 遅れる (okureru) significa \"atrasar-se\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "へ",
+          "貯金",
+          "ために、",
+          "して",
+          "日本",
+          "います。",
+          "行く"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 日本 へ 行く ために、貯金 して います。 (Nihon e iku tame ni, chokin shite imasu.) — \"Estou economizando dinheiro para ir ao Japão.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 日本 へ 行く ために、貯金 して います。 (Nihon e iku tame ni, chokin shite imasu.)."
       }
     },
     {

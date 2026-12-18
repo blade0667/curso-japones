@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Dias da Semana (Youbi 曜日), Dias do Mês & O Calendário Japonês [Conclusão do Módulo 4]",
   "summary": "Organizar itinerários de viagem, reservar passagens e entender horários de funcionamento no Japão exige o domínio dos dias da semana e das datas no calendário.",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "げつようび",
@@ -496,6 +496,81 @@
       ]
     },
     {
+      "id": "aula-21-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Calendário",
+          "jp": "きょう は なんようび です か。",
+          "romaji": "Kyou wa nanyoubi desu ka.",
+          "pt": "Que dia da semana é hoje?",
+          "tokens": [
+            "きょう",
+            "は",
+            "なんようび",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Folga da loja",
+          "jp": "やすみ は げつようび です。",
+          "romaji": "Yasumi wa getsuyoubi desu.",
+          "pt": "A folga é na segunda-feira.",
+          "tokens": [
+            "やすみ",
+            "は",
+            "げつようび",
+            "です。"
+          ]
+        },
+        {
+          "context": "Aniversário",
+          "jp": "たんじょうび は ５がつ １０か です。",
+          "romaji": "Tanjoubi wa gogatsu tooka desu.",
+          "pt": "Meu aniversário é dia 10 de maio.",
+          "tokens": [
+            "たんじょうび",
+            "は",
+            "５がつ",
+            "１０か",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-21-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Combinando um encontro no fim de semana",
+      "dialogue": {
+        "scenario": "Combinando um encontro no fim de semana",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "どようび は ひま です か。",
+            "romaji": "Doyoubi wa hima desu ka.",
+            "pt": "Você está livre no sábado?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、どようび も にちようび も やすみ です。",
+            "romaji": "Hai, doyoubi mo nichiyoubi mo yasumi desu.",
+            "pt": "Sim, estou de folga no sábado e no domingo."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "じゃ、どようび に あいましょう。",
+            "romaji": "Ja, doyoubi ni aimashou.",
+            "pt": "Então vamos nos encontrar no sábado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-21-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: O Fechamento às Segundas (Teikyuubi) & A \"Golden Week\"",
@@ -515,6 +590,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l21-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "5月: ごがつ",
         "promptRomaji": "gogatsu",
@@ -535,6 +611,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l21-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"💰 Ouro / Metal / Vênus (金 - kin)\"?",
         "options": [
           "げつようび",
@@ -553,17 +630,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l21-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "⚠️ ふつか",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "きょう は なんようび です か。",
+        "promptRomaji": "Kyou wa nanyoubi desu ka.",
         "options": [
-          "futsuka",
-          "hachigatsu",
-          "shichigatsu",
-          "tsuitachi"
+          "💧 Água / Mercúrio (水 - sui)",
+          "que mês?",
+          "Que dia da semana é hoje?",
+          "Fevereiro"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! ⚠️ ふつか se lê \"futsuka\" (Dia 7).",
-        "feedbackWrong": "Atenção à leitura: ⚠️ ふつか se pronuncia \"futsuka\" (Dia 7)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu きょう は なんようび です か。 (Kyou wa nanyoubi desu ka.), que significa \"Que dia da semana é hoje?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era きょう は なんようび です か。 (Kyou wa nanyoubi desu ka.) — \"Que dia da semana é hoje?\"."
       }
     },
     {
@@ -572,18 +651,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l21-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "どようび",
-        "promptRomaji": "Doyoubi",
-        "options": [
-          "Dia 7",
-          "⛰️ Terra / Solo / Saturno (土 - do)",
-          "Hoje é sexta-feira.",
-          "que dia do mês?"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Que dia da semana é hoje?",
+        "promptJp": "きょう は なんようび です か。",
+        "promptRomaji": "Kyou wa nanyoubi desu ka.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "きょう",
+          "は",
+          "なんようび",
+          "です",
+          "か。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! どようび (Doyoubi) corresponde a \"⛰️ Terra / Solo / Saturno (土 - do)\".",
-        "feedbackWrong": "Quase! どようび (Doyoubi) significa \"⛰️ Terra / Solo / Saturno (土 - do)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "は",
+          "か。",
+          "です",
+          "きょう",
+          "なんようび"
+        ],
+        "feedbackCorrect": "Ordem perfeita! きょう は なんようび です か。 (Kyou wa nanyoubi desu ka.) — \"Que dia da semana é hoje?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): きょう は なんようび です か。 (Kyou wa nanyoubi desu ka.)."
       }
     },
     {

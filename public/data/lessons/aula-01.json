@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Introdução aos Sistemas de Escrita & As 5 Vogais do Hiragana",
   "summary": "O japonês utiliza três escritas de forma integrada:",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "あ",
@@ -240,6 +240,78 @@
       ]
     },
     {
+      "id": "aula-01-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No dia a dia",
+          "jp": "いいえ、あおい いえ です。",
+          "romaji": "Iie, aoi ie desu.",
+          "pt": "Não, é uma casa azul.",
+          "tokens": [
+            "いいえ、",
+            "あおい",
+            "いえ",
+            "です。"
+          ]
+        },
+        {
+          "context": "Indicando direção",
+          "jp": "うえ です。",
+          "romaji": "Ue desu.",
+          "pt": "É em cima.",
+          "tokens": [
+            "うえ",
+            "です。"
+          ]
+        },
+        {
+          "context": "Conversa simples",
+          "jp": "あう の は いい です。",
+          "romaji": "Au no wa ii desu.",
+          "pt": "Encontrar-se é bom.",
+          "tokens": [
+            "あう",
+            "の",
+            "は",
+            "いい",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-01-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Primeiro contato com palavras das 5 vogais",
+      "dialogue": {
+        "scenario": "Primeiro contato com palavras das 5 vogais",
+        "lines": [
+          {
+            "speaker": "Yuki",
+            "jp": "あおい いえ です か。",
+            "romaji": "Aoi ie desu ka.",
+            "pt": "É a casa azul?"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "いいえ、うえ の いえ です。",
+            "romaji": "Iie, ue no ie desu.",
+            "pt": "Não, é a casa de cima."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "ああ、いい です ね。",
+            "romaji": "Aa, ii desu ne.",
+            "pt": "Ah, que legal."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-01-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta do Cumprimento (Ojigi - お辞儀)",
@@ -272,6 +344,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l1-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "う",
         "promptRomaji": "u",
@@ -292,6 +365,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l1-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"o de olho / sol\"?",
         "options": [
           "い",
@@ -310,17 +384,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l1-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "あ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "いいえ、あおい いえ です。",
+        "promptRomaji": "Iie, aoi ie desu.",
         "options": [
-          "a",
-          "e",
-          "ie",
-          "ai"
+          "Não, é uma casa azul.",
+          "e fechado de mesa",
+          "Encontrar / Reunir-se (verbo)",
+          "i de ilha"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! あ se lê \"a\" (a de casa / pato).",
-        "feedbackWrong": "Atenção à leitura: あ se pronuncia \"a\" (a de casa / pato)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu いいえ、あおい いえ です。 (Iie, aoi ie desu.), que significa \"Não, é uma casa azul.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era いいえ、あおい いえ です。 (Iie, aoi ie desu.) — \"Não, é uma casa azul.\"."
       }
     },
     {
@@ -329,18 +405,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l1-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "いえ",
-        "promptRomaji": "ie",
-        "options": [
-          "i de ilha",
-          "Amor",
-          "Casa",
-          "o de olho / sol"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Não, é uma casa azul.",
+        "promptJp": "いいえ、あおい いえ です。",
+        "promptRomaji": "Iie, aoi ie desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "いいえ、",
+          "あおい",
+          "いえ",
+          "です。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! いえ (ie) corresponde a \"Casa\".",
-        "feedbackWrong": "Quase! いえ (ie) significa \"Casa\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "いいえ、",
+          "です。",
+          "いえ",
+          "あおい"
+        ],
+        "feedbackCorrect": "Ordem perfeita! いいえ、あおい いえ です。 (Iie, aoi ie desu.) — \"Não, é uma casa azul.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): いいえ、あおい いえ です。 (Iie, aoi ie desu.)."
       }
     },
     {

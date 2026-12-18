@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Na (な, に, ぬ, ね, の) & O Caractere Especial N (ん)",
   "summary": "A linha do N combina a consoante nasal com as 5 vogais (A - I - U - E - O). Esta linha é completamente regular na pronúncia e não recebe modificadores de som como Dakuten (não exi…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "な",
@@ -275,6 +275,85 @@
       ]
     },
     {
+      "id": "aula-05-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Clima",
+          "jp": "きょう は いい てんき です。",
+          "romaji": "Kyou wa ii tenki desu.",
+          "pt": "Hoje o tempo está bom.",
+          "tokens": [
+            "きょう",
+            "は",
+            "いい",
+            "てんき",
+            "です。"
+          ]
+        },
+        {
+          "context": "Em casa",
+          "jp": "ねこ と いぬ が います。",
+          "romaji": "Neko to inu ga imasu.",
+          "pt": "Tenho um gato e um cachorro.",
+          "tokens": [
+            "ねこ",
+            "と",
+            "いぬ",
+            "が",
+            "います。"
+          ]
+        },
+        {
+          "context": "Restaurante",
+          "jp": "さかな と にく、どちら が すき です か。",
+          "romaji": "Sakana to niku, dochira ga suki desu ka.",
+          "pt": "Peixe ou carne, qual você prefere?",
+          "tokens": [
+            "さかな",
+            "と",
+            "にく、",
+            "どちら",
+            "が",
+            "すき",
+            "です",
+            "か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-05-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Falando sobre animais e comida",
+      "dialogue": {
+        "scenario": "Falando sobre animais e comida",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "ねこ が すき です か。",
+            "romaji": "Neko ga suki desu ka.",
+            "pt": "Você gosta de gatos?"
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "はい、ねこ も いぬ も すき です。",
+            "romaji": "Hai, neko mo inu mo suki desu.",
+            "pt": "Sim, gosto de gatos e de cachorros."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "いい です ね。",
+            "romaji": "Ii desu ne.",
+            "pt": "Que legal!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-05-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Cultura de Gorjetas no Japão (Por que nunca dar gorjeta)",
@@ -302,6 +381,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l5-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ね",
         "promptRomaji": "ne",
@@ -322,6 +402,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l5-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Peixe\"?",
         "options": [
           "かんこく",
@@ -340,17 +421,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l5-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "に",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "きょう は いい てんき です。",
+        "promptRomaji": "Kyou wa ii tenki desu.",
         "options": [
-          "ni",
-          "no",
-          "nu",
-          "nihon"
+          "nu de nuvem",
+          "ni de nível",
+          "Hoje o tempo está bom.",
+          "Carne"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! に se lê \"ni\" (ni de nível).",
-        "feedbackWrong": "Atenção à leitura: に se pronuncia \"ni\" (ni de nível)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu きょう は いい てんき です。 (Kyou wa ii tenki desu.), que significa \"Hoje o tempo está bom.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era きょう は いい てんき です。 (Kyou wa ii tenki desu.) — \"Hoje o tempo está bom.\"."
       }
     },
     {
@@ -359,18 +442,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l5-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "にく",
-        "promptRomaji": "niku",
-        "options": [
-          "Mulher / Feminino",
-          "Peixe",
-          "Carne",
-          "no de noite"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Hoje o tempo está bom.",
+        "promptJp": "きょう は いい てんき です。",
+        "promptRomaji": "Kyou wa ii tenki desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "きょう",
+          "は",
+          "いい",
+          "てんき",
+          "です。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! にく (niku) corresponde a \"Carne\".",
-        "feedbackWrong": "Quase! にく (niku) significa \"Carne\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "は",
+          "いい",
+          "です。",
+          "きょう",
+          "てんき"
+        ],
+        "feedbackCorrect": "Ordem perfeita! きょう は いい てんき です。 (Kyou wa ii tenki desu.) — \"Hoje o tempo está bom.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): きょう は いい てんき です。 (Kyou wa ii tenki desu.)."
       }
     },
     {

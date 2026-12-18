@@ -511,6 +511,77 @@
       ]
     },
     {
+      "id": "aula-12-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No restaurante",
+          "jp": "ラーメン が だいすき です。",
+          "romaji": "Raamen ga daisuki desu.",
+          "pt": "Eu adoro lámen.",
+          "tokens": [
+            "ラーメン",
+            "が",
+            "だいすき",
+            "です。"
+          ]
+        },
+        {
+          "context": "No restaurante",
+          "jp": "メニュー を ください。",
+          "romaji": "Menyuu o kudasai.",
+          "pt": "O cardápio, por favor.",
+          "tokens": [
+            "メニュー",
+            "を",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Compras",
+          "jp": "カメラ を かいました。",
+          "romaji": "Kamera o kaimashita.",
+          "pt": "Comprei uma câmera.",
+          "tokens": [
+            "カメラ",
+            "を",
+            "かいました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-12-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pedindo o cardápio em uma casa de lámen",
+      "dialogue": {
+        "scenario": "Pedindo o cardápio em uma casa de lámen",
+        "lines": [
+          {
+            "speaker": "Cliente",
+            "jp": "すみません、メニュー を ください。",
+            "romaji": "Sumimasen, menyuu o kudasai.",
+            "pt": "Com licença, o cardápio, por favor."
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "はい、どうぞ。おすすめ は ラーメン です。",
+            "romaji": "Hai, douzo. Osusume wa raamen desu.",
+            "pt": "Aqui está. A recomendação é o lámen."
+          },
+          {
+            "speaker": "Cliente",
+            "jp": "じゃ、ラーメン を ください。",
+            "romaji": "Ja, raamen o kudasai.",
+            "pt": "Então, um lámen, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-12-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Etiqueta de Pedidos em Restaurantes & O Botão de Chamada (Yobidashi Botan - 呼び出しボタン)",
@@ -531,6 +602,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l12-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ミ",
         "promptRomaji": "mi",
@@ -551,6 +623,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l12-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Como me de medo\"?",
         "options": [
           "メ",
@@ -569,17 +642,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l12-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "ロ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ラーメン が だいすき です。",
+        "promptRomaji": "Raamen ga daisuki desu.",
         "options": [
-          "mu",
-          "ro",
-          "mi",
-          "manshon"
+          "Como mo de moda",
+          "Cardápio / Menu",
+          "Eu adoro lámen.",
+          "Como ra de arara"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! ロ se lê \"ro\" (Como ro de coro).",
-        "feedbackWrong": "Atenção à leitura: ロ se pronuncia \"ro\" (Como ro de coro)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ラーメン が だいすき です。 (Raamen ga daisuki desu.), que significa \"Eu adoro lámen.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ラーメン が だいすき です。 (Raamen ga daisuki desu.) — \"Eu adoro lámen.\"."
       }
     },
     {
@@ -588,18 +663,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l12-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ワ",
-        "promptRomaji": "wa",
-        "options": [
-          "Como ua de quase",
-          "Como ro de coro",
-          "Como mi de mina",
-          "Como mu de muro"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu adoro lámen.",
+        "promptJp": "ラーメン が だいすき です。",
+        "promptRomaji": "Raamen ga daisuki desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! ワ (wa) corresponde a \"Como ua de quase\".",
-        "feedbackWrong": "Quase! ワ (wa) significa \"Como ua de quase\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "ラーメン",
+          "が",
+          "だいすき",
+          "です。"
+        ],
+        "builderShuffled": [
+          "です。",
+          "ラーメン",
+          "が",
+          "だいすき"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ラーメン が だいすき です。 (Raamen ga daisuki desu.) — \"Eu adoro lámen.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ラーメン が だいすき です。 (Raamen ga daisuki desu.)."
       }
     },
     {

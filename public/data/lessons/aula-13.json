@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Katakana Avançado — Sons Compostos (Youon), Combinações Especiais para Palavras Ocidentais & O Pequeno Tsu (ッ) [Conclusão do Módulo 1]",
   "summary": "Com esta aula, encerramos oficialmente o Módulo 1: Sistemas de Escrita & Fonética. Agora você aprenderá como o Katakana moderno se adapta para transcrever com precisão sons de idi…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "シャ (sha), シュ (shu), ショ (sho)",
@@ -282,6 +282,88 @@
       ]
     },
     {
+      "id": "aula-13-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na cafeteria",
+          "jp": "カフェラテ を おねがい します。",
+          "romaji": "Kaferate o onegai shimasu.",
+          "pt": "Um café latte, por favor.",
+          "tokens": [
+            "カフェラテ",
+            "を",
+            "おねがい",
+            "します。"
+          ]
+        },
+        {
+          "context": "No hotel",
+          "jp": "チェックイン を おねがい します。",
+          "romaji": "Chekkuin o onegai shimasu.",
+          "pt": "Quero fazer o check-in, por favor.",
+          "tokens": [
+            "チェックイン",
+            "を",
+            "おねがい",
+            "します。"
+          ]
+        },
+        {
+          "context": "Tecnologia",
+          "jp": "Wi-Fi の パスワード は なん です か。",
+          "romaji": "Waifai no pasuwaado wa nan desu ka.",
+          "pt": "Qual é a senha do Wi-Fi?",
+          "tokens": [
+            "Wi-Fi",
+            "の",
+            "パスワード",
+            "は",
+            "なん",
+            "です",
+            "か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-13-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Check-in no hotel pedindo a senha do Wi-Fi",
+      "dialogue": {
+        "scenario": "Check-in no hotel pedindo a senha do Wi-Fi",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "チェックイン を おねがい します。",
+            "romaji": "Chekkuin o onegai shimasu.",
+            "pt": "Check-in, por favor."
+          },
+          {
+            "speaker": "Recepção",
+            "jp": "かしこまりました。こちら が カギ です。",
+            "romaji": "Kashikomarimashita. Kochira ga kagi desu.",
+            "pt": "Perfeitamente. Aqui está a chave."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "Wi-Fi は あります か。",
+            "romaji": "Waifai wa arimasu ka.",
+            "pt": "Tem Wi-Fi?"
+          },
+          {
+            "speaker": "Recepção",
+            "jp": "はい、カード に パスワード が あります。",
+            "romaji": "Hai, kaado ni pasuwaado ga arimasu.",
+            "pt": "Sim, a senha está no cartão."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-13-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta de Hospedagem no Japão & A Regra Vital do Yukata (浴衣)",
@@ -308,6 +390,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l13-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ウィ, ウェ, ウォ",
         "promptRomaji": "wi, we, wo",
@@ -328,6 +411,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l13-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"チェックイン (chekkuin = check-in)\"?",
         "options": [
           "ジャ (ja), ジュ (ju), ジョ (jo)",
@@ -346,17 +430,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l13-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "チャ (cha), チュ (chu), チョ (cho)",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "カフェラテ を おねがい します。",
+        "promptRomaji": "Kaferate o onegai shimasu.",
         "options": [
-          "ex.: チョコ choko",
-          "kappu",
-          "infomeeshon",
-          "paatii"
+          "Check-in (hotel ou aeroporto)",
+          "camisa social",
+          "Um café latte, por favor.",
+          "suco"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! チャ (cha), チュ (chu), チョ (cho) se lê \"ex.: チョコ choko\" (chocolate).",
-        "feedbackWrong": "Atenção à leitura: チャ (cha), チュ (chu), チョ (cho) se pronuncia \"ex.: チョコ choko\" (chocolate)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu カフェラテ を おねがい します。 (Kaferate o onegai shimasu.), que significa \"Um café latte, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era カフェラテ を おねがい します。 (Kaferate o onegai shimasu.) — \"Um café latte, por favor.\"."
       }
     },
     {
@@ -365,18 +451,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l13-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "カップ",
-        "promptRomaji": "kappu",
-        "options": [
-          "suco",
-          "Xícara / Copo (pausa antes do pu)",
-          "チェックイン (chekkuin = check-in)",
-          "パーティー (paatii = festa), ディズニー (dizunii = Disney)"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Um café latte, por favor.",
+        "promptJp": "カフェラテ を おねがい します。",
+        "promptRomaji": "Kaferate o onegai shimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "カフェラテ",
+          "を",
+          "おねがい",
+          "します。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! カップ (kappu) corresponde a \"Xícara / Copo (pausa antes do pu)\".",
-        "feedbackWrong": "Quase! カップ (kappu) significa \"Xícara / Copo (pausa antes do pu)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "カフェラテ",
+          "おねがい",
+          "します。",
+          "を"
+        ],
+        "feedbackCorrect": "Ordem perfeita! カフェラテ を おねがい します。 (Kaferate o onegai shimasu.) — \"Um café latte, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): カフェラテ を おねがい します。 (Kaferate o onegai shimasu.)."
       }
     },
     {

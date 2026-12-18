@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "A Forma Potencial (可能形 - \"Conseguir / Poder Fazer\") & Comparação com 〜ことができます",
   "summary": "Na Aula 46 aprendemos a expressar habilidades usando 〜ことができます. Hoje você dominará a forma mais natural, curta e usada pelos nativos no dia a dia para dizer que consegue, sabe ou p…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "書く (kaku = escrever) → 書ける / 書けます",
@@ -289,6 +289,80 @@
       ]
     },
     {
+      "id": "aula-49-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Habilidade natural",
+          "jp": "日本語 が 話せます。",
+          "romaji": "Nihongo ga hanasemasu.",
+          "pt": "Consigo falar japonês.",
+          "tokens": [
+            "日本語",
+            "が",
+            "話せます。"
+          ]
+        },
+        {
+          "context": "Na loja",
+          "jp": "ここ で カード が 使えます か。",
+          "romaji": "Koko de kaado ga tsukaemasu ka.",
+          "pt": "Aceita cartão aqui?",
+          "tokens": [
+            "ここ",
+            "で",
+            "カード",
+            "が",
+            "使えます",
+            "か。"
+          ]
+        },
+        {
+          "context": "Leitura",
+          "jp": "漢字 が すこし 読めます。",
+          "romaji": "Kanji ga sukoshi yomemasu.",
+          "pt": "Consigo ler um pouco de kanji.",
+          "tokens": [
+            "漢字",
+            "が",
+            "すこし",
+            "読めます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-49-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pagando em um restaurante tradicional",
+      "dialogue": {
+        "scenario": "Pagando em um restaurante tradicional",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、ここ で クレジットカード が 使えます か。",
+            "romaji": "Sumimasen, koko de kurejitto kaado ga tsukaemasu ka.",
+            "pt": "Com licença, aceita cartão de crédito aqui?"
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "はい、使えます よ。Suica も 使えます。",
+            "romaji": "Hai, tsukaemasu yo. Suica mo tsukaemasu.",
+            "pt": "Sim, aceita! Suica também pode ser usado."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "よかった！じゃ、Suica で おねがい します。",
+            "romaji": "Yokatta! Ja, Suica de onegai shimasu.",
+            "pt": "Que ótimo! Então com Suica, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-49-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Cartão vs. Dinheiro Vivo no Japão (現金のみ)",
@@ -305,6 +379,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l49-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "飲む (nomu = beber) → 飲める / 飲めます",
         "promptRomaji": "nomeru / nomemasu",
@@ -325,6 +400,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l49-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"conseguir ir\"?",
         "options": [
           "読む (yomu = ler) → 読める / 読めます",
@@ -343,17 +419,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l49-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "買う (kau = comprar) → 買える / 買えます",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "日本語 が 話せます。",
+        "promptRomaji": "Nihongo ga hanasemasu.",
         "options": [
-          "kaeru / kaemasu",
-          "karai mono",
-          "nomeru / nomemasu",
-          "tsukau → 使えます tsukaemasu"
+          "comida apimentada / picante",
+          "usar / poder usar / aceitar (pagamento)",
+          "Consigo falar japonês.",
+          "conseguir beber"
         ],
-        "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 買う (kau = comprar) → 買える / 買えます se lê \"kaeru / kaemasu\" (conseguir comprar).",
-        "feedbackWrong": "Atenção à leitura: 買う (kau = comprar) → 買える / 買えます se pronuncia \"kaeru / kaemasu\" (conseguir comprar)."
+        "correctIndex": 2,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 日本語 が 話せます。 (Nihongo ga hanasemasu.), que significa \"Consigo falar japonês.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 日本語 が 話せます。 (Nihongo ga hanasemasu.) — \"Consigo falar japonês.\"."
       }
     },
     {
@@ -362,18 +440,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l49-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "現金",
-        "promptRomaji": "genkin",
-        "options": [
-          "conseguir ver",
-          "conseguir comprar",
-          "dinheiro em espécie (現金のみ = apenas dinheiro)",
-          "conseguir falar"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Consigo falar japonês.",
+        "promptJp": "日本語 が 話せます。",
+        "promptRomaji": "Nihongo ga hanasemasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "日本語",
+          "が",
+          "話せます。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 現金 (genkin) corresponde a \"dinheiro em espécie (現金のみ = apenas dinheiro)\".",
-        "feedbackWrong": "Quase! 現金 (genkin) significa \"dinheiro em espécie (現金のみ = apenas dinheiro)\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "話せます。",
+          "日本語",
+          "が"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 日本語 が 話せます。 (Nihongo ga hanasemasu.) — \"Consigo falar japonês.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 日本語 が 話せます。 (Nihongo ga hanasemasu.)."
       }
     },
     {

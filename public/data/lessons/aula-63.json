@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Kanjis do N4 — Cotidiano, Casa e Trabalho (住, 働, 使, 作, 売, 買, 貸, 借)",
   "summary": "Hoje fechamos o bloco de Kanjis N4 com 8 caracteres indispensáveis para falar sobre moradia, trabalho, compras e empréstimos.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "住",
@@ -236,6 +236,85 @@
       ]
     },
     {
+      "id": "aula-63-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Formulário",
+          "jp": "ここ に 住所 を 書いて ください。",
+          "romaji": "Koko ni juusho o kaite kudasai.",
+          "pt": "Escreva seu endereço aqui, por favor.",
+          "tokens": [
+            "ここ",
+            "に",
+            "住所",
+            "を",
+            "書いて",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Empréstimo",
+          "jp": "傘 を 借りても いい です か。",
+          "romaji": "Kasa o karite mo ii desu ka.",
+          "pt": "Posso pegar um guarda-chuva emprestado?",
+          "tokens": [
+            "傘",
+            "を",
+            "借りても",
+            "いい",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Trabalho",
+          "jp": "東京 の 会社 で 働いて います。",
+          "romaji": "Toukyou no kaisha de hataraite imasu.",
+          "pt": "Trabalho em uma empresa em Tóquio.",
+          "tokens": [
+            "東京",
+            "の",
+            "会社",
+            "で",
+            "働いて",
+            "います。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-63-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Na biblioteca pegando um livro emprestado",
+      "dialogue": {
+        "scenario": "Na biblioteca pegando um livro emprestado",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "この 本 を 借りたい のです が。",
+            "romaji": "Kono hon o karitai no desu ga.",
+            "pt": "Gostaria de pegar este livro emprestado."
+          },
+          {
+            "speaker": "Bibliotecária",
+            "jp": "はい、２週間 貸し出し が できます。",
+            "romaji": "Hai, nishuukan kashidashi ga dekimasu.",
+            "pt": "Sim, o empréstimo é por duas semanas."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "わかりました。ありがとう ございます。",
+            "romaji": "Wakarimashita. Arigatou gozaimasu.",
+            "pt": "Entendi. Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-63-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: O Par 貸す vs. 借りる em Bibliotecas e Hotéis",
@@ -252,6 +331,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l63-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "売り場を探す",
         "promptRomaji": "uriba o sagasu",
@@ -272,6 +352,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l63-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Fazer / produzir\"?",
         "options": [
           "住",
@@ -290,17 +371,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l63-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "買",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ここ に 住所 を 書いて ください。",
+        "promptRomaji": "Koko ni juusho o kaite kudasai.",
         "options": [
-          "BAI / ka-u",
-          "kasa o kariru",
-          "JUU / su-mu",
-          "ryouri o tsukuru"
+          "Escreva seu endereço aqui, por favor.",
+          "Vender",
+          "Fazer / produzir",
+          "Morar / residir"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 買 se lê \"BAI / ka-u\" (Comprar).",
-        "feedbackWrong": "Atenção à leitura: 買 se pronuncia \"BAI / ka-u\" (Comprar)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ここ に 住所 を 書いて ください。 (Koko ni juusho o kaite kudasai.), que significa \"Escreva seu endereço aqui, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ここ に 住所 を 書いて ください。 (Koko ni juusho o kaite kudasai.) — \"Escreva seu endereço aqui, por favor.\"."
       }
     },
     {
@@ -309,18 +392,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l63-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "傘を借りる",
-        "promptRomaji": "kasa o kariru",
-        "options": [
-          "Usar",
-          "Emprestar (para alguém)",
-          "preparar comida",
-          "pegar um guarda-chuva emprestado"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Escreva seu endereço aqui, por favor.",
+        "promptJp": "ここ に 住所 を 書いて ください。",
+        "promptRomaji": "Koko ni juusho o kaite kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "ここ",
+          "に",
+          "住所",
+          "を",
+          "書いて",
+          "ください。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 傘を借りる (kasa o kariru) corresponde a \"pegar um guarda-chuva emprestado\".",
-        "feedbackWrong": "Quase! 傘を借りる (kasa o kariru) significa \"pegar um guarda-chuva emprestado\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "ここ",
+          "住所",
+          "を",
+          "書いて",
+          "ください。",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ここ に 住所 を 書いて ください。 (Koko ni juusho o kaite kudasai.) — \"Escreva seu endereço aqui, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ここ に 住所 を 書いて ください。 (Koko ni juusho o kaite kudasai.)."
       }
     },
     {

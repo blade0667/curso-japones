@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Listando Ações Não Exaustivas (〜たり、〜たりします) & Mudanças de Estado (〜なります / 〜くします)",
   "summary": "Dando continuidade ao Módulo 8 (Nível N4), hoje aprenderemos duas ferramentas essenciais para a fluência cotidiana: dar exemplos de atividades sem ordem rígida (usando a Forma Ta)…",
-  "estimatedMinutes": 11,
+  "estimatedMinutes": 14,
   "vocab": [
     {
       "jp": "暖かい",
@@ -211,11 +211,98 @@
       ]
     },
     {
+      "id": "aula-48-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Fim de semana",
+          "jp": "日曜日 は 本 を 読んだり、音楽 を 聞いたり します。",
+          "romaji": "Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.",
+          "pt": "Aos domingos, leio livros, ouço música, etc.",
+          "tokens": [
+            "日曜日",
+            "は",
+            "本",
+            "を",
+            "読んだり、",
+            "音楽",
+            "を",
+            "聞いたり",
+            "します。"
+          ]
+        },
+        {
+          "context": "Mudança natural",
+          "jp": "日本語 が 上手 に なりました。",
+          "romaji": "Nihongo ga jouzu ni narimashita.",
+          "pt": "O japonês ficou muito bom.",
+          "tokens": [
+            "日本語",
+            "が",
+            "上手",
+            "に",
+            "なりました。"
+          ]
+        },
+        {
+          "context": "No restaurante",
+          "jp": "わたし は カレー に します。",
+          "romaji": "Watashi wa karee ni shimasu.",
+          "pt": "Eu vou de curry.",
+          "tokens": [
+            "わたし",
+            "は",
+            "カレー",
+            "に",
+            "します。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-48-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Escolhendo o jantar depois do fim de semana",
+      "dialogue": {
+        "scenario": "Escolhendo o jantar depois do fim de semana",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "週末 は 何 を しました か。",
+            "romaji": "Shuumatsu wa nani o shimashita ka.",
+            "pt": "O que você fez no fim de semana?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "部屋 を 掃除したり、カフェ へ 行ったり しました。",
+            "romaji": "Heya o souji shitari, kafe e ittari shimashita.",
+            "pt": "Fiz coisas como arrumar o quarto e ir ao café."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "晩ご飯 は 何 に します か。",
+            "romaji": "Bangohan wa nani ni shimasu ka.",
+            "pt": "O que você vai escolher para o jantar?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ラーメン に します！",
+            "romaji": "Raamen ni shimasu!",
+            "pt": "Vou de lámen!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-48-quiz-0",
       "kind": "pratica",
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l48-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "暖かい",
         "promptRomaji": "atatakai",
@@ -236,6 +323,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l48-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"gradualmente / aos poucos\"?",
         "options": [
           "だんだん",
@@ -254,17 +342,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l48-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "掃除する",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "日曜日 は 本 を 読んだり、音楽 を 聞いたり します。",
+        "promptRomaji": "Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.",
         "options": [
-          "atatakai",
-          "oto",
-          "souji suru → 掃除した",
-          "dandan"
+          "morno / ameno / quentinho",
+          "Aos domingos, leio livros, ouço música, etc.",
+          "lavar roupa",
+          "limpar / fazer faxina"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 掃除する se lê \"souji suru → 掃除した\" (limpar / fazer faxina).",
-        "feedbackWrong": "Atenção à leitura: 掃除する se pronuncia \"souji suru → 掃除した\" (limpar / fazer faxina)."
+        "correctIndex": 1,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 日曜日 は 本 を 読んだり、音楽 を 聞いたり します。 (Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.), que significa \"Aos domingos, leio livros, ouço música, etc.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 日曜日 は 本 を 読んだり、音楽 を 聞いたり します。 (Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.) — \"Aos domingos, leio livros, ouço música, etc.\"."
       }
     },
     {
@@ -273,18 +363,37 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l48-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "音",
-        "promptRomaji": "oto",
-        "options": [
-          "som / volume",
-          "limpar / fazer faxina",
-          "lavar roupa",
-          "morno / ameno / quentinho"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Aos domingos, leio livros, ouço música, etc.",
+        "promptJp": "日曜日 は 本 を 読んだり、音楽 を 聞いたり します。",
+        "promptRomaji": "Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 音 (oto) corresponde a \"som / volume\".",
-        "feedbackWrong": "Quase! 音 (oto) significa \"som / volume\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "日曜日",
+          "は",
+          "本",
+          "を",
+          "読んだり、",
+          "音楽",
+          "を",
+          "聞いたり",
+          "します。"
+        ],
+        "builderShuffled": [
+          "読んだり、",
+          "を",
+          "日曜日",
+          "音楽",
+          "します。",
+          "聞いたり",
+          "を",
+          "は",
+          "本"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 日曜日 は 本 を 読んだり、音楽 を 聞いたり します。 (Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.) — \"Aos domingos, leio livros, ouço música, etc.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 日曜日 は 本 を 読んだり、音楽 を 聞いたり します。 (Nichiyoubi wa hon o yondari, ongaku o kiitari shimasu.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N2",
   "title": "Fundamentos do Keigo (敬語): Teineigo, Sonkeigo e Kenjougo",
   "summary": "Entramos no Nível N2. O Keigo (linguagem honorífica) é o sistema que expressa distância social, respeito profissional e cuidado com clientes e superiores no Japão.",
-  "estimatedMinutes": 11,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "丁寧語",
@@ -51,7 +51,7 @@
       "pt": "amanhã enviarei o material respeitosamente"
     }
   ],
-  "quizCount": 3,
+  "quizCount": 4,
   "steps": [
     {
       "id": "aula-73-s0",
@@ -143,6 +143,82 @@
       ]
     },
     {
+      "id": "aula-73-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Atendimento",
+          "jp": "こちら で お待ち ください。",
+          "romaji": "Kochira de omachi kudasai.",
+          "pt": "Por favor, aguarde aqui.",
+          "tokens": [
+            "こちら",
+            "で",
+            "お待ち",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Kenjougo",
+          "jp": "明日、資料 を お送り します。",
+          "romaji": "Ashita, shiryou o ookuri shimasu.",
+          "pt": "Amanhã enviarei o material respeitosamente.",
+          "tokens": [
+            "明日、",
+            "資料",
+            "を",
+            "お送り",
+            "します。"
+          ]
+        },
+        {
+          "context": "Sonkeigo",
+          "jp": "社長 は もう お帰り に なりました。",
+          "romaji": "Shachou wa mou okaeri ni narimashita.",
+          "pt": "O presidente já retornou para casa.",
+          "tokens": [
+            "社長",
+            "は",
+            "もう",
+            "お帰り",
+            "に",
+            "なりました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-73-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Recebendo um cliente na empresa",
+      "dialogue": {
+        "scenario": "Recebendo um cliente na empresa",
+        "lines": [
+          {
+            "speaker": "Recepcionista",
+            "jp": "いらっしゃいませ。お名前 を お伺い しても よろしい です か。",
+            "romaji": "Irasshaimase. Onamae o oukagai shite mo yoroshii desu ka.",
+            "pt": "Bem-vindo. Poderia me informar seu nome, por favor?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ラファエル と 申します。佐藤様 と お約束 が あります。",
+            "romaji": "Rafaeru to moushimasu. Satou-sama to oyakusoku ga arimasu.",
+            "pt": "Chamo-me Rafael. Tenho horário marcado com o Sr. Satou."
+          },
+          {
+            "speaker": "Recepcionista",
+            "jp": "かしこまりました。少々 お待ち ください。",
+            "romaji": "Kashikomarimashita. Shoushou omachi kudasai.",
+            "pt": "Perfeitamente. Aguarde um instante, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-73-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: A Regra de Ouro do Uchi vs. Soto no Keigo",
@@ -156,9 +232,10 @@
     {
       "id": "aula-73-quiz-0",
       "kind": "pratica",
-      "title": "Prática 1 de 3",
+      "title": "Prática 1 de 4",
       "quiz": {
         "id": "l73-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "明日、資料をお送りします",
         "promptRomaji": "ashita, shiryou o ookuri shimasu",
@@ -176,9 +253,10 @@
     {
       "id": "aula-73-quiz-1",
       "kind": "pratica",
-      "title": "Prática 2 de 3",
+      "title": "Prática 2 de 4",
       "quiz": {
         "id": "l73-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Kenjougo\"?",
         "options": [
           "ご案内 / ご確認",
@@ -194,20 +272,51 @@
     {
       "id": "aula-73-quiz-2",
       "kind": "pratica",
-      "title": "Prática 3 de 3",
+      "title": "Prática 3 de 4",
       "quiz": {
         "id": "l73-q3",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "謙譲語",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "こちら で お待ち ください。",
+        "promptRomaji": "Kochira de omachi kudasai.",
         "options": [
-          "Kenjougo",
-          "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)",
-          "orientação / confirmação (prefixo ご usado geralmente com compostos Sino-japones…",
-          "Teineigo"
+          "Por favor, aguarde aqui.",
+          "nome / telefone (prefixo お usado geralmente com palavras de origem japonesa)",
+          "Sonkeigo",
+          "ex.: お待ちになります (omachi ni narimasu = o senhor aguarda)"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 謙譲語 corresponde a \"Kenjougo\".",
-        "feedbackWrong": "Quase! 謙譲語 significa \"Kenjougo\". Releia o quadro da aula para fixar o contraste."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu こちら で お待ち ください。 (Kochira de omachi kudasai.), que significa \"Por favor, aguarde aqui.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era こちら で お待ち ください。 (Kochira de omachi kudasai.) — \"Por favor, aguarde aqui.\"."
+      }
+    },
+    {
+      "id": "aula-73-quiz-3",
+      "kind": "pratica",
+      "title": "Prática 4 de 4",
+      "quiz": {
+        "id": "l73-q4",
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Por favor, aguarde aqui.",
+        "promptJp": "こちら で お待ち ください。",
+        "promptRomaji": "Kochira de omachi kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "こちら",
+          "で",
+          "お待ち",
+          "ください。"
+        ],
+        "builderShuffled": [
+          "こちら",
+          "お待ち",
+          "ください。",
+          "で"
+        ],
+        "feedbackCorrect": "Ordem perfeita! こちら で お待ち ください。 (Kochira de omachi kudasai.) — \"Por favor, aguarde aqui.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): こちら で お待ち ください。 (Kochira de omachi kudasai.)."
       }
     },
     {

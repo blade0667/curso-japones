@@ -737,6 +737,82 @@
       ]
     },
     {
+      "id": "aula-38-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Descrição",
+          "jp": "この 部屋 は とても 大きいです。",
+          "romaji": "Kono heya wa totemo ookii desu.",
+          "pt": "Este quarto é muito grande.",
+          "tokens": [
+            "この",
+            "部屋",
+            "は",
+            "とても",
+            "大きいです。"
+          ]
+        },
+        {
+          "context": "Compras",
+          "jp": "白い シャツ を 買いました。",
+          "romaji": "Shiroi shatsu o kaimashita.",
+          "pt": "Comprei uma camisa branca.",
+          "tokens": [
+            "白い",
+            "シャツ",
+            "を",
+            "買いました。"
+          ]
+        },
+        {
+          "context": "Quantidade",
+          "jp": "きょう は 人 が 多い です。",
+          "romaji": "Kyou wa hito ga ooi desu.",
+          "pt": "Hoje há muitas pessoas.",
+          "tokens": [
+            "きょう",
+            "は",
+            "人",
+            "が",
+            "多い",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-38-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Escolhendo uma camiseta na loja",
+      "dialogue": {
+        "scenario": "Escolhendo uma camiseta na loja",
+        "lines": [
+          {
+            "speaker": "Cliente",
+            "jp": "すみません、もう少し 小さい サイズ は あります か。",
+            "romaji": "Sumimasen, mou sukoshi chiisai saizu wa arimasu ka.",
+            "pt": "Com licença, tem um tamanho um pouco menor?"
+          },
+          {
+            "speaker": "Vendedora",
+            "jp": "はい、白い の が あります。どうぞ。",
+            "romaji": "Hai, shiroi no ga arimasu. Douzo.",
+            "pt": "Sim, temos na cor branca. Aqui está."
+          },
+          {
+            "speaker": "Cliente",
+            "jp": "ちょうど いい です！これ を ください。",
+            "romaji": "Choudo ii desu! Kore o kudasai.",
+            "pt": "Ficou na medida certa! Vou levar esta."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-38-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Hierarquia Corporativa e os Títulos de Cargo (Yakushoku 役職)",
@@ -767,6 +843,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l38-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "大学",
         "promptRomaji": "daigaku",
@@ -787,6 +864,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l38-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Presidente de empresa\"?",
         "options": [
           "社長",
@@ -805,17 +883,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l38-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "大変",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "この 部屋 は とても 大きいです。",
+        "promptRomaji": "Kono heya wa totemo ookii desu.",
         "options": [
-          "daigaku",
-          "daisuki",
-          "buchou",
-          "taihen"
+          "Adulto / Pessoa madura",
+          "Escola primária / Ensino fundamental I",
+          "Romance literário",
+          "Este quarto é muito grande."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! 大変 se lê \"taihen\" (Trabalhoso / Difícil / Muito).",
-        "feedbackWrong": "Atenção à leitura: 大変 se pronuncia \"taihen\" (Trabalhoso / Difícil / Muito)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu この 部屋 は とても 大きいです。 (Kono heya wa totemo ookii desu.), que significa \"Este quarto é muito grande.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era この 部屋 は とても 大きいです。 (Kono heya wa totemo ookii desu.) — \"Este quarto é muito grande.\"."
       }
     },
     {
@@ -824,18 +904,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l38-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "少し",
-        "promptRomaji": "sukoshi",
-        "options": [
-          "Um pouco",
-          "Menino jovem / Rapaz",
-          "Supervisor / Chefe de Seção.",
-          "Pequeno"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Este quarto é muito grande.",
+        "promptJp": "この 部屋 は とても 大きいです。",
+        "promptRomaji": "Kono heya wa totemo ookii desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 少し (sukoshi) corresponde a \"Um pouco\".",
-        "feedbackWrong": "Quase! 少し (sukoshi) significa \"Um pouco\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "この",
+          "部屋",
+          "は",
+          "とても",
+          "大きいです。"
+        ],
+        "builderShuffled": [
+          "大きいです。",
+          "部屋",
+          "は",
+          "とても",
+          "この"
+        ],
+        "feedbackCorrect": "Ordem perfeita! この 部屋 は とても 大きいです。 (Kono heya wa totemo ookii desu.) — \"Este quarto é muito grande.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): この 部屋 は とても 大きいです。 (Kono heya wa totemo ookii desu.)."
       }
     },
     {

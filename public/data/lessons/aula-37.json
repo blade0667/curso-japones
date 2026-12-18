@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Tempo, Calendário e Cotidiano (年, 今, 先, 毎, 何) & Leitura de Frases Reais",
   "summary": "Dando continuidade aos ideogramas essenciais do nível N5, hoje aprenderemos os 5 Kanjis que estruturam as noções de presente, passado, futuro, ciclos temporais e interrogações no…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "今年",
@@ -370,6 +370,80 @@
       ]
     },
     {
+      "id": "aula-37-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Tempo",
+          "jp": "今年、日本 へ 行きます。",
+          "romaji": "Kotoshi, Nihon e ikimasu.",
+          "pt": "Este ano vou para o Japão.",
+          "tokens": [
+            "今年、",
+            "日本",
+            "へ",
+            "行きます。"
+          ]
+        },
+        {
+          "context": "Rotina",
+          "jp": "毎日 漢字 を 勉強 します。",
+          "romaji": "Mainichi kanji o benkyou shimasu.",
+          "pt": "Estudo kanji todos os dias.",
+          "tokens": [
+            "毎日",
+            "漢字",
+            "を",
+            "勉強",
+            "します。"
+          ]
+        },
+        {
+          "context": "Semana passada",
+          "jp": "先週、先生 に 会いました。",
+          "romaji": "Senshuu, sensei ni aimashita.",
+          "pt": "Semana passada encontrei o professor.",
+          "tokens": [
+            "先週、",
+            "先生",
+            "に",
+            "会いました。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-37-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Falando sobre os estudos do ano",
+      "dialogue": {
+        "scenario": "Falando sobre os estudos do ano",
+        "lines": [
+          {
+            "speaker": "Sensei",
+            "jp": "毎日 何分 ぐらい 勉強 します か。",
+            "romaji": "Mainichi nanpun gurai benkyou shimasu ka.",
+            "pt": "Quantos minutos você estuda por dia?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "毎日 ３０分 ぐらい 勉強 します。",
+            "romaji": "Mainichi sanjuppun gurai benkyou shimasu.",
+            "pt": "Estudo cerca de 30 minutos por dia."
+          },
+          {
+            "speaker": "Sensei",
+            "jp": "すばらしい です ね。続けましょう！",
+            "romaji": "Subarashii desu ne. Tsuzukemashou!",
+            "pt": "Excelente! Vamos continuar assim."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-37-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Etiqueta de Saída do Trabalho (Osaki ni Shitsurei Shimasu) & A Resposta Otsukaresama",
@@ -394,6 +468,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l37-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "今年",
         "promptRomaji": "kotoshi",
@@ -414,6 +489,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l37-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"que horas?\"?",
         "options": [
           "去年",
@@ -432,17 +508,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l37-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "今週",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "今年、日本 へ 行きます。",
+        "promptRomaji": "Kotoshi, Nihon e ikimasu.",
         "options": [
-          "konshuu",
-          "maitoshi / mainen",
-          "nannen",
-          "nannin"
+          "Este ano vou para o Japão.",
+          "o que vai comer?",
+          "Este mês (Agora 今 + Mês 月)",
+          "Ano passado (Passado 去 + Ano 年)"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 今週 se lê \"konshuu\" (Esta semana (Agora 今 + Semana 週)).",
-        "feedbackWrong": "Atenção à leitura: 今週 se pronuncia \"konshuu\" (Esta semana (Agora 今 + Semana 週))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 今年、日本 へ 行きます。 (Kotoshi, Nihon e ikimasu.), que significa \"Este ano vou para o Japão.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 今年、日本 へ 行きます。 (Kotoshi, Nihon e ikimasu.) — \"Este ano vou para o Japão.\"."
       }
     },
     {
@@ -451,18 +529,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l37-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "毎朝",
-        "promptRomaji": "maiasa",
-        "options": [
-          "Mês passado",
-          "Todas as manhãs",
-          "Hoje (leitura especial com 日!)",
-          "Esta noite"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Este ano vou para o Japão.",
+        "promptJp": "今年、日本 へ 行きます。",
+        "promptRomaji": "Kotoshi, Nihon e ikimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "今年、",
+          "日本",
+          "へ",
+          "行きます。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! 毎朝 (maiasa) corresponde a \"Todas as manhãs\".",
-        "feedbackWrong": "Quase! 毎朝 (maiasa) significa \"Todas as manhãs\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "へ",
+          "行きます。",
+          "今年、",
+          "日本"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 今年、日本 へ 行きます。 (Kotoshi, Nihon e ikimasu.) — \"Este ano vou para o Japão.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 今年、日本 へ 行きます。 (Kotoshi, Nihon e ikimasu.)."
       }
     },
     {

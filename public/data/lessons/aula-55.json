@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Conectores Temporais (〜前に, 〜あとで e 〜とき)",
   "summary": "Dominar a ordem exata dos acontecimentos torna sua narrativa natural em qualquer conversa. Hoje você aprende as três estruturas temporais centrais do JLPT N4: antes de, depois de…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "〜前に",
@@ -264,6 +264,87 @@
       ]
     },
     {
+      "id": "aula-55-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Antes de dormir",
+          "jp": "寝る 前 に、歯 を 磨きます。",
+          "romaji": "Neru mae ni, ha o migakimasu.",
+          "pt": "Antes de dormir, escovo os dentes.",
+          "tokens": [
+            "寝る",
+            "前",
+            "に、",
+            "歯",
+            "を",
+            "磨きます。"
+          ]
+        },
+        {
+          "context": "Depois de comer",
+          "jp": "ご飯 を 食べた あとで、散歩 します。",
+          "romaji": "Gohan o tabeta ato de, sanpo shimasu.",
+          "pt": "Depois de comer, faço uma caminhada.",
+          "tokens": [
+            "ご飯",
+            "を",
+            "食べた",
+            "あとで、",
+            "散歩",
+            "します。"
+          ]
+        },
+        {
+          "context": "Quando viajar",
+          "jp": "日本 へ 行く とき、カメラ を 持って 行きます。",
+          "romaji": "Nihon e iku toki, kamera o motte ikimasu.",
+          "pt": "Quando for ao Japão, levarei minha câmera.",
+          "tokens": [
+            "日本",
+            "へ",
+            "行く",
+            "とき、",
+            "カメラ",
+            "を",
+            "持って",
+            "行きます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-55-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Combinando antes e depois do cinema",
+      "dialogue": {
+        "scenario": "Combinando antes e depois do cinema",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "映画 を 見る 前 に、何か 食べません か。",
+            "romaji": "Eiga o miru mae ni, nanika tabemasen ka.",
+            "pt": "Antes de assistir ao filme, não quer comer algo?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いいですね！映画 の あとで、カフェ へ も 行きましょう。",
+            "romaji": "Ii desu ne! Eiga no ato de, kafe e mo ikimashou.",
+            "pt": "Ótimo! Depois do filme vamos a um café também."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "はい、楽しみ に して います。",
+            "romaji": "Hai, tanoshimi ni shite imasu.",
+            "pt": "Sim, estou animado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-55-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Saudação de Despedida e a Hora Certa no Japão",
@@ -280,6 +361,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l55-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "〜とき",
         "promptRomaji": "toki",
@@ -300,6 +382,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l55-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"refeição\"?",
         "options": [
           "手を洗う",
@@ -318,17 +401,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l55-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "〜前に",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "寝る 前 に、歯 を 磨きます。",
+        "promptRomaji": "Neru mae ni, ha o migakimasu.",
         "options": [
-          "Nihon e iku toki, omiyage o kaimasu",
-          "Neru mae ni, ha o migakimasu",
-          "mae ni",
-          "Eiga o miru mae ni, nanika tabemasen ka."
+          "Antes de dormir, escovo os dentes.",
+          "Quando / na hora em que",
+          "Antes de assistir ao filme, não quer comer alguma coisa?",
+          "Quando fui ao Japão (já estando lá), comprei lembranças."
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 〜前に se lê \"mae ni\" (Antes de fazer algo).",
-        "feedbackWrong": "Atenção à leitura: 〜前に se pronuncia \"mae ni\" (Antes de fazer algo)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 寝る 前 に、歯 を 磨きます。 (Neru mae ni, ha o migakimasu.), que significa \"Antes de dormir, escovo os dentes.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 寝る 前 に、歯 を 磨きます。 (Neru mae ni, ha o migakimasu.) — \"Antes de dormir, escovo os dentes.\"."
       }
     },
     {
@@ -337,18 +422,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l55-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "映画を見る前に、何か食べませんか。",
-        "promptRomaji": "Eiga o miru mae ni, nanika tabemasen ka.",
-        "options": [
-          "Antes de fazer algo",
-          "Quando for para o Japão (antes de chegar), compro lembranças.",
-          "refeição",
-          "Antes de assistir ao filme, não quer comer alguma coisa?"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Antes de dormir, escovo os dentes.",
+        "promptJp": "寝る 前 に、歯 を 磨きます。",
+        "promptRomaji": "Neru mae ni, ha o migakimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "寝る",
+          "前",
+          "に、",
+          "歯",
+          "を",
+          "磨きます。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) corresponde a \"Antes de assistir ao filme, não quer comer alguma coisa?\".",
-        "feedbackWrong": "Quase! 映画を見る前に、何か食べませんか。 (Eiga o miru mae ni, nanika tabemasen ka.) significa \"Antes de assistir ao filme, não quer comer alguma coisa?\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "寝る",
+          "歯",
+          "に、",
+          "磨きます。",
+          "を",
+          "前"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 寝る 前 に、歯 を 磨きます。 (Neru mae ni, ha o migakimasu.) — \"Antes de dormir, escovo os dentes.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 寝る 前 に、歯 を 磨きます。 (Neru mae ni, ha o migakimasu.)."
       }
     },
     {

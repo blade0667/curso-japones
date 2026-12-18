@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Saudações Cotidianas (Aisatsu 挨拶), Expressões de Sobrevivência & A Filosofia de よろしく お願い します",
   "summary": "Depois de consolidar o Hiragana e o Katakana no Módulo 1, entramos na linguagem falada e nas interações sociais reais. No Japão, o cumprimento (Aisatsu) não é apenas educação bási…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "おはよう ございます",
@@ -205,6 +205,84 @@
       ]
     },
     {
+      "id": "aula-14-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Pela manhã",
+          "jp": "おはよう ございます。きょう も いい てんき です ね。",
+          "romaji": "Ohayou gozaimasu. Kyou mo ii tenki desu ne.",
+          "pt": "Bom dia. Hoje também está um bom tempo, né?",
+          "tokens": [
+            "おはよう",
+            "ございます。",
+            "きょう",
+            "も",
+            "いい",
+            "てんき",
+            "です",
+            "ね。"
+          ]
+        },
+        {
+          "context": "No restaurante",
+          "jp": "すみません、おみず を おねがい します。",
+          "romaji": "Sumimasen, omizu o onegai shimasu.",
+          "pt": "Com licença, água, por favor.",
+          "tokens": [
+            "すみません、",
+            "おみず",
+            "を",
+            "おねがい",
+            "します。"
+          ]
+        },
+        {
+          "context": "Saindo do escritório",
+          "jp": "おさき に しつれい します。",
+          "romaji": "Osaki ni shitsurei shimasu.",
+          "pt": "Com licença, estou saindo primeiro.",
+          "tokens": [
+            "おさき",
+            "に",
+            "しつれい",
+            "します。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-14-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Encontro educado na recepção",
+      "dialogue": {
+        "scenario": "Encontro educado na recepção",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "こんにちは。よろしく おねがい します。",
+            "romaji": "Konnichiwa. Yoroshiku onegai shimasu.",
+            "pt": "Boa tarde. Muito prazer (conto com sua gentileza)."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "こちら こそ、よろしく おねがい します。",
+            "romaji": "Kochira koso, yoroshiku onegai shimasu.",
+            "pt": "Eu é que agradeço, muito prazer."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "どうぞ、こちら へ。",
+            "romaji": "Douzo, kochira e.",
+            "pt": "Por favor, por aqui."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-14-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Por que Japoneses Dizem Sumimasen para Agradecer?",
@@ -228,6 +306,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l14-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "こんにちは",
         "promptRomaji": "Konnichiwa",
@@ -248,6 +327,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l14-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"A palavra mais versátil do Japão:\"?",
         "options": [
           "じゃ、また (Ja, mata) / また ね",
@@ -266,17 +346,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l14-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "こんばんは",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "おはよう ございます。きょう も いい てんき です ね。",
+        "promptRomaji": "Ohayou gozaimasu. Kyou mo ii tenki desu ne.",
         "options": [
-          "Ohayou gozaimasu",
-          "Mata ne",
-          "Douzo",
-          "Konbanwa"
+          "Por favor / Fique à vontade (ao oferecer um assento, dar passagem na porta ou s…",
+          "A palavra mais versátil do Japão:",
+          "Bom dia (utilizado até ~11h)",
+          "Bom dia. Hoje também está um bom tempo, né?"
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! こんばんは se lê \"Konbanwa\" (Boa noite (ao encontrar alguém após o anoitecer)).",
-        "feedbackWrong": "Atenção à leitura: こんばんは se pronuncia \"Konbanwa\" (Boa noite (ao encontrar alguém após o anoitecer))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu おはよう ございます。きょう も いい てんき です ね。 (Ohayou gozaimasu. Kyou mo ii tenki desu ne.), que significa \"Bom dia. Hoje também está um bom tempo, né?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era おはよう ございます。きょう も いい てんき です ね。 (Ohayou gozaimasu. Kyou mo ii tenki desu ne.) — \"Bom dia. Hoje também está um bom tempo, né?\"."
       }
     },
     {
@@ -285,18 +367,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l14-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ごめんなさい",
-        "promptRomaji": "Gomen nasai",
-        "options": [
-          "Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen…",
-          "Muito obrigado Resposta educada: どういたしまして (Douitashimashite = De nada).",
-          "Boa noite (ao encontrar alguém após o anoitecer)",
-          "A palavra mais versátil do Japão:"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Bom dia. Hoje também está um bom tempo, né?",
+        "promptJp": "おはよう ございます。きょう も いい てんき です ね。",
+        "promptRomaji": "Ohayou gozaimasu. Kyou mo ii tenki desu ne.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! ごめんなさい (Gomen nasai) corresponde a \"Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).\".",
-        "feedbackWrong": "Quase! ごめんなさい (Gomen nasai) significa \"Desculpe-me / Perdão (pedido de desculpas pessoal, mais emocional que Sumimasen).\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "おはよう",
+          "ございます。",
+          "きょう",
+          "も",
+          "いい",
+          "てんき",
+          "です",
+          "ね。"
+        ],
+        "builderShuffled": [
+          "ございます。",
+          "きょう",
+          "です",
+          "てんき",
+          "おはよう",
+          "ね。",
+          "も",
+          "いい"
+        ],
+        "feedbackCorrect": "Ordem perfeita! おはよう ございます。きょう も いい てんき です ね。 (Ohayou gozaimasu. Kyou mo ii tenki desu ne.) — \"Bom dia. Hoje também está um bom tempo, né?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): おはよう ございます。きょう も いい てんき です ね。 (Ohayou gozaimasu. Kyou mo ii tenki desu ne.)."
       }
     },
     {

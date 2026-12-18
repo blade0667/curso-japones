@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Ta (た, ち, つ, て, と) & Modificador Dakuten (だ, ぢ, づ, で, ど)",
   "summary": "Guia de estudo com traçado, pronúncia, vocabulário e contexto cultural.",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "た",
@@ -270,6 +270,80 @@
       ]
     },
     {
+      "id": "aula-04-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No metrô",
+          "jp": "ちかてつ は どこ です か。",
+          "romaji": "Chikatetsu wa doko desu ka.",
+          "pt": "Onde fica o metrô?",
+          "tokens": [
+            "ちかてつ",
+            "は",
+            "どこ",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Turismo",
+          "jp": "ちず を みます。",
+          "romaji": "Chizu o mimasu.",
+          "pt": "Olho o mapa.",
+          "tokens": [
+            "ちず",
+            "を",
+            "みます。"
+          ]
+        },
+        {
+          "context": "À noite",
+          "jp": "そと で つき を みます。",
+          "romaji": "Soto de tsuki o mimasu.",
+          "pt": "Lá fora vejo a lua.",
+          "tokens": [
+            "そと",
+            "で",
+            "つき",
+            "を",
+            "みます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-04-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Procurando o metrô com um mapa",
+      "dialogue": {
+        "scenario": "Procurando o metrô com um mapa",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、ちかてつ は どこ です か。",
+            "romaji": "Sumimasen, chikatetsu wa doko desu ka.",
+            "pt": "Com licença, onde fica o metrô?"
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "ちず を みてください。ここ です。",
+            "romaji": "Chizu o mite kudasai. Koko desu.",
+            "pt": "Olhe o mapa, por favor. É aqui."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "わかりました。ありがとう ございます。",
+            "romaji": "Wakarimashita. Arigatou gozaimasu.",
+            "pt": "Entendi. Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-04-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural: A Cultura dos Konbini (コンビニ - Lojas de Conveniência)",
@@ -301,6 +375,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l4-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "て",
         "promptRomaji": "te",
@@ -321,6 +396,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l4-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ta de tatu\"?",
         "options": [
           "た",
@@ -339,17 +415,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l4-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "いち",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ちかてつ は どこ です か。",
+        "promptRomaji": "Chikatetsu wa doko desu ka.",
         "options": [
-          "uta",
-          "te",
-          "ichi",
-          "doko"
+          "⚠️ Exceção: Som africado de ts em tsunami / pizza / cats",
+          "ta de tatu",
+          "Onde fica o metrô?",
+          "Mapa"
         ],
         "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! いち se lê \"ichi\" (Número 1 (um)).",
-        "feedbackWrong": "Atenção à leitura: いち se pronuncia \"ichi\" (Número 1 (um))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ちかてつ は どこ です か。 (Chikatetsu wa doko desu ka.), que significa \"Onde fica o metrô?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ちかてつ は どこ です か。 (Chikatetsu wa doko desu ka.) — \"Onde fica o metrô?\"."
       }
     },
     {
@@ -358,18 +436,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l4-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ちかてつ",
-        "promptRomaji": "chikatetsu",
-        "options": [
-          "Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osa…",
-          "Número 1 (um)",
-          "ta de tatu",
-          "to de tocar / torre"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Onde fica o metrô?",
+        "promptJp": "ちかてつ は どこ です か。",
+        "promptRomaji": "Chikatetsu wa doko desu ka.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! ちかてつ (chikatetsu) corresponde a \"Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)\".",
-        "feedbackWrong": "Quase! ちかてつ (chikatetsu) significa \"Metrô (sistema subterrâneo) (termo vital para transporte urbano em Tóquio e Osaka)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "ちかてつ",
+          "は",
+          "どこ",
+          "です",
+          "か。"
+        ],
+        "builderShuffled": [
+          "ちかてつ",
+          "どこ",
+          "か。",
+          "は",
+          "です"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ちかてつ は どこ です か。 (Chikatetsu wa doko desu ka.) — \"Onde fica o metrô?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ちかてつ は どこ です か。 (Chikatetsu wa doko desu ka.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Horas, Minutos e Partículas Temporais (〜じ, 〜ふん / ぷん, から, まで)",
   "summary": "Dominar horários no Japão é essencial para utilizar o sistema de transporte mais pontual do mundo, consultar abertura de atrações turísticas e agendar compromissos.",
-  "estimatedMinutes": 21,
+  "estimatedMinutes": 22,
   "vocab": [
     {
       "jp": "いちじ",
@@ -449,6 +449,80 @@
       ]
     },
     {
+      "id": "aula-20-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Perguntando horas",
+          "jp": "いま なんじ です か。",
+          "romaji": "Ima nanji desu ka.",
+          "pt": "Que horas são agora?",
+          "tokens": [
+            "いま",
+            "なんじ",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Horário de loja",
+          "jp": "９じ から ５じ まで です。",
+          "romaji": "Kuji kara goji made desu.",
+          "pt": "É das 9h às 17h.",
+          "tokens": [
+            "９じ",
+            "から",
+            "５じ",
+            "まで",
+            "です。"
+          ]
+        },
+        {
+          "context": "Rotina",
+          "jp": "まいあさ ７じはん に おきます。",
+          "romaji": "Maiasa shichiji han ni okimasu.",
+          "pt": "Acordo às 7h30 todas as manhãs.",
+          "tokens": [
+            "まいあさ",
+            "７じはん",
+            "に",
+            "おきます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-20-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Conferindo o horário de funcionamento do museu",
+      "dialogue": {
+        "scenario": "Conferindo o horário de funcionamento do museu",
+        "lines": [
+          {
+            "speaker": "Visitante",
+            "jp": "びじゅつかん は なんじ から なんじ まで です か。",
+            "romaji": "Bijutsukan wa nanji kara nanji made desu ka.",
+            "pt": "De que horas a que horas funciona o museu?"
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "あさ １０じ から ゆうがた ６じ まで です。",
+            "romaji": "Asa juuji kara yuugata rokuji made desu.",
+            "pt": "Das 10h da manhã às 18h da tarde."
+          },
+          {
+            "speaker": "Visitante",
+            "jp": "わかりました。ありがとう ございます。",
+            "romaji": "Wakarimashita. Arigatou gozaimasu.",
+            "pt": "Entendi. Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-20-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Precisão do Relógio Ferroviário & A Disciplina nas Plataformas",
@@ -472,6 +546,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l20-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "よじ",
         "promptRomaji": "yoji",
@@ -492,6 +567,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l20-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Regular.\"?",
         "options": [
           "ごぜん",
@@ -510,17 +586,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l20-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "から",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "いま なんじ です か。",
+        "promptRomaji": "Ima nanji desu ka.",
         "options": [
-          "juuniji",
-          "kara",
-          "shichiji",
-          "han"
+          "Manhã / AM (da 00h às 12h)",
+          "Que horas são agora?",
+          "Exceção: Utiliza-se tradicionalmente a leitura しちじ (shichiji) para horas.",
+          "Regular."
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! から se lê \"kara\" (A partir de / De / Desde).",
-        "feedbackWrong": "Atenção à leitura: から se pronuncia \"kara\" (A partir de / De / Desde)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu いま なんじ です か。 (Ima nanji desu ka.), que significa \"Que horas são agora?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era いま なんじ です か。 (Ima nanji desu ka.) — \"Que horas são agora?\"."
       }
     },
     {
@@ -529,18 +607,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l20-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "はちじ",
-        "promptRomaji": "hachiji",
-        "options": [
-          "Regular.",
-          "quantos minutos?",
-          "Exceção crítica: Nunca se diz \"yonji\" nem \"shiji\". É sempre よじ (yoji).",
-          "Exceção crítica: Nunca se diz \"kyuuji\". É sempre くじ (kuji)."
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Que horas são agora?",
+        "promptJp": "いま なんじ です か。",
+        "promptRomaji": "Ima nanji desu ka.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! はちじ (hachiji) corresponde a \"Regular.\".",
-        "feedbackWrong": "Quase! はちじ (hachiji) significa \"Regular.\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "いま",
+          "なんじ",
+          "です",
+          "か。"
+        ],
+        "builderShuffled": [
+          "なんじ",
+          "か。",
+          "いま",
+          "です"
+        ],
+        "feedbackCorrect": "Ordem perfeita! いま なんじ です か。 (Ima nanji desu ka.) — \"Que horas são agora?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): いま なんじ です か。 (Ima nanji desu ka.)."
       }
     },
     {

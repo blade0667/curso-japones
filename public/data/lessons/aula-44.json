@@ -552,6 +552,80 @@
       ]
     },
     {
+      "id": "aula-44-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Pedido negativo",
+          "jp": "ここ に 名前 を 書かないで ください。",
+          "romaji": "Koko ni namae o kakanaide kudasai.",
+          "pt": "Por favor, não escreva o nome aqui.",
+          "tokens": [
+            "ここ",
+            "に",
+            "名前",
+            "を",
+            "書かないで",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Cuidado",
+          "jp": "傘 を 忘れないで ください。",
+          "romaji": "Kasa o wasurenaide kudasai.",
+          "pt": "Por favor, não esqueça o guarda-chuva.",
+          "tokens": [
+            "傘",
+            "を",
+            "忘れないで",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Tranquilizando",
+          "jp": "心配 しないで ください。",
+          "romaji": "Shinpai shinaide kudasai.",
+          "pt": "Por favor, não se preocupe.",
+          "tokens": [
+            "心配",
+            "しないで",
+            "ください。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-44-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Saindo do táxi no Japão",
+      "dialogue": {
+        "scenario": "Saindo do táxi no Japão",
+        "lines": [
+          {
+            "speaker": "Motorista",
+            "jp": "お忘れ物 を しないで ください ね。",
+            "romaji": "Owasuremono o shinaide kudasai ne.",
+            "pt": "Por favor, não esqueça seus pertences."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "はい、大丈夫 です。ありがとう ございました。",
+            "romaji": "Hai, daijoubu desu. Arigatou gozaimashita.",
+            "pt": "Sim, está tudo comigo. Muito obrigado."
+          },
+          {
+            "speaker": "Motorista",
+            "jp": "よい 旅行 を！",
+            "romaji": "Yoi ryokou o!",
+            "pt": "Boa viagem!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-44-sec-4",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Suavidade dos Avisos Públicos (Onegai) & O Cuidado Mútuo",
@@ -627,6 +701,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l44-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "触る",
         "promptRomaji": "sawaru ➔ 触らない sawaranai",
@@ -647,6 +722,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l44-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"fumar) ➔ 吸わない (suwanai)\"?",
         "options": [
           "吸う (suu",
@@ -665,17 +741,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l44-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "「フラッシュ を 使わないで ください。」",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ここ に 名前 を 書かないで ください。",
+        "promptRomaji": "Koko ni namae o kakanaide kudasai.",
         "options": [
-          "wasureru (esquecer)",
-          "Furasshu o tsukawanaide kudasai.",
-          "hanasu = falar",
-          "matanai (não esperar)"
+          "oyoganai (não nadar)",
+          "Por favor, não escreva o nome aqui.",
+          "suru (fazer)",
+          "わかりました。ありがとう ございます。 Wakarimashita. Arigatou gozaimasu. (Entendi. Muito obrigado…"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 「フラッシュ を 使わないで ください。」 se lê \"Furasshu o tsukawanaide kudasai.\" (Por favor, não use flash.).",
-        "feedbackWrong": "Atenção à leitura: 「フラッシュ を 使わないで ください。」 se pronuncia \"Furasshu o tsukawanaide kudasai.\" (Por favor, não use flash.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ここ に 名前 を 書かないで ください。 (Koko ni namae o kakanaide kudasai.), que significa \"Por favor, não escreva o nome aqui.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ここ に 名前 を 書かないで ください。 (Koko ni namae o kakanaide kudasai.) — \"Por favor, não escreva o nome aqui.\"."
       }
     },
     {
@@ -684,18 +762,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l44-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "来ない",
-        "promptRomaji": "kuru (vir)",
-        "options": [
-          "kuru (vir)",
-          "hanasanai (não falar)",
-          "見ない (minai)",
-          "suru (fazer)"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Por favor, não escreva o nome aqui.",
+        "promptJp": "ここ に 名前 を 書かないで ください。",
+        "promptRomaji": "Koko ni namae o kakanaide kudasai.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 来ない (kuru (vir)) corresponde a \"kuru (vir)\".",
-        "feedbackWrong": "Quase! 来ない (kuru (vir)) significa \"kuru (vir)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "ここ",
+          "に",
+          "名前",
+          "を",
+          "書かないで",
+          "ください。"
+        ],
+        "builderShuffled": [
+          "に",
+          "名前",
+          "を",
+          "ここ",
+          "ください。",
+          "書かないで"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ここ に 名前 を 書かないで ください。 (Koko ni namae o kakanaide kudasai.) — \"Por favor, não escreva o nome aqui.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ここ に 名前 を 書かないで ください。 (Koko ni namae o kakanaide kudasai.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Aula 52 — Expressando Condições e Hipóteses (〜たら e 〜なら)",
   "summary": "Em japonês, existem quatro formas principais de expressar \"se\" (condicionais). Nesta aula, vamos dominar as duas mais versáteis e usadas no dia a dia: 〜たら e 〜なら.",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "行く (ir) ➔ 行った ➔ 行ったら",
@@ -352,6 +352,87 @@
       ]
     },
     {
+      "id": "aula-52-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Condição real",
+          "jp": "駅 に 着いたら、電話 して ください。",
+          "romaji": "Eki ni tsuitara, denwa shite kudasai.",
+          "pt": "Quando chegar à estação, ligue para mim.",
+          "tokens": [
+            "駅",
+            "に",
+            "着いたら、",
+            "電話",
+            "して",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Recomendação",
+          "jp": "日本 へ 行く なら、春 が おすすめ です。",
+          "romaji": "Nihon e iku nara, haru ga osusume desu.",
+          "pt": "Se for para o Japão, recomendo a primavera.",
+          "tokens": [
+            "日本",
+            "へ",
+            "行く",
+            "なら、",
+            "春",
+            "が",
+            "おすすめ",
+            "です。"
+          ]
+        },
+        {
+          "context": "Hipótese",
+          "jp": "時間 が あったら、博物館 も 見ましょう。",
+          "romaji": "Jikan ga attara, hakubutsukan mo mimashou.",
+          "pt": "Se tivermos tempo, vamos ver o museu também.",
+          "tokens": [
+            "時間",
+            "が",
+            "あったら、",
+            "博物館",
+            "も",
+            "見ましょう。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-52-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Dando dicas de viagem para um amigo",
+      "dialogue": {
+        "scenario": "Dando dicas de viagem para um amigo",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "京都 へ 行く なら、どこ が おすすめ です か。",
+            "romaji": "Kyouto e iku nara, doko ga osusume desu ka.",
+            "pt": "Se eu for para Kyoto, o que você recomenda?"
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "朝 早く 起きたら、伏見稲荷 が すいて いて いい です よ。",
+            "romaji": "Asa hayaku okitara, Fushimi Inari ga suite ite ii desu yo.",
+            "pt": "Se acordar cedo, Fushimi Inari fica tranquilo e lindo."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "そう します！ありがとう。",
+            "romaji": "Sou shimasu! Arigatou.",
+            "pt": "Vou fazer isso! Obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-52-sec-3",
       "kind": "cultura",
       "title": "Pílula Cultural & Hábitos Locais: A Etiqueta do よかったら (Yokattara)",
@@ -376,6 +457,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l52-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "家（いえ）に 帰（かえ）ったら、すぐ シャワーを 浴（あ）びます。",
         "promptRomaji": "Ie ni kaettara, sugu shawaa o abimasu.",
@@ -396,6 +478,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l52-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"se for barato\"?",
         "options": [
           "Em convites: 「よかったら、一緒に行きませんか。」",
@@ -414,17 +497,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l52-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "もし この カメラが 安（やす）かったら、買（か）おうと 思っています。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "駅 に 着いたら、電話 して ください。",
+        "promptRomaji": "Eki ni tsuitara, denwa shite kudasai.",
         "options": [
-          "tabetara",
-          "Moshi kono kamera ga yasukattara, kaou to omotte imasu.",
-          "じかん / jikan",
-          "Ee, mochiron! Yokattara, issho ni gohan o tabemashou."
+          "Se você vai / Se for ir...",
+          "Quando chegar à estação, ligue para mim.",
+          "se for / quando for",
+          "se comer / quando comer"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 se lê \"Moshi kono kamera ga yasukattara, kaou to omotte imasu.\" (Se esta câmera for barata, estou pensando em comprar.).",
-        "feedbackWrong": "Atenção à leitura: もし この カメラが 安（やす）かったら、買（か）おうと 思っています。 se pronuncia \"Moshi kono kamera ga yasukattara, kaou to omotte imasu.\" (Se esta câmera for barata, estou pensando em comprar.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 駅 に 着いたら、電話 して ください。 (Eki ni tsuitara, denwa shite kudasai.), que significa \"Quando chegar à estação, ligue para mim.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 駅 に 着いたら、電話 して ください。 (Eki ni tsuitara, denwa shite kudasai.) — \"Quando chegar à estação, ligue para mim.\"."
       }
     },
     {
@@ -433,18 +518,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l52-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "暇（ひま） (livre) ➔ 暇だったら",
-        "promptRomaji": "hima dattara",
-        "options": [
-          "se for bom / se você quiser",
-          "se for / quando for",
-          "se estiver livre",
-          "Se for lámen (falando de lámen), a loja em frente à estação é deliciosa!"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Quando chegar à estação, ligue para mim.",
+        "promptJp": "駅 に 着いたら、電話 して ください。",
+        "promptRomaji": "Eki ni tsuitara, denwa shite kudasai.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "駅",
+          "に",
+          "着いたら、",
+          "電話",
+          "して",
+          "ください。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! 暇（ひま） (livre) ➔ 暇だったら (hima dattara) corresponde a \"se estiver livre\".",
-        "feedbackWrong": "Quase! 暇（ひま） (livre) ➔ 暇だったら (hima dattara) significa \"se estiver livre\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "着いたら、",
+          "電話",
+          "ください。",
+          "駅",
+          "に",
+          "して"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 駅 に 着いたら、電話 して ください。 (Eki ni tsuitara, denwa shite kudasai.) — \"Quando chegar à estação, ligue para mim.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 駅 に 着いたら、電話 して ください。 (Eki ni tsuitara, denwa shite kudasai.)."
       }
     },
     {

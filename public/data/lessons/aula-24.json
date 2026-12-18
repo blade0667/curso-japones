@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Verbos de Existência (ある vs いる), A Partícula de Sujeito が & Localização no Espaço",
   "summary": "No japonês, os verbos que equivalem a \"haver / existir / estar\" dividem-se de acordo com uma regra ontológica fundamental: a distinção entre seres inanimados e seres animados.",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "あります",
@@ -405,6 +405,86 @@
       ]
     },
     {
+      "id": "aula-24-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Objeto (ある)",
+          "jp": "つくえ の うえ に ほん が あります。",
+          "romaji": "Tsukue no ue ni hon ga arimasu.",
+          "pt": "Há um livro em cima da mesa.",
+          "tokens": [
+            "つくえ",
+            "の",
+            "うえ",
+            "に",
+            "ほん",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Ser vivo (いる)",
+          "jp": "こうえん に ねこ が います。",
+          "romaji": "Kouen ni neko ga imasu.",
+          "pt": "Há um gato no parque.",
+          "tokens": [
+            "こうえん",
+            "に",
+            "ねこ",
+            "が",
+            "います。"
+          ]
+        },
+        {
+          "context": "Localização",
+          "jp": "えき の まえ に コンビニ が あります。",
+          "romaji": "Eki no mae ni konbini ga arimasu.",
+          "pt": "Há um konbini em frente à estação.",
+          "tokens": [
+            "えき",
+            "の",
+            "まえ",
+            "に",
+            "コンビニ",
+            "が",
+            "あります。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-24-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Procurando um caixa eletrônico perto da estação",
+      "dialogue": {
+        "scenario": "Procurando um caixa eletrônico perto da estação",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、この ちかく に ATM が あります か。",
+            "romaji": "Sumimasen, kono chikaku ni eetiiemu ga arimasu ka.",
+            "pt": "Com licença, há um caixa eletrônico aqui perto?"
+          },
+          {
+            "speaker": "Morador",
+            "jp": "はい、えき の となり の コンビニ の なか に あります。",
+            "romaji": "Hai, eki no tonari no konbini no naka ni arimasu.",
+            "pt": "Sim, fica dentro do konbini ao lado da estação."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "たすかりました！ありがとう ございます。",
+            "romaji": "Tasukarimashita! Arigatou gozaimasu.",
+            "pt": "Salvou o meu dia! Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-24-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: Como se Localizar sem Nomes de Ruas (Mejirushi 目印 & Eki Toho 駅徒歩)",
@@ -426,6 +506,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l24-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "Passado Afirmativo: ありました",
         "promptRomaji": "arimashita",
@@ -446,6 +527,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l24-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"há / tem / está\"?",
         "options": [
           "Presente Afirmativo: います",
@@ -464,17 +546,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l24-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "います",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "つくえ の うえ に ほん が あります。",
+        "promptRomaji": "Tsukue no ue ni hon ga arimasu.",
         "options": [
-          "arimasu",
-          "imasu",
-          "arimasen",
-          "mae"
+          "3 minutos de caminhada da estação.",
+          "Há um livro em cima da mesa.",
+          "Inanimado",
+          "havia / estava"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! います se lê \"imasu\" (Animado).",
-        "feedbackWrong": "Atenção à leitura: います se pronuncia \"imasu\" (Animado)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu つくえ の うえ に ほん が あります。 (Tsukue no ue ni hon ga arimasu.), que significa \"Há um livro em cima da mesa.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era つくえ の うえ に ほん が あります。 (Tsukue no ue ni hon ga arimasu.) — \"Há um livro em cima da mesa.\"."
       }
     },
     {
@@ -483,18 +567,33 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l24-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "Passado Negativo: ありませんでした",
-        "promptRomaji": "arimasen deshita",
-        "options": [
-          "não havia / não tinha",
-          "há / tem / está",
-          "não havia / não estava",
-          "ao lado / vizinho imediato (ex.: コンビニ の となり = ao lado da loja de conveniência)"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Há um livro em cima da mesa.",
+        "promptJp": "つくえ の うえ に ほん が あります。",
+        "promptRomaji": "Tsukue no ue ni hon ga arimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! Passado Negativo: ありませんでした (arimasen deshita) corresponde a \"não havia / não tinha\".",
-        "feedbackWrong": "Quase! Passado Negativo: ありませんでした (arimasen deshita) significa \"não havia / não tinha\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "つくえ",
+          "の",
+          "うえ",
+          "に",
+          "ほん",
+          "が",
+          "あります。"
+        ],
+        "builderShuffled": [
+          "ほん",
+          "あります。",
+          "つくえ",
+          "に",
+          "うえ",
+          "が",
+          "の"
+        ],
+        "feedbackCorrect": "Ordem perfeita! つくえ の うえ に ほん が あります。 (Tsukue no ue ni hon ga arimasu.) — \"Há um livro em cima da mesa.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): つくえ の うえ に ほん が あります。 (Tsukue no ue ni hon ga arimasu.)."
       }
     },
     {

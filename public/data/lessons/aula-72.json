@@ -6,7 +6,7 @@
   "jlpt": "N3",
   "title": "Leitura de Textos Reais, Avisos Urbanos e Consolidação N3",
   "summary": "Para encerrar o Nível N3, vamos decodificar avisos reais que você encontra em estações, restaurantes, prédios e sites japoneses — e revisar as estruturas centrais do nível interme…",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "営業時間",
@@ -172,6 +172,79 @@
       ]
     },
     {
+      "id": "aula-72-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Placa de loja",
+          "jp": "定休日 は 水曜日 です。",
+          "romaji": "Teikyuubi wa suiyoubi desu.",
+          "pt": "O dia fixo de folga é quarta-feira.",
+          "tokens": [
+            "定休日",
+            "は",
+            "水曜日",
+            "です。"
+          ]
+        },
+        {
+          "context": "Aviso urbano",
+          "jp": "ただいま 準備中 です。",
+          "romaji": "Tadaima junbichuu desu.",
+          "pt": "No momento estamos em preparação.",
+          "tokens": [
+            "ただいま",
+            "準備中",
+            "です。"
+          ]
+        },
+        {
+          "context": "Restaurante",
+          "jp": "申し訳 ありません、ただいま 満席 です。",
+          "romaji": "Moushiwake arimasen, tadaima manseki desu.",
+          "pt": "Sentimos muito, no momento está lotado.",
+          "tokens": [
+            "申し訳",
+            "ありません、",
+            "ただいま",
+            "満席",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-72-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Lendo a placa na porta de um restaurante",
+      "dialogue": {
+        "scenario": "Lendo a placa na porta de um restaurante",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "あ、入口 に 「準備中」 って 書いて ある よ。",
+            "romaji": "A, iriguchi ni junbichuu tte kaite aru yo.",
+            "pt": "Ah, está escrito 'em preparação' na entrada."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "営業時間 を 見よう。午後 ５時 から だね。",
+            "romaji": "Eigyou jikan o miyou. Gogo goji kara da ne.",
+            "pt": "Vamos ver o horário de funcionamento. Abre às 17h."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "あと １５分 だ から、少し 待とう か。",
+            "romaji": "Ato juugofun da kara, sukoshi matou ka.",
+            "pt": "Faltam 15 minutos, vamos esperar um pouco?"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-72-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Estratégia de Leitura em Japonês",
@@ -188,6 +261,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l72-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "営業時間",
         "promptRomaji": "eigyou jikan",
@@ -208,6 +282,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l72-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Fora de serviço / em manutenção\"?",
         "options": [
           "故障中",
@@ -226,17 +301,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l72-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "準備中",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "定休日 は 水曜日 です。",
+        "promptRomaji": "Teikyuubi wa suiyoubi desu.",
         "options": [
-          "tachiiri kinshi",
-          "junbichuu",
-          "eigyou jikan",
-          "okyakusama"
+          "Dia fixo de fechamento / folga da loja",
+          "O dia fixo de folga é quarta-feira.",
+          "Horário de funcionamento",
+          "Fora de serviço / em manutenção"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 準備中 se lê \"junbichuu\" (Em preparação (fechado temporariamente)).",
-        "feedbackWrong": "Atenção à leitura: 準備中 se pronuncia \"junbichuu\" (Em preparação (fechado temporariamente))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 定休日 は 水曜日 です。 (Teikyuubi wa suiyoubi desu.), que significa \"O dia fixo de folga é quarta-feira.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 定休日 は 水曜日 です。 (Teikyuubi wa suiyoubi desu.) — \"O dia fixo de folga é quarta-feira.\"."
       }
     },
     {
@@ -245,18 +322,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l72-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "設備点検",
-        "promptRomaji": "setsubi tenken",
-        "options": [
-          "inspeção/manutenção de equipamentos",
-          "Horário de funcionamento",
-          "Dia fixo de fechamento / folga da loja",
-          "prezado cliente / convidado"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "O dia fixo de folga é quarta-feira.",
+        "promptJp": "定休日 は 水曜日 です。",
+        "promptRomaji": "Teikyuubi wa suiyoubi desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! 設備点検 (setsubi tenken) corresponde a \"inspeção/manutenção de equipamentos\".",
-        "feedbackWrong": "Quase! 設備点検 (setsubi tenken) significa \"inspeção/manutenção de equipamentos\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "定休日",
+          "は",
+          "水曜日",
+          "です。"
+        ],
+        "builderShuffled": [
+          "は",
+          "定休日",
+          "です。",
+          "水曜日"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 定休日 は 水曜日 です。 (Teikyuubi wa suiyoubi desu.) — \"O dia fixo de folga é quarta-feira.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 定休日 は 水曜日 です。 (Teikyuubi wa suiyoubi desu.)."
       }
     },
     {

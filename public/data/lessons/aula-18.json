@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Demonstrativos de Lugar (ここ, そこ, あそこ, どこ), Formas Polidas Direcionais & A Partícula de Localização に (Ni)",
   "summary": "Na aula anterior aprendemos a apontar objetos (kore, sore, are). Hoje expandiremos a lógica do sistema espacial Ko-So-A-Do para lugares, direções e localização física, indispensáv…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "ここ",
@@ -306,6 +306,81 @@
       ]
     },
     {
+      "id": "aula-18-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No shopping",
+          "jp": "エレベーター は あそこ です。",
+          "romaji": "Erebeetaa wa asoko desu.",
+          "pt": "O elevador é ali.",
+          "tokens": [
+            "エレベーター",
+            "は",
+            "あそこ",
+            "です。"
+          ]
+        },
+        {
+          "context": "No hotel",
+          "jp": "レストラン は ２かい に あります。",
+          "romaji": "Resutoran wa nikai ni arimasu.",
+          "pt": "O restaurante fica no 2º andar.",
+          "tokens": [
+            "レストラン",
+            "は",
+            "２かい",
+            "に",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Pedindo direção",
+          "jp": "うけつけ は どこ です か。",
+          "romaji": "Uketsuke wa doko desu ka.",
+          "pt": "Onde fica a recepção?",
+          "tokens": [
+            "うけつけ",
+            "は",
+            "どこ",
+            "です",
+            "か。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-18-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Orientando-se em uma loja de departamentos",
+      "dialogue": {
+        "scenario": "Orientando-se em uma loja de departamentos",
+        "lines": [
+          {
+            "speaker": "Cliente",
+            "jp": "すみません、カフェ は どこ です か。",
+            "romaji": "Sumimasen, kafe wa doko desu ka.",
+            "pt": "Com licença, onde fica o café?"
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "カフェ は ３かい に あります。エレベーター は あそこ です。",
+            "romaji": "Kafe wa sankai ni arimasu. Erebeetaa wa asoko desu.",
+            "pt": "O café fica no 3º andar. O elevador é logo ali."
+          },
+          {
+            "speaker": "Cliente",
+            "jp": "ありがとう ございます。",
+            "romaji": "Arigatou gozaimasu.",
+            "pt": "Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-18-sec-5",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: A Orientação no Japão & O Mistério das Ruas Sem Nome",
@@ -331,6 +406,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l18-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "そこ",
         "promptRomaji": "soko",
@@ -351,6 +427,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l18-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Por aí / Essa direção / Esse local.\"?",
         "options": [
           "そちら",
@@ -369,17 +446,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l18-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "どこ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "エレベーター は あそこ です。",
+        "promptRomaji": "Erebeetaa wa asoko desu.",
         "options": [
-          "sochira",
-          "kochira",
-          "uketsuke",
-          "doko"
+          "Por lá / Aquela direção / Aquele local.",
+          "Aqui",
+          "Lá / Ali",
+          "O elevador é ali."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! どこ se lê \"doko\" (Onde?).",
-        "feedbackWrong": "Atenção à leitura: どこ se pronuncia \"doko\" (Onde?)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu エレベーター は あそこ です。 (Erebeetaa wa asoko desu.), que significa \"O elevador é ali.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era エレベーター は あそこ です。 (Erebeetaa wa asoko desu.) — \"O elevador é ali.\"."
       }
     },
     {
@@ -388,18 +467,27 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l18-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "あちら",
-        "promptRomaji": "achira",
-        "options": [
-          "Lá / Ali",
-          "Por aqui / Esta direção / Este local (usado também para apresentar alguém: \"est…",
-          "Por lá / Aquela direção / Aquele local.",
-          "Onde? / Para qual direção? (versão extremamente polida de どこ)."
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "O elevador é ali.",
+        "promptJp": "エレベーター は あそこ です。",
+        "promptRomaji": "Erebeetaa wa asoko desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "エレベーター",
+          "は",
+          "あそこ",
+          "です。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! あちら (achira) corresponde a \"Por lá / Aquela direção / Aquele local.\".",
-        "feedbackWrong": "Quase! あちら (achira) significa \"Por lá / Aquela direção / Aquele local.\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "は",
+          "あそこ",
+          "です。",
+          "エレベーター"
+        ],
+        "feedbackCorrect": "Ordem perfeita! エレベーター は あそこ です。 (Erebeetaa wa asoko desu.) — \"O elevador é ali.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): エレベーター は あそこ です。 (Erebeetaa wa asoko desu.)."
       }
     },
     {

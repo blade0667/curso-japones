@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Sistema Numérico Japonês (1 a 10.000), Preços em Ienes (円 - En) & A Pergunta de Custo (いくら です か)",
   "summary": "Entender os números em japonês é imediato para quem viaja ou consome produtos japoneses: eles seguem uma estrutura estritamente lógica e decimal, com uma regra especial para grand…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "11 = じゅういち",
@@ -168,6 +168,81 @@
           "pt": "juu = 8 × 10"
         }
       ]
+    },
+    {
+      "id": "aula-19-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Fazendo compras",
+          "jp": "これ は いくら です か。",
+          "romaji": "Kore wa ikura desu ka.",
+          "pt": "Quanto custa isto?",
+          "tokens": [
+            "これ",
+            "は",
+            "いくら",
+            "です",
+            "か。"
+          ]
+        },
+        {
+          "context": "Preço em ienes",
+          "jp": "ぜんぶ で １５００えん です。",
+          "romaji": "Zenbu de sen gohyaku en desu.",
+          "pt": "No total são 1.500 ienes.",
+          "tokens": [
+            "ぜんぶ",
+            "で",
+            "１５００えん",
+            "です。"
+          ]
+        },
+        {
+          "context": "Na feira",
+          "jp": "この りんご は ３００えん です。",
+          "romaji": "Kono ringo wa sanbyaku en desu.",
+          "pt": "Esta maçã custa 300 ienes.",
+          "tokens": [
+            "この",
+            "りんご",
+            "は",
+            "３００えん",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-19-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comprando lembranças em Asakusa",
+      "dialogue": {
+        "scenario": "Comprando lembranças em Asakusa",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、この せんす は いくら です か。",
+            "romaji": "Sumimasen, kono sensu wa ikura desu ka.",
+            "pt": "Com licença, quanto custa este leque?"
+          },
+          {
+            "speaker": "Vendedor",
+            "jp": "１２００えん です。",
+            "romaji": "Sen nihyaku en desu.",
+            "pt": "São 1.200 ienes."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "じゃ、これ を ください。",
+            "romaji": "Ja, kore o kudasai.",
+            "pt": "Então, vou levar este, por favor."
+          }
+        ]
+      }
     },
     {
       "id": "aula-19-sec-0",
@@ -445,6 +520,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l19-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "8.000: はっせん",
         "promptRomaji": "hassen",
@@ -465,6 +541,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l19-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"juu = 2 × 10\"?",
         "options": [
           "ぜいぬき",
@@ -483,17 +560,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l19-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "11 = じゅういち",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "これ は いくら です か。",
+        "promptRomaji": "Kore wa ikura desu ka.",
         "options": [
-          "juu",
-          "sengo",
-          "go",
-          "san"
+          "Quanto custa isto?",
+          "recebe Dakuten",
+          "nana = 10 + 7",
+          "iene"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 11 = じゅういち se lê \"juu\" (ichi = 10 + 1).",
-        "feedbackWrong": "Atenção à leitura: 11 = じゅういち se pronuncia \"juu\" (ichi = 10 + 1)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu これ は いくら です か。 (Kore wa ikura desu ka.), que significa \"Quanto custa isto?\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era これ は いくら です か。 (Kore wa ikura desu ka.) — \"Quanto custa isto?\"."
       }
     },
     {
@@ -502,18 +581,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l19-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "1.500 ienes: せんごひゃくえん",
-        "promptRomaji": "sengo",
-        "options": [
-          "juu-go = 3 × 10 + 5",
-          "a conta (no caixa)",
-          "yon = 10 + 4",
-          "hyaku-en"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Quanto custa isto?",
+        "promptJp": "これ は いくら です か。",
+        "promptRomaji": "Kore wa ikura desu ka.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "これ",
+          "は",
+          "いくら",
+          "です",
+          "か。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 1.500 ienes: せんごひゃくえん (sengo) corresponde a \"hyaku-en\".",
-        "feedbackWrong": "Quase! 1.500 ienes: せんごひゃくえん (sengo) significa \"hyaku-en\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "は",
+          "です",
+          "これ",
+          "か。",
+          "いくら"
+        ],
+        "feedbackCorrect": "Ordem perfeita! これ は いくら です か。 (Kore wa ikura desu ka.) — \"Quanto custa isto?\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): これ は いくら です か。 (Kore wa ikura desu ka.)."
       }
     },
     {

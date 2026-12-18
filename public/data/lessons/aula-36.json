@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Ações e Verbos Fundamentais (行, 来, 食, 飲, 見, 聞) & Conjugação em Ideogramas (Okurigana)",
   "summary": "Hoje daremos um passo definitivo na leitura do japonês autêntico: aprenderemos os 6 Kanjis dos verbos mais utilizados na comunicação diária e entenderemos como os ideogramas se co…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "行く / 行きます",
@@ -455,6 +455,83 @@
       ]
     },
     {
+      "id": "aula-36-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Ação cotidiana",
+          "jp": "レストラン で ご飯 を 食べます。",
+          "romaji": "Resutoran de gohan o tabemasu.",
+          "pt": "Como refeição no restaurante.",
+          "tokens": [
+            "レストラン",
+            "で",
+            "ご飯",
+            "を",
+            "食べます。"
+          ]
+        },
+        {
+          "context": "Lazer",
+          "jp": "週末 に 映画 を 見ます。",
+          "romaji": "Shuumatsu ni eiga o mimasu.",
+          "pt": "No fim de semana assisto a filmes.",
+          "tokens": [
+            "週末",
+            "に",
+            "映画",
+            "を",
+            "見ます。"
+          ]
+        },
+        {
+          "context": "Música",
+          "jp": "毎日 日本 の 音楽 を 聞きます。",
+          "romaji": "Mainichi Nihon no ongaku o kikimasu.",
+          "pt": "Ouço música japonesa todos os dias.",
+          "tokens": [
+            "毎日",
+            "日本",
+            "の",
+            "音楽",
+            "を",
+            "聞きます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-36-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Combinando o programa de sábado",
+      "dialogue": {
+        "scenario": "Combinando o programa de sábado",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "あした 一緒 に 映画 を 見ません か。",
+            "romaji": "Ashita issho ni eiga o mimasen ka.",
+            "pt": "Não quer ver um filme comigo amanhã?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いいですね！その あと、すし を 食べましょう。",
+            "romaji": "Ii desu ne! Sono ato, sushi o tabemashou.",
+            "pt": "Ótima ideia! Depois vamos comer sushi."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "はい、楽しみ です！",
+            "romaji": "Hai, tanoshimi desu!",
+            "pt": "Sim, mal posso esperar!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-36-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: O Festival do Hanami (花見) & A Etiqueta sob as Cerejeiras",
@@ -487,6 +564,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l36-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "行く / 行きます",
         "promptRomaji": "iku / ikimasu",
@@ -507,6 +585,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l36-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Comida / Alimento (Comer 食 + Coisa 物)\"?",
         "options": [
           "食べ物",
@@ -525,17 +604,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l36-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "来年",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "レストラン で ご飯 を 食べます。",
+        "promptRomaji": "Resutoran de gohan o tabemasu.",
         "options": [
-          "ginkou",
-          "rainen",
-          "taberu / tabemasu",
-          "kuru"
+          "Ano que vem (Vir 来 + Ano 年)",
+          "Como refeição no restaurante.",
+          "Jantar (Entardecer 夕 + Refeição 食)",
+          "Ação / Conduta"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! 来年 se lê \"rainen\" (Ano que vem (Vir 来 + Ano 年)).",
-        "feedbackWrong": "Atenção à leitura: 来年 se pronuncia \"rainen\" (Ano que vem (Vir 来 + Ano 年))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu レストラン で ご飯 を 食べます。 (Resutoran de gohan o tabemasu.), que significa \"Como refeição no restaurante.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era レストラン で ご飯 を 食べます。 (Resutoran de gohan o tabemasu.) — \"Como refeição no restaurante.\"."
       }
     },
     {
@@ -544,18 +625,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l36-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "Dicionário: 来る",
-        "promptRomaji": "kuru",
-        "options": [
-          "o Kanji lê-se ku",
-          "Mês que vem (Vir 来 + Mês 月)",
-          "Comer / Como",
-          "Ação / Conduta"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Como refeição no restaurante.",
+        "promptJp": "レストラン で ご飯 を 食べます。",
+        "promptRomaji": "Resutoran de gohan o tabemasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! Dicionário: 来る (kuru) corresponde a \"o Kanji lê-se ku\".",
-        "feedbackWrong": "Quase! Dicionário: 来る (kuru) significa \"o Kanji lê-se ku\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "レストラン",
+          "で",
+          "ご飯",
+          "を",
+          "食べます。"
+        ],
+        "builderShuffled": [
+          "食べます。",
+          "を",
+          "ご飯",
+          "で",
+          "レストラン"
+        ],
+        "feedbackCorrect": "Ordem perfeita! レストラン で ご飯 を 食べます。 (Resutoran de gohan o tabemasu.) — \"Como refeição no restaurante.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): レストラン で ご飯 を 食べます。 (Resutoran de gohan o tabemasu.)."
       }
     },
     {

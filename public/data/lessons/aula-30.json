@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Expressando Preferências e Habilidades (好き suki / 嫌い kirai / 上手 jouzu / 下手 heta) & A Partícula が",
   "summary": "Hoje aprenderemos a falar sobre as coisas que você gosta, o que não gosta e aquilo em que você tem ou não habilidade. A estrutura dessa frase guarda uma das maiores diferenças con…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "すき です",
@@ -362,6 +362,87 @@
       ]
     },
     {
+      "id": "aula-30-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Preferência",
+          "jp": "わたし は にほん の りょうり が すき です。",
+          "romaji": "Watashi wa Nihon no ryouri ga suki desu.",
+          "pt": "Eu gosto de culinária japonesa.",
+          "tokens": [
+            "わたし",
+            "は",
+            "にほん",
+            "の",
+            "りょうり",
+            "が",
+            "すき",
+            "です。"
+          ]
+        },
+        {
+          "context": "Habilidade",
+          "jp": "ゆきさん は ピアノ が じょうず です。",
+          "romaji": "Yuki-san wa piano ga jouzu desu.",
+          "pt": "A Yuki toca piano muito bem.",
+          "tokens": [
+            "ゆきさん",
+            "は",
+            "ピアノ",
+            "が",
+            "じょうず",
+            "です。"
+          ]
+        },
+        {
+          "context": "Modéstia",
+          "jp": "わたし は りょうり が へた です。",
+          "romaji": "Watashi wa ryouri ga heta desu.",
+          "pt": "Eu não sou bom em cozinhar.",
+          "tokens": [
+            "わたし",
+            "は",
+            "りょうり",
+            "が",
+            "へた",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-30-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Elogiando um amigo e respondendo com modéstia japonesa",
+      "dialogue": {
+        "scenario": "Elogiando um amigo e respondendo com modéstia japonesa",
+        "lines": [
+          {
+            "speaker": "Kenji",
+            "jp": "ラファエルさん は にほんご が じょうず です ね！",
+            "romaji": "Rafaeru-san wa nihongo ga jouzu desu ne!",
+            "pt": "Rafael, seu japonês é muito bom!"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "いいえ、まだまだ です。でも、にほんご が だいすき です。",
+            "romaji": "Iie, madamada desu. Demo, nihongo ga daisuki desu.",
+            "pt": "Imagina, ainda falta muito. Mas eu adoro japonês."
+          },
+          {
+            "speaker": "Kenji",
+            "jp": "がんばって ください！",
+            "romaji": "Ganbatte kudasai!",
+            "pt": "Continue firme!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-30-sec-5",
       "kind": "cultura",
       "title": "Pílula Cultural: A Cultura do Oseji (お世辞) & A Mágica do \"Mada Mada\"",
@@ -381,6 +462,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l30-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "だいすき です",
         "promptRomaji": "daisuki desu",
@@ -401,6 +483,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l30-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"gostar [Adj-Na]\"?",
         "options": [
           "すき",
@@ -419,17 +502,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l30-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "— いいえ、まだまだ です。べんきょうちゅう です。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "わたし は にほん の りょうり が すき です。",
+        "promptRomaji": "Watashi wa Nihon no ryouri ga suki desu.",
         "options": [
-          "daikirai desu",
-          "supootsu",
-          "daisuki desu",
-          "Iie, mada mada desu. Benkyouchuu desu."
+          "Gosto de...",
+          "Não, ainda tenho muito a aprender. Estou estudando.",
+          "gostar [Adj-Na]",
+          "Eu gosto de culinária japonesa."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! — いいえ、まだまだ です。べんきょうちゅう です。 se lê \"Iie, mada mada desu. Benkyouchuu desu.\" (Não, ainda tenho muito a aprender. Estou estudando.).",
-        "feedbackWrong": "Atenção à leitura: — いいえ、まだまだ です。べんきょうちゅう です。 se pronuncia \"Iie, mada mada desu. Benkyouchuu desu.\" (Não, ainda tenho muito a aprender. Estou estudando.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu わたし は にほん の りょうり が すき です。 (Watashi wa Nihon no ryouri ga suki desu.), que significa \"Eu gosto de culinária japonesa.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era わたし は にほん の りょうり が すき です。 (Watashi wa Nihon no ryouri ga suki desu.) — \"Eu gosto de culinária japonesa.\"."
       }
     },
     {
@@ -438,18 +523,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l30-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "だいすき",
-        "promptRomaji": "daisuki",
-        "options": [
-          "adorar / amar [Adj-Na]",
-          "culinária / pratos",
-          "bom em / habilidoso [Adj-Na]",
-          "Não gosto / Detesto..."
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Eu gosto de culinária japonesa.",
+        "promptJp": "わたし は にほん の りょうり が すき です。",
+        "promptRomaji": "Watashi wa Nihon no ryouri ga suki desu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! だいすき (daisuki) corresponde a \"adorar / amar [Adj-Na]\".",
-        "feedbackWrong": "Quase! だいすき (daisuki) significa \"adorar / amar [Adj-Na]\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "わたし",
+          "は",
+          "にほん",
+          "の",
+          "りょうり",
+          "が",
+          "すき",
+          "です。"
+        ],
+        "builderShuffled": [
+          "が",
+          "の",
+          "です。",
+          "すき",
+          "は",
+          "にほん",
+          "わたし",
+          "りょうり"
+        ],
+        "feedbackCorrect": "Ordem perfeita! わたし は にほん の りょうり が すき です。 (Watashi wa Nihon no ryouri ga suki desu.) — \"Eu gosto de culinária japonesa.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): わたし は にほん の りょうり が すき です。 (Watashi wa Nihon no ryouri ga suki desu.)."
       }
     },
     {

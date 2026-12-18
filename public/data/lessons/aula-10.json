@@ -468,6 +468,79 @@
       ]
     },
     {
+      "id": "aula-10-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Na cafeteria",
+          "jp": "ケーキ と コーヒー を ください。",
+          "romaji": "Keeki to koohii o kudasai.",
+          "pt": "Bolo e café, por favor.",
+          "tokens": [
+            "ケーキ",
+            "と",
+            "コーヒー",
+            "を",
+            "ください。"
+          ]
+        },
+        {
+          "context": "No verão",
+          "jp": "アイス が たべたい です。",
+          "romaji": "Aisu ga tabetai desu.",
+          "pt": "Quero comer sorvete.",
+          "tokens": [
+            "アイス",
+            "が",
+            "たべたい",
+            "です。"
+          ]
+        },
+        {
+          "context": "No restaurante",
+          "jp": "コーラ を ください。",
+          "romaji": "Koora o kudasai.",
+          "pt": "Uma Coca-Cola, por favor.",
+          "tokens": [
+            "コーラ",
+            "を",
+            "ください。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-10-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Fazendo pedido em uma cafeteria em Tóquio",
+      "dialogue": {
+        "scenario": "Fazendo pedido em uma cafeteria em Tóquio",
+        "lines": [
+          {
+            "speaker": "Atendente",
+            "jp": "いらっしゃいませ。ごちゅうもん は？",
+            "romaji": "Irasshaimase. Gochuumon wa?",
+            "pt": "Bem-vindo! Qual será o seu pedido?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "アイスコーヒー と ケーキ を ください。",
+            "romaji": "Aisu koohii to keeki o kudasai.",
+            "pt": "Café gelado e bolo, por favor."
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "かしこまりました。少々 おまち ください。",
+            "romaji": "Kashikomarimashita. Shoushou omachi kudasai.",
+            "pt": "Perfeitamente. Aguarde um instante, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-10-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: A Etiqueta das Escadas Rolantes no Japão (Tóquio vs. Osaka)",
@@ -494,6 +567,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l10-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "ス",
         "promptRomaji": "su",
@@ -514,6 +588,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l10-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"ゴ (go)\"?",
         "options": [
           "コ",
@@ -532,17 +607,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l10-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "スープ",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "ケーキ と コーヒー を ください。",
+        "promptRomaji": "Keeki to koohii o kudasai.",
         "options": [
-          "ki",
-          "e",
-          "koora o kudasai",
-          "suupu"
+          "Gelo / Sorvete (do inglês ice)",
+          "ゾ (zo)",
+          "ズ (zu)",
+          "Bolo e café, por favor."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! スープ se lê \"suupu\" (Sopa (o traço prolonga a vogal \"u\")).",
-        "feedbackWrong": "Atenção à leitura: スープ se pronuncia \"suupu\" (Sopa (o traço prolonga a vogal \"u\"))."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu ケーキ と コーヒー を ください。 (Keeki to koohii o kudasai.), que significa \"Bolo e café, por favor.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era ケーキ と コーヒー を ください。 (Keeki to koohii o kudasai.) — \"Bolo e café, por favor.\"."
       }
     },
     {
@@ -551,18 +628,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l10-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "セ",
-        "promptRomaji": "se",
-        "options": [
-          "ゼ (ze)",
-          "ザ (za)",
-          "de olho",
-          "Como a de casa"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Bolo e café, por favor.",
+        "promptJp": "ケーキ と コーヒー を ください。",
+        "promptRomaji": "Keeki to koohii o kudasai.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! セ (se) corresponde a \"ゼ (ze)\".",
-        "feedbackWrong": "Quase! セ (se) significa \"ゼ (ze)\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "ケーキ",
+          "と",
+          "コーヒー",
+          "を",
+          "ください。"
+        ],
+        "builderShuffled": [
+          "ケーキ",
+          "ください。",
+          "と",
+          "を",
+          "コーヒー"
+        ],
+        "feedbackCorrect": "Ordem perfeita! ケーキ と コーヒー を ください。 (Keeki to koohii o kudasai.) — \"Bolo e café, por favor.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): ケーキ と コーヒー を ください。 (Keeki to koohii o kudasai.)."
       }
     },
     {

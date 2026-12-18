@@ -6,10 +6,20 @@ const MANIFEST_PATH = path.join(ROOT, 'content', 'drive-manifest.json');
 const AUTHORED_MANIFEST_PATH = path.join(ROOT, 'content', 'authored-manifest.json');
 const RAW_DIR = path.join(ROOT, 'content', 'raw');
 const AUTHORED_DIR = path.join(ROOT, 'content', 'authored');
+const ENRICHMENTS_DIR = path.join(ROOT, 'content', 'enrichments');
 const OUT_DATA_DIR = path.join(ROOT, 'public', 'data');
 const OUT_LESSONS_DIR = path.join(OUT_DATA_DIR, 'lessons');
 
 fs.mkdirSync(OUT_LESSONS_DIR, { recursive: true });
+
+// Load curated everyday examples & dialogues for all 80 lessons
+const enrichmentsByLesson = {};
+if (fs.existsSync(ENRICHMENTS_DIR)) {
+  for (const file of fs.readdirSync(ENRICHMENTS_DIR).filter((f) => f.endsWith('.json'))) {
+    const parsed = JSON.parse(fs.readFileSync(path.join(ENRICHMENTS_DIR, file), 'utf8'));
+    Object.assign(enrichmentsByLesson, parsed);
+  }
+}
 
 const driveManifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')).map((l) => ({
   ...l,
@@ -271,7 +281,7 @@ function shortText(str, max = 92) {
   return clean.slice(0, max - 1).trimEnd() + '…';
 }
 
-function buildQuizzes(lessonId, vocab, fallbackPool) {
+function buildQuizzes(lessonId, vocab, fallbackPool, enrichment) {
   const quizzes = [];
   const uniqueVocab = [];
   const seenJp = new Set();
@@ -307,6 +317,7 @@ function buildQuizzes(lessonId, vocab, fallbackPool) {
       const correctIndex = shuffled.findIndex((o) => o.correct);
       return {
         id: `l${lessonId}-q${idx}`,
+        mode: 'choice',
         question: 'Qual é o significado ou leitura mais adequada para:',
         promptJp: target.jp,
         promptRomaji: target.romaji,
@@ -328,6 +339,7 @@ function buildQuizzes(lessonId, vocab, fallbackPool) {
       const correctIndex = shuffled.findIndex((o) => o.correct);
       return {
         id: `l${lessonId}-q${idx}`,
+        mode: 'choice',
         question: `Como se escreve em japonês: "${shortText(target.pt, 80)}"?`,
         options: shuffled.map((o) => o.text),
         correctIndex,
@@ -336,41 +348,87 @@ function buildQuizzes(lessonId, vocab, fallbackPool) {
       };
     }
 
-    if (mode === 'jp-to-romaji' && target.romaji) {
-      const pickedR = picked.filter((p) => p.romaji && p.romaji !== target.romaji);
-      if (pickedR.length < 3) return null;
-      const optionsRaw = [target.romaji, ...pickedR.slice(0, 3).map((p) => p.romaji)];
-      if (new Set(optionsRaw.map((o) => o.toLowerCase())).size < 4) return null;
+    if (mode === 'listening') {
+      const optionsRaw = [shortText(target.pt, 80), ...picked.map((p) => shortText(p.pt, 80))];
+      const uniqueOpts = new Set(optionsRaw.map((o) => o.toLowerCase()));
+      if (uniqueOpts.size < 4) return null;
       const shuffled = deterministicShuffle(
         optionsRaw.map((text, i) => ({ text, correct: i === 0 })),
-        lessonId * 173 + idx * 29
+        lessonId * 191 + idx * 37
       );
       const correctIndex = shuffled.findIndex((o) => o.correct);
       return {
         id: `l${lessonId}-q${idx}`,
-        question: 'Qual é a pronúncia (romaji) de:',
+        mode: 'listening',
+        question: 'Escuta ativa: ouça o áudio em japonês e selecione o significado correto:',
         promptJp: target.jp,
+        promptRomaji: target.romaji,
         options: shuffled.map((o) => o.text),
         correctIndex,
-        feedbackCorrect: `Isso mesmo! ${target.jp} se lê "${target.romaji}" (${shortText(target.pt, 70)}).`,
-        feedbackWrong: `Atenção à leitura: ${target.jp} se pronuncia "${target.romaji}" (${shortText(target.pt, 70)}).`,
+        feedbackCorrect: `Ouvido afiado! Você ouviu ${target.jp}${target.romaji ? ` (${target.romaji})` : ''}, que significa "${shortText(target.pt, 100)}".`,
+        feedbackWrong: `Ouça novamente para fixar o som: era ${target.jp}${target.romaji ? ` (${target.romaji})` : ''} — "${shortText(target.pt, 100)}".`,
       };
     }
 
     return null;
   };
 
-  const modes = ['jp-to-pt', 'pt-to-jp', 'jp-to-romaji', 'jp-to-pt'];
   const targets = deterministicShuffle(uniqueVocab, lessonId * 41);
 
-  for (let i = 0; i < targets.length && quizzes.length < 4; i++) {
-    const mode = modes[quizzes.length];
-    const q = makeQuestion(targets[i], mode, quizzes.length + 1);
+  // 1. Multiple choice JP -> PT
+  for (let i = 0; i < targets.length && quizzes.length < 1; i++) {
+    const q = makeQuestion(targets[i], 'jp-to-pt', quizzes.length + 1);
     if (q) quizzes.push(q);
   }
 
-  // Ensure at least 3 questions
-  for (let i = 0; i < targets.length && quizzes.length < 3; i++) {
+  // 2. Multiple choice PT -> JP
+  for (let i = 1; i < targets.length && quizzes.length < 2; i++) {
+    const q = makeQuestion(targets[i], 'pt-to-jp', quizzes.length + 1);
+    if (q) quizzes.push(q);
+  }
+
+  // 3. Active Listening quiz (prefer everyday example or vocab item)
+  const listeningTarget =
+    enrichment?.examples?.[0]
+      ? {
+          jp: enrichment.examples[0].jp,
+          romaji: enrichment.examples[0].romaji,
+          pt: enrichment.examples[0].pt,
+        }
+      : targets[2] || targets[0];
+  if (listeningTarget) {
+    const q = makeQuestion(listeningTarget, 'listening', quizzes.length + 1);
+    if (q) quizzes.push(q);
+  }
+
+  // 4. Sentence Builder quiz from everyday examples with tokens
+  const builderCandidate = enrichment?.examples?.find(
+    (ex) => Array.isArray(ex.tokens) && ex.tokens.length >= 3 && ex.tokens.length <= 9
+  );
+  if (builderCandidate) {
+    const tokens = builderCandidate.tokens;
+    let shuffled = deterministicShuffle(tokens, lessonId * 211 + 7);
+    if (shuffled.join('|') === tokens.join('|') && tokens.length > 1) {
+      shuffled = [...tokens.slice(1), tokens[0]];
+    }
+    quizzes.push({
+      id: `l${lessonId}-q${quizzes.length + 1}`,
+      mode: 'builder',
+      question: 'Monte a frase em japonês na ordem correta:',
+      promptPt: builderCandidate.pt,
+      promptJp: builderCandidate.jp,
+      promptRomaji: builderCandidate.romaji,
+      options: [],
+      correctIndex: 0,
+      builderTokens: tokens,
+      builderShuffled: shuffled,
+      feedbackCorrect: `Ordem perfeita! ${builderCandidate.jp} (${builderCandidate.romaji}) — "${builderCandidate.pt}".`,
+      feedbackWrong: `Observe a estrutura japonesa (SOV e partículas): ${builderCandidate.jp} (${builderCandidate.romaji}).`,
+    });
+  }
+
+  // Ensure at least 4 questions total
+  for (let i = 0; i < targets.length && quizzes.length < 4; i++) {
     const q = makeQuestion(targets[i], 'jp-to-pt', quizzes.length + 1);
     if (q && !quizzes.some((x) => x.promptJp === q.promptJp)) quizzes.push(q);
   }
@@ -659,8 +717,38 @@ for (const item of parsedRaw) {
     });
   });
 
-  // Interactive Quiz steps
-  const quizzes = buildQuizzes(entry.id, vocab, allVocabPool);
+  // Inject curated Everyday Examples & Real Conversation steps before Culture/Practice
+  const enrichment = enrichmentsByLesson[String(entry.id)];
+  const cultureIdx = steps.findIndex((s) => s.kind === 'cultura');
+  const insertPos = cultureIdx >= 0 ? cultureIdx : steps.length;
+  const enrichedSteps = [];
+
+  if (enrichment?.examples?.length) {
+    enrichedSteps.push({
+      id: `${slug}-exemplos`,
+      kind: 'exemplos',
+      title: 'Exemplos do dia a dia',
+      lead: 'Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.',
+      examples: enrichment.examples,
+    });
+  }
+
+  if (enrichment?.dialogue?.lines?.length) {
+    enrichedSteps.push({
+      id: `${slug}-dialogo`,
+      kind: 'dialogo',
+      title: 'Conversação real',
+      lead: enrichment.dialogue.scenario,
+      dialogue: enrichment.dialogue,
+    });
+  }
+
+  if (enrichedSteps.length) {
+    steps.splice(insertPos, 0, ...enrichedSteps);
+  }
+
+  // Interactive Quiz steps (Choice + Active Listening + Sentence Builder)
+  const quizzes = buildQuizzes(entry.id, vocab, allVocabPool, enrichment);
   quizzes.forEach((quiz, qIdx) => {
     steps.push({
       id: `${slug}-quiz-${qIdx}`,

@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Apresentação Pessoal Completa (Jikoshoukai 自己紹介), A Cópula です (Desu) & A Partícula de Tópico は (Wa)",
   "summary": "Nesta aula, montaremos sua primeira estrutura gramatical completa no japonês e o roteiro formal de apresentação pessoal (Jikoshoukai), utilizado em viagens, hotéis, eventos sociai…",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 18,
   "vocab": [
     {
       "jp": "ブラジル (Burajiru) + じん = ブラジルじん",
@@ -241,6 +241,76 @@
       ]
     },
     {
+      "id": "aula-15-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Apresentação",
+          "jp": "はじめまして。わたし は ラファエル です。",
+          "romaji": "Hajimemashite. Watashi wa Rafaeru desu.",
+          "pt": "Muito prazer. Eu sou o Rafael.",
+          "tokens": [
+            "はじめまして。",
+            "わたし",
+            "は",
+            "ラファエル",
+            "です。"
+          ]
+        },
+        {
+          "context": "Nacionalidade",
+          "jp": "ブラジルじん です。",
+          "romaji": "Burajirujin desu.",
+          "pt": "Sou brasileiro.",
+          "tokens": [
+            "ブラジルじん",
+            "です。"
+          ]
+        },
+        {
+          "context": "Profissão",
+          "jp": "エンジニア です。",
+          "romaji": "Enjinia desu.",
+          "pt": "Sou engenheiro.",
+          "tokens": [
+            "エンジニア",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-15-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Apresentação pessoal em um intercâmbio",
+      "dialogue": {
+        "scenario": "Apresentação pessoal em um intercâmbio",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "はじめまして。ラファエル です。ブラジル から きました。",
+            "romaji": "Hajimemashite. Rafaeru desu. Burajiru kara kimashita.",
+            "pt": "Prazer. Sou Rafael. Vim do Brasil."
+          },
+          {
+            "speaker": "Yuki",
+            "jp": "はじめまして。ゆき です。よろしく おねがい します。",
+            "romaji": "Hajimemashite. Yuki desu. Yoroshiku onegai shimasu.",
+            "pt": "Prazer. Sou Yuki. Muito prazer em conhecê-lo."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "こちら こそ、よろしく おねがい します。",
+            "romaji": "Kochira koso, yoroshiku onegai shimasu.",
+            "pt": "Igualmente, muito prazer."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-15-sec-4",
       "kind": "cultura",
       "title": "Pílula Cultural: A Sincronia entre a Fala e a Reverência (Goushou e Keirei)",
@@ -266,6 +336,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l15-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "にほん (Nihon) + じん = にほんじん",
         "promptRomaji": "Nihon",
@@ -286,6 +357,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l15-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Nome\"?",
         "options": [
           "どうぞ",
@@ -304,17 +376,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l15-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "はじめまして。",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "はじめまして。わたし は ラファエル です。",
+        "promptRomaji": "Hajimemashite. Watashi wa Rafaeru desu.",
         "options": [
-          "Hajimemashite.",
-          "namae",
-          "gakusei",
-          "Watashi wa Rafaeru desu."
+          "Muito prazer. Eu sou o Rafael.",
+          "jin = americano/estadunidense",
+          "Funcionário de empresa / Trabalhador de escritório",
+          "jin = brasileiro"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! はじめまして。 se lê \"Hajimemashite.\" (Muito prazer / É a primeira vez que nos encontramos.).",
-        "feedbackWrong": "Atenção à leitura: はじめまして。 se pronuncia \"Hajimemashite.\" (Muito prazer / É a primeira vez que nos encontramos.)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu はじめまして。わたし は ラファエル です。 (Hajimemashite. Watashi wa Rafaeru desu.), que significa \"Muito prazer. Eu sou o Rafael.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era はじめまして。わたし は ラファエル です。 (Hajimemashite. Watashi wa Rafaeru desu.) — \"Muito prazer. Eu sou o Rafael.\"."
       }
     },
     {
@@ -323,18 +397,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l15-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "どうぞ よろしく おねがい します。",
-        "promptRomaji": "Douzo yoroshiku onegai shimasu.",
-        "options": [
-          "jin = americano/estadunidense",
-          "Nome",
-          "Muito prazer (saudação exclusiva de primeiro encontro)",
-          "Por favor, conto com a sua gentileza / Prazer em conhecê-lo."
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Muito prazer. Eu sou o Rafael.",
+        "promptJp": "はじめまして。わたし は ラファエル です。",
+        "promptRomaji": "Hajimemashite. Watashi wa Rafaeru desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "はじめまして。",
+          "わたし",
+          "は",
+          "ラファエル",
+          "です。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu.) corresponde a \"Por favor, conto com a sua gentileza / Prazer em conhecê-lo.\".",
-        "feedbackWrong": "Quase! どうぞ よろしく おねがい します。 (Douzo yoroshiku onegai shimasu.) significa \"Por favor, conto com a sua gentileza / Prazer em conhecê-lo.\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "わたし",
+          "ラファエル",
+          "はじめまして。",
+          "です。",
+          "は"
+        ],
+        "feedbackCorrect": "Ordem perfeita! はじめまして。わたし は ラファエル です。 (Hajimemashite. Watashi wa Rafaeru desu.) — \"Muito prazer. Eu sou o Rafael.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): はじめまして。わたし は ラファエル です。 (Hajimemashite. Watashi wa Rafaeru desu.)."
       }
     },
     {

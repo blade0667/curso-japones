@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Introdução aos Adjetivos Japoneses (Adjetivos-I vs. Adjetivos-Na) & Concordância no Presente [Início do Módulo 6]",
   "summary": "No japonês, os adjetivos não funcionam como no português: eles dividem-se em duas classes gramaticais bem definidas que determinam como se conectam às palavras e como são flexiona…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "おいしい",
@@ -382,6 +382,85 @@
       ]
     },
     {
+      "id": "aula-28-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Adjetivo-I",
+          "jp": "この ラーメン は とても おいしい です。",
+          "romaji": "Kono raamen wa totemo oishii desu.",
+          "pt": "Este lámen é muito delicioso.",
+          "tokens": [
+            "この",
+            "ラーメン",
+            "は",
+            "とても",
+            "おいしい",
+            "です。"
+          ]
+        },
+        {
+          "context": "Adjetivo-Na",
+          "jp": "きょうと は しずか な まち です。",
+          "romaji": "Kyouto wa shizuka na machi desu.",
+          "pt": "Kyoto é uma cidade tranquila.",
+          "tokens": [
+            "きょうと",
+            "は",
+            "しずか",
+            "な",
+            "まち",
+            "です。"
+          ]
+        },
+        {
+          "context": "Descrevendo lugar",
+          "jp": "とうきょう は にぎやか で べんり です。",
+          "romaji": "Toukyou wa nigiyaka de benri desu.",
+          "pt": "Tóquio é animada e conveniente.",
+          "tokens": [
+            "とうきょう",
+            "は",
+            "にぎやか",
+            "で",
+            "べんり",
+            "です。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-28-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comentando sobre uma cidade visitada",
+      "dialogue": {
+        "scenario": "Comentando sobre uma cidade visitada",
+        "lines": [
+          {
+            "speaker": "Mika",
+            "jp": "なら は どんな まち です か。",
+            "romaji": "Nara wa donna machi desu ka.",
+            "pt": "Como é a cidade de Nara?"
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "しずか で きれい な まち です。",
+            "romaji": "Shizuka de kirei na machi desu.",
+            "pt": "É uma cidade tranquila e bonita."
+          },
+          {
+            "speaker": "Mika",
+            "jp": "わたし も いきたい です。",
+            "romaji": "Watashi mo ikitai desu.",
+            "pt": "Eu também quero ir."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-28-sec-5",
       "kind": "cultura",
       "title": "Pílula Cultural: \"Oishii\" vs \"Umai\" & O Hábito do Slurping (麺をすする)",
@@ -403,6 +482,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l28-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "おいしい ラーメン",
         "promptRomaji": "oishii raamen",
@@ -423,6 +503,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l28-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Muito: Posiciona-se imediatamente antes do adjetivo:\"?",
         "options": [
           "とても",
@@ -441,17 +522,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l28-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "やすい",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "この ラーメン は とても おいしい です。",
+        "promptRomaji": "Kono raamen wa totemo oishii desu.",
         "options": [
-          "oishii",
-          "yasui",
-          "Chikatetsu wa benri desu.",
-          "takai"
+          "cidade tranquila",
+          "Este lámen é muito delicioso.",
+          "O metrô é prático.",
+          "frio (clima/temperatura ambiente)"
         ],
         "correctIndex": 1,
-        "feedbackCorrect": "Isso mesmo! やすい se lê \"yasui\" (barato).",
-        "feedbackWrong": "Atenção à leitura: やすい se pronuncia \"yasui\" (barato)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu この ラーメン は とても おいしい です。 (Kono raamen wa totemo oishii desu.), que significa \"Este lámen é muito delicioso.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era この ラーメン は とても おいしい です。 (Kono raamen wa totemo oishii desu.) — \"Este lámen é muito delicioso.\"."
       }
     },
     {
@@ -460,18 +543,31 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l28-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "この まち は しずか です。",
-        "promptRomaji": "Kono machi wa shizuka desu.",
-        "options": [
-          "Também pertence ao Grupo Na! (ゆうめい な).",
-          "caro / alto",
-          "Este bairro/cidade é tranquilo.",
-          "saudável / disposto / com energia"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Este lámen é muito delicioso.",
+        "promptJp": "この ラーメン は とても おいしい です。",
+        "promptRomaji": "Kono raamen wa totemo oishii desu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "この",
+          "ラーメン",
+          "は",
+          "とても",
+          "おいしい",
+          "です。"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Correto! この まち は しずか です。 (Kono machi wa shizuka desu.) corresponde a \"Este bairro/cidade é tranquilo.\".",
-        "feedbackWrong": "Quase! この まち は しずか です。 (Kono machi wa shizuka desu.) significa \"Este bairro/cidade é tranquilo.\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "おいしい",
+          "は",
+          "とても",
+          "です。",
+          "ラーメン",
+          "この"
+        ],
+        "feedbackCorrect": "Ordem perfeita! この ラーメン は とても おいしい です。 (Kono raamen wa totemo oishii desu.) — \"Este lámen é muito delicioso.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): この ラーメン は とても おいしい です。 (Kono raamen wa totemo oishii desu.)."
       }
     },
     {

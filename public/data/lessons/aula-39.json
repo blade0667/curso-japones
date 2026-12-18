@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Kanjis de Espaço Urbano e Lugares (国, 社, 校, 店, 駅, 道) & O Mapa da Cidade em Kanjis",
   "summary": "Ao caminhar pelas ruas do Japão, você se deparará constantemente com placas de trânsito, fachadas de comércios, mapas de estações e santuários. Hoje aprenderemos os 6 Kanjis urban…",
-  "estimatedMinutes": 14,
+  "estimatedMinutes": 17,
   "vocab": [
     {
       "jp": "国",
@@ -405,6 +405,86 @@
       ]
     },
     {
+      "id": "aula-39-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Cidade",
+          "jp": "駅 の 前 に 大きな 店 が あります。",
+          "romaji": "Eki no mae ni ookina mise ga arimasu.",
+          "pt": "Há uma loja grande em frente à estação.",
+          "tokens": [
+            "駅",
+            "の",
+            "前",
+            "に",
+            "大きな",
+            "店",
+            "が",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Trabalho",
+          "jp": "会社 は 東京 に あります。",
+          "romaji": "Kaisha wa Toukyou ni arimasu.",
+          "pt": "A empresa fica em Tóquio.",
+          "tokens": [
+            "会社",
+            "は",
+            "東京",
+            "に",
+            "あります。"
+          ]
+        },
+        {
+          "context": "Caminho",
+          "jp": "この 道 を まっすぐ 行って ください。",
+          "romaji": "Kono michi o massugu itte kudasai.",
+          "pt": "Siga reto por esta rua, por favor.",
+          "tokens": [
+            "この",
+            "道",
+            "を",
+            "まっすぐ",
+            "行って",
+            "ください。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-39-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Pedindo direção até a estação",
+      "dialogue": {
+        "scenario": "Pedindo direção até a estação",
+        "lines": [
+          {
+            "speaker": "Viajante",
+            "jp": "すみません、駅 へ の 道 を おしえて ください。",
+            "romaji": "Sumimasen, eki e no michi o oshiete kudasai.",
+            "pt": "Com licença, pode me indicar o caminho para a estação?"
+          },
+          {
+            "speaker": "Morador",
+            "jp": "この 道 を まっすぐ 行く と、左 に 駅 が あります。",
+            "romaji": "Kono michi o massugu iku to, hidari ni eki ga arimasu.",
+            "pt": "Se seguir reto por esta rua, a estação fica à esquerda."
+          },
+          {
+            "speaker": "Viajante",
+            "jp": "ありがとう ございます！",
+            "romaji": "Arigatou gozaimasu!",
+            "pt": "Muito obrigado!"
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-39-sec-3",
       "kind": "cultura",
       "title": "🗾 Pílula Cultural: Santuários (Jinja 神社) vs. Templos (Otera お寺) & A Etiqueta do Torii (鳥居)",
@@ -444,6 +524,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l39-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "東京駅",
         "promptRomaji": "Toukyou-eki",
@@ -464,6 +545,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l39-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Indicação de edifícios corporativos e agências bancárias.\"?",
         "options": [
           "国際",
@@ -482,17 +564,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l39-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "入口",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "駅 の 前 に 大きな 店 が あります。",
+        "promptRomaji": "Eki no mae ni ookina mise ga arimasu.",
         "options": [
-          "michi",
-          "kokusai",
-          "Iriguchi",
-          "jinja"
+          "Há uma loja grande em frente à estação.",
+          "Funcionário da estação",
+          "País / Terra natal",
+          "Estação de Tóquio"
         ],
-        "correctIndex": 2,
-        "feedbackCorrect": "Isso mesmo! 入口 se lê \"Iriguchi\" (Entrada de estabelecimentos, parques e instalações.).",
-        "feedbackWrong": "Atenção à leitura: 入口 se pronuncia \"Iriguchi\" (Entrada de estabelecimentos, parques e instalações.)."
+        "correctIndex": 0,
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 駅 の 前 に 大きな 店 が あります。 (Eki no mae ni ookina mise ga arimasu.), que significa \"Há uma loja grande em frente à estação.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 駅 の 前 に 大きな 店 が あります。 (Eki no mae ni ookina mise ga arimasu.) — \"Há uma loja grande em frente à estação.\"."
       }
     },
     {
@@ -501,18 +585,35 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l39-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "会社",
-        "promptRomaji": "kaisha",
-        "options": [
-          "Pessoa estrangeira (Fora 外 + País 国 + Pessoa 人)",
-          "China (Meio 中 + País 国)",
-          "Área em frente à estação (Estação 駅 + Frente 前)",
-          "Empresa / Companhia"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Há uma loja grande em frente à estação.",
+        "promptJp": "駅 の 前 に 大きな 店 が あります。",
+        "promptRomaji": "Eki no mae ni ookina mise ga arimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "駅",
+          "の",
+          "前",
+          "に",
+          "大きな",
+          "店",
+          "が",
+          "あります。"
         ],
-        "correctIndex": 3,
-        "feedbackCorrect": "Correto! 会社 (kaisha) corresponde a \"Empresa / Companhia\".",
-        "feedbackWrong": "Quase! 会社 (kaisha) significa \"Empresa / Companhia\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "前",
+          "の",
+          "大きな",
+          "が",
+          "駅",
+          "あります。",
+          "店",
+          "に"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 駅 の 前 に 大きな 店 が あります。 (Eki no mae ni ookina mise ga arimasu.) — \"Há uma loja grande em frente à estação.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 駅 の 前 に 大きな 店 が あります。 (Eki no mae ni ookina mise ga arimasu.)."
       }
     },
     {

@@ -6,7 +6,7 @@
   "jlpt": "N5",
   "title": "Hiragana — Linha Ha (は, ひ, ふ, へ, ほ), Dakuten (ば, び, ぶ, べ, ぼ) & Handakuten (ぱ, ぴ, ぷ, ぺ, ぽ)",
   "summary": "A linha do H combina a consoante aspirada com as 5 vogais (A - I - U - E - O). O som de H em japonês é aspirado (semelhante ao h do inglês em hat ou ao r brando de algumas regiões…",
-  "estimatedMinutes": 17,
+  "estimatedMinutes": 20,
   "vocab": [
     {
       "jp": "は",
@@ -303,6 +303,78 @@
       ]
     },
     {
+      "id": "aula-06-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "No konbini",
+          "jp": "べんとう を かいます。",
+          "romaji": "Bentou o kaimasu.",
+          "pt": "Compro um bentou.",
+          "tokens": [
+            "べんとう",
+            "を",
+            "かいます。"
+          ]
+        },
+        {
+          "context": "Na estação",
+          "jp": "きっぷ を ください。",
+          "romaji": "Kippu o kudasai.",
+          "pt": "Um bilhete, por favor.",
+          "tokens": [
+            "きっぷ",
+            "を",
+            "ください。"
+          ]
+        },
+        {
+          "context": "Em casa",
+          "jp": "へや で ほん を よみます。",
+          "romaji": "Heya de hon o yomimasu.",
+          "pt": "Leio um livro no quarto.",
+          "tokens": [
+            "へや",
+            "で",
+            "ほん",
+            "を",
+            "よみます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-06-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Comprando marmita no konbini",
+      "dialogue": {
+        "scenario": "Comprando marmita no konbini",
+        "lines": [
+          {
+            "speaker": "Cliente",
+            "jp": "この べんとう を ください。",
+            "romaji": "Kono bentou o kudasai.",
+            "pt": "Este bentou, por favor."
+          },
+          {
+            "speaker": "Atendente",
+            "jp": "はい。はし は いります か。",
+            "romaji": "Hai. Hashi wa irimasu ka.",
+            "pt": "Sim. Vai precisar de hashi?"
+          },
+          {
+            "speaker": "Cliente",
+            "jp": "はい、おねがい します。",
+            "romaji": "Hai, onegai shimasu.",
+            "pt": "Sim, por favor."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-06-sec-5",
       "kind": "cultura",
       "title": "Pílula Cultural: A Etiqueta à Mesa e Tabus com os Hashi (箸 / Palitinhos)",
@@ -327,6 +399,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l6-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "へや",
         "promptRomaji": "heya",
@@ -347,6 +420,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l6-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"Som de ho aspirado (home em inglês).\"?",
         "options": [
           "ほ",
@@ -365,17 +439,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l6-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "は",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "べんとう を かいます。",
+        "promptRomaji": "Bentou o kaimasu.",
         "options": [
-          "buta",
-          "hon",
-          "kippu",
-          "ha"
+          "Navio / Embarcação",
+          "Som de hi aspirado (he em inglês).",
+          "Som de he aspirado (help em inglês). Atenção: Quando atua como partícula de dir…",
+          "Compro um bentou."
         ],
         "correctIndex": 3,
-        "feedbackCorrect": "Isso mesmo! は se lê \"ha\" (Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícu…).",
-        "feedbackWrong": "Atenção à leitura: は se pronuncia \"ha\" (Som de ha aspirado (hat em inglês). Atenção: Quando atua como partícu…)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu べんとう を かいます。 (Bentou o kaimasu.), que significa \"Compro um bentou.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era べんとう を かいます。 (Bentou o kaimasu.) — \"Compro um bentou.\"."
       }
     },
     {
@@ -384,18 +460,25 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l6-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "ほん",
-        "promptRomaji": "hon",
-        "options": [
-          "Livro",
-          "Porco",
-          "Exceção: Som bilabial suave entre fu e hu, produzido assoprando o ar suavemente…",
-          "Bilhete / Passagem (trem, metrô, ônibus)"
-        ],
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Compro um bentou.",
+        "promptJp": "べんとう を かいます。",
+        "promptRomaji": "Bentou o kaimasu.",
+        "options": [],
         "correctIndex": 0,
-        "feedbackCorrect": "Correto! ほん (hon) corresponde a \"Livro\".",
-        "feedbackWrong": "Quase! ほん (hon) significa \"Livro\". Releia o quadro da aula para fixar o contraste."
+        "builderTokens": [
+          "べんとう",
+          "を",
+          "かいます。"
+        ],
+        "builderShuffled": [
+          "かいます。",
+          "を",
+          "べんとう"
+        ],
+        "feedbackCorrect": "Ordem perfeita! べんとう を かいます。 (Bentou o kaimasu.) — \"Compro um bentou.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): べんとう を かいます。 (Bentou o kaimasu.)."
       }
     },
     {

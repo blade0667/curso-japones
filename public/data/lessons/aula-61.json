@@ -6,7 +6,7 @@
   "jlpt": "N4",
   "title": "Kanjis do N4 — Movimento, Transporte e Viagem (歩, 走, 止, 運, 転, 乗, 降, 旅)",
   "summary": "Iniciamos o Módulo 9 com o estudo sistemático dos Kanjis mais frequentes do JLPT N4. Hoje o foco são 8 ideogramas ligados a deslocamento, veículos e viagem.",
-  "estimatedMinutes": 13,
+  "estimatedMinutes": 15,
   "vocab": [
     {
       "jp": "歩",
@@ -225,6 +225,83 @@
       ]
     },
     {
+      "id": "aula-61-exemplos",
+      "kind": "exemplos",
+      "title": "Exemplos do dia a dia",
+      "lead": "Veja como o conteúdo desta aula aparece em frases naturais. Ouça em velocidade normal e lenta.",
+      "examples": [
+        {
+          "context": "Desembarque",
+          "jp": "次 の 駅 で 降ります。",
+          "romaji": "Tsugi no eki de orimasu.",
+          "pt": "Desço na próxima estação.",
+          "tokens": [
+            "次",
+            "の",
+            "駅",
+            "で",
+            "降ります。"
+          ]
+        },
+        {
+          "context": "Bicicleta",
+          "jp": "毎日 自転車 に 乗ります。",
+          "romaji": "Mainichi jitensha ni norimasu.",
+          "pt": "Ando de bicicleta todos os dias.",
+          "tokens": [
+            "毎日",
+            "自転車",
+            "に",
+            "乗ります。"
+          ]
+        },
+        {
+          "context": "Viagem",
+          "jp": "夏 の 旅行 の 計画 を 立てます。",
+          "romaji": "Natsu no ryokou no keikaku o tatemasu.",
+          "pt": "Faço o plano da viagem de verão.",
+          "tokens": [
+            "夏",
+            "の",
+            "旅行",
+            "の",
+            "計画",
+            "を",
+            "立てます。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula-61-dialogo",
+      "kind": "dialogo",
+      "title": "Conversação real",
+      "lead": "Descendo na estação certa do trem",
+      "dialogue": {
+        "scenario": "Descendo na estação certa do trem",
+        "lines": [
+          {
+            "speaker": "Rafael",
+            "jp": "すみません、次 の 駅 で 降ります。",
+            "romaji": "Sumimasen, tsugi no eki de orimasu.",
+            "pt": "Com licença, vou descer na próxima estação."
+          },
+          {
+            "speaker": "Passageiro",
+            "jp": "あ、失礼 しました。どうぞ。",
+            "romaji": "A, shitsurei shimashita. Douzo.",
+            "pt": "Ah, com licença. Pode passar."
+          },
+          {
+            "speaker": "Rafael",
+            "jp": "ありがとう ございます。",
+            "romaji": "Arigatou gozaimasu.",
+            "pt": "Muito obrigado."
+          }
+        ]
+      }
+    },
+    {
       "id": "aula-61-sec-2",
       "kind": "cultura",
       "title": "Pílula Cultural: Avisos de Embarque em Trens Japoneses",
@@ -241,6 +318,7 @@
       "title": "Prática 1 de 4",
       "quiz": {
         "id": "l61-q1",
+        "mode": "choice",
         "question": "Qual é o significado ou leitura mais adequada para:",
         "promptJp": "転",
         "promptRomaji": "TEN / koro-bu",
@@ -261,6 +339,7 @@
       "title": "Prática 2 de 4",
       "quiz": {
         "id": "l61-q2",
+        "mode": "choice",
         "question": "Como se escreve em japonês: \"vou a pé até a estação\"?",
         "options": [
           "転",
@@ -279,17 +358,19 @@
       "title": "Prática 3 de 4",
       "quiz": {
         "id": "l61-q3",
-        "question": "Qual é a pronúncia (romaji) de:",
-        "promptJp": "歩",
+        "mode": "listening",
+        "question": "Escuta ativa: ouça o áudio em japonês e selecione o significado correto:",
+        "promptJp": "次 の 駅 で 降ります。",
+        "promptRomaji": "Tsugi no eki de orimasu.",
         "options": [
-          "HO / aru-ku",
-          "SOU / hashi-ru",
-          "JOU / no-ru",
-          "RYO / tabi"
+          "Desço na próxima estação.",
+          "Transportar / sorte",
+          "Embarcar / subir",
+          "direção segura"
         ],
         "correctIndex": 0,
-        "feedbackCorrect": "Isso mesmo! 歩 se lê \"HO / aru-ku\" (Caminhar / andar).",
-        "feedbackWrong": "Atenção à leitura: 歩 se pronuncia \"HO / aru-ku\" (Caminhar / andar)."
+        "feedbackCorrect": "Ouvido afiado! Você ouviu 次 の 駅 で 降ります。 (Tsugi no eki de orimasu.), que significa \"Desço na próxima estação.\".",
+        "feedbackWrong": "Ouça novamente para fixar o som: era 次 の 駅 で 降ります。 (Tsugi no eki de orimasu.) — \"Desço na próxima estação.\"."
       }
     },
     {
@@ -298,18 +379,29 @@
       "title": "Prática 4 de 4",
       "quiz": {
         "id": "l61-q4",
-        "question": "Qual é o significado ou leitura mais adequada para:",
-        "promptJp": "安全運転",
-        "promptRomaji": "anzen unten",
-        "options": [
-          "Embarcar / subir",
-          "direção segura",
-          "Correr",
-          "Transportar / sorte"
+        "mode": "builder",
+        "question": "Monte a frase em japonês na ordem correta:",
+        "promptPt": "Desço na próxima estação.",
+        "promptJp": "次 の 駅 で 降ります。",
+        "promptRomaji": "Tsugi no eki de orimasu.",
+        "options": [],
+        "correctIndex": 0,
+        "builderTokens": [
+          "次",
+          "の",
+          "駅",
+          "で",
+          "降ります。"
         ],
-        "correctIndex": 1,
-        "feedbackCorrect": "Correto! 安全運転 (anzen unten) corresponde a \"direção segura\".",
-        "feedbackWrong": "Quase! 安全運転 (anzen unten) significa \"direção segura\". Releia o quadro da aula para fixar o contraste."
+        "builderShuffled": [
+          "駅",
+          "降ります。",
+          "の",
+          "次",
+          "で"
+        ],
+        "feedbackCorrect": "Ordem perfeita! 次 の 駅 で 降ります。 (Tsugi no eki de orimasu.) — \"Desço na próxima estação.\".",
+        "feedbackWrong": "Observe a estrutura japonesa (SOV e partículas): 次 の 駅 で 降ります。 (Tsugi no eki de orimasu.)."
       }
     },
     {
