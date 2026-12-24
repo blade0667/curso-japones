@@ -274,13 +274,17 @@ export function LessonPlayerView({
     }
   };
 
-  const handlePlayFullDialogue = async (lines: string[], rate: number, pauseMs: number) => {
+  const handlePlayFullDialogue = async (
+    items: Array<{ text: string; audioUrl?: string }>,
+    rate: number,
+    pauseMs: number
+  ) => {
     if (activeDialogueLine >= 0) {
       stopAllSpeech();
       setActiveDialogueLine(-1);
       return;
     }
-    await speakDialogueSequence(lines, rate, (idx) => setActiveDialogueLine(idx), pauseMs);
+    await speakDialogueSequence(items, rate, (idx) => setActiveDialogueLine(idx), pauseMs);
   };
 
   const goNext = useCallback(() => {
@@ -562,7 +566,10 @@ export function LessonPlayerView({
                     className="btn-primary"
                     onClick={() =>
                       handlePlayFullDialogue(
-                        currentStep.dialogue!.lines.map((l) => l.jp),
+                        currentStep.dialogue!.lines.map((l, idx) => ({
+                          text: l.jp,
+                          audioUrl: `./audio/dialogues/aula-${numStr}-line-${idx}.mp3`,
+                        })),
                         1.0,
                         450
                       )
@@ -579,7 +586,10 @@ export function LessonPlayerView({
                     className="btn-secondary"
                     onClick={() =>
                       handlePlayFullDialogue(
-                        currentStep.dialogue!.lines.map((l) => l.jp),
+                        currentStep.dialogue!.lines.map((l, idx) => ({
+                          text: l.jp,
+                          audioUrl: `./audio/dialogues/aula-${numStr}-line-${idx}.mp3`,
+                        })),
                         0.75,
                         950
                       )
@@ -610,7 +620,11 @@ export function LessonPlayerView({
                     >
                       <div className="dialogue-line-top">
                         <span className="dialogue-speaker">{line.speaker}</span>
-                        <AudioButtons text={line.jp} compact />
+                        <AudioButtons
+                          text={line.jp}
+                          audioUrl={`./audio/dialogues/aula-${numStr}-line-${idx}.mp3`}
+                          compact
+                        />
                       </div>
                       <div className="dialogue-jp">{line.jp}</div>
                       {progress.prefs.showRomaji && (

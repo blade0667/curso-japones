@@ -218,8 +218,50 @@ export async function speakJapanese(rawText: string, rate = 1.0): Promise<boolea
   return true;
 }
 
+function playLocalUrlChunk(url: string, rate: number, seqId: number): Promise<boolean> {
+  return new Promise((resolve) => {
+    if (seqId !== speakSeqId || typeof window === 'undefined') {
+      resolve(false);
+      return;
+    }
+    const audio = new Audio(url);
+    audio.playbackRate = Math.max(0.5, Math.min(1.5, rate));
+    audio.volume = 1;
+    activeAudioEl = audio;
+
+    const cleanup = (ok: boolean) => {
+      if (activeAudioEl === audio) activeAudioEl = null;
+      resolve(ok);
+    };
+
+    audio.onended = () => cleanup(true);
+    audio.onerror = () => cleanup(false);
+
+    const playPromise = audio.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => cleanup(false));
+    }
+  });
+}
+
+export async function playAudioUrl(
+  url: string,
+  rate = 1.0,
+  fallbackText?: string
+): Promise<boolean> {
+  if (typeof window === 'undefined') return false;
+  stopAllSpeech();
+  const seqId = speakSeqId;
+  const ok = await playLocalUrlChunk(url, rate, seqId);
+  if (ok || seqId !== speakSeqId) return ok;
+  if (fallbackText) {
+    return speakJapanese(fallbackText, rate);
+  }
+  return false;
+}
+
 export async function speakDialogueSequence(
-  lines: string[],
+  items: Array<string | { text: string; audioUrl?: string }>,
   rate = 1.0,
   onLineChange?: (index: number) => void,
   pauseMs = 450
@@ -227,29 +269,39 @@ export async function speakDialogueSequence(
   stopAllSpeech();
   const mySeq = ++speakSeqId;
 
-  for (let i = 0; i < lines.length; i++) {
+  for (let i = 0; i < items.length; i++) {
     if (mySeq !== speakSeqId) return;
     onLineChange?.(i);
 
-    const text = cleanTextForSpeech(lines[i]);
-    if (text) {
-      if (!japaneseVoice) japaneseVoice = pickJapaneseVoice();
-      const chunks = splitSpeechChunks(text);
-      for (const chunk of chunks) {
-        if (mySeq !== speakSeqId) return;
-        if (!preferFallbackAudio && japaneseVoice) {
-          const ok = await speakNativeChunk(chunk, rate, japaneseVoice, mySeq);
-          if (!ok && mySeq === speakSeqId) {
-            preferFallbackAudio = true;
+    const entry = typeof items[i] === 'string' ? { text: items[i] as string } : (items[i] as { text: string; audioUrl?: string });
+    let playedLocal = false;
+
+    if (entry.audioUrl) {
+      playedLocal = await playLocalUrlChunk(entry.audioUrl, rate, mySeq);
+      if (mySeq !== speakSeqId) return;
+    }
+
+    if (!playedLocal) {
+      const text = cleanTextForSpeech(entry.text);
+      if (text) {
+        if (!japaneseVoice) japaneseVoice = pickJapaneseVoice();
+        const chunks = splitSpeechChunks(text);
+        for (const chunk of chunks) {
+          if (mySeq !== speakSeqId) return;
+          if (!preferFallbackAudio && japaneseVoice) {
+            const ok = await speakNativeChunk(chunk, rate, japaneseVoice, mySeq);
+            if (!ok && mySeq === speakSeqId) {
+              preferFallbackAudio = true;
+              await playFallbackChunk(chunk, rate, mySeq);
+            }
+          } else {
             await playFallbackChunk(chunk, rate, mySeq);
           }
-        } else {
-          await playFallbackChunk(chunk, rate, mySeq);
         }
       }
     }
 
-    if (i < lines.length - 1 && mySeq === speakSeqId) {
+    if (i < items.length - 1 && mySeq === speakSeqId) {
       await new Promise((r) => window.setTimeout(r, pauseMs));
     }
   }

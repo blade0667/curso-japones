@@ -1,21 +1,32 @@
 import { useState } from 'react';
 import { Volume2, Turtle } from 'lucide-react';
-import { speakJapanese } from '../lib/audio';
+import { playAudioUrl, speakJapanese } from '../lib/audio';
 
 interface AudioButtonsProps {
   text: string;
+  audioUrl?: string;
   compact?: boolean;
   showSlow?: boolean;
 }
 
-export function AudioButtons({ text, compact = false, showSlow = true }: AudioButtonsProps) {
+export function AudioButtons({
+  text,
+  audioUrl,
+  compact = false,
+  showSlow = true,
+}: AudioButtonsProps) {
   const [playingMode, setPlayingMode] = useState<'normal' | 'slow' | null>(null);
 
   const handlePlay = async (e: React.MouseEvent, mode: 'normal' | 'slow') => {
     e.stopPropagation();
     setPlayingMode(mode);
+    const rate = mode === 'slow' ? 0.72 : 1.0;
     try {
-      await speakJapanese(text, mode === 'slow' ? 0.72 : 1.0);
+      if (audioUrl) {
+        await playAudioUrl(audioUrl, rate, text);
+      } else {
+        await speakJapanese(text, rate);
+      }
     } finally {
       setPlayingMode((curr) => (curr === mode ? null : curr));
     }
